@@ -1,0 +1,772 @@
+[
+  {
+    "file": "assets-preview.html",
+    "bytes": 5421,
+    "sha256": "cf1d88518fd8de5671ccfa7c7a35b893a431abd79fa298bc5e4485facd6a9bc2"
+  },
+  {
+    "file": "PROMPT_Claude_Mugi_Aprende_Japones.md",
+    "bytes": 20261,
+    "sha256": "faa0b5cb7b5f54a5043fe4dc8e2275d74f92c010ca0bf657fcb72805f8ec1928"
+  },
+  {
+    "file": "README.md",
+    "bytes": 3332,
+    "sha256": "48cd93b0d4b019888ea30eed9151e2c0bf356ad75832d66af909f6ee5e0769e6"
+  },
+  {
+    "file": "VALIDACION.md",
+    "bytes": 1098,
+    "sha256": "b868cac1b15c61dba43f07987af6834a344f91d230a780fec6c56b4c8a1f7bfe"
+  },
+  {
+    "file": "design/asset-manifest.json",
+    "bytes": 3550,
+    "sha256": "5cbd562d9993d19837bb8dcbecaecd59a9f075d270a0f335f5f61c3b708da5ee"
+  },
+  {
+    "file": "design/DIRECCION_VISUAL.md",
+    "bytes": 3710,
+    "sha256": "96ecedebb4d6df9f85a6d9da4eabe491b9a9ed779d2e5c8b0fd3d5b060a5c2e3"
+  },
+  {
+    "file": "design/font-sources.json",
+    "bytes": 16605,
+    "sha256": "3f7893ded5c5bed409851db3b1d2437ef8569b86fa033cc462d75e1052c2d0d7"
+  },
+  {
+    "file": "design/tokens.css",
+    "bytes": 5207,
+    "sha256": "d033a8c94851e5285db036f18faecdfeddbbddcd8ebd6e13d0af68570860ebfc"
+  },
+  {
+    "file": "integration/assets.ts",
+    "bytes": 389,
+    "sha256": "8e4e4c61c874a3e25c097667bbb57504e1fb7f966d64fc97731cf7551aa8b718"
+  },
+  {
+    "file": "integration/MascotFigure.tsx",
+    "bytes": 728,
+    "sha256": "c3abd088f6423d0c2a1598414ae37fc579806a7fc9a3e3512ac0295caf53a51a"
+  },
+  {
+    "file": "integration/MugiBrand.tsx",
+    "bytes": 503,
+    "sha256": "f59ad040200fa18108c14e7b795d5e2f2398914dbd2bdd2868c72fc98f4fada8"
+  },
+  {
+    "file": "integration/README.md",
+    "bytes": 1548,
+    "sha256": "ab71e830f08cc5ff641514bca0b101b7c6e30e8cb9053b8a1d0fad2f24728db0"
+  },
+  {
+    "file": "legacy/Nioli-no-Nihongo-alpha.html",
+    "bytes": 25647,
+    "sha256": "d514493048171b2e841a22bec24ba25600cd7395437b9b21fad579377f35ddff"
+  },
+  {
+    "file": "legacy/Prompt_Maestro_Anterior.md",
+    "bytes": 17613,
+    "sha256": "9154345470002ebc01d55ca1ba4d067b20558b495d2e56915b2e99705ff81030"
+  },
+  {
+    "file": "references/brand-direction.png",
+    "bytes": 1808371,
+    "sha256": "6454ee63f06bfe0fd1172b674679a7e0c4a41add7b55135eb538893007664493"
+  },
+  {
+    "file": "references/desktop-home.png",
+    "bytes": 1709389,
+    "sha256": "78400c62a43bc28a963c3a87b3386565437274d1e2e63e9acbe6f89cafb3b1f7"
+  },
+  {
+    "file": "references/desktop-writing.png",
+    "bytes": 1548763,
+    "sha256": "3b4c46ac0576396d3dba4bf570bb4a3b74e9acc54aab88e37bae3f6b11cffa6d"
+  },
+  {
+    "file": "public/fonts/fonts.css",
+    "bytes": 221,
+    "sha256": "707c40d0ec0b5d0699c86e911d555d2630fbb5980d90048f7ad5200535bb7df0"
+  },
+  {
+    "file": "public/fonts/inter/Inter-Variable.ttf",
+    "bytes": 876576,
+    "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+  },
+  {
+    "file": "public/fonts/inter/OFL.txt",
+    "bytes": 4470,
+    "sha256": "f14f2b95a38f4f20cad4d27f7710593f37534c046641be0348da7c28365f4e39"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/noto-sans-jp.css",
+    "bytes": 106453,
+    "sha256": "19031fa0b00e34a8a048658f103976b8bfe30f84478f4bde87c0b777b71e2f2f"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/OFL.txt",
+    "bytes": 4407,
+    "sha256": "1efbdc9cb2d98aaa844574b5123f8d5233532c214ba259e1536e1d5702d058a1"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-0-wght-normal.woff2",
+    "bytes": 83448,
+    "sha256": "55f978b3ad66343447335495698654e983af082360fbb8068c9bebf139de6830"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-1-wght-normal.woff2",
+    "bytes": 70756,
+    "sha256": "8d0c49e497eb628d5f68c5bb1b7c0363f97d0c87cccdc87e4bc07f20843de0de"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-10-wght-normal.woff2",
+    "bytes": 77916,
+    "sha256": "078448a0cce934a71bf3201953cfd3454ede7a161d0c0d5a3208fa10f4dd67c8"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-100-wght-normal.woff2",
+    "bytes": 22876,
+    "sha256": "ebd0b58e4285446db646c1e0844338128ca992419a48f2e78ff69ecbff26c788"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-101-wght-normal.woff2",
+    "bytes": 18324,
+    "sha256": "7f678d4883427c76347935c7b4bd28abbcab44d3e30040c42594575de02e89bf"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-102-wght-normal.woff2",
+    "bytes": 20824,
+    "sha256": "cc20c986d54a91c49740e274693030fe0fa34f060113f36f6735afad2c53c77c"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-103-wght-normal.woff2",
+    "bytes": 18524,
+    "sha256": "0fb1365f11f4192357ffdb086684021e48cfe0101b4f38b0a7d29d15dadffe1a"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-104-wght-normal.woff2",
+    "bytes": 19988,
+    "sha256": "bf2d4809fe1a35222dae76bd03837f8e2f7ac88886b2641c2ac3c10bdb39422a"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-105-wght-normal.woff2",
+    "bytes": 18960,
+    "sha256": "35735498a219c4868aadec66825918b38c09ce38695a755b7e2e4be04feb072b"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-106-wght-normal.woff2",
+    "bytes": 23808,
+    "sha256": "835b976dad277177ff042d8aa3cc6c1645c9297afa0b8b53dfc8abeb363e8b74"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-107-wght-normal.woff2",
+    "bytes": 18784,
+    "sha256": "c41523b6bb431cbeea7721009dc07164a9b06a7f3b57934d40ee00326ec3e341"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-108-wght-normal.woff2",
+    "bytes": 21484,
+    "sha256": "9e288e859248aa2c18a79d137a530b6dbc970286b4c41bf68e03e533cc5d89a8"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-109-wght-normal.woff2",
+    "bytes": 16552,
+    "sha256": "f5861b584d084262ffbca3f362a9c3b5b27b477e3e33f1de340ca61fa4f624b1"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-11-wght-normal.woff2",
+    "bytes": 76936,
+    "sha256": "6b17a02d81b4f47eec8002d7c56529fa18d4ce87fdaf428cc324b0bc6d6fdc81"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-110-wght-normal.woff2",
+    "bytes": 17796,
+    "sha256": "d264b7fb4eb86901d0800d80d069b6940b6686f9929dd14909354d39d47205ad"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-111-wght-normal.woff2",
+    "bytes": 18860,
+    "sha256": "add77686e5062903172d2ecbfa58a30c5bc3fabe23c7ea23723a5ded26353e45"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-112-wght-normal.woff2",
+    "bytes": 17372,
+    "sha256": "1a41a1e026f03712cf0bcd3f80e24eb3cdbeec72e6fad8eed8b25f1bdb8628a2"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-113-wght-normal.woff2",
+    "bytes": 16488,
+    "sha256": "030dfa6fc4f0b364ea1a0eb7142f5d9139bea82c77b0c355d6005871f0f5be95"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-114-wght-normal.woff2",
+    "bytes": 16632,
+    "sha256": "ce324843172afe1f1fd37760edd73c97e5c5611fe985402735b91e1f5341e859"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-115-wght-normal.woff2",
+    "bytes": 19744,
+    "sha256": "5a2b7c813f0122dc0180fd0752420cec278fa663158691458666bd987a7e241a"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-116-wght-normal.woff2",
+    "bytes": 17320,
+    "sha256": "30425125bb740642a2e23f4eafc507988e7005f2a3de2efd70b2c4d6d44e2fe2"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-117-wght-normal.woff2",
+    "bytes": 13084,
+    "sha256": "a4cb052e82a4e5b2bdbd73a24771971e46013e76adb24c433ada6d20782702be"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-118-wght-normal.woff2",
+    "bytes": 18372,
+    "sha256": "df20f01d9fa1c1d10485d4a6aea5dba2c9601c9c4cf6d7c4419c34da7ba7e463"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-119-wght-normal.woff2",
+    "bytes": 79064,
+    "sha256": "2c0a698f3f840c00421ab992d6415841bc551258e3bfe227b30145a886f6ef42"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-12-wght-normal.woff2",
+    "bytes": 69908,
+    "sha256": "702f1784ef87567508a9ec026169b5873bfe9186f587de9be6cef5b1d9c73764"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-13-wght-normal.woff2",
+    "bytes": 75792,
+    "sha256": "972c3edac08421e88cac88664912d3ca1faba69d70b545bb30a8830bb4838cce"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-14-wght-normal.woff2",
+    "bytes": 74236,
+    "sha256": "02e10aba49039befb81229d989d4c51feffaaab976ba195d86d0392ecf088401"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-15-wght-normal.woff2",
+    "bytes": 82496,
+    "sha256": "23b20d4d0f55ad7df6b41e4538c2295fb2c0f7374495e901384337b636191b8d"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-16-wght-normal.woff2",
+    "bytes": 71096,
+    "sha256": "4b39a064fab7979c908c8a2b2ff2ac99f7066a78c365a9029ea06c4c108f854a"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-17-wght-normal.woff2",
+    "bytes": 85452,
+    "sha256": "75ebe7b943901ce15da3af3491711a14ff46510de8a793e29842d4780ab14a76"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-18-wght-normal.woff2",
+    "bytes": 80760,
+    "sha256": "d0c7657351e2464343bc75a8b1b24b69a5cd856fe90e18f655cddd1e0694fa85"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-19-wght-normal.woff2",
+    "bytes": 89364,
+    "sha256": "96bc94582bd8f4aa6b214caf5e74b663ac9fe7c7fa194125325657dcceea17ec"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-2-wght-normal.woff2",
+    "bytes": 32024,
+    "sha256": "7813bea8ff5334f30fcc8a757822e5d1e373cd4981b3d6a2a2fad7574b6a07e8"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-20-wght-normal.woff2",
+    "bytes": 64320,
+    "sha256": "5eec399a438926ec363c34428881520a1495ff8be9fe882c2d78b15b07fa1966"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-21-wght-normal.woff2",
+    "bytes": 74584,
+    "sha256": "280c11f5758638c1afc8f6265eef580f14046b656e7383a6834f81783b0884f7"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-22-wght-normal.woff2",
+    "bytes": 79644,
+    "sha256": "e3c47107b84fa9ade38b11bc22a54510e387487df9df000921492e08034cdaf6"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-23-wght-normal.woff2",
+    "bytes": 80124,
+    "sha256": "f1fbf7a5a012b41a2b10f943cd88a9aed44a61bc58f6be79538417f504e175c1"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-24-wght-normal.woff2",
+    "bytes": 85072,
+    "sha256": "3a37acdabd50b348ad0e0065ebda5c22c2d15718786e65d9610aa26f16bbd132"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-25-wght-normal.woff2",
+    "bytes": 81820,
+    "sha256": "59109fe93cb16d7c8cd59f086cfd2e5031c60497997c3b3e0b41386f7e203da6"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-26-wght-normal.woff2",
+    "bytes": 69724,
+    "sha256": "93c6541a290f68c1043f84dcc5ba6d6de9852555b3a6f6702dae60edb87ab532"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-27-wght-normal.woff2",
+    "bytes": 65452,
+    "sha256": "ac2d565c655e567b88df81e8834fec61f7a0944062f8ee51b70aa77a797b3702"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-28-wght-normal.woff2",
+    "bytes": 72800,
+    "sha256": "829fb1c25f56f28b3564c869a4285f5163b653916fd50b0be65e63c2decf63c2"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-29-wght-normal.woff2",
+    "bytes": 79524,
+    "sha256": "610684c7d54177a0a03045acf04e4af0129d41227bcb9d37221f5a2be9d9876a"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-3-wght-normal.woff2",
+    "bytes": 43404,
+    "sha256": "13d842f33907345f6112c6b61d1d7e4b478400c8b4d8d4b58f60a5b772cbcd18"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-30-wght-normal.woff2",
+    "bytes": 82796,
+    "sha256": "8d13e9fa3e3f8af4e9374895bc3c724f7d6f7062bdc65ab00ec7ac3534d698e5"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-31-wght-normal.woff2",
+    "bytes": 89176,
+    "sha256": "e85e928c6b709b9f987e664bc604d493ab5b9476e9d33f88c2dac117d4751f49"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-32-wght-normal.woff2",
+    "bytes": 76488,
+    "sha256": "76062a935f0eaa917094803adb5f1123396806846110db3465f343912f2b7c50"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-33-wght-normal.woff2",
+    "bytes": 66088,
+    "sha256": "846c117fb7d2d2093c14c9a60c1e82642f2a0224d8e107e60756a0f3304e7431"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-34-wght-normal.woff2",
+    "bytes": 88292,
+    "sha256": "92a60ee6d7ad2fd3cf0f1362c0291dbd4f84e83e9e2d7d82c1bb903f79a327a6"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-35-wght-normal.woff2",
+    "bytes": 73572,
+    "sha256": "222e1ff40b6870caea4ca4542662c88dae8dcb25081a5b2f599eb4f3db0d83e2"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-36-wght-normal.woff2",
+    "bytes": 65712,
+    "sha256": "bbd7bab88d38291e16b44cb5393200f6bbc26dda1277d86508488163f4e3247f"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-37-wght-normal.woff2",
+    "bytes": 76296,
+    "sha256": "9830cb8ed9aebed1e79ae87ca770a3735503ba33ba902e7caf1a7f301ee3839a"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-38-wght-normal.woff2",
+    "bytes": 70356,
+    "sha256": "9fed33a68aaa37c3712c0f94656f92661b1485dec920727dc48b9bf3417fe869"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-39-wght-normal.woff2",
+    "bytes": 75600,
+    "sha256": "1c4f030d4a923cce7ff907ddf8118a174fa2a8b8f9c4428df162b828fb09c2a9"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-4-wght-normal.woff2",
+    "bytes": 76904,
+    "sha256": "490d0b9712d8a54aeacc9b22782625a9188b42f7fa9f345fce6ce34385b1b67b"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-40-wght-normal.woff2",
+    "bytes": 65716,
+    "sha256": "bc56053748906bdee2971a3b68452bff41b049dfb8374c99d1cf21f255e21e1c"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-41-wght-normal.woff2",
+    "bytes": 79272,
+    "sha256": "cc55968d557c21f986e3f07139af37b2bf4b3520306e1329107accaddf0e2817"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-42-wght-normal.woff2",
+    "bytes": 65904,
+    "sha256": "4742534144fae58cd49471117bcbec6df46612b226d8f30df576d9bc4c7dac9f"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-43-wght-normal.woff2",
+    "bytes": 72172,
+    "sha256": "6588d64e637a54d3b0b86772121d6fa2ffc441e271e597bf0ad4522c0bc5a127"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-44-wght-normal.woff2",
+    "bytes": 74376,
+    "sha256": "6ff484457c3f66f17ec43983632b6217fe72bd92454b71059af73e0188b9aeb0"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-45-wght-normal.woff2",
+    "bytes": 69120,
+    "sha256": "4ed87893d252fd7ed9fdf20d0e46f1e2899c3b83d46a9fd12d2267e9aa2f7b10"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-46-wght-normal.woff2",
+    "bytes": 60008,
+    "sha256": "6a2383f69ea1c2a737836dc7ad18cd778c388716890d54926754015fa5dc3fc1"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-47-wght-normal.woff2",
+    "bytes": 70804,
+    "sha256": "e08eeaee07af79b1a0e13fb6a792be3a9aabe7c1aa012e6b8413e1b6b7171982"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-48-wght-normal.woff2",
+    "bytes": 74976,
+    "sha256": "d7b4a8e4ea5396f4150fe1b5dd938c36f2b0b623fc2bb16e4ce78a89abd2aa3b"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-49-wght-normal.woff2",
+    "bytes": 62512,
+    "sha256": "fe62957e56664b562153beb1cf3d9a8badbee6c9d41b8eda273df93c52f1e8e7"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-5-wght-normal.woff2",
+    "bytes": 90632,
+    "sha256": "313ea6564bdf6b2c828e11c349fd0bb1c20584843780bcc8e8df970a94ac9bda"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-50-wght-normal.woff2",
+    "bytes": 60672,
+    "sha256": "cc5454ba0e72d0920aefea4d776d6569ad1efacdece506b049a38f17e1fe1ceb"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-51-wght-normal.woff2",
+    "bytes": 57624,
+    "sha256": "d978ffe7cda0c73bba55ccaec085da12ce7f0d6cf8a380fb10fce2256d4faef0"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-52-wght-normal.woff2",
+    "bytes": 74704,
+    "sha256": "4fe778dad741964e96f71b25877f468514ec6e08ad1c7ce8dd7aa8e6fdbc326f"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-53-wght-normal.woff2",
+    "bytes": 38300,
+    "sha256": "1a6a654c4300c519a1258e589aede861dfc1e4740e5692cfe0cafb3b08c9c07e"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-54-wght-normal.woff2",
+    "bytes": 31060,
+    "sha256": "e3989740a8776e342dcb2b32689c29db3766204ca2328ca0f0e2dc8453c72376"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-55-wght-normal.woff2",
+    "bytes": 42160,
+    "sha256": "ae90d39c8e98aae88879a98c2465a1ceedfebafdc6737d581c7d0cb04d083834"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-56-wght-normal.woff2",
+    "bytes": 37332,
+    "sha256": "7984e5951fadbca7bf30912f353acf02d57d23499f97f7cb002ac0830b03eb95"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-57-wght-normal.woff2",
+    "bytes": 10500,
+    "sha256": "16cb780078894b647fc4554e22c97cb7b260f865c8b83399971aa6df89b18617"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-58-wght-normal.woff2",
+    "bytes": 25144,
+    "sha256": "5d0685f08acf2143a54bbeb1acf40d636c649180540eda65b643583c085c62bf"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-59-wght-normal.woff2",
+    "bytes": 19732,
+    "sha256": "7d29d9f583882cb5f3dc9e944d58aa1575cef5b4f884177673944394bcf6f858"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-6-wght-normal.woff2",
+    "bytes": 92752,
+    "sha256": "dc12bd2a7d73cee082d5435d7608626b845d2f65dfdfef298a29229c0d77d535"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-60-wght-normal.woff2",
+    "bytes": 25344,
+    "sha256": "e9155b6c04982ce0e84b31cd26c2434bd682e5d20f8b122a6e0cb62c9d9d5952"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-61-wght-normal.woff2",
+    "bytes": 21896,
+    "sha256": "0d41d2c757611d16f94de5522cba7cb9046df4da901b7719deabea03f5335530"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-62-wght-normal.woff2",
+    "bytes": 21500,
+    "sha256": "16aa9414e54ffc85cc0a74960fa48fde7a7298c36cda688a9a630134dcfc768e"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-63-wght-normal.woff2",
+    "bytes": 21084,
+    "sha256": "78a6d1597caec21f2e6aa2105c080c83eec3d2331adbb8be6f1c9569e83664a4"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-64-wght-normal.woff2",
+    "bytes": 27260,
+    "sha256": "e2d4027723fa4b57bfd3fe39103ae76b8070f39dd055b22f743b971aea07c1ef"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-65-wght-normal.woff2",
+    "bytes": 22184,
+    "sha256": "eab9d56485fcd7cb1553e00d36b79641b0fd1534de0a96895ef426a1b01b01da"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-66-wght-normal.woff2",
+    "bytes": 20932,
+    "sha256": "6b9b03a5f1c7fca919b6c4ec6fbb93f4707f9f207299aaa7f12bdaa639a11566"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-67-wght-normal.woff2",
+    "bytes": 19436,
+    "sha256": "0deff73ff4c2c0fec1a56145ca7943f92bbe1858ba1023774915aff801a6b8ab"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-68-wght-normal.woff2",
+    "bytes": 23404,
+    "sha256": "a251b0975a8a072d638c3ec37187ec5a319ca54697daf65e249cb2d694fb9baf"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-69-wght-normal.woff2",
+    "bytes": 20956,
+    "sha256": "060df0b3ff95ba4f6cef3b77d5721bdd6098dbeedea598738b203928b761b881"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-7-wght-normal.woff2",
+    "bytes": 86508,
+    "sha256": "da52221302eb4c831009eb0c5cc343b5e8a1c925a09778ae84c3f80ddb206088"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-70-wght-normal.woff2",
+    "bytes": 21668,
+    "sha256": "4357f1ced5e89060b783067f9ca90a065c6be9a0460db34247f1bc0fc7b2ba11"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-71-wght-normal.woff2",
+    "bytes": 22188,
+    "sha256": "bc67dedf5473be5cdf05a28d669a0a2ada8951cfbe385d249b05602e123e7178"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-72-wght-normal.woff2",
+    "bytes": 22912,
+    "sha256": "0b183634ac332ebea7421b4d7c262e00c7bf9d0fb9db3081c1b69f2848dbf5dd"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-73-wght-normal.woff2",
+    "bytes": 21888,
+    "sha256": "7eb20e03471bdb537d9dce7d93f076733dedab4b77941e74523ce3a4c3ccf333"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-74-wght-normal.woff2",
+    "bytes": 20788,
+    "sha256": "5d7d5d55029636a2ad6c03f638c1c85ac0d2fca53e03c6ae0c11553c81b53bac"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-75-wght-normal.woff2",
+    "bytes": 21724,
+    "sha256": "886a9fe77b9057b09424ef9d9cdd0bc5f943b78023ed649618815faf256b5122"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-76-wght-normal.woff2",
+    "bytes": 20528,
+    "sha256": "c676893087a2ab759dbc479b3bbb9a612d6cf52904ed53457d3ae791d69c4396"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-77-wght-normal.woff2",
+    "bytes": 19732,
+    "sha256": "0576573ee39bf32a3746449eb2d74d53b4c7373c41ffb59eaf7d59d7aaa7061c"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-78-wght-normal.woff2",
+    "bytes": 23100,
+    "sha256": "7bbb9124201e6aaefe814ac7b87e426908890e5f1d3e175ad2762c6548059c0c"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-79-wght-normal.woff2",
+    "bytes": 22284,
+    "sha256": "e92af94fb5167ac274bfbb2d4aef5f101313f6fd34cd26273bf9cc3b2a1e6fe8"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-8-wght-normal.woff2",
+    "bytes": 81380,
+    "sha256": "7e73274091d31a4606fc5d117bef91073f4afa353f54bd6ab92a234225721d69"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-80-wght-normal.woff2",
+    "bytes": 20428,
+    "sha256": "b1e3bcfae9dbe224eef09e63c0993b95a2dd2cc779b1008651179cc59b260ccc"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-81-wght-normal.woff2",
+    "bytes": 20056,
+    "sha256": "9e6b8f448697c1edf980822a1e5258d559b6dd16e384e77bde5a430bf854cb63"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-82-wght-normal.woff2",
+    "bytes": 21616,
+    "sha256": "38bdce46b9ca712c3121aacd47b1f8566247800f25fe3b3dfc0385eb3c879530"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-83-wght-normal.woff2",
+    "bytes": 21280,
+    "sha256": "9d07de3c886aaabc811ec1f7a0a2eb3138de7611984c48d3f41ddeba8d567dc1"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-84-wght-normal.woff2",
+    "bytes": 21112,
+    "sha256": "34f9bb1519473eaf6b0b7af3278dd057d238e2da348137a03e42548f39e7bb79"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-85-wght-normal.woff2",
+    "bytes": 19164,
+    "sha256": "9555ca3c3e95bdbf0d1cfa1a831d296176385f9ef9e4eb7943ed56ecacad1343"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-86-wght-normal.woff2",
+    "bytes": 19256,
+    "sha256": "0e6e03d20727710f0ad345aec3b5cabeb3b1b6a5f9fc2fa849586b65e8c725e0"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-87-wght-normal.woff2",
+    "bytes": 22160,
+    "sha256": "b95cee9ae53563a52cd5334d7d493c37bebd92e5b55766c6631837dcd6157179"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-88-wght-normal.woff2",
+    "bytes": 19776,
+    "sha256": "031476ff358dc72190bdaf3fdc78de6009ca6fccb9410cc93e92dd686102c796"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-89-wght-normal.woff2",
+    "bytes": 20248,
+    "sha256": "49ce40b325dc2be957cc079f2ab1a4c7f864d59a96381d50f1cc71e88c1580ea"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-9-wght-normal.woff2",
+    "bytes": 78196,
+    "sha256": "54b90fa517e383dab3fb341d4b57742605d62492232ea9a0b39bda77372da01e"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-90-wght-normal.woff2",
+    "bytes": 22120,
+    "sha256": "98e1708d126eec4f6aabad038cd7774341e738f8826a5e27f3c903b788442eaf"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-91-wght-normal.woff2",
+    "bytes": 21932,
+    "sha256": "e1fd8dda3c24bce06821ae3c2c689b3b4342e7de53d43d5141db3e5db9ff2391"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-92-wght-normal.woff2",
+    "bytes": 21048,
+    "sha256": "f8c808a6d9f73fb7ada3239f23a249f23e2b448797fce83592d48aecb75ff7ad"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-93-wght-normal.woff2",
+    "bytes": 19544,
+    "sha256": "814636ff75c8a68fa6dd317bcea34ea440a22d795cd78653f161caed3af275a3"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-94-wght-normal.woff2",
+    "bytes": 22116,
+    "sha256": "b4cdf020339037cc8a67e059752b5bb5fdb23ff0a67213631e4056d4e85bf2b3"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-95-wght-normal.woff2",
+    "bytes": 20296,
+    "sha256": "a5d77d839af33d7a6525369988d9eb7e681fa73de4d68adb04a5bd507ea3c824"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-96-wght-normal.woff2",
+    "bytes": 22124,
+    "sha256": "ccf139ce62b0e9aa0dc62ac5631d00119143bfb6947308e67f868ed66a9af47f"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-97-wght-normal.woff2",
+    "bytes": 19920,
+    "sha256": "bf6a8fd77c9286c9e4659e63f1ff99bc4122a931e3af28087759c560cef2de33"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-98-wght-normal.woff2",
+    "bytes": 20976,
+    "sha256": "606cdec94b2e48044579accc72c4fad8e35dcea1b2c0daa9c978563d2f9c7f68"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-99-wght-normal.woff2",
+    "bytes": 21592,
+    "sha256": "6e7ef59f4b5e50828a96d13dce0027cba640e40bfc34971f6f6b0b7050e7bcd3"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-cyrillic-wght-normal.woff2",
+    "bytes": 9916,
+    "sha256": "91e663eb94782da1c9737d270b75e781135a79ad582a04bbbdc443aa11cc9a93"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-latin-ext-wght-normal.woff2",
+    "bytes": 8172,
+    "sha256": "413b7b8ab51aacac486c73d9095881b724cbee415004c1b0807323fc79f6960e"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-latin-wght-normal.woff2",
+    "bytes": 24624,
+    "sha256": "b3f23a841571a12f26a2611c0a54503b29db4a861ed23070f97279dd0d8debba"
+  },
+  {
+    "file": "public/fonts/noto-sans-jp/files/noto-sans-jp-vietnamese-wght-normal.woff2",
+    "bytes": 9024,
+    "sha256": "577779334e2df09e505fd97caa6f3d1e7e30de9eed52ab1e95af7e74816d6aac"
+  },
+  {
+    "file": "public/assets/mugi/brand/mugi-icon.svg",
+    "bytes": 561,
+    "sha256": "3323c23d924c77846c5114d18f0db1251c854803b9b5c8d0af844162f4328810"
+  },
+  {
+    "file": "public/assets/mugi/brand/mugi-mask.svg",
+    "bytes": 323,
+    "sha256": "2f5724fc018ce705e64c9e6198eeec602126245ffa8e6ca89948cf85740e3d18"
+  },
+  {
+    "file": "public/assets/mugi/brand/mugi-silhouette.svg",
+    "bytes": 402,
+    "sha256": "1db99517e07abb5991783cfde4277a648832dae12f1d411d6e7ea70f1be2e47a"
+  },
+  {
+    "file": "public/assets/mugi/brand/ui-icons.svg",
+    "bytes": 3349,
+    "sha256": "bd16e393dbec678294fe966677ac02c94c7348a7e09de43d89cf9a8f9c1ecd8d"
+  },
+  {
+    "file": "public/assets/mugi/characters/mugi-welcome.png",
+    "bytes": 1022527,
+    "sha256": "cc640ab4bee3594a3b652b272a8ebc477e13bec3c6c50012d56893d092abaac4"
+  },
+  {
+    "file": "public/assets/mugi/characters/sumi-writing.png",
+    "bytes": 1069480,
+    "sha256": "014bb74901aa4d5cf2aaf30efe53450dee077601e4b1341c6934bd7994852bb2"
+  },
+  {
+    "file": "public/assets/mugi/scenes/mugi-sumi-bench.png",
+    "bytes": 1496363,
+    "sha256": "7ba9896f667eec49f9941a452be390e53eca226cc579976d3bbaa68d39946d3c"
+  },
+  {
+    "file": "public/assets/mugi/scenes/tokyo-station.png",
+    "bytes": 1320763,
+    "sha256": "bf0b45d592512354c167104f0da9af3a869130dc2702e315b1ef45c8a48285a6"
+  }
+]

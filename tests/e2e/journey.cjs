@@ -1,0 +1,141 @@
+// Recorrido completo en navegador sobre la exportación estática (out/).
+// Uso: npx serve out -l 8766 (o python3 -m http.server) y luego: node tests/e2e/journey.cjs
+// Requiere Playwright y Chrome; PW_PATH y CHROME permiten indicar rutas.
+const { chromium } = require(process.env.PW_PATH || 'playwright');
+const URL = process.env.URL || 'http://127.0.0.1:8766/';
+const OUT = process.env.SHOTS || '/tmp/mugi-shots';
+require('fs').mkdirSync(OUT, { recursive: true });
+const KEY = 'mugi.japones.v1';
+const fails = [];
+const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if (!cond) fails.push(msg); };
+
+(async () => {
+  const b = await chromium.launch({ executablePath: process.env.CHROME || undefined });
+  const ctx = await b.newContext({ viewport: { width: 1366, height: 860 } });
+  const page = await ctx.newPage();
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(e.message));
+  page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
+  const wait = (ms) => page.waitForTimeout(ms);
+  const st = () => page.evaluate((k) => JSON.parse(localStorage.getItem(k) || 'null'), KEY);
+  async function answer(correct) {
+    await wait(150);
+    const info = await page.evaluate((k) => {
+      const s = JSON.parse(localStorage.getItem(k)).session; if (!s) return null;
+      const step = s.steps[s.i], idx = window.__mugiIdx;
+      if (step.kind === 'line') return { kind: 'line' };
+      if (step.kind === 'scene') { const t = idx.scenes[step.scene].turns[step.turn]; return { kind: 'scene', ok: step.opts.findIndex((j) => t.opts[j].ok), n: step.opts.length }; }
+      if (step.kind === 'type') return { kind: 'type', ro: idx.items[step.id].ro };
+      return { kind: 'mc', ok: step.opts.indexOf(step.ans), n: step.opts.length };
+    }, KEY);
+    if (!info) return false;
+    if (info.kind === 'line') { await page.getByRole('button', { name: /Continuar|Ver resultado/ }).first().click(); return true; }
+    if (info.kind === 'type') { await page.fill('#ans', correct ? info.ro : 'zzz'); await page.click('button[type=submit]'); }
+    else await page.click(`[data-opt="${correct ? info.ok : (info.ok + 1) % info.n}"]`);
+    await page.locator('.feedback button.primary').click();
+    return true;
+  }
+  async function run(wrongFirst) { let k = 0; while (await page.$('.practice')) { if (!(await answer(!(wrongFirst && k === 0)))) break; k++; if (k > 90) throw new Error('bucle'); } return k; }
+
+  await page.goto(URL); await wait(800);
+  await page.evaluate(() => localStorage.clear()); await page.reload(); await wait(800);
+  check(await page.locator('.hero h2').innerText() === 'Las cinco vocales', 'usuario nuevo: héroe en la lección 1');
+  check((await page.locator('.side-card').first().innerText()).includes('0 de 30'), 'progreso empieza en 0 de 30');
+  check((await page.locator('.action-card').first().innerText()).includes('Todavía no aprendiste'), 'repaso vacío distingue «sin elementos»');
+  // Fuentes locales cargadas, con japonés
+  const fonts = await page.evaluate(async () => { await document.fonts.ready; const fam = new Set(); document.fonts.forEach((f) => { if (f.status === 'loaded') fam.add(f.family.replace(/"/g, '')); }); return [fam.has('Mugi Inter'), fam.has('Noto Sans JP Variable')]; });
+  check(fonts[0] && fonts[1], 'fuentes Inter y Noto Sans JP cargadas');
+
+  await page.click('text=Empezar lección'); await wait(300);
+  check(await page.locator('h1#lt').innerText() === 'Las cinco vocales', 'lección muestra explicación antes de evaluar');
+  await page.screenshot({ path: OUT + '/leccion-1366.png' });
+  await page.click('text=Empezar práctica'); await wait(300);
+  await page.screenshot({ path: OUT + '/practica-1366.png' });
+  // primer intento con error para ver el feedback
+  const i0 = await page.evaluate((k) => { const s = JSON.parse(localStorage.getItem(k)).session; const st = s.steps[0]; return { ok: st.opts.indexOf(st.ans), n: st.opts.length }; }, KEY);
+  await page.click(`[data-opt="${(i0.ok + 1) % i0.n}"]`); await wait(250);
+  check(await page.locator('.feedback.no').isVisible(), 'error muestra feedback y no avanza solo');
+  await page.screenshot({ path: OUT + '/practica-error-1366.png' });
+  await wait(1200);
+  check(await page.locator('.feedback.no').isVisible(), 'el feedback sigue visible hasta Continuar');
+  await page.locator('.feedback button.primary').click();
+  await run(false); await wait(400);
+  let s = await st();
+  check(s.xp === 20 && s.lessons.L01.passed, 'L01 aprobada con un error: +20 XP (XP ' + s.xp + ')');
+  check((await page.locator('.missed').innerText()).includes('Errores'), 'el resultado lista lo que quedó en Errores');
+  await page.screenshot({ path: OUT + '/resultado-1366.png' });
+  await page.getByRole('button', { name: 'Repetir', exact: true }).click(); await wait(300); await run(false); await wait(400);
+  s = await st();
+  check(s.xp === 20 && s.lessons.L01.attempts === 2, 'repetir no duplica XP ' + JSON.stringify(s.lessons.L01) + ' xp ' + s.xp);
+  await page.reload(); await wait(800);
+  s = await st(); check(s.xp === 20 && s.lessons.L01.passed, 'recargar conserva progreso');
+
+  // Reanudar: L02, dos respuestas, salir, recargar
+  await page.goto(URL + '#/leccion/L02'); await wait(300);
+  await page.click('text=Empezar práctica'); await answer(true); await answer(true);
+  await page.click('[aria-label="Salir y guardar el avance"]'); await page.reload(); await wait(800);
+  await page.goto(URL + '#/inicio'); await wait(400);
+  check((await page.locator('.hero').innerText()).includes('Paso 3 de'), 'Inicio ofrece retomar en el paso 3');
+  await page.click('text=Retomar práctica'); await wait(300); await run(false); await wait(400);
+  s = await st(); check(s.lessons.L02 && s.lessons.L02.passed && s.xp === 40, 'L02 retomada y aprobada (XP ' + s.xp + ')');
+
+  // Escena L23
+  await page.goto(URL + '#/leccion/L23'); await wait(300); await page.click('text=Empezar práctica');
+  for (let g = 0; g < 60; g++) { const x = await page.evaluate((k) => { const s = JSON.parse(localStorage.getItem(k)).session; return s && s.steps[s.i].kind; }, KEY); if (x === 'line' || x === 'scene') break; await answer(true); }
+  await page.screenshot({ path: OUT + '/escena-1366.png' });
+  await run(false); s = await st(); check(s.lessons.L23 && s.lessons.L23.passed, 'escena de estación completada');
+
+  // Repasar
+  await page.goto(URL + '#/repasar'); await wait(400);
+  await page.screenshot({ path: OUT + '/repasar-1366.png', fullPage: true });
+  check(await page.locator('.mode').first().isEnabled(), 'práctica libre de hiragana disponible');
+
+  // Escribir: trazo, deshacer, borrar, cambio de tamaño
+  await page.goto(URL + '#/escribir/あ'); await wait(600);
+  const box = await page.locator('.canvas-wrap canvas').boundingBox();
+  const drawLine = async (y) => { await page.mouse.move(box.x + box.width * 0.3, box.y + box.height * y); await page.mouse.down(); for (let i = 1; i <= 10; i++) await page.mouse.move(box.x + box.width * (0.3 + i * 0.04), box.y + box.height * y); await page.mouse.up(); };
+  await drawLine(0.3); await drawLine(0.5);
+  const ink = () => page.evaluate(() => { const c = document.querySelector('.canvas-wrap canvas'); const d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i] > 200) n++; return n; });
+  const two = await ink();
+  check((await page.locator('canvas').getAttribute('aria-label')).includes('2 trazos'), 'dos trazos registrados');
+  await page.screenshot({ path: OUT + '/escribir-1366.png' });
+  await page.setViewportSize({ width: 900, height: 860 }); await wait(500);
+  check((await page.locator('canvas').getAttribute('aria-label')).includes('2 trazos') && (await ink()) > 0, 'los trazos se conservan al cambiar de tamaño');
+  await page.setViewportSize({ width: 1366, height: 860 }); await wait(300);
+  await page.click('text=Deshacer'); await wait(200);
+  check((await page.locator('canvas').getAttribute('aria-label')).includes('1 trazo '), 'deshacer quita un trazo completo');
+  await page.click('text=Borrar'); await wait(200);
+  check((await page.locator('canvas').getAttribute('aria-label')).includes('0 trazos'), 'borrar limpia el dibujo');
+  check(two > 0, 'el lienzo dibuja');
+  await page.click('.switch'); await wait(500);
+  s = await st(); check(s.prefs.guide === false, 'ocultar guía se guarda');
+
+  // Importación inválida y migración de la β de Nioli
+  await page.goto(URL + '#/ajustes'); await wait(400);
+  await page.click('summary'); await page.fill('.paste textarea', '{"hola": 1}'); await page.click('text=Revisar'); await wait(200);
+  check((await page.locator('.notice.error').innerText()).includes('no cambió'), 'importación inválida explica y conserva');
+  s = await st(); check(s.xp === 60, 'XP intacto tras importación inválida');
+  const beta = { schema: 2, xp: 100, days: ['2026-12-20', '2026-12-21'], lessons: { L01: { passed: true, best: 1, attempts: 1, last: '2026-12-20' }, L02: { passed: true, best: .9, attempts: 1, last: '2026-12-20' } }, items: { 'k:い': { box: 0, due: '2026-12-21', seen: 1, right: 0, wrong: 1, lapsed: true, last: '2026-12-21' } }, prefs: { romaji: 'demanda', furigana: true, rate: .85, goal: 20 }, activity: {}, session: null, updatedAt: '2026-12-21T10:00:00Z' };
+  await page.evaluate((b) => { localStorage.clear(); localStorage.setItem('nioli.nihongo.v2', JSON.stringify(b)); }, beta);
+  await page.goto(URL + '#/inicio'); await page.reload(); await wait(800);
+  s = await st();
+  check(s && s.schema === 3 && s.xp === 100 && s.lessons.L02.passed && s.items['k:い'].lapsed && s.prefs.romaji === 'demanda', 'progreso de Nioli β migrado a Mugi');
+  check(await page.evaluate(() => !!localStorage.getItem('nioli.nihongo.v2')), 'la clave antigua se conserva');
+  const alpha = { done: { 0: true, 1: true, 2: true }, xp: 60, days: ['2026-12-01'], missed: ['シ', 'つ'] };
+  await page.evaluate((a) => { localStorage.clear(); localStorage.setItem('nioli.nihongo.alpha.v1', JSON.stringify(a)); }, alpha);
+  await page.reload(); await wait(800);
+  s = await st(); check(s && s.xp === 60 && Object.keys(s.lessons).length === 3 && s.items['k:シ'] && s.items['k:つ'], 'alfa migrada: done, xp, days y missed');
+
+  // Exportar → importar
+  const exported = await page.evaluate((k) => localStorage.getItem(k), KEY);
+  await page.evaluate(() => localStorage.clear()); await page.reload(); await wait(700);
+  await page.goto(URL + '#/ajustes'); await wait(300);
+  await page.click('summary'); await page.fill('.paste textarea', exported); await page.click('text=Revisar'); await wait(200);
+  await page.click('text=Reemplazar mi progreso'); await wait(300);
+  s = await st(); check(s.xp === 60 && Object.keys(s.lessons).length === 3, 'exportar → importar traslada el progreso');
+
+  check(errors.length === 0, 'sin errores de consola: ' + JSON.stringify(errors));
+  await b.close();
+  console.log(fails.length ? `\n${fails.length} comprobación(es) fallaron` : '\nTodo en orden');
+  process.exit(fails.length ? 1 : 0);
+})().catch((e) => { console.error(e); process.exit(2); });

@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "date": "2026-12-22",
+  "app": "Mugi Aprende Japonés",
+  "direction": "Tokio al anochecer",
+  "assets": [
+    {
+      "file": "public/assets/mugi/characters/mugi-welcome.png",
+      "url": "/assets/mugi/characters/mugi-welcome.png",
+      "name": "Mugi saluda",
+      "use": "Personaje aislado; usar junto a bienvenida, ayuda o cierre.",
+      "transparent": true,
+      "width": 1303,
+      "height": 1207,
+      "colorType": 6,
+      "bytes": 1022527,
+      "transparentPixels": 895023,
+      "opaquePixels": 1371
+    },
+    {
+      "file": "public/assets/mugi/characters/sumi-writing.png",
+      "url": "/assets/mugi/characters/sumi-writing.png",
+      "name": "Sumi escribe",
+      "use": "Tutor con tablilla vacía; usar junto al lienzo real.",
+      "transparent": true,
+      "width": 1312,
+      "height": 1199,
+      "colorType": 6,
+      "bytes": 1069480,
+      "transparentPixels": 854724,
+      "opaquePixels": 861
+    },
+    {
+      "file": "public/assets/mugi/scenes/mugi-sumi-bench.png",
+      "url": "/assets/mugi/scenes/mugi-sumi-bench.png",
+      "name": "Mugi y Sumi en banca",
+      "use": "Capa transparente del héroe de Inicio.",
+      "transparent": true,
+      "width": 1683,
+      "height": 935,
+      "colorType": 6,
+      "bytes": 1496363,
+      "transparentPixels": 582389,
+      "opaquePixels": 2844
+    },
+    {
+      "file": "public/assets/mugi/scenes/tokyo-station.png",
+      "url": "/assets/mugi/scenes/tokyo-station.png",
+      "name": "Estación de Tokio",
+      "use": "Fondo decorativo opaco; mantener texto en una capa HTML.",
+      "transparent": false,
+      "width": 1983,
+      "height": 793,
+      "colorType": 2,
+      "bytes": 1320763
+    },
+    {
+      "file": "references/desktop-home.png",
+      "url": null,
+      "name": "Inicio de escritorio",
+      "use": "Referencia aprobada, no recurso para rasterizar la interfaz.",
+      "transparent": false,
+      "width": 1586,
+      "height": 992,
+      "colorType": 2,
+      "bytes": 1709389
+    },
+    {
+      "file": "references/desktop-writing.png",
+      "url": null,
+      "name": "Escritura de escritorio",
+      "use": "Referencia aprobada, no lienzo funcional.",
+      "transparent": false,
+      "width": 1586,
+      "height": 992,
+      "colorType": 2,
+      "bytes": 1548763
+    },
+    {
+      "file": "references/brand-direction.png",
+      "url": null,
+      "name": "Identidad aprobada",
+      "use": "Personajes, silueta y paleta.",
+      "transparent": false,
+      "width": 1536,
+      "height": 1024,
+      "colorType": 2,
+      "bytes": 1808371
+    },
+    {
+      "file": "public/assets/mugi/brand/mugi-icon.svg",
+      "url": "/assets/mugi/brand/mugi-icon.svg",
+      "format": "svg",
+      "bytes": 561
+    },
+    {
+      "file": "public/assets/mugi/brand/mugi-mask.svg",
+      "url": "/assets/mugi/brand/mugi-mask.svg",
+      "format": "svg",
+      "bytes": 323
+    },
+    {
+      "file": "public/assets/mugi/brand/mugi-silhouette.svg",
+      "url": "/assets/mugi/brand/mugi-silhouette.svg",
+      "format": "svg",
+      "bytes": 402
+    },
+    {
+      "file": "public/assets/mugi/brand/ui-icons.svg",
+      "url": "/assets/mugi/brand/ui-icons.svg",
+      "format": "svg",
+      "bytes": 3349
+    }
+  ],
+  "fontFiles": 124,
+  "fontCss": "public/fonts/fonts.css",
+  "referenceNote": "Las referencias son maquetas con datos de muestra. Las ilustraciones de producción son nuevas y separadas."
+}

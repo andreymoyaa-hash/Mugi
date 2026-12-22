@@ -1,0 +1,42 @@
+# Decisiones de implementación — Mugi Aprende Japonés
+22 de diciembre de 2026 · versión 0.5
+
+## Arquitectura
+- No había repositorio: se usó Next.js 16 (App Router) + React 19 + TypeScript, como pide el
+  prompt. Se reutilizó el motor y el currículo ya probados de Nioli no Nihongo β 0.4, portados a
+  TypeScript sin cambiar las reglas.
+- Exportación estática y rutas en el hash (`#/curso`, `#/leccion/L05`, `#/escribir/か`): funciona en
+  Vercel sin servidor y también como vista previa. Sin dependencias extra además de Next/React.
+- Una sola fuente de datos (components/store.tsx). Progreso, repasos, racha y logros se calculan.
+
+## Identidad
+- Tokens, fuentes, icono y arte del paquete «Tokio al anochecer» sin recolorear ni estirar.
+  La ciudad aparece una vez por pantalla (héroe de Inicio). Los PNG se sirven como WebP
+  (≈ 5 MB → ≈ 200 KB); los originales se conservan.
+- Tratamiento de «vos», como en las maquetas aprobadas (Seguí, Reforzá, Escribí). El texto del
+  curso se pasó de «usted» a «vos». Lo que dice el personal en las escenas sigue en «usted»,
+  porque traduce japonés formal.
+
+## Aprendizaje (sin cambios de método)
+- 30 lecciones (7/7/8/8) con ids L01–L30; 80 % para aprobar; 20 XP solo la primera vez.
+- Repaso de cajas de Leitner con fechas: 0, 1, 3, 7, 14, 30 y 60 días. Un fallo vuelve a hoy
+  y a «Errores»; el reintento al final de la sesión no cambia el repaso ni el puntaje.
+- Base: recuperación activa (Roediger y Karpicke 2006) y práctica espaciada (Cepeda et al. 2008).
+  El calendario exacto es una decisión de implementación, no un resultado de esos estudios.
+- Correcciones respecto de la alfa (heredadas de la β): ぢ/づ marcadas poco frecuentes; L13
+  agrega シャ チョ ジュ; L14 contrasta ビル/ビール y おばさん/おばあさん; L18 agrega ここ/あそこ;
+  L23 usa この電車は東京に行きますか; 予約しています; 英語が話せますか.
+- Escritura: práctica libre, sin evaluación. No hay datos de orden de trazos incluidos
+  (KanjiVG es CC BY-SA y no se integró), así que se ofrece «Mostrar guía» con la forma impresa.
+
+## Datos
+- Clave nueva `mugi.japones.v1` (schema 3). Lee schema 2 (β) y el formato de la alfa
+  {done, xp, days, missed}. Nunca borra ni sobrescribe claves antiguas; un estado ilegible se
+  guarda aparte antes de empezar de cero. Importación inválida: no cambia nada y explica.
+- Dentro de Claude, una copia en la cuenta (misma ruta que la β). En Vercel no hay
+  sincronización: se usa exportar/importar.
+
+## Pendiente o fuera de alcance
+- Probar en un celular real: voz japonesa, dibujo con el dedo, teclado virtual.
+- Orden de trazos con datos con licencia compatible.
+- Sincronización entre dispositivos fuera de Claude (se dejó lib/platform.ts como adaptador).

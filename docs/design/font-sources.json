@@ -1,0 +1,519 @@
+{
+  "downloaded": "2026-12-22",
+  "inter": {
+    "repository": "google/fonts",
+    "path": "ofl/inter/Inter[opsz,wght].ttf",
+    "sha": "047c92f6e2212473dc436020afed689527076d44",
+    "license": "SIL Open Font License 1.1"
+  },
+  "japanese": {
+    "repository": "fontsource/font-files",
+    "path": "fonts/variable/noto-sans-jp",
+    "cssSha": "15e3c5de52e657c22b0275f6ddc58bd906c87bec",
+    "license": "SIL Open Font License 1.1",
+    "files": [
+      {
+        "name": "noto-sans-jp-102-wght-normal.woff2",
+        "sha": "39e6d91536d94181b6d7c88f88a3db79cf29f6ab"
+      },
+      {
+        "name": "noto-sans-jp-101-wght-normal.woff2",
+        "sha": "52dcc9b7a6b53e2ffc80b820f73d24d2ec48ff8e"
+      },
+      {
+        "name": "noto-sans-jp-1-wght-normal.woff2",
+        "sha": "cd7995d8130569a06b3ca40955786b47f5473156"
+      },
+      {
+        "name": "noto-sans-jp-0-wght-normal.woff2",
+        "sha": "45c1645be6f83833e60189edeb252f817a35143e"
+      },
+      {
+        "name": "noto-sans-jp-100-wght-normal.woff2",
+        "sha": "1663968225f4a0973a765057e976b2d982100ec1"
+      },
+      {
+        "name": "noto-sans-jp-103-wght-normal.woff2",
+        "sha": "d508c1b88df7656c5c807cf1eeb1acdf21c7a361"
+      },
+      {
+        "name": "noto-sans-jp-104-wght-normal.woff2",
+        "sha": "1e2d9199f5d535c4b043dd558bc329915b8b717b"
+      },
+      {
+        "name": "noto-sans-jp-10-wght-normal.woff2",
+        "sha": "839e5fee12ce2f21632c1f9d94c39cfee1bccba5"
+      },
+      {
+        "name": "noto-sans-jp-105-wght-normal.woff2",
+        "sha": "0737b6764a965f76cc04ef8610e901eeffc19130"
+      },
+      {
+        "name": "noto-sans-jp-106-wght-normal.woff2",
+        "sha": "3ae1c027e2e2089995d6256307e5ceecd5e03e0d"
+      },
+      {
+        "name": "noto-sans-jp-108-wght-normal.woff2",
+        "sha": "f9162ee6cecdb91efd559036b11f347a311075d4"
+      },
+      {
+        "name": "noto-sans-jp-107-wght-normal.woff2",
+        "sha": "5fd09f7057d813c47820e9995df3c85cbb2f3f0a"
+      },
+      {
+        "name": "noto-sans-jp-109-wght-normal.woff2",
+        "sha": "5f7b1215b1527223a447d3f83562a0391afbeda5"
+      },
+      {
+        "name": "noto-sans-jp-111-wght-normal.woff2",
+        "sha": "f5ba786faad250c2aff01308914bc6483146ca58"
+      },
+      {
+        "name": "noto-sans-jp-11-wght-normal.woff2",
+        "sha": "aa2c687fffa8d80a56b08e2c6b8c01dceed5551d"
+      },
+      {
+        "name": "noto-sans-jp-110-wght-normal.woff2",
+        "sha": "a6145d87cea47e0fd8643d165b775b4705ac8306"
+      },
+      {
+        "name": "noto-sans-jp-112-wght-normal.woff2",
+        "sha": "bd0424b48cc2461062b4a5dae76651898e2a2cf5"
+      },
+      {
+        "name": "noto-sans-jp-113-wght-normal.woff2",
+        "sha": "3e02254e469462dbc4169f7e9bce7e52961d24b7"
+      },
+      {
+        "name": "noto-sans-jp-114-wght-normal.woff2",
+        "sha": "9fe1acb211a258d7e2fb97e2e3084ef053579a61"
+      },
+      {
+        "name": "noto-sans-jp-115-wght-normal.woff2",
+        "sha": "a38049b9917ad5c48cf5531707d448d62ea841fe"
+      },
+      {
+        "name": "noto-sans-jp-117-wght-normal.woff2",
+        "sha": "772f23524a02de0c15999640681ccb41d0f2e1df"
+      },
+      {
+        "name": "noto-sans-jp-116-wght-normal.woff2",
+        "sha": "2f2f1e08f481bbbe727b78c5bfa2b2f26f842076"
+      },
+      {
+        "name": "noto-sans-jp-12-wght-normal.woff2",
+        "sha": "9695f9326a525151adc2faa93ad24bf6d315cf4c"
+      },
+      {
+        "name": "noto-sans-jp-119-wght-normal.woff2",
+        "sha": "dcaae0d8c2d36d059dffd99d223b473c1bd61bbf"
+      },
+      {
+        "name": "noto-sans-jp-118-wght-normal.woff2",
+        "sha": "f615e953064aa1d1f268e658acd1f538837bcf10"
+      },
+      {
+        "name": "noto-sans-jp-15-wght-normal.woff2",
+        "sha": "e887233c0fc94c2cd8012c2d7e2ba2424168a562"
+      },
+      {
+        "name": "noto-sans-jp-13-wght-normal.woff2",
+        "sha": "1b0b7f5f78745f3f5619bac238db766bd3fd8701"
+      },
+      {
+        "name": "noto-sans-jp-14-wght-normal.woff2",
+        "sha": "b714954175c5dfee92c1d462577868a5a3fd4b5c"
+      },
+      {
+        "name": "noto-sans-jp-17-wght-normal.woff2",
+        "sha": "bf410e6054249b0b30189f2633277b93ab57c615"
+      },
+      {
+        "name": "noto-sans-jp-16-wght-normal.woff2",
+        "sha": "6e3beaf6b88e8f26ca62857fd44766e60c3cec81"
+      },
+      {
+        "name": "noto-sans-jp-18-wght-normal.woff2",
+        "sha": "38f2e38e88962be442af709f796b45c8855b9f88"
+      },
+      {
+        "name": "noto-sans-jp-19-wght-normal.woff2",
+        "sha": "0313f3c90992d9bb5efc8feaadc8c8218e62f9d5"
+      },
+      {
+        "name": "noto-sans-jp-2-wght-normal.woff2",
+        "sha": "826965b2bec6620813c84b2297b2809404e5b6a2"
+      },
+      {
+        "name": "noto-sans-jp-20-wght-normal.woff2",
+        "sha": "e646e86c2c905a31049e3fcef5c0393ed63f30f9"
+      },
+      {
+        "name": "noto-sans-jp-22-wght-normal.woff2",
+        "sha": "7b8639c2d1f256267a646b004116551647f3d68d"
+      },
+      {
+        "name": "noto-sans-jp-21-wght-normal.woff2",
+        "sha": "bd2d3c502cc548105864c5774faa994c9e0008cb"
+      },
+      {
+        "name": "noto-sans-jp-23-wght-normal.woff2",
+        "sha": "3cf0cd188bf347055bb838b545c9c9cb0b5bea57"
+      },
+      {
+        "name": "noto-sans-jp-25-wght-normal.woff2",
+        "sha": "dc13f8ddd4797720ad4add473381aa387891c5f1"
+      },
+      {
+        "name": "noto-sans-jp-24-wght-normal.woff2",
+        "sha": "9e90ce09c277f0ba38aabbae236049aff3b54232"
+      },
+      {
+        "name": "noto-sans-jp-26-wght-normal.woff2",
+        "sha": "5c5ccb8958631537e154d921fac15d427fececb2"
+      },
+      {
+        "name": "noto-sans-jp-27-wght-normal.woff2",
+        "sha": "14d2b8348ee9f6f787cab4628c5fc6577a00ff10"
+      },
+      {
+        "name": "noto-sans-jp-28-wght-normal.woff2",
+        "sha": "3d06993a6707e7fd6fdd4cc3dfc022d64b8eb482"
+      },
+      {
+        "name": "noto-sans-jp-3-wght-normal.woff2",
+        "sha": "2b4c718b5e7c8ae6723e81ccbfd55033f9d0ff99"
+      },
+      {
+        "name": "noto-sans-jp-30-wght-normal.woff2",
+        "sha": "b2ea028aa2b8f6a782b80dc018b8077272be6ff6"
+      },
+      {
+        "name": "noto-sans-jp-29-wght-normal.woff2",
+        "sha": "c04aaf61c41785a0de9136d9a2e92e37dcd0850c"
+      },
+      {
+        "name": "noto-sans-jp-31-wght-normal.woff2",
+        "sha": "2bcd391a2f75cff3e0f4ac63d8efa994ff5bd50b"
+      },
+      {
+        "name": "noto-sans-jp-33-wght-normal.woff2",
+        "sha": "bd4c8c55d490fe2c0b6fecb1d874b77c5654ae49"
+      },
+      {
+        "name": "noto-sans-jp-32-wght-normal.woff2",
+        "sha": "40183172be9586abefb1bcba3147bde9d1eed98e"
+      },
+      {
+        "name": "noto-sans-jp-35-wght-normal.woff2",
+        "sha": "4c551e279a4b1c88b11f6e2021089f534b1c3fdf"
+      },
+      {
+        "name": "noto-sans-jp-36-wght-normal.woff2",
+        "sha": "7e7f971c2648fb9c42a825b150d7901bea13e987"
+      },
+      {
+        "name": "noto-sans-jp-34-wght-normal.woff2",
+        "sha": "0cd3fc08e1ba104d7a6bfca88a3279e7db1c9088"
+      },
+      {
+        "name": "noto-sans-jp-37-wght-normal.woff2",
+        "sha": "699ef89714ab15c2b29a9db1ecf0ffaa5bc6dc24"
+      },
+      {
+        "name": "noto-sans-jp-38-wght-normal.woff2",
+        "sha": "bb781138a9dbef3d8332d788f84021e30d678e4c"
+      },
+      {
+        "name": "noto-sans-jp-39-wght-normal.woff2",
+        "sha": "1d79eee2c67637191f70c2674b8235b2d1ba33fe"
+      },
+      {
+        "name": "noto-sans-jp-4-wght-normal.woff2",
+        "sha": "605dcf66c4a17de7f595891d04c2becbea024b63"
+      },
+      {
+        "name": "noto-sans-jp-40-wght-normal.woff2",
+        "sha": "01c93e2cd4b97b729e13de8b63a597f67e2c3e33"
+      },
+      {
+        "name": "noto-sans-jp-41-wght-normal.woff2",
+        "sha": "b00faa916a66f0bbd174634d711af5c39bcf055d"
+      },
+      {
+        "name": "noto-sans-jp-42-wght-normal.woff2",
+        "sha": "72e1a8a6d247283ef0a0114f6202b0666d479974"
+      },
+      {
+        "name": "noto-sans-jp-44-wght-normal.woff2",
+        "sha": "0dff6c3c5364c6d85e88c4615e625b33332e00e9"
+      },
+      {
+        "name": "noto-sans-jp-45-wght-normal.woff2",
+        "sha": "5d368255dac08efbb630647382cfc718eef78769"
+      },
+      {
+        "name": "noto-sans-jp-43-wght-normal.woff2",
+        "sha": "f4a3fb89b0f71c4cab7aa7dbb1dcd80ff80115b2"
+      },
+      {
+        "name": "noto-sans-jp-47-wght-normal.woff2",
+        "sha": "e937a4daa6f91ab5900b2036bafa9cb565110000"
+      },
+      {
+        "name": "noto-sans-jp-48-wght-normal.woff2",
+        "sha": "c11eb906b95306114e921e34dcd508526480d5be"
+      },
+      {
+        "name": "noto-sans-jp-46-wght-normal.woff2",
+        "sha": "349fe4b410881e895af1f04450390d0528e7c8a8"
+      },
+      {
+        "name": "noto-sans-jp-49-wght-normal.woff2",
+        "sha": "7d1b088baedfd25b507c24f41f8bba4df48205f9"
+      },
+      {
+        "name": "noto-sans-jp-5-wght-normal.woff2",
+        "sha": "fbfa9544a61897aa4b6ca95c39b185c70686ee9e"
+      },
+      {
+        "name": "noto-sans-jp-50-wght-normal.woff2",
+        "sha": "54a9f6c648ba7f22a8ae17b0b7b7ea696f641e40"
+      },
+      {
+        "name": "noto-sans-jp-52-wght-normal.woff2",
+        "sha": "81d534af0e49de02917fb10ded8e116034cf7871"
+      },
+      {
+        "name": "noto-sans-jp-53-wght-normal.woff2",
+        "sha": "19f9208b8fc107315a58a64e77f33ac14177175c"
+      },
+      {
+        "name": "noto-sans-jp-51-wght-normal.woff2",
+        "sha": "d66afd2aac069fa50458e158c0a50fe4d87a3953"
+      },
+      {
+        "name": "noto-sans-jp-54-wght-normal.woff2",
+        "sha": "e3169148421b6f3894d5f065afc5935a73b9e1c7"
+      },
+      {
+        "name": "noto-sans-jp-55-wght-normal.woff2",
+        "sha": "7a56528049e1accfc281e433253ce4734f23ec18"
+      },
+      {
+        "name": "noto-sans-jp-56-wght-normal.woff2",
+        "sha": "d4dda1d2ff55b0060462439793a51c6394d283d4"
+      },
+      {
+        "name": "noto-sans-jp-57-wght-normal.woff2",
+        "sha": "815d4a9d437a157147996b0fd5cb696425cd6ec4"
+      },
+      {
+        "name": "noto-sans-jp-58-wght-normal.woff2",
+        "sha": "d6dc90df47ce44f6592ee20c40778f72f608462f"
+      },
+      {
+        "name": "noto-sans-jp-59-wght-normal.woff2",
+        "sha": "ce8abd4f28b9525362a994acb27cda9e04a6e28a"
+      },
+      {
+        "name": "noto-sans-jp-61-wght-normal.woff2",
+        "sha": "3d6e071e410cb4109d8b8b411f57fb1c0eaa7da1"
+      },
+      {
+        "name": "noto-sans-jp-62-wght-normal.woff2",
+        "sha": "b62cb456f4ba21f4e9fb6843c1d143d7cb50110f"
+      },
+      {
+        "name": "noto-sans-jp-60-wght-normal.woff2",
+        "sha": "07fb60fa08e46ea1d7e86a4a06b51c5aa8ea9c69"
+      },
+      {
+        "name": "noto-sans-jp-6-wght-normal.woff2",
+        "sha": "e7030f0e030615c1e462258df475516e2a3f2e2a"
+      },
+      {
+        "name": "noto-sans-jp-64-wght-normal.woff2",
+        "sha": "0ac20f77687463182738bbfa55586648df323880"
+      },
+      {
+        "name": "noto-sans-jp-63-wght-normal.woff2",
+        "sha": "2dbb155b8615c8e73b630d1e5ec8ae32907ef851"
+      },
+      {
+        "name": "noto-sans-jp-67-wght-normal.woff2",
+        "sha": "e485334b3987909a1095fcdbe45220c3fa6af476"
+      },
+      {
+        "name": "noto-sans-jp-69-wght-normal.woff2",
+        "sha": "b98883d66c7fc65d6a2be56949607a895f0950b8"
+      },
+      {
+        "name": "noto-sans-jp-7-wght-normal.woff2",
+        "sha": "086bac0aa4d0e67877f3f98e6f86291a6ade0339"
+      },
+      {
+        "name": "noto-sans-jp-68-wght-normal.woff2",
+        "sha": "f363d3e07127985a99b6fcb640babab144b77579"
+      },
+      {
+        "name": "noto-sans-jp-70-wght-normal.woff2",
+        "sha": "1dc6ca8d157ae1023c0f20d4cbb3b88026c087b0"
+      },
+      {
+        "name": "noto-sans-jp-72-wght-normal.woff2",
+        "sha": "8e61dc99b9f233359571bd11661f61fd2752ee0f"
+      },
+      {
+        "name": "noto-sans-jp-71-wght-normal.woff2",
+        "sha": "79bd6b6d96ff2f2ef3dd40a6023647b4ccbefc70"
+      },
+      {
+        "name": "noto-sans-jp-73-wght-normal.woff2",
+        "sha": "18091a5027817fc73d011143562ad049d6677443"
+      },
+      {
+        "name": "noto-sans-jp-65-wght-normal.woff2",
+        "sha": "efca8c7fa7ca577b3bfe98df0734dec58248e22d"
+      },
+      {
+        "name": "noto-sans-jp-74-wght-normal.woff2",
+        "sha": "0c984c3b4c5c465c6a0c54aa590ba2c8c4572180"
+      },
+      {
+        "name": "noto-sans-jp-76-wght-normal.woff2",
+        "sha": "38d2f734dd4e1064171aff0b682e24afd0758d36"
+      },
+      {
+        "name": "noto-sans-jp-75-wght-normal.woff2",
+        "sha": "8787611387d4c641da3afbd6883fb155c20eab11"
+      },
+      {
+        "name": "noto-sans-jp-77-wght-normal.woff2",
+        "sha": "804f800284d1f57a12f93dcdd66375e653e1587d"
+      },
+      {
+        "name": "noto-sans-jp-79-wght-normal.woff2",
+        "sha": "1901eebee38e35843602e46ec67d49940b884360"
+      },
+      {
+        "name": "noto-sans-jp-78-wght-normal.woff2",
+        "sha": "4d541680baa55d0a382d5a930953c68cb00da716"
+      },
+      {
+        "name": "noto-sans-jp-8-wght-normal.woff2",
+        "sha": "35404012f657ac68ed411a6c6e4ea23fb3784fca"
+      },
+      {
+        "name": "noto-sans-jp-80-wght-normal.woff2",
+        "sha": "fd308182684c2cc8d96d59260bc519988fb56f41"
+      },
+      {
+        "name": "noto-sans-jp-82-wght-normal.woff2",
+        "sha": "eace1a0a4d85bbf67a988bc420e4a68a99d53832"
+      },
+      {
+        "name": "noto-sans-jp-81-wght-normal.woff2",
+        "sha": "341b713da4bc94d4bed84a5bd985f451379accce"
+      },
+      {
+        "name": "noto-sans-jp-83-wght-normal.woff2",
+        "sha": "38390f1faa0c55a1c37275c833d774040a44e1bd"
+      },
+      {
+        "name": "noto-sans-jp-86-wght-normal.woff2",
+        "sha": "278c428426da72f88c7b75a63c3b4f5f06310b77"
+      },
+      {
+        "name": "noto-sans-jp-85-wght-normal.woff2",
+        "sha": "e66aedeaa3da981e12e514cf7eb9875c51ec6972"
+      },
+      {
+        "name": "noto-sans-jp-84-wght-normal.woff2",
+        "sha": "3e4dba519f34762b41f194dd19afb653e88e7101"
+      },
+      {
+        "name": "noto-sans-jp-66-wght-normal.woff2",
+        "sha": "5f5cf9db1b2926b9d8c8b733b8f8357ea98469a1"
+      },
+      {
+        "name": "noto-sans-jp-87-wght-normal.woff2",
+        "sha": "8dc653ff2f1d215d3d80b711dd88be88b7b452ad"
+      },
+      {
+        "name": "noto-sans-jp-89-wght-normal.woff2",
+        "sha": "8dbe13004dba3b0c688016fa08fcc2ca695d5a89"
+      },
+      {
+        "name": "noto-sans-jp-90-wght-normal.woff2",
+        "sha": "b4e27b63899a0b1b448fa11ffb0a59db3e8df992"
+      },
+      {
+        "name": "noto-sans-jp-88-wght-normal.woff2",
+        "sha": "b581ef314e4b89136308aa01a9361a50821d15ef"
+      },
+      {
+        "name": "noto-sans-jp-91-wght-normal.woff2",
+        "sha": "279b44258824dbb182698b36806ee1b3b1064f4f"
+      },
+      {
+        "name": "noto-sans-jp-9-wght-normal.woff2",
+        "sha": "11826f8a7e9f4c909f5f480fe82a8bf106161c40"
+      },
+      {
+        "name": "noto-sans-jp-92-wght-normal.woff2",
+        "sha": "aa464033f23870a0e10881032abd6c19dfb8a8e3"
+      },
+      {
+        "name": "noto-sans-jp-94-wght-normal.woff2",
+        "sha": "69f54e714584ae29eeb698447a3fa9a8dab815ef"
+      },
+      {
+        "name": "noto-sans-jp-95-wght-normal.woff2",
+        "sha": "5e850a16866b25807a0e52a7235a0a340936066b"
+      },
+      {
+        "name": "noto-sans-jp-96-wght-normal.woff2",
+        "sha": "ab960b8a79e4ace8c1aae70081eea666f856c69c"
+      },
+      {
+        "name": "noto-sans-jp-97-wght-normal.woff2",
+        "sha": "29335191fa3e5a4efa6d4989e020e080d140eb46"
+      },
+      {
+        "name": "noto-sans-jp-93-wght-normal.woff2",
+        "sha": "7e9e05dcfde8a907c24837f4994ab5c3c4ce8604"
+      },
+      {
+        "name": "noto-sans-jp-98-wght-normal.woff2",
+        "sha": "f6007d07531792d336ceb468facb3f8b3803e059"
+      },
+      {
+        "name": "noto-sans-jp-cyrillic-wght-normal.woff2",
+        "sha": "293f7ff555bc04c3bb02e0c301db681afb0e82de"
+      },
+      {
+        "name": "noto-sans-jp-99-wght-normal.woff2",
+        "sha": "87f4a145ba73b79d6a588e395fbcb05d5aa774c9"
+      },
+      {
+        "name": "noto-sans-jp-vietnamese-wght-normal.woff2",
+        "sha": "8d8568ec03f35ea6842eedd141f7d538fb0adaa2"
+      },
+      {
+        "name": "noto-sans-jp-latin-wght-normal.woff2",
+        "sha": "a251cb7ad644637f618d904715e8d5cf91d42987"
+      },
+      {
+        "name": "noto-sans-jp-latin-ext-wght-normal.woff2",
+        "sha": "793553b9f7ff2b266046fcf7e277e9ab0f521aae"
+      }
+    ]
+  },
+  "docs": [
+    "https://nextjs.org/docs/app/getting-started/fonts",
+    "https://github.com/rsms/inter",
+    "https://github.com/notofonts/noto-cjk",
+    "https://github.com/fontsource/font-files/tree/main/fonts/variable/noto-sans-jp"
+  ]
+}
