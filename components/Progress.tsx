@@ -7,6 +7,7 @@ import { PageHeader } from './AppShell';
 import { NoAudio, Seg } from './Course';
 import { UNIT_ICON, fmtDay } from './Home';
 import { Icon } from './Icon';
+import { Stamp } from './Scenery';
 import { useApp } from './store';
 
 export function Progress() {
@@ -28,6 +29,7 @@ export function Progress() {
           <Stat icon="review" v={String(due)} l={`repaso${due === 1 ? '' : 's'} para hoy`} />
         </div>
         {st === 0 && state.days.length > 0 && <p className="notice"><Icon name="info" /><span>La racha se reinicia, tu progreso no. Una práctica corta hoy la vuelve a empezar.</span></p>}
+        <StampBook />
         <section className="card" aria-labelledby="ac-t">
           <h2 id="ac-t" className="side-title"><Icon name="calendar" className="accent" /> Últimos 14 días</h2>
           <div className="heat" role="img" aria-label={`${practiced} de 14 días con práctica`}>
@@ -63,6 +65,23 @@ export function Progress() {
     </>
   );
 }
+/** Libreta de sellos: en Japón, muchas estaciones tienen un sello propio para coleccionar (駅スタンプ). */
+function StampBook() {
+  const { state, idx } = useApp();
+  const got = idx.lessons.filter((l) => state.lessons[l.id]?.top).length, reto = idx.lessons.filter((l) => state.lessons[l.id]?.top === 3).length;
+  return (
+    <section className="stamp-book" aria-labelledby="sb-t">
+      <div className="row spread"><h2 id="sb-t">Libreta de sellos</h2><span>{got} de 30{reto ? ` · ${reto} de Reto` : ''}</span></div>
+      <p>En Japón muchas estaciones tienen su propio sello para coleccionar. Aquí ganás uno por lección, y cambia de forma y de tinta según el nivel.</p>
+      <ul>
+        {idx.lessons.map((l) => { const top = state.lessons[l.id]?.top || 0; return (
+          <li key={l.id}><a href={'#/leccion/' + l.id} title={l.t}><Stamp index={l.index} top={top} size={84} className={top ? '' : 'empty'} /><span className="sr">{l.t}: {top ? 'sello de ' + ['', 'Tranquilo', 'Normal', 'Reto'][top] : 'sin sello'}</span></a></li>
+        ); })}
+      </ul>
+      <p className="sb-key"><Stamp index={0} top={1} size={34} /> Tranquilo <Stamp index={0} top={2} size={34} /> Normal <Stamp index={0} top={3} size={34} /> Reto</p>
+    </section>
+  );
+}
 function Stat({ icon, v, l }: { icon: string; v: string; l: string }) {
   return <div className="card stat"><Icon name={icon} className="accent" /><strong>{v}</strong><span className="muted">{l}</span></div>;
 }
@@ -93,10 +112,15 @@ export function Settings() {
           <div className="set-row"><span>Velocidad de la voz</span><Seg label="Velocidad" value={state.prefs.rate} onChange={(v) => update((s) => { s.prefs.rate = v; })} opts={[[0.6, 'Lenta'], [0.85, 'Normal'], [1, 'Rápida']]} /></div>
           {audio.available ? <p className="muted small-m">Voz: {audio.voiceName}. La app no usa el micrófono ni califica tu pronunciación.</p> : audio.checked ? <NoAudio /> : <p className="muted small-m">Buscando una voz japonesa…</p>}
         </section>
+        <section className="card" aria-labelledby="mo-t">
+          <h2 id="mo-t" className="side-title">Movimiento</h2>
+          <div className="set-row"><span>Animaciones</span><Seg label="Animaciones" value={state.prefs.motion} onChange={(v) => update((s) => { s.prefs.motion = v; })} opts={[['completo', 'Completas'], ['suave', 'Suaves']]} /></div>
+          <p className="muted small-m">«Suaves» apaga la nieve, el vapor y los faroles que se mecen. Si tu sistema pide menos movimiento, la app también lo respeta.</p>
+        </section>
         <DataCard sync={sync} />
         <section className="card" aria-labelledby="cr-t">
           <h2 id="cr-t" className="side-title">Créditos</h2>
-          <p className="muted small-m">Ilustraciones de Mugi y Sumi y dirección visual «Tokio al anochecer»: paquete de diseño del proyecto. Tipografías Inter y Noto Sans JP, licencia SIL Open Font License 1.1 (incluida en /fonts). Contenido del curso basado en la alfa «Nioli no Nihongo», con correcciones documentadas.</p>
+          <p className="muted small-m">Ilustraciones de Mugi y Sumi y dirección visual «Tokio al anochecer»: paquete de diseño del proyecto. Los dibujos del vocabulario, los paisajes y los sellos se hicieron para la app. Tipografías Inter y Noto Sans JP, licencia SIL Open Font License 1.1 (incluida en /fonts). Contenido del curso basado en la alfa «Nioli no Nihongo», con correcciones documentadas.</p>
         </section>
       </div>
     </>

@@ -12,6 +12,13 @@ const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if
 (async () => {
   const b = await chromium.launch({ executablePath: process.env.CHROME || undefined });
   const ctx = await b.newContext({ viewport: { width: 1366, height: 860 } });
+  /* VOZ=1 simula una voz japonesa para recorrer dictado y oraciones de oído. */
+  if (process.env.VOZ) await ctx.addInitScript(() => {
+    window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
+    const v = [{ lang: 'ja-JP', name: 'Prueba' }];
+    Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: { getVoices: () => v, speak: (u) => setTimeout(() => u.onend && u.onend(), 20), cancel() {}, addEventListener() {} } });
+  });
+  const kinds = new Set();
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
@@ -26,11 +33,23 @@ const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if
       if (step.kind === 'line') return { kind: 'line' };
       if (step.kind === 'scene') { const t = idx.scenes[step.scene].turns[step.turn]; return { kind: 'scene', ok: step.opts.findIndex((j) => t.opts[j].ok), n: step.opts.length }; }
       if (step.kind === 'type') return { kind: 'type', ro: idx.items[step.id].ro };
+      if (step.kind === 'order') { const it = idx.items[step.id], own = it.parts ? it.parts.map((p) => p.t) : it.kana.match(/.[ゃゅょャュョぇェ]?/gu), used = []; own.forEach((t) => used.push(step.tiles.findIndex((x, i) => x === t && !used.includes(i)))); return { kind: 'order', used }; }
+      if (step.kind === 'pairs') return { kind: 'pairs', right: step.right };
+      if (step.kind === 'gap') return { kind: 'gap', ok: step.opts.indexOf(step.ans), n: step.opts.length };
       return { kind: 'mc', ok: step.opts.indexOf(step.ans), n: step.opts.length };
     }, KEY);
     if (!info) return false;
+    kinds.add(info.kind);
     if (info.kind === 'line') { await page.getByRole('button', { name: /Continuar|Ver resultado/ }).first().click(); return true; }
     if (info.kind === 'type') { await page.fill('#ans', correct ? info.ro : 'zzz'); await page.click('button[type=submit]'); }
+    else if (info.kind === 'order') {
+      for (const k of correct ? info.used : info.used.slice(0, 1)) await page.click(`.bank [data-opt="${k}"]`);
+      await page.getByRole('button', { name: 'Comprobar' }).click();
+    } else if (info.kind === 'pairs') {
+      const L = page.locator('.pair-col').nth(0).locator('.pair'), R = page.locator('.pair-col').nth(1).locator('.pair');
+      if (!correct) for (let j = 0; j < 2; j++) { await L.nth(0).click(); await R.nth(info.right.indexOf(1)).click(); }
+      for (let j = 0; j < info.right.length; j++) { await L.nth(j).click(); await R.nth(info.right.indexOf(j)).click(); }
+    }
     else await page.click(`[data-opt="${correct ? info.ok : (info.ok + 1) % info.n}"]`);
     await page.locator('.feedback button.primary').click();
     return true;
@@ -85,6 +104,31 @@ const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if
   await page.screenshot({ path: OUT + '/escena-1366.png' });
   await run(false); s = await st(); check(s.lessons.L23 && s.lessons.L23.passed, 'escena de estación completada');
 
+  // Niveles: Reto completo de una lección con oraciones, sello y XP extra
+  await page.goto(URL + '#/leccion/L21'); await wait(300);
+  await page.click('.level.lv-reto'); await page.click('text=Empezar práctica'); await wait(300);
+  s = await st(); check(s.session.level === 'reto' && s.prefs.level === 'reto', 'Reto se elige y se recuerda');
+  await run(false); await wait(400); s = await st();
+  check(s.lessons.L21.top === 3 && s.xp === 90, 'L21 en Reto: sello 3 y 20 + 10 XP (XP ' + s.xp + ')');
+  check(await page.locator('.res-stamp.fresh').isVisible(), 'el resultado muestra el sello nuevo');
+  check(['mc', 'type', 'order', 'gap', 'pairs', 'line', 'scene'].every((k) => kinds.has(k)), 'se recorrieron todos los tipos de ejercicio: ' + [...kinds]);
+  // Un error en cada tipo nuevo: explica, no avanza solo y vuelve al final (las parejas no)
+  await page.click('text=Repetir'); await wait(300);
+  const seen = {};
+  for (let g = 0; g < 60 && Object.keys(seen).length < 3; g++) {
+    const k = await page.evaluate((k) => { const s = JSON.parse(localStorage.getItem(k)).session; return s && s.steps[s.i].kind; }, KEY);
+    if (!k) break;
+    const bad = ['order', 'gap', 'pairs'].includes(k) && !seen[k];
+    const n0 = (await st()).session.steps.length;
+    await answer(!bad);
+    if (bad) { seen[k] = (await st()).session.steps.length - n0; }
+  }
+  check(seen.order === 1 && seen.gap === 1 && seen.pairs === 0, 'errores de fichas y partículas vuelven al final: ' + JSON.stringify(seen));
+  await page.click('[aria-label="Salir y guardar el avance"]'); await wait(200);
+  await page.goto(URL + '#/progreso'); await wait(300);
+  check((await page.locator('.stamp-book').innerText()).includes('4 de 30'), 'la libreta cuenta 4 sellos');
+  await page.goto(URL + '#/leccion/L21'); await wait(200); await page.click('.level.lv-normal');
+
   // Repasar
   await page.goto(URL + '#/repasar'); await wait(400);
   await page.screenshot({ path: OUT + '/repasar-1366.png', fullPage: true });
@@ -114,7 +158,7 @@ const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if
   await page.goto(URL + '#/ajustes'); await wait(400);
   await page.click('summary'); await page.fill('.paste textarea', '{"hola": 1}'); await page.click('text=Revisar'); await wait(200);
   check((await page.locator('.notice.error').innerText()).includes('no cambió'), 'importación inválida explica y conserva');
-  s = await st(); check(s.xp === 60, 'XP intacto tras importación inválida');
+  s = await st(); check(s.xp === 90, 'XP intacto tras importación inválida');
   const beta = { schema: 2, xp: 100, days: ['2026-12-20', '2026-12-21'], lessons: { L01: { passed: true, best: 1, attempts: 1, last: '2026-12-20' }, L02: { passed: true, best: .9, attempts: 1, last: '2026-12-20' } }, items: { 'k:い': { box: 0, due: '2026-12-21', seen: 1, right: 0, wrong: 1, lapsed: true, last: '2026-12-21' } }, prefs: { romaji: 'demanda', furigana: true, rate: .85, goal: 20 }, activity: {}, session: null, updatedAt: '2026-12-21T10:00:00Z' };
   await page.evaluate((b) => { localStorage.clear(); localStorage.setItem('nioli.nihongo.v2', JSON.stringify(b)); }, beta);
   await page.goto(URL + '#/inicio'); await page.reload(); await wait(800);

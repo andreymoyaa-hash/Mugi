@@ -1,14 +1,16 @@
 'use client';
 import * as E from '@/lib/engine';
+import { UNIT_BG } from '@/lib/scenery';
 import type { Lesson } from '@/lib/types';
 import { PageHeader } from './AppShell';
 import { Art } from './Art';
 import { Icon, type IconName } from './Icon';
 import { AudioButton, JapaneseText } from './Japanese';
+import { Backdrop, Pic, Season, hasPic, useParallax } from './Scenery';
 import { useApp } from './store';
 
 export const UNIT_ICON: IconName[] = ['torii', 'kata', 'chat', 'shop'];
-export const minutes = (l: Lesson) => Math.max(3, Math.round(l.items.length * 0.6 + (l.scene ? 3 : 1)));
+export const minutes = (l: Lesson) => Math.max(5, Math.round(l.items.length * 0.35 + (l.scene ? 5 : 4)));
 const fmt = new Intl.DateTimeFormat('es-CR', { weekday: 'long', day: 'numeric', month: 'long' });
 export const fmtDay = (d: string) => fmt.format(E.parseDay(d));
 
@@ -19,15 +21,17 @@ function LessonGlyphs({ l }: { l: Lesson }) {
 }
 
 export function HeroLesson() {
-  const { state, idx, go, startLesson, resume } = useApp();
+  const ref = useParallax<HTMLElement>();
+  const { state, idx, today, go, startLesson, resume } = useApp();
   const s = state.session;
   const resumeLesson = s && s.type === 'lesson' ? idx.lessons.find((l) => l.id === s.lesson) : null;
   const next = E.nextLesson(state, idx);
   const l = resumeLesson || next;
   const started = Object.keys(state.lessons).length > 0;
   return (
-    <section className="hero card" aria-labelledby="hero-title">
+    <section className="hero card" aria-labelledby="hero-title" ref={ref}>
       <div className="hero-bg" aria-hidden="true"><Art name="station" sizes="(min-width:1200px) 900px, 100vw" priority /></div>
+      <Season month={Number(today.slice(5, 7))} />
       <div className="hero-body">
         {l ? (
           <>
@@ -36,7 +40,6 @@ export function HeroLesson() {
             <LessonGlyphs l={l} />
             <p className="hero-can">{l.can}</p>
             <div className="hero-meta">
-              <span className="dots" aria-hidden="true">{[0, 1, 2].map((i) => <i key={i} className={i === 0 ? 'on' : ''} />)}</span>
               <span>Lección {l.index + 1} · {minutes(l)} min</span>
               {resumeLesson && s && <span className="pill">Paso {s.i + 1} de {s.steps.length}</span>}
             </div>
@@ -105,8 +108,8 @@ export function UnitCard({ u }: { u: number }) {
   const { state, idx } = useApp();
   const unit = idx.units[u - 1], p = E.unitProgress(state, idx, u);
   return (
-    <a className="card unit-card" href={'#/curso/u' + u}>
-      <span className="tile-icon"><Icon name={UNIT_ICON[u - 1]} size={30} /></span>
+    <a className={'card unit-card line-' + u} href={'#/curso/u' + u}>
+      <span className="uc-art"><Backdrop name={UNIT_BG[u - 1]} /></span>
       <span className="uc-body">
         <strong>{String(u).padStart(2, '0')} · {unit.title}</strong>
         <span className="muted small-m">{unit.sub}</span>
@@ -168,8 +171,9 @@ export function WordOfDay() {
     <section className="card side-card word-card" aria-labelledby="wd-t">
       <h2 id="wd-t" className="side-title"><Icon name="bookmark" className="accent" /> Palabra del día</h2>
       <div className="wd">
-        <span className={'paper-tile big len' + E.plain(w.jp).length} lang="ja">{E.plain(w.jp)}</span>
+        {hasPic(w) ? <Pic x={w} size={96} /> : <span className={'paper-tile big len' + E.plain(w.jp).length} lang="ja">{E.plain(w.jp)}</span>}
         <div className="wd-text">
+          <span className="wd-kanji" lang="ja">{E.plain(w.jp)}</span>
           <span className={'jp-md' + (w.kana.length > 3 ? ' sm' : '')} lang="ja">{w.kana}</span>
           <span className="muted">{w.ro}</span>
           <strong>{w.es}</strong>

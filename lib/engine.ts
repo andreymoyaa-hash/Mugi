@@ -2,15 +2,19 @@
  * Respuestas, repaso espaciado, progreso, migración (alfa y β de Nioli), validación de
  * importaciones y generación de sesiones. Funciones puras salvo rng; se prueban con
  * `npm test` (tests/engine.test.ts). */
+import { LOOKALIKES } from './extra.ts';
 import type {
-  Content, Dir, Index, Item, Lesson, LessonRecord, Prefs, ReviewMode, Rng, Session, SrsRecord, State, Step,
+  Content, Dir, Index, Item, Lesson, LessonRecord, Level, Part, Prefs, RawItem, ReviewMode, Rng, Session, SrsRecord, State, Step,
 } from './types.ts';
 
 export const SCHEMA = 3;
 /** Esquemas anteriores que se pueden leer sin pérdida: 2 = Nioli no Nihongo β 0.2–0.4. */
 const READABLE_SCHEMAS = [2, 3];
 export const XP_PER_LESSON = 20;
+/** Extra por aprobar una lección en Reto por primera vez. */
+export const XP_RETO = 10;
 export const PASS = 0.8;
+export const LEVELS: Level[] = ['tranquilo', 'normal', 'reto'];
 /** Intervalos en días por caja (0 = hoy). Ver docs/DECISIONES.md, repaso espaciado. */
 export const INTERVALS = [0, 1, 3, 7, 14, 30, 60];
 const MAX_BOX = INTERVALS.length - 1;
@@ -76,11 +80,11 @@ export function romajiVariants(ro: string, alt?: string[]): Set<string> {
 export type TypedHint = 'empty' | 'kana' | 'long' | 'sokuon' | 'particle' | null;
 /** Revisa una respuesta escrita: rōmaji equivalente o lectura en kana.
  * hint explica un casi acierto sin aceptarlo. */
-export function checkTyped(item: Pick<Item, 'kana' | 'ro' | 'alt'>, input: string): { ok: boolean; hint: TypedHint } {
+export function checkTyped(item: Pick<Item, 'kana' | 'ro' | 'alt'> & { jp?: string }, input: string): { ok: boolean; hint: TypedHint } {
   const raw = String(input || '').trim();
   if (!raw) return { ok: false, hint: 'empty' };
-  if (/[\u3040-\u30ff]/.test(raw)) {
-    const ok = normKana(raw) === normKana(item.kana);
+  if (/[\u3040-\u30ff\u4e00-\u9fff]/.test(raw)) {
+    const ok = normKana(raw) === normKana(item.kana) || (!!item.jp && normKana(raw) === normKana(plain(item.jp)));
     return { ok, hint: ok ? null : 'kana' };
   }
   const n = normRomaji(raw);
@@ -94,26 +98,67 @@ export function checkTyped(item: Pick<Item, 'kana' | 'ro' | 'alt'>, input: strin
   return { ok: false, hint: null };
 }
 
+// ───────── Oraciones en fichas ─────────
+/** Lectura en kana de un texto con furigana: 駅{えき}に → えきに (sin puntuación). */
+export const kanaOf = (jp: string) => String(jp).replace(/[^\u3040-\u30ff\s、。？|*]+\{([^}]+)\}/g, '$1').replace(/[\s、。？|*]/g, '');
+/** Notación de lib/extra.ts: espacio = bloque, | = ficha, * = partícula que se puede preguntar. */
+export function parseSentence(dsl: string, opts?: { role?: string; not?: string[] }): { jp: string; kana: string; parts: Part[] } {
+  const parts: Part[] = [];
+  dsl.split(' ').forEach((block, b) => block.split('|').forEach((t) => {
+    if (t.startsWith('*')) {
+      const p = t.slice(1);
+      /* La función (role) solo aplica a に y で, que tienen varias; las demás se explican solas. */
+      parts.push({ t: p, b, gap: { role: p === 'に' || p === 'で' ? opts?.role : undefined, not: opts?.not } });
+    } else parts.push({ t, b });
+  }));
+  const jp = parts.map((p) => p.t).join('');
+  return { jp, kana: kanaOf(jp), parts };
+}
+/** Revisa una oración armada. 'orden' = otro orden de bloques también gramatical (el predicado sigue al final). */
+export function checkOrder(parts: Part[], placed: string[]): 'exacto' | 'orden' | null {
+  const txt = placed.map(plain).join('');
+  const blocks: string[] = [];
+  parts.forEach((p) => { blocks[p.b] = (blocks[p.b] || '') + plain(p.t); });
+  if (blocks.join('') === txt) return 'exacto';
+  const last = blocks[blocks.length - 1];
+  const perms = (a: string[]): string[][] => (a.length <= 1 ? [a] : a.flatMap((x, i) => perms([...a.slice(0, i), ...a.slice(i + 1)]).map((q) => [x, ...q])));
+  return perms(blocks.slice(0, -1)).some((q) => q.join('') + last === txt) ? 'orden' : null;
+}
+/** Una palabra en kana separada en sílabas: きょう → きょ・う. */
+export const morae = (kana: string): string[] => kana.match(/.[ゃゅょャュョぇェ]?/gu) || [];
+/** Texto para la voz: con kanji si es una oración (mejor entonación y partículas); si no, kana. */
+export const spoken = (it: Pick<Item, 'jp' | 'kana' | 'parts'>) => (it.parts ? plain(it.jp) : it.kana);
+
 // ───────── Contenido indexado ─────────
 export function indexContent(content: Content): Index {
-  const items: Record<string, Item> = {}, byLesson: Record<string, string[]> = {}, lookup: Record<string, string> = {};
-  content.lessons.forEach((l) => {
-    byLesson[l.id] = [];
-    l.items.forEach((it) => {
-      const id = (l.mode === 'kana' ? 'k:' : 'v:') + it.kana;
-      if (!items[id]) {
-        items[id] = { ...it, id, kind: l.mode, lesson: l.id, unit: l.u,
-          script: l.mode === 'kana' ? (/[\u30a0-\u30ff]/.test(it.kana) ? 'kata' : 'hira') : 'word' };
-      }
-      byLesson[l.id].push(id);
-      [it.kana, plain(it.jp)].concat(it.legacy || []).forEach((k) => { if (!lookup[k]) lookup[k] = id; });
-    });
+  const items: Record<string, Item> = {}, byLesson: Record<string, string[]> = {}, lookup: Record<string, string> = {}, extras: Index['extras'] = {};
+  const add = (it: RawItem & { parts?: Part[]; extra?: boolean }, l: Lesson, kind: Item['kind']) => {
+    const id = (kind === 'kana' ? 'k:' : 'v:') + it.kana;
+    if (!items[id]) {
+      items[id] = { ...it, id, kind, lesson: l.id, unit: l.u, script: kind === 'kana' ? (/[\u30a0-\u30ff]/.test(it.kana) ? 'kata' : 'hira') : 'word' };
+    }
+    [it.kana, plain(it.jp)].concat(it.legacy || []).forEach((k) => { if (!lookup[k]) lookup[k] = id; });
+    return id;
+  };
+  content.lessons.forEach((l) => { byLesson[l.id] = l.items.map((it) => add(it, l, l.mode)); });
+  content.mainParts.forEach((m) => {
+    const p = parseSentence(m.dsl, m), it = items['v:' + p.kana];
+    if (it) it.parts = p.parts;
   });
-  return { items, byLesson, lookup, lessons: content.lessons, scenes: content.scenes, units: content.units };
+  content.lessons.forEach((l) => {
+    extras[l.id] = {
+      words: (content.words[l.id] || []).map(([jp, ro, es, alt]) => add({ jp, kana: kanaOf(jp), ro, es, alt, extra: true }, l, 'vocab')),
+      sentences: (content.sentences[l.id] || []).map(([dsl, ro, es, o]) => {
+        const alt = [ro, ...(o?.alt || [])].flatMap((x) => (/ o /.test(x) ? [x, x.replace(/ o /g, ' wo ')] : [x]));
+        return add({ ...parseSentence(dsl, o), ro, es, alt, extra: true }, l, 'phrase');
+      }),
+    };
+  });
+  return { items, byLesson, extras, lookup, lessons: content.lessons, scenes: content.scenes, units: content.units };
 }
 
 // ───────── Estado ─────────
-export const defaultPrefs = (): Prefs => ({ name: '', romaji: 'visible', furigana: true, rate: 0.85, goal: 20, guide: true });
+export const defaultPrefs = (): Prefs => ({ name: '', romaji: 'visible', furigana: true, rate: 0.85, goal: 20, guide: true, level: 'normal', motion: 'completo' });
 export function emptyState(): State {
   return { schema: SCHEMA, xp: 0, days: [], lessons: {}, items: {}, prefs: defaultPrefs(), activity: {}, session: null, updatedAt: null };
 }
@@ -167,15 +212,18 @@ export function upcoming(state: State, today: string, days = 7): { d: string; c:
 }
 
 // ───────── Lecciones y XP ─────────
-export function finishLesson(state: State, lessonId: string, right: number, total: number, today: string) {
+export function finishLesson(state: State, lessonId: string, right: number, total: number, today: string, level: Level = 'normal') {
   const ratio = total ? right / total : 0, passed = ratio >= PASS;
-  const prev: LessonRecord = state.lessons[lessonId] || { passed: false, best: 0, attempts: 0, last: null };
-  const rec: LessonRecord = { passed: prev.passed || passed, best: Math.max(prev.best || 0, ratio), attempts: (prev.attempts || 0) + 1, last: today };
+  const prev: LessonRecord = state.lessons[lessonId] || { passed: false, best: 0, attempts: 0, top: 0, last: null };
+  const rank = LEVELS.indexOf(level) + 1, newTop = passed && rank > (prev.top || 0);
+  const rec: LessonRecord = { passed: prev.passed || passed, best: Math.max(prev.best || 0, ratio), attempts: (prev.attempts || 0) + 1, top: newTop ? rank : prev.top || 0, last: today };
   let xp = 0;
-  if (passed && !prev.passed) { xp = XP_PER_LESSON; state.xp += xp; }
+  if (passed && !prev.passed) xp += XP_PER_LESSON;
+  if (newTop && level === 'reto') xp += XP_RETO;
+  state.xp += xp;
   state.lessons[lessonId] = rec;
   touchDay(state, today);
-  return { passed, ratio, xp };
+  return { passed, ratio, xp, newStamp: newTop };
 }
 export const isPassed = (state: State, id: string) => !!(state.lessons[id] && state.lessons[id].passed);
 export function nextLesson(state: State, idx: Index): Lesson | null {
@@ -189,7 +237,7 @@ export function unitProgress(state: State, idx: Index, u: number) {
 
 /** Palabra del día: vocabulario local con kanji, elegido por la fecha (igual para todo el día). */
 export function wordOfDay(idx: Index, today: string): Item {
-  const pool = Object.values(idx.items).filter((it) => it.kind === 'vocab' && hasKanji(it.jp) && plain(it.jp).length <= 3);
+  const pool = Object.values(idx.items).filter((it) => it.kind === 'vocab' && !it.extra && hasKanji(it.jp) && plain(it.jp).length <= 3);
   let h = 0;
   for (const ch of today) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
   return pool[h % pool.length];
@@ -217,7 +265,9 @@ export function validateState(input: unknown): State {
   if (!isObj(o.lessons)) fail('Las lecciones del archivo no son válidas.');
   for (const [k, v] of Object.entries(o.lessons)) {
     if (!/^L(0[1-9]|[12]\d|30)$/.test(k) || !isObj(v)) continue;
-    s.lessons[k] = { passed: v.passed === true, best: Math.min(1, Math.max(0, +(v.best as number) || 0)), attempts: Math.max(0, Math.round(+(v.attempts as number) || 0)), last: isDay(v.last) ? v.last : null };
+    s.lessons[k] = { passed: v.passed === true, best: Math.min(1, Math.max(0, +(v.best as number) || 0)), attempts: Math.max(0, Math.round(+(v.attempts as number) || 0)), last: isDay(v.last) ? v.last : null,
+      /* Lo aprobado antes de que hubiera niveles equivale a Normal. */
+      top: typeof v.top === 'number' && isFinite(v.top) ? Math.min(3, Math.max(0, Math.round(v.top))) : v.passed === true ? 2 : 0 };
   }
   if (!isObj(o.items)) fail('El repaso del archivo no es válido.');
   for (const [k, v] of Object.entries(o.items)) {
@@ -233,6 +283,8 @@ export function validateState(input: unknown): State {
     rate: [0.6, 0.85, 1].includes(p.rate as number) ? (p.rate as number) : d.rate,
     goal: [10, 20, 40].includes(p.goal as number) ? (p.goal as number) : d.goal,
     guide: p.guide !== false,
+    level: LEVELS.find((x) => x === p.level) || d.level,
+    motion: p.motion === 'suave' ? 'suave' : 'completo',
   };
   if (isObj(o.activity)) for (const [k, v] of Object.entries(o.activity)) if (isDay(k) && Number.isFinite(+(v as number)) && +(v as number) > 0) s.activity[k] = Math.round(+(v as number));
   s.session = isObj(o.session) && Array.isArray(o.session.steps) ? (o.session as unknown as Session) : null;
@@ -250,7 +302,7 @@ export function migrateAlpha(raw: unknown, idx: Index, today: string): { state: 
   const s = emptyState();
   Object.keys(raw.done).forEach((k) => {
     const i = Number(k);
-    if (raw.done[k] && Number.isInteger(i) && i >= 0 && i < idx.lessons.length) s.lessons[idx.lessons[i].id] = { passed: true, best: PASS, attempts: 1, last: null };
+    if (raw.done[k] && Number.isInteger(i) && i >= 0 && i < idx.lessons.length) s.lessons[idx.lessons[i].id] = { passed: true, best: PASS, attempts: 1, top: 2, last: null };
   });
   s.xp = typeof raw.xp === 'number' && raw.xp >= 0 ? Math.round(raw.xp) : Object.keys(s.lessons).length * XP_PER_LESSON;
   s.days = [...new Set(raw.days.filter(isDay))].sort();
@@ -283,9 +335,9 @@ export function shuffle<T>(a: T[], rng: Rng): T[] {
 const answerOf = (it: Item, dir: Dir) => (dir === 'reading' ? it.ro : dir === 'meaning' || dir === 'listen' ? it.es : it.jp);
 
 /** Distractores sin repetir la respuesta ni otro ítem con la misma lectura o significado (evita preguntas ambiguas). */
-export function options(it: Item, dir: Dir, pool: string[], idx: Index, rng: Rng, n = 4): string[] {
+export function options(it: Item, dir: Dir, pool: string[], idx: Index, rng: Rng, n = 4, ordered = false): string[] {
   const chosen = [answerOf(it, dir)], seenRo = new Set([normRomaji(it.ro)]), seenEs = new Set([it.es]), seenKana = new Set([normKana(it.kana)]);
-  for (const id of shuffle(pool, rng)) {
+  for (const id of ordered ? pool : shuffle(pool, rng)) {
     if (chosen.length >= n) break;
     const o = idx.items[id];
     if (!o || o.id === it.id) continue;
@@ -295,21 +347,46 @@ export function options(it: Item, dir: Dir, pool: string[], idx: Index, rng: Rng
   }
   return shuffle(chosen, rng);
 }
+/** Parecido entre dos lecturas: kana en común y largo similar. Sirve para elegir distractores difíciles. */
+function similarity(a: Item, b: Item): number {
+  if (a.kind === 'kana') {
+    const twin = LOOKALIKES.some((g) => g.includes(a.kana) && g.includes(b.kana));
+    const x = normRomaji(a.ro), y = normRomaji(b.ro);
+    return (twin ? 4 : 0) + (x[x.length - 1] === y[y.length - 1] ? 1 : 0) + (x[0] === y[0] ? 1 : 0);
+  }
+  const A = [...toHira(a.kana)], B = [...toHira(b.kana)], common = A.filter((c) => B.includes(c)).length;
+  return (2 * common) / (A.length + B.length) * 4 - Math.abs(A.length - B.length) / Math.max(A.length, B.length) * 2;
+}
+/** Orden de candidatos: en Reto, los más parecidos primero; en los demás, los de largo similar. */
+function ranked(it: Item, ids: string[], idx: Index, level: Level, rng: Rng): string[] {
+  const score = (o: Item) => (level === 'reto' ? similarity(it, o) + rng() * 0.8 : it.kind === 'kana' ? rng() : rng() * 6 - Math.abs(o.kana.length - it.kana.length));
+  return ids.filter((id) => id !== it.id).map((id) => ({ id, s: score(idx.items[id]) })).sort((a, b) => b.s - a.s).map((x) => x.id);
+}
 function poolFor(it: Item, idx: Index, lessonIds: string[]) {
   const near: string[] = [];
-  lessonIds.forEach((lid) => (idx.byLesson[lid] || []).forEach((id) => near.push(id)));
+  lessonIds.forEach((lid) => { near.push(...(idx.byLesson[lid] || [])); if (it.parts) near.push(...(idx.extras[lid]?.sentences || [])); });
   const same = Object.keys(idx.items).filter((id) => {
     const o = idx.items[id];
     return it.kind === 'kana' ? o.kind === 'kana' && o.script === it.script : o.kind !== 'kana' && Math.abs(o.unit - it.unit) <= 1;
   });
   return { near, same };
 }
-export function makeQ(it: Item, dir: Dir, idx: Index, rng: Rng, lessonIds?: string[]): Step {
-  if (dir === 'typed') return { kind: 'type', id: it.id, dir };
+export function makeQ(it: Item, dir: Dir, idx: Index, rng: Rng, lessonIds?: string[], level: Level = 'normal'): Step {
+  if (dir === 'typed' || dir === 'dictation' || dir === 'recall') return { kind: 'type', id: it.id, dir };
+  const n = level === 'tranquilo' ? 3 : 4;
   const { near, same } = poolFor(it, idx, lessonIds || [it.lesson]);
-  const nearOnly = near.filter((id) => !(dir !== 'reading' && idx.items[id].rare));
-  let opts = options(it, dir, nearOnly, idx, rng);
-  if (opts.length < 4) opts = options(it, dir, nearOnly.concat(same.filter((x) => !nearOnly.includes(x))), idx, rng);
+  const ok = (id: string) => !(dir !== 'reading' && idx.items[id].rare);
+  const nearOnly = near.filter(ok);
+  let opts: string[] = [];
+  if (level !== 'reto') opts = options(it, dir, shuffle(nearOnly, rng), idx, rng, n);
+  if (opts.length < n) {
+    const upTo = idx.lessons.find((l) => l.id === (lessonIds?.[0] || it.lesson))?.index ?? 0;
+    const known = (id: string) => (idx.lessons.find((l) => l.id === idx.items[id].lesson)?.index ?? 0) <= upTo;
+    /* Primero lo ya visto; si no alcanza (primeras lecciones), se completa con lo cercano. */
+    const wide = ranked(it, [...new Set([...nearOnly, ...same.filter(ok)])], idx, level, rng);
+    const pool = level === 'reto' ? [...wide.filter(known), ...wide.filter((x) => !known(x))] : [...shuffle(nearOnly, rng), ...wide.filter((x) => !nearOnly.includes(x))];
+    opts = options(it, dir, pool, idx, rng, n, true);
+  }
   return { kind: 'mc', id: it.id, dir, opts, ans: answerOf(it, dir) };
 }
 function contrastQ(group: string[], idx: Index, rng: Rng): Step | null {
@@ -318,65 +395,173 @@ function contrastQ(group: string[], idx: Index, rng: Rng): Step | null {
   const target = its[Math.floor(rng() * its.length)];
   return { kind: 'mc', id: target.id, dir: 'contrast', opts: shuffle(its.map((x) => x.jp), rng), ans: target.jp };
 }
-export const typable = (it: Item) => !it.rare && normRomaji(it.ro).length <= 14;
+export const typable = (it: Item, max = 14) => !it.rare && normRomaji(it.ro).length <= max;
+/** を suena igual que お: al dictado no se puede distinguir. */
+const dictable = (it: Item) => typable(it, 24) && !/^[をヲ]$/.test(it.kana);
 const asListen = (s: Step): Step => (s.kind === 'mc' ? { ...s, dir: 'listen' as const, listenKana: true } : s);
 
-/** Sesión de lección: reconocer primero, recordar después; pares parecidos intercalados; escena al final. */
-export function lessonSession(lesson: Lesson, idx: Index, rng: Rng): Session {
-  const its = idx.byLesson[lesson.id].map((id) => idx.items[id]);
+/** Armar con fichas. Las que sobran nunca son partículas: una partícula de más podría dar otra oración válida. */
+export function orderQ(it: Item, idx: Index, rng: Rng, level: Level, by: 'es' | 'audio' = 'es'): Step {
+  const extra = level === 'tranquilo' ? 0 : level === 'normal' ? 1 : 3;
+  if (it.parts) {
+    const own = it.parts.map((p) => p.t);
+    const from = [...(idx.extras[it.lesson]?.sentences || []), ...(idx.byLesson[it.lesson] || [])].flatMap((id) => idx.items[id].parts || [])
+      .map((p) => p.t).filter((t) => plain(t).length > 1 && !/^(です|ですか|から|まで|では|だけ|もう|とても|わたし|今日.*|今\{.*|また|少.*)$/.test(t) && !own.includes(t));
+    return { kind: 'order', id: it.id, by, tiles: shuffle(own.concat(shuffle([...new Set(from)], rng).slice(0, extra)), rng) };
+  }
+  const own = morae(it.kana);
+  const lookalike = own.flatMap((c) => LOOKALIKES.filter((g) => g.includes(c)).flatMap((g) => [...g]));
+  const kana = Object.values(idx.items).filter((o) => o.kind === 'kana' && !o.rare && o.script === (/[\u30a0-\u30ff]/.test(it.kana) ? 'kata' : 'hira') && o.lesson <= it.lesson).map((o) => o.kana);
+  const spare = [...new Set([...(level === 'reto' ? shuffle(lookalike, rng) : []), ...shuffle(kana, rng)])].filter((c) => kana.includes(c) && !own.includes(c));
+  return { kind: 'order', id: it.id, by, word: true, tiles: shuffle(own.concat(spare.slice(0, extra ? extra + 1 : 0)), rng) };
+}
+const GAP_POOL: Record<string, string[]> = {
+  'は': ['を', 'に', 'で'], 'が': ['を', 'に', 'で'], 'を': ['に', 'で', 'が'], 'に': ['を', 'で', 'が'], 'で': ['を', 'に', 'が'], 'の': ['を', 'に', 'で'],
+  'と': ['を', 'で', 'に', 'が'], 'も': ['を', 'に', 'で'], 'から': ['を', 'で', 'が'], 'まで': ['を', 'で', 'が'],
+};
+/** Completar la partícula. Solo se ofrecen como error las que ahí no funcionan con ese significado. */
+export function gapQ(it: Item, rng: Rng, level: Level): Step | null {
+  const gaps = (it.parts || []).flatMap((p, i) => (p.gap ? [i] : []));
+  if (!gaps.length) return null;
+  const gap = gaps[Math.floor(rng() * gaps.length)], p = it.parts![gap];
+  const wrong = (GAP_POOL[p.t] || []).filter((x) => !p.gap!.not?.includes(x)).slice(0, level === 'tranquilo' ? 2 : 3);
+  return { kind: 'gap', id: it.id, gap, ans: p.t, opts: shuffle([p.t, ...wrong], rng) };
+}
+export function pairsQ(ids: string[], by: 'reading' | 'meaning' | 'audio', rng: Rng): Step {
+  return { kind: 'pairs', ids, by, right: shuffle(ids.map((_x, i) => i), rng) };
+}
+/** Hasta n elementos sin lecturas ni significados repetidos entre sí. */
+function distinct(ids: string[], idx: Index, n: number): string[] {
+  const out: string[] = [], seen = new Set<string>();
+  for (const id of ids) {
+    const it = idx.items[id], ks = [normRomaji(it.ro), 'es:' + it.es].filter((k) => k !== 'es:');
+    if (out.length >= n || it.rare || ks.some((k) => seen.has(k))) continue;
+    ks.forEach((k) => seen.add(k)); out.push(id);
+  }
+  return out;
+}
+
+/** Sesión de lección. Reconocer, unir, armar y recordar; la escena va al final.
+ *  Tranquilo: 3 opciones, fichas exactas, casi sin escribir. Normal: 4 opciones, fichas de más, partículas y dictado.
+ *  Reto: distractores parecidos, más escritura y oraciones de oído (la interfaz además quita rōmaji y furigana). */
+export function lessonSession(lesson: Lesson, idx: Index, rng: Rng, level: Level = 'normal'): Session {
+  const kanaMode = lesson.mode === 'kana', reto = level === 'reto', calm = level === 'tranquilo';
+  const main = shuffle(idx.byLesson[lesson.id], rng), ex = idx.extras[lesson.id];
+  const words = shuffle(ex.words, rng).map((id) => idx.items[id]);
+  const sentences = shuffle([...new Set([...ex.sentences, ...main.filter((id) => idx.items[id].parts)])], rng).map((id) => idx.items[id]);
   const ctx = [lesson.id];
   if (lesson.index > 0 && idx.lessons[lesson.index - 1].mode === lesson.mode) ctx.push(idx.lessons[lesson.index - 1].id);
-  const steps: Step[] = [];
-  shuffle(its, rng).forEach((it, i) => {
-    let dir: Dir;
-    if (lesson.mode === 'kana') dir = i % 3 === 2 && !it.rare ? 'listen' : 'reading';
-    else dir = i % 3 === 1 ? 'listen' : i % 3 === 2 ? 'toJp' : 'meaning';
-    if (lesson.mode === 'kana' && dir === 'listen') steps.push(asListen(makeQ(it, 'toJp', idx, rng, ctx)));
-    else steps.push(makeQ(it, dir, idx, rng, ctx));
+
+  /* Unir parejas: en lecciones largas cubre parte de los elementos; en las cortas usa palabras extra. */
+  const groups: string[][] = [];
+  let rest = main;
+  for (let g = 0; g < (main.length >= 20 ? 3 : main.length >= 9 ? 1 : 0); g++) {
+    const set = distinct(rest, idx, 5);
+    groups.push(set); rest = rest.filter((id) => !set.includes(id));
+  }
+  if (!groups.length || kanaMode) {
+    const set = distinct([...words.map((w) => w.id), ...(kanaMode ? [] : main)], idx, 5);
+    if (set.length >= 4) groups.push(set);
+  }
+
+  const a: Step[] = [], b: Step[] = [], c: Step[] = [];
+  rest.map((id) => idx.items[id]).forEach((it, i) => {
+    if (reto && i % 3 === 1 && typable(it)) { a.push(makeQ(it, i % 2 && dictable(it) ? 'dictation' : 'typed', idx, rng)); return; }
+    if (kanaMode) {
+      if (i % 3 === 2 && !it.rare) a.push(asListen(makeQ(it, 'toJp', idx, rng, ctx, level)));
+      else a.push(makeQ(it, 'reading', idx, rng, ctx, level));
+    } else a.push(makeQ(it, i % 3 === 1 ? 'listen' : i % 3 === 2 ? 'toJp' : 'meaning', idx, rng, ctx, level));
   });
-  (lesson.pairs || []).forEach((g) => { const q = contrastQ(g, idx, rng); if (q) steps.splice(Math.min(steps.length, 2 + Math.floor(rng() * steps.length)), 0, q); });
-  const typedN = lesson.mode === 'kana' ? 3 : 2;
-  shuffle(its.filter(typable), rng).slice(0, typedN).forEach((it) => steps.push(makeQ(it, 'typed', idx, rng)));
+  (lesson.pairs || []).forEach((g) => { const q = contrastQ(g, idx, rng); if (q) a.splice(Math.min(a.length, 2 + Math.floor(rng() * a.length)), 0, q); });
+  groups.forEach((g) => { const isKana = idx.items[g[0]].kind === 'kana'; b.push(pairsQ(g, reto && !isKana ? 'audio' : isKana ? 'reading' : 'meaning', rng)); });
+
+  if (sentences.length) {
+    const nOrder = calm ? 2 : 3, nGap = calm ? 1 : reto ? 3 : 2;
+    const long = sentences.filter((x) => x.parts!.length >= 2);
+    long.slice(0, nOrder).forEach((it, i) => c.push(orderQ(it, idx, rng, level, reto && i === 1 ? 'audio' : 'es')));
+    /* Mejor una oración que no se haya armado ya en esta misma sesión. */
+    const built = new Set(c.map((s) => s.id));
+    shuffle(sentences.filter((x) => x.parts!.some((p) => p.gap)), rng).sort((x, y) => Number(built.has(x.id)) - Number(built.has(y.id))).slice(0, nGap).forEach((it) => { const q = gapQ(it, rng, level); if (q) c.push(q); });
+  } else {
+    /* Lecciones sin oraciones: se arman palabras kana por kana. */
+    words.slice(0, calm ? 2 : 3).forEach((it, i) => c.push(orderQ(it, idx, rng, level, reto && i !== 1 ? 'audio' : 'es')));
+  }
+  const used = new Set(c.map((s) => s.id));
+  const fresh = [...words, ...(kanaMode ? [] : sentences)].filter((x) => !used.has(x.id));
+  const dict = fresh.filter(dictable).slice(0, calm ? 0 : reto ? 2 : 1);
+  dict.forEach((it) => c.push(makeQ(it, 'dictation', idx, rng)));
+  if (!calm) words.filter((x) => typable(x) && !used.has(x.id) && !dict.includes(x)).slice(0, reto ? 2 : 1).forEach((it) => c.push(makeQ(it, 'recall', idx, rng)));
+  shuffle(main.map((id) => idx.items[id]).filter((x) => typable(x)), rng).slice(0, calm ? 1 : 2).forEach((it) => c.push(makeQ(it, 'typed', idx, rng)));
+
+  const steps: Step[] = [...a, ...b, ...shuffle(c, rng)];
   const scene = lesson.scene ? idx.scenes[lesson.scene] : undefined;
   if (lesson.scene && scene) {
     const sc = lesson.scene;
     scene.turns.forEach((t, i) => steps.push(t.who === 'staff' ? { kind: 'line', scene: sc, turn: i } : { kind: 'scene', scene: sc, turn: i, opts: shuffle(t.opts.map((_x, j) => j), rng) }));
   }
-  return { type: 'lesson', lesson: lesson.id, steps, i: 0, right: 0, total: steps.filter((s) => s.kind !== 'line').length, missed: [], retry: false };
+  return { type: 'lesson', lesson: lesson.id, level, steps, i: 0, right: 0, total: steps.filter((s) => s.kind !== 'line').length, missed: [], retry: false, combo: 0, bestCombo: 0 };
 }
 
-/** Sesión de repaso: el formato depende de la caja (opciones → inverso/escucha → escribir). */
-export function reviewSession(mode: ReviewMode, state: State, idx: Index, today: string, rng: Rng, max = 15): Session {
+/** Sesión de repaso: el formato depende de la caja (reconocer → armar o escuchar → escribir) y del nivel. */
+export function reviewSession(mode: ReviewMode, state: State, idx: Index, today: string, rng: Rng, max = 15, level: Level = state.prefs.level): Session {
   let ids: string[];
   const learned = learnedIds(state, idx);
   if (mode === 'due') ids = dueIds(state, today);
   else if (mode === 'errors') ids = errorIds(state);
   else if (mode === 'hira' || mode === 'kata') ids = shuffle(learned.filter((id) => idx.items[id] && idx.items[id].script === mode && !idx.items[id].rare), rng);
   else if (mode === 'mix') ids = shuffle(learned.filter((id) => idx.items[id] && idx.items[id].kind === 'kana' && !idx.items[id].rare), rng);
+  else if (mode === 'frases') ids = shuffle(practicable(state, idx), rng);
   else ids = shuffle(learned.filter((id) => idx.items[id] && idx.items[id].kind !== 'kana'), rng)
     .sort((a, b) => ((state.items[a] || { box: 0 }).box - (state.items[b] || { box: 0 }).box));
   ids = ids.filter((id) => idx.items[id]).slice(0, max);
   if (mode !== 'due' && mode !== 'errors') ids = shuffle(ids, rng);
+  const shift = level === 'reto' ? 2 : level === 'tranquilo' ? -1 : 0;
   const steps = ids.map((id, i): Step => {
-    const it = idx.items[id], box = (state.items[id] || { box: 0 }).box, kana = it.kind === 'kana';
+    const it = idx.items[id], box = (state.items[id] || { box: 0 }).box + shift, kana = it.kind === 'kana';
+    if (it.parts && (box >= 1 || mode === 'frases')) {
+      const gap = i % 2 ? gapQ(it, rng, level) : null;
+      if (gap) return gap;
+      if (box >= 3 && dictable(it) && i % 4 === 0) return makeQ(it, 'dictation', idx, rng);
+      if (it.parts.length >= 2) return orderQ(it, idx, rng, level, level === 'reto' && i % 4 === 2 ? 'audio' : 'es');
+    }
     let dir: Dir;
-    if (box >= 3 && typable(it)) dir = 'typed';
-    else if (box >= 2) dir = i % 2 ? 'listen' : 'toJp';
-    else dir = kana ? 'reading' : 'meaning';
-    if (kana && dir === 'listen') return asListen(makeQ(it, 'toJp', idx, rng));
-    if (kana && dir === 'toJp') { const q = makeQ(it, 'toJp', idx, rng); return q.kind === 'mc' ? { ...q, dir: 'toKana' as const } : q; }
-    return makeQ(it, dir, idx, rng);
+    if (box >= 3 && typable(it)) dir = i % 2 && dictable(it) ? 'dictation' : it.kind === 'vocab' && i % 4 === 2 ? 'recall' : 'typed';
+    else if (box >= 2) {
+      if (it.kind === 'vocab' && !hasKanji(it.jp) && it.kana.length > 1 && i % 3 === 0) return orderQ(it, idx, rng, level);
+      dir = i % 2 ? 'listen' : 'toJp';
+    } else dir = kana ? 'reading' : 'meaning';
+    if (kana && dir === 'listen') return asListen(makeQ(it, 'toJp', idx, rng, undefined, level));
+    if (kana && dir === 'toJp') { const q = makeQ(it, 'toJp', idx, rng, undefined, level); return q.kind === 'mc' ? { ...q, dir: 'toKana' as const } : q; }
+    return makeQ(it, dir, idx, rng, undefined, level);
   });
-  return { type: 'review', mode, steps, i: 0, right: 0, total: steps.length, missed: [], retry: false };
+  return { type: 'review', mode, level, steps, i: 0, right: 0, total: steps.length, missed: [], retry: false, combo: 0, bestCombo: 0 };
+}
+/** Oraciones de las lecciones aprobadas (y las que ya practicaste). */
+export function practicable(state: State, idx: Index): string[] {
+  const s = new Set(learnedIds(state, idx).filter((id) => idx.items[id].parts));
+  idx.lessons.forEach((l) => { if (isPassed(state, l.id)) idx.extras[l.id].sentences.forEach((id) => s.add(id)); });
+  return [...s];
 }
 
 /** Registra una respuesta en la sesión y en el repaso. Un fallo vuelve una vez al final, sin puntuar,
  * y no cambia el repaso: el ítem sigue en «Errores» hasta acertarlo en otra pasada. */
-export function answerStep(state: State, sess: Session, idx: Index, correct: boolean, today: string, hinted?: boolean): State {
+export function answerStep(state: State, sess: Session, idx: Index, correct: boolean, today: string, hinted?: boolean, failedIds: string[] = []): State {
   const step = sess.steps[sess.i];
   if (!step.retry && step.kind !== 'line' && correct) sess.right++;
+  if (!step.retry && step.kind !== 'line') {
+    sess.combo = correct ? (sess.combo || 0) + 1 : 0;
+    sess.bestCombo = Math.max(sess.bestCombo || 0, sess.combo);
+  }
+  /* Parejas: cada elemento cuenta por separado. Unir es más fácil que recordar, así que no sube de caja 1. */
+  if (step.kind === 'pairs') {
+    step.ids.forEach((id) => {
+      const bad = failedIds.includes(id);
+      state.items[id] = srsUpdate(state.items[id], !bad, today, true);
+      if (bad) sess.missed.push(id);
+    });
+  }
   if (step.id && idx.items[step.id] && !step.retry) state.items[step.id] = srsUpdate(state.items[step.id], correct, today, hinted);
-  if (!correct && !step.retry && step.kind !== 'scene') {
+  if (!correct && !step.retry && step.kind !== 'scene' && step.kind !== 'pairs') {
     sess.steps.push({ ...step, retry: true } as Step);
     if (step.id) sess.missed.push(step.id);
   }
@@ -403,6 +588,8 @@ export const ACHIEVEMENTS: Achievement[] = [
   { id: 'u3', t: 'Ya conversás', d: 'Completar la unidad 3', k: '話', ok: (s) => allPassed(s, range(15, 22)) },
   { id: 'scene', t: 'Viajero', d: 'Aprobar una lección con escena', k: '駅', ok: (s) => range(23, 30).some((id) => isPassed(s, id)) },
   { id: 'all', t: 'Listo para Japón', d: 'Aprobar las 30 lecciones', k: '旅', ok: (s) => allPassed(s, range(1, 30)) },
+  { id: 'reto1', t: 'Sin rueditas', d: 'Aprobar una lección en Reto', k: '挑', ok: (s) => Object.values(s.lessons).some((l) => l.top === 3) },
+  { id: 'reto10', t: 'Coleccionista', d: '10 sellos de Reto', k: '印', ok: (s) => Object.values(s.lessons).filter((l) => l.top === 3).length >= 10 },
   { id: 's3', t: 'Racha de 3', d: '3 días seguidos', k: '三', ok: (s, t) => streak(s.days, t) >= 3 },
   { id: 's7', t: 'Racha de 7', d: '7 días seguidos', k: '七', ok: (s, t) => streak(s.days, t) >= 7 },
   { id: 'xp100', t: '100 XP', d: 'Llegar a 100 XP', k: '百', ok: (s) => s.xp >= 100 },

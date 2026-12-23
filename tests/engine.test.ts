@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { content as C } from '../lib/content.ts';
 import * as E from '../lib/engine.ts';
+import { PARTICLE_NOTE } from '../lib/extra.ts';
 
 const idx = E.indexContent(C);
 const T = '2026-12-20';
@@ -75,7 +76,7 @@ test('fechas: cambio de mes/año y racha', () => {
 
 test('XP: 20 en la primera aprobación, sin duplicar al repetir; 80 % para aprobar', () => {
   const s = E.emptyState();
-  assert.deepEqual(E.finishLesson(s, 'L01', 7, 10, T), { passed: false, ratio: 0.7, xp: 0 });
+  assert.deepEqual(E.finishLesson(s, 'L01', 7, 10, T), { passed: false, ratio: 0.7, xp: 0, newStamp: false });
   assert.equal(E.finishLesson(s, 'L01', 8, 10, T).xp, 20);
   assert.equal(E.finishLesson(s, 'L01', 10, 10, T).xp, 0);
   assert.equal(s.xp, 20); assert.equal(s.lessons.L01.passed, true); assert.equal(s.lessons.L01.attempts, 3); assert.equal(s.lessons.L01.best, 1);
@@ -111,7 +112,7 @@ test('exportar → importar conserva el progreso', () => {
 test('sesiones: sin distractores duplicados ni ambiguos', () => {
   for (const l of C.lessons) for (let k = 0; k < 5; k++) {
     const s = E.lessonSession(l, idx, rng);
-    assert.ok(s.total >= l.items.length, l.id);
+    assert.ok(s.total >= 8, l.id);
     s.steps.filter((q) => q.kind === 'mc').forEach((q) => {
       assert.equal(new Set(q.opts).size, q.opts.length, l.id + ' dup ' + q.opts);
       assert.ok(q.opts.includes(q.ans), l.id + ' falta respuesta');
@@ -154,4 +155,123 @@ test('meta diaria y logros', () => {
   const back = E.validateState(JSON.parse(JSON.stringify(s)));
   assert.equal(back.activity[T], 3); assert.equal(back.prefs.goal, 20);
   assert.equal(E.validateState(Object.assign({}, JSON.parse(JSON.stringify(s)), { activity: { malo: 3 } })).activity.malo, undefined);
+});
+
+// ───────── Niveles y ejercicios nuevos ─────────
+const all = (f: (s: ReturnType<typeof E.lessonSession>, l: (typeof C.lessons)[number], lv: (typeof E.LEVELS)[number]) => void) => {
+  for (const l of C.lessons) for (const lv of E.LEVELS) for (let k = 0; k < 8; k++) f(E.lessonSession(l, idx, rng, lv), l, lv);
+};
+
+test('material extra: sin ids repetidos, furigana y kana consistentes', () => {
+  const seen = new Set<string>(C.lessons.flatMap((l) => idx.byLesson[l.id]));
+  for (const l of C.lessons) for (const id of [...idx.extras[l.id].words, ...idx.extras[l.id].sentences]) {
+    assert.ok(!seen.has(id), l.id + ' repetido ' + id); seen.add(id);
+    const it = idx.items[id];
+    assert.match(it.kana, /^[\u3040-\u30ff]+$/, id);
+    assert.ok(it.ro && it.es, id);
+  }
+  C.mainParts.forEach((m) => assert.ok(idx.items['v:' + E.parseSentence(m.dsl).kana]?.parts, 'frase base ' + m.dsl));
+  C.mainParts.forEach((m) => { const p = E.parseSentence(m.dsl); assert.equal(p.jp, idx.items['v:' + p.kana].jp); });
+});
+
+test('rōmaji y kana del material extra dicen lo mismo', () => {
+  const base: Record<string, string> = {};
+  Object.values(idx.items).filter((x) => x.kind === 'kana').forEach((x) => { base[E.toHira(x.kana)] = x.ro; });
+  Object.assign(base, { 'じゃ': 'ja', 'ぎょ': 'gyo', 'ぎゅ': 'gyu', 'ひゃ': 'hya', 'びょ': 'byo', 'きゅ': 'kyu', 'ちぇ': 'che', 'じょ': 'jo', 'じゅ': 'ju', 'にゅ': 'nyu', 'ぢ': 'ji', 'づ': 'zu' });
+  for (const l of C.lessons) for (const id of [...idx.extras[l.id].words, ...idx.extras[l.id].sentences]) {
+    const it = idx.items[id];
+    /* Letra por letra, con は/を/へ como partícula cuando la ficha es exactamente esa. */
+    const chunks = it.parts ? it.parts.map((p) => (p.t === 'は' ? 'わ' : p.t === 'では' ? 'でわ' : p.t === 'を' ? 'お' : E.kanaOf(p.t))) : [it.kana];
+    let out = '', dbl = false;
+    for (const m of E.morae(E.toHira(chunks.join('')))) {
+      if (m === 'っ') { dbl = true; continue; }
+      if (m === 'ぃ') { out = out.slice(0, -1) + 'i'; continue; } // ディ
+      if (m === 'ー') { out += out[out.length - 1]; continue; }
+      const r = base[m]; assert.ok(r, id + ' sin lectura para ' + m);
+      out += dbl ? (r.startsWith('ch') ? 't' : r[0]) + r : r; dbl = false;
+    }
+    assert.ok([...E.romajiVariants(it.ro)].includes(out), `${id}: ${it.ro} ≠ ${out}`);
+  }
+});
+
+test('palabras de las lecciones de kana: solo usan kana ya vistos', () => {
+  const known = new Set<string>();
+  for (const l of C.lessons.slice(0, 13)) {
+    if (l.mode === 'kana') l.items.forEach((x) => [...x.kana].forEach((c) => known.add(c)));
+    idx.extras[l.id].words.forEach((id) => [...idx.items[id].kana].forEach((c) => assert.ok(known.has(c), `${l.id} ${id} usa ${c}`)));
+  }
+});
+
+test('armar: las fichas contienen la respuesta; se acepta otro orden de bloques pero no cualquiera', () => {
+  all((s, l) => s.steps.forEach((q) => {
+    if (q.kind !== 'order') return;
+    const it = idx.items[q.id], own = it.parts ? it.parts.map((p) => p.t) : E.morae(it.kana), left = q.tiles.slice();
+    own.forEach((t) => { const i = left.indexOf(t); assert.ok(i >= 0, l.id + ' falta ' + t); left.splice(i, 1); });
+    left.forEach((t) => assert.ok(!own.includes(t) && (q.word || !['は', 'が', 'を', 'に', 'で', 'も', 'の', 'と'].includes(t)), l.id + ' sobra ' + t));
+  }));
+  const p = E.parseSentence('レストラン|で 寿司{すし}|を 食{た}べます').parts;
+  assert.equal(E.checkOrder(p, ['レストラン', 'で', '寿司{すし}', 'を', '食{た}べます']), 'exacto');
+  assert.equal(E.checkOrder(p, ['寿司{すし}', 'を', 'レストラン', 'で', '食{た}べます']), 'orden');
+  assert.equal(E.checkOrder(p, ['食{た}べます', 'レストラン', 'で', '寿司{すし}', 'を']), null);
+  assert.equal(E.checkOrder(p, ['レストラン', 'を', '寿司{すし}', 'で', '食{た}べます']), null);
+});
+
+test('partículas: una sola respuesta, sin alternativas que también serían válidas', () => {
+  all((s) => s.steps.forEach((q) => {
+    if (q.kind !== 'gap') return;
+    const it = idx.items[q.id], g = it.parts![q.gap];
+    assert.equal(g.t, q.ans); assert.equal(q.opts.filter((o) => o === q.ans).length, 1); assert.ok(q.opts.length >= 3, q.id);
+    (g.gap!.not || []).forEach((x) => assert.ok(!q.opts.includes(x)));
+    if (['は', 'が', 'を'].includes(q.ans)) assert.ok(!q.opts.some((o) => o !== q.ans && (o === 'は' || o === 'も')));
+    assert.ok(PARTICLE_NOTE[q.ans + (g.gap!.role ? ':' + g.gap!.role : '')], q.id + ' sin explicación');
+  }));
+});
+
+test('niveles: todo elemento de la lección se practica y Reto exige más', () => {
+  const typed: Record<string, number> = { tranquilo: 0, normal: 0, reto: 0 };
+  all((s, l, lv) => {
+    const seen = new Set(s.steps.flatMap((q) => (q.kind === 'pairs' ? q.ids : q.id ? [q.id] : [])));
+    idx.byLesson[l.id].forEach((id) => assert.ok(seen.has(id), `${l.id} ${lv} sin ${id}`));
+    typed[lv] += s.steps.filter((q) => q.kind === 'type').length;
+    s.steps.forEach((q) => {
+      if (q.kind === 'mc' && q.dir !== 'contrast') assert.ok(q.opts.length >= 3 && q.opts.length <= (lv === 'tranquilo' ? 3 : 4), l.id + q.id);
+      if (q.kind === 'pairs') {
+        assert.ok(q.ids.length >= 4 && new Set(q.ids).size === q.ids.length);
+        const key = q.ids.map((id) => (q.by === 'reading' ? idx.items[id].ro : idx.items[id].es));
+        assert.equal(new Set(key).size, key.length, 'pareja ambigua ' + key);
+      }
+    });
+    const n = s.steps.filter((q) => q.kind !== 'line' && q.kind !== 'scene').length;
+    assert.ok(n >= 8 && n <= 32, `${l.id} ${lv}: ${n} pasos`);
+  });
+  assert.ok(typed.tranquilo < typed.normal && typed.normal < typed.reto, JSON.stringify(typed));
+  // En Reto, los distractores de ぬ salen primero de los parecidos
+  const q = E.makeQ(idx.items['k:ぬ'], 'reading', idx, rng, ['L05'], 'reto');
+  assert.ok(q.kind === 'mc' && q.opts.includes('me') && q.opts.includes('ne'), JSON.stringify(q));
+});
+
+test('sellos: guardan el nivel más alto; Reto da 10 XP una sola vez; lo anterior equivale a Normal', () => {
+  const s = E.emptyState();
+  assert.equal(E.finishLesson(s, 'L01', 9, 10, T, 'tranquilo').xp, 20); assert.equal(s.lessons.L01.top, 1);
+  assert.equal(E.finishLesson(s, 'L01', 9, 10, T, 'reto').xp, 10); assert.equal(s.lessons.L01.top, 3);
+  const again = E.finishLesson(s, 'L01', 9, 10, T, 'reto'); assert.equal(again.xp, 0); assert.equal(again.newStamp, false);
+  E.finishLesson(s, 'L01', 9, 10, T, 'normal'); assert.equal(s.lessons.L01.top, 3);
+  const old = JSON.parse(JSON.stringify(s)); delete old.lessons.L01.top; delete old.prefs.level; delete old.prefs.motion;
+  const back = E.validateState(old); assert.equal(back.lessons.L01.top, 2); assert.equal(back.prefs.level, 'normal'); assert.equal(back.prefs.motion, 'completo');
+});
+
+test('parejas y serie de aciertos: cada elemento va al repaso por separado', () => {
+  const s = E.emptyState(), ids = ['v:あお', 'v:いえ', 'v:うえ', 'v:あい'];
+  const sess = { type: 'lesson' as const, lesson: 'L01', steps: [E.pairsQ(ids, 'meaning', rng)], i: 0, right: 0, total: 1, missed: [] as string[], retry: false };
+  E.answerStep(s, sess, idx, true, T, false, ['v:いえ']);
+  assert.equal(s.items['v:いえ'].lapsed, true); assert.equal(s.items['v:あお'].box, 1); assert.deepEqual(sess.missed, ['v:いえ']);
+  assert.equal(sess.steps.length, 1, 'las parejas no se repiten al final');
+  assert.equal((sess as { bestCombo?: number }).bestCombo, 1);
+});
+
+test('dictado: acepta rōmaji, kana y kanji', () => {
+  const it = idx.items['v:えいごのめにゅーはありますか'] || idx.items['v:えいごのメニューはありますか'];
+  for (const a of ['eigo no menyuu wa arimasu ka', 'えいごのメニューはありますか', '英語のメニューはありますか']) assert.equal(E.checkTyped(it, a).ok, true, a);
+  assert.equal(E.checkTyped(idx.items['v:パンをたべます'], 'pan wo tabemasu').ok, true);
+  assert.equal(E.checkTyped(it, '日本語のメニューはありますか').ok, false);
 });

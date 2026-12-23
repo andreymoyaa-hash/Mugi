@@ -6,19 +6,21 @@ import { Art } from './Art';
 import { fmtDay } from './Home';
 import { Icon, type IconName } from './Icon';
 import { JapaneseText } from './Japanese';
+import { LevelPicker } from './Course';
 import { useApp } from './store';
 
-const MODES: { mode: ReviewMode; t: string; d: string; icon: IconName; need: (n: { hira: number; kata: number; vocab: number }) => number }[] = [
+const MODES: { mode: ReviewMode; t: string; d: string; icon: IconName; need: (n: { hira: number; kata: number; vocab: number; frases: number }) => number }[] = [
   { mode: 'hira', t: 'Hiragana', d: 'Los que ya aprendiste', icon: 'torii', need: (n) => n.hira },
   { mode: 'kata', t: 'Katakana', d: 'Los que ya aprendiste', icon: 'kata', need: (n) => n.kata },
   { mode: 'mix', t: 'Ambos', d: 'Hiragana y katakana mezclados', icon: 'review', need: (n) => n.hira + n.kata },
   { mode: 'vocab', t: 'Vocabulario', d: 'Palabras y frases aprendidas', icon: 'chat', need: (n) => n.vocab },
+  { mode: 'frases', t: 'Oraciones', d: 'Armar y completar partículas', icon: 'write', need: (n) => n.frases },
 ];
 
 export function Review() {
-  const { state, idx, today, startReview } = useApp();
+  const { state, idx, today, startReview, update } = useApp();
   const due = E.dueIds(state, today), errs = E.errorIds(state), learned = E.learnedIds(state, idx);
-  const n = { hira: 0, kata: 0, vocab: 0 };
+  const n = { hira: 0, kata: 0, vocab: 0, frases: E.practicable(state, idx).length };
   learned.forEach((id) => { const it = idx.items[id]; if (!it || it.rare) return; if (it.script === 'hira') n.hira++; else if (it.script === 'kata') n.kata++; else n.vocab++; });
   const week = E.upcoming(state, today, 7), maxc = Math.max(1, ...week.map((w) => w.c));
   const nextDue = Object.values(state.items).map((r) => r.due).filter((d) => d > today).sort()[0];
@@ -52,6 +54,7 @@ export function Review() {
 
         <section aria-labelledby="pl-t">
           <h2 id="pl-t" className="section-title">Práctica libre</h2>
+          <LevelPicker value={state.prefs.level} onChange={(v) => update((s) => { s.prefs.level = v; })} />
           <div className="modes">
             {MODES.map((m) => {
               const c = m.need(n);

@@ -8,7 +8,7 @@ import * as E from '@/lib/engine';
 import { audioState, initAudio, speak, stopAudio, subscribeAudio } from '@/lib/audio';
 import { accountDoc, inClaude } from '@/lib/platform';
 import { load, save } from '@/lib/storage';
-import type { Index, ReviewMode, Session, State } from '@/lib/types';
+import type { Index, Level, ReviewMode, Session, State } from '@/lib/types';
 
 export type Page = 'inicio' | 'curso' | 'leccion' | 'practica' | 'resultado' | 'repasar' | 'escribir' | 'progreso' | 'ajustes';
 export interface Route { page: Page; id?: string }
@@ -23,6 +23,9 @@ export interface Result {
   total: number;
   missed: string[];
   newAch: string[];
+  level: Level;
+  newStamp: boolean;
+  bestCombo: number;
 }
 export type SyncStatus = 'local' | 'cuenta' | 'sin-almacenamiento';
 
@@ -34,7 +37,7 @@ interface Ctx {
   go: (r: Route | Page) => void;
   update: (fn: (s: State) => void, opts?: { now?: boolean }) => void;
   replaceState: (s: State) => void;
-  startLesson: (id: string) => void;
+  startLesson: (id: string, level?: Level) => void;
   startReview: (mode: ReviewMode) => void;
   resume: () => void;
   exitSession: () => void;
@@ -168,9 +171,9 @@ export function AppProvider({ children }: { children: ReactNode }) {
     go('practica');
   }, [update, go]);
 
-  const startLesson = useCallback((id: string) => {
+  const startLesson = useCallback((id: string, level?: Level) => {
     const l = idx.lessons.find((x) => x.id === id);
-    if (l) startSession(E.lessonSession(l, idx, rng));
+    if (l) startSession(E.lessonSession(l, idx, rng, level || stateRef.current.prefs.level));
   }, [idx, startSession]);
 
   const startReview = useCallback((mode: ReviewMode) => {
@@ -193,13 +196,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
     const st = stateRef.current, s = st.session;
     if (!s) return;
     const t = E.dayStr(), before = E.earned(st, t);
+    const level = s.level || 'normal', bestCombo = s.bestCombo || 0;
     let res: Result;
     if (s.type === 'lesson' && s.lesson) {
-      const f = E.finishLesson(st, s.lesson, s.right, s.total, t);
-      res = { kind: 'lesson', lesson: s.lesson, ...f, right: s.right, total: s.total, missed: [...new Set(s.missed)], newAch: [] };
+      const f = E.finishLesson(st, s.lesson, s.right, s.total, t, level);
+      res = { kind: 'lesson', lesson: s.lesson, ...f, right: s.right, total: s.total, missed: [...new Set(s.missed)], newAch: [], level, bestCombo };
     } else {
       E.touchDay(st, t);
-      res = { kind: 'review', mode: s.mode, passed: true, ratio: s.total ? s.right / s.total : 0, xp: 0, right: s.right, total: s.total, missed: [...new Set(s.missed)], newAch: [] };
+      res = { kind: 'review', mode: s.mode, passed: true, ratio: s.total ? s.right / s.total : 0, xp: 0, right: s.right, total: s.total, missed: [...new Set(s.missed)], newAch: [], level, bestCombo, newStamp: false };
     }
     res.newAch = E.earned(st, t).filter((id) => !before.includes(id));
     st.session = null;
@@ -213,6 +217,10 @@ export function AppProvider({ children }: { children: ReactNode }) {
     if (!ok && audioState().available) toast('No se pudo reproducir el audio.');
     return ok;
   }), [toast]);
+
+  /* «Movimiento: Suave» apaga las animaciones continuas (globals.css); la preferencia del sistema también. */
+  const motion = stateRef.current.prefs.motion;
+  useEffect(() => { document.documentElement.dataset.motion = motion; }, [motion]);
 
   /* Gancho de solo lectura para las pruebas de navegador (tests/e2e): el índice del curso. */
   useEffect(() => { (window as unknown as { __mugiIdx?: Index }).__mugiIdx = idx; }, [idx]);

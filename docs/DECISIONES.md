@@ -40,3 +40,30 @@
 - Probar en un celular real: voz japonesa, dibujo con el dedo, teclado virtual.
 - Orden de trazos con datos con licencia compatible.
 - Sincronización entre dispositivos fuera de Claude (se dejó lib/platform.ts como adaptador).
+
+# Versión 0.6 — más difícil, más interactiva (23 de diciembre de 2026)
+Pedido de Andy: más dificultad, contenido, gráficos y movimiento, sin parecerse a Duolingo.
+
+## Niveles
+- Tranquilo, Normal y Reto cambian los ejercicios, no el contenido. Reto quita rōmaji y furigana, usa
+  distractores parecidos (`LOOKALIKES` y similitud de lectura) y pide más escritura. Pedir la pista de
+  lectura cuenta como acierto con ayuda: no sube de caja.
+- Cambio de regla: el rōmaji en preguntas solo sale solo en Tranquilo; en Normal hay que pedirlo.
+- 20 XP por la primera aprobación, como antes, y 10 XP más la primera vez que se aprueba en Reto.
+  `lessons[id].top` guarda el nivel más alto; lo aprobado antes de 0.6 cuenta como Normal.
+
+## Ejercicios y contenido (lib/extra.ts)
+- Armar: se acepta otro orden de bloques antes del predicado, porque en japonés también es válido.
+- Partículas: nunca se ofrece como error una que ahí también funcionaría (は/も, に/へ, が/を con ciertos verbos).
+- Parejas: un tropiezo no resta; con dos o más no cuenta como acierto. Cada elemento va al repaso.
+- Dictado: sin voz japonesa se convierte en lectura.
+- Palabras de lecciones de kana: solo con kana ya vistos. El rōmaji se comprueba contra el kana en las pruebas.
+- El japonés nuevo lo escribió Claude; falta la revisión de una persona nativa.
+
+## Identidad
+- La práctica es un viaje en tren, el curso son líneas y estaciones, la respuesta es un boleto y el
+  premio es un sello de estación. Sin vidas, ligas ni camino de burbujas.
+- Los dibujos, paisajes y sellos son SVG hechos en código. No hay personajes nuevos: Mugi y Sumi siguen
+  siendo los del paquete de diseño.
+- Movimiento continuo solo en el paisaje; los personajes entran una vez. «Ajustes → Movimiento: Suaves»
+  y la preferencia del sistema lo apagan.

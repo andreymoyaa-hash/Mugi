@@ -1,14 +1,18 @@
 'use client';
-import { Fragment, useState } from 'react';
+import { Fragment, createContext, useContext, useState } from 'react';
 import { Icon } from './Icon';
 import { useApp } from './store';
+
+/** En Reto, la práctica oculta el furigana hasta pedir la pista o responder. */
+export const HideFurigana = createContext(false);
 
 /** Texto japonés con furigana: 駅{えき} → <ruby>駅<rt>えき</rt></ruby>. Siempre lang="ja". */
 export function JapaneseText({ jp, className, as: Tag = 'span' }: { jp: string; className?: string; as?: 'span' | 'div' | 'p' }) {
   const { state } = useApp();
+  const hide = useContext(HideFurigana);
   const parts = String(jp).split(/(\S+?\{[^}]+\})/);
   return (
-    <Tag className={'jp ' + (className || '') + (state.prefs.furigana ? '' : ' nofuri')} lang="ja">
+    <Tag className={'jp ' + (className || '') + (state.prefs.furigana && !hide ? '' : ' nofuri')} lang="ja">
       {parts.map((part, i) => {
         /* El kana pegado antes del kanji (お名前{なまえ}) queda fuera del ruby. */
         const m = part.match(/^(.*?)([^\u3040-\u30ff\s、。？]+)\{([^}]+)\}$/);
