@@ -34,6 +34,8 @@ const P: Record<string, string> = {
   kata: 'M5 6h14c0 7-4 12-11 14M12 6v5',
   chat: 'M4 5h16v11H9l-5 4ZM9 10.5v.01m3-.01v.01m3-.01v.01',
   shop: 'M3 9l2-5h14l2 5M3 9h18v2a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0ZM5 13v8h14v-8M10 21v-5h4v5',
+  mic: 'M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3ZM5 11a7 7 0 0 0 14 0M12 18v3m-4 0h8',
+  keyboard: 'M2 6h20v12H2ZM6 10v.01m4-.01v.01m4-.01v.01m4-.01v.01M8 14h8',
   user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21c1-4 4-6 8-6s7 2 8 6',
 };
 export type IconName = keyof typeof P;

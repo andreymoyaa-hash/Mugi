@@ -7,6 +7,7 @@ import { content } from '@/lib/content';
 import * as E from '@/lib/engine';
 import { audioState, initAudio, speak, stopAudio, subscribeAudio } from '@/lib/audio';
 import { accountDoc, inClaude } from '@/lib/platform';
+import { canListen } from '@/lib/speech';
 import { load, save } from '@/lib/storage';
 import type { Index, Level, ReviewMode, Session, State } from '@/lib/types';
 
@@ -173,7 +174,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
   const startLesson = useCallback((id: string, level?: Level) => {
     const l = idx.lessons.find((x) => x.id === id);
-    if (l) startSession(E.lessonSession(l, idx, rng, level || stateRef.current.prefs.level));
+    if (l) startSession(E.lessonSession(l, idx, rng, level || stateRef.current.prefs.level, canListen() && stateRef.current.prefs.mic !== 'no'));
   }, [idx, startSession]);
 
   const startReview = useCallback((mode: ReviewMode) => {

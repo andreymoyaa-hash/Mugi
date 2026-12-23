@@ -3,6 +3,7 @@
  * importaciones y generación de sesiones. Funciones puras salvo rng; se prueban con
  * `npm test` (tests/engine.test.ts). */
 import { LOOKALIKES } from './extra.ts';
+import { strokesOf } from './kanaStrokes.ts';
 import type {
   Content, Dir, Index, Item, Lesson, LessonRecord, Level, Part, Prefs, RawItem, ReviewMode, Rng, Session, SrsRecord, State, Step,
 } from './types.ts';
@@ -114,15 +115,18 @@ export function parseSentence(dsl: string, opts?: { role?: string; not?: string[
   const jp = parts.map((p) => p.t).join('');
   return { jp, kana: kanaOf(jp), parts };
 }
+const perms = (a: string[]): string[][] => (a.length <= 1 ? [a] : a.flatMap((x, i) => perms([...a.slice(0, i), ...a.slice(i + 1)]).map((q) => [x, ...q])));
+/** Todos los órdenes de bloques gramaticales de una oración, con furigana; el predicado siempre al final. */
+export function checkBlocks(parts: Part[]): string[] {
+  const blocks: string[] = [];
+  parts.forEach((p) => { blocks[p.b] = (blocks[p.b] || '') + p.t; });
+  return perms(blocks.slice(0, -1)).map((q) => q.join('') + blocks[blocks.length - 1]);
+}
 /** Revisa una oración armada. 'orden' = otro orden de bloques también gramatical (el predicado sigue al final). */
 export function checkOrder(parts: Part[], placed: string[]): 'exacto' | 'orden' | null {
   const txt = placed.map(plain).join('');
-  const blocks: string[] = [];
-  parts.forEach((p) => { blocks[p.b] = (blocks[p.b] || '') + plain(p.t); });
-  if (blocks.join('') === txt) return 'exacto';
-  const last = blocks[blocks.length - 1];
-  const perms = (a: string[]): string[][] => (a.length <= 1 ? [a] : a.flatMap((x, i) => perms([...a.slice(0, i), ...a.slice(i + 1)]).map((q) => [x, ...q])));
-  return perms(blocks.slice(0, -1)).some((q) => q.join('') + last === txt) ? 'orden' : null;
+  const i = checkBlocks(parts).findIndex((q) => plain(q) === txt);
+  return i === 0 ? 'exacto' : i > 0 ? 'orden' : null;
 }
 /** Una palabra en kana separada en sílabas: きょう → きょ・う. */
 export const morae = (kana: string): string[] => kana.match(/.[ゃゅょャュョぇェ]?/gu) || [];
@@ -158,7 +162,7 @@ export function indexContent(content: Content): Index {
 }
 
 // ───────── Estado ─────────
-export const defaultPrefs = (): Prefs => ({ name: '', romaji: 'visible', furigana: true, rate: 0.85, goal: 20, guide: true, level: 'normal', motion: 'completo' });
+export const defaultPrefs = (): Prefs => ({ name: '', romaji: 'visible', furigana: true, rate: 0.85, goal: 20, guide: true, level: 'normal', motion: 'completo', mic: 'preguntar' });
 export function emptyState(): State {
   return { schema: SCHEMA, xp: 0, days: [], lessons: {}, items: {}, prefs: defaultPrefs(), activity: {}, session: null, updatedAt: null };
 }
@@ -285,6 +289,7 @@ export function validateState(input: unknown): State {
     guide: p.guide !== false,
     level: LEVELS.find((x) => x === p.level) || d.level,
     motion: p.motion === 'suave' ? 'suave' : 'completo',
+    mic: p.mic === 'si' || p.mic === 'no' ? p.mic : 'preguntar',
   };
   if (isObj(o.activity)) for (const [k, v] of Object.entries(o.activity)) if (isDay(k) && Number.isFinite(+(v as number)) && +(v as number) > 0) s.activity[k] = Math.round(+(v as number));
   s.session = isObj(o.session) && Array.isArray(o.session.steps) ? (o.session as unknown as Session) : null;
@@ -400,6 +405,12 @@ export const typable = (it: Item, max = 14) => !it.rare && normRomaji(it.ro).len
 const dictable = (it: Item) => typable(it, 24) && !/^[をヲ]$/.test(it.kana);
 const asListen = (s: Step): Step => (s.kind === 'mc' ? { ...s, dir: 'listen' as const, listenKana: true } : s);
 
+export const traceable = (it: Item) => it.kind === 'kana' && !it.rare && !!strokesOf(it.kana);
+/** Palabras u oraciones cómodas de escribir enteras. */
+export const keyable = (it: Item) => it.kind !== 'kana' && !it.rare && it.kana.length >= 2 && it.kana.length <= 18 && !/[\s〜~…0-9ァィェォ]/.test(it.kana);
+/** Los navegadores entienden mal las sílabas sueltas: solo palabras de tres sonidos o más. */
+export const sayable = (it: Item) => keyable(it) && morae(it.kana).length >= 3;
+
 /** Armar con fichas. Las que sobran nunca son partículas: una partícula de más podría dar otra oración válida. */
 export function orderQ(it: Item, idx: Index, rng: Rng, level: Level, by: 'es' | 'audio' = 'es'): Step {
   const extra = level === 'tranquilo' ? 0 : level === 'normal' ? 1 : 3;
@@ -444,7 +455,7 @@ function distinct(ids: string[], idx: Index, n: number): string[] {
 /** Sesión de lección. Reconocer, unir, armar y recordar; la escena va al final.
  *  Tranquilo: 3 opciones, fichas exactas, casi sin escribir. Normal: 4 opciones, fichas de más, partículas y dictado.
  *  Reto: distractores parecidos, más escritura y oraciones de oído (la interfaz además quita rōmaji y furigana). */
-export function lessonSession(lesson: Lesson, idx: Index, rng: Rng, level: Level = 'normal'): Session {
+export function lessonSession(lesson: Lesson, idx: Index, rng: Rng, level: Level = 'normal', speak = false): Session {
   const kanaMode = lesson.mode === 'kana', reto = level === 'reto', calm = level === 'tranquilo';
   const main = shuffle(idx.byLesson[lesson.id], rng), ex = idx.extras[lesson.id];
   const words = shuffle(ex.words, rng).map((id) => idx.items[id]);
@@ -491,7 +502,15 @@ export function lessonSession(lesson: Lesson, idx: Index, rng: Rng, level: Level
   const dict = fresh.filter(dictable).slice(0, calm ? 0 : reto ? 2 : 1);
   dict.forEach((it) => c.push(makeQ(it, 'dictation', idx, rng)));
   if (!calm) words.filter((x) => typable(x) && !used.has(x.id) && !dict.includes(x)).slice(0, reto ? 2 : 1).forEach((it) => c.push(makeQ(it, 'recall', idx, rng)));
-  shuffle(main.map((id) => idx.items[id]).filter((x) => typable(x)), rng).slice(0, calm ? 1 : 2).forEach((it) => c.push(makeQ(it, 'typed', idx, rng)));
+  shuffle(main.map((id) => idx.items[id]).filter((x) => typable(x)), rng).slice(0, reto ? 2 : 1).forEach((it) => c.push(makeQ(it, 'typed', idx, rng)));
+
+  /* Producir: teclado, voz y trazo. Se prefieren palabras y oraciones que no salieron ya en esta sesión. */
+  const seen = new Set(c.map((s) => s.id));
+  const make = shuffle([...new Set([...sentences, ...words, ...(kanaMode ? [] : main.map((id) => idx.items[id]))])], rng).sort((x, y) => Number(seen.has(x.id)) - Number(seen.has(y.id)));
+  const keyed = make.filter(keyable).slice(0, calm ? 1 : 2);
+  keyed.forEach((it, i) => c.push({ kind: 'keys', id: it.id, by: reto || (!calm && i === 1) ? 'es' : 'copy' }));
+  if (speak) make.filter((x) => sayable(x) && !keyed.includes(x)).slice(0, calm ? 1 : 2).forEach((it, i) => c.push({ kind: 'speak', id: it.id, by: reto || (!calm && i === 1) ? 'es' : 'repeat' }));
+  if (kanaMode) shuffle(main.filter((id) => traceable(idx.items[id])), rng).slice(0, calm ? 2 : 3).forEach((id) => c.push({ kind: 'trace', id }));
 
   const steps: Step[] = [...a, ...b, ...shuffle(c, rng)];
   const scene = lesson.scene ? idx.scenes[lesson.scene] : undefined;
@@ -510,6 +529,8 @@ export function reviewSession(mode: ReviewMode, state: State, idx: Index, today:
   else if (mode === 'errors') ids = errorIds(state);
   else if (mode === 'hira' || mode === 'kata') ids = shuffle(learned.filter((id) => idx.items[id] && idx.items[id].script === mode && !idx.items[id].rare), rng);
   else if (mode === 'mix') ids = shuffle(learned.filter((id) => idx.items[id] && idx.items[id].kind === 'kana' && !idx.items[id].rare), rng);
+  else if (mode === 'trazo') ids = shuffle(learned.filter((id) => idx.items[id] && traceable(idx.items[id])), rng).slice(0, 10);
+  else if (mode === 'teclado' || mode === 'voz') ids = shuffle(producible(state, idx, mode), rng).slice(0, 10);
   else if (mode === 'frases') ids = shuffle(practicable(state, idx), rng);
   else ids = shuffle(learned.filter((id) => idx.items[id] && idx.items[id].kind !== 'kana'), rng)
     .sort((a, b) => ((state.items[a] || { box: 0 }).box - (state.items[b] || { box: 0 }).box));
@@ -517,6 +538,9 @@ export function reviewSession(mode: ReviewMode, state: State, idx: Index, today:
   if (mode !== 'due' && mode !== 'errors') ids = shuffle(ids, rng);
   const shift = level === 'reto' ? 2 : level === 'tranquilo' ? -1 : 0;
   const steps = ids.map((id, i): Step => {
+    if (mode === 'trazo') return { kind: 'trace', id };
+    if (mode === 'teclado') return { kind: 'keys', id, by: level === 'reto' || (level === 'normal' && i % 2) ? 'es' : 'copy' };
+    if (mode === 'voz') return { kind: 'speak', id, by: level === 'reto' || (level === 'normal' && i % 2) ? 'es' : 'repeat' };
     const it = idx.items[id], box = (state.items[id] || { box: 0 }).box + shift, kana = it.kind === 'kana';
     if (it.parts && (box >= 1 || mode === 'frases')) {
       const gap = i % 2 ? gapQ(it, rng, level) : null;
@@ -543,6 +567,18 @@ export function practicable(state: State, idx: Index): string[] {
   return [...s];
 }
 
+/** Palabras y oraciones de lo aprendido que sirven para escribir o decir enteras. */
+export function producible(state: State, idx: Index, mode: 'teclado' | 'voz'): string[] {
+  const ids = new Set([...learnedIds(state, idx), ...practicable(state, idx)]);
+  idx.lessons.forEach((l) => { if (isPassed(state, l.id)) idx.extras[l.id].words.forEach((id) => ids.add(id)); });
+  return [...ids].filter((id) => idx.items[id] && (mode === 'voz' ? sayable : keyable)(idx.items[id]));
+}
+/** Salta el paso actual sin que cuente a favor ni en contra (voz no disponible o en un lugar donde no se puede hablar). */
+export function skipStep(sess: Session) {
+  if (!sess.steps[sess.i].retry) sess.total--;
+  sess.steps.splice(sess.i, 1);
+}
+
 /** Registra una respuesta en la sesión y en el repaso. Un fallo vuelve una vez al final, sin puntuar,
  * y no cambia el repaso: el ítem sigue en «Errores» hasta acertarlo en otra pasada. */
 /** Festejo de Mugi por aciertos seguidos: 1 a las 3, 2 a las 5 y 3 cada cinco desde las 10. 0 = sin festejo. */
@@ -565,7 +601,8 @@ export function answerStep(state: State, sess: Session, idx: Index, correct: boo
   }
   if (step.id && idx.items[step.id] && !step.retry) state.items[step.id] = srsUpdate(state.items[step.id], correct, today, hinted);
   if (!correct && !step.retry && step.kind !== 'scene' && step.kind !== 'pairs') {
-    sess.steps.push({ ...step, retry: true } as Step);
+    /* Trazo y teclado ya se repiten dentro del ejercicio: si se dejan pendientes, van a Errores. */
+    if (step.kind !== 'trace' && step.kind !== 'keys') sess.steps.push({ ...step, retry: true } as Step);
     if (step.id) sess.missed.push(step.id);
   }
   touchDay(state, today);

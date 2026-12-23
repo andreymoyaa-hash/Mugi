@@ -1,6 +1,7 @@
 'use client';
 import { useRef, useState } from 'react';
 import * as E from '@/lib/engine';
+import { canListen } from '@/lib/speech';
 import { downloadText, inClaude } from '@/lib/platform';
 import { exportText } from '@/lib/storage';
 import { PageHeader } from './AppShell';
@@ -110,7 +111,9 @@ export function Settings() {
         <section className="card" aria-labelledby="au-t">
           <h2 id="au-t" className="side-title">Audio</h2>
           <div className="set-row"><span>Velocidad de la voz</span><Seg label="Velocidad" value={state.prefs.rate} onChange={(v) => update((s) => { s.prefs.rate = v; })} opts={[[0.6, 'Lenta'], [0.85, 'Normal'], [1, 'Rápida']]} /></div>
-          {audio.available ? <p className="muted small-m">Voz: {audio.voiceName}. La app no usa el micrófono ni califica tu pronunciación.</p> : audio.checked ? <NoAudio /> : <p className="muted small-m">Buscando una voz japonesa…</p>}
+          {audio.available ? <p className="muted small-m">Voz: {audio.voiceName}.</p> : audio.checked ? <NoAudio /> : <p className="muted small-m">Buscando una voz japonesa…</p>}
+          <div className="set-row"><span>Ejercicios hablados</span><Seg label="Ejercicios hablados" value={state.prefs.mic === 'no' ? 'no' : 'si'} onChange={(v) => update((s) => { s.prefs.mic = v === 'no' ? 'no' : s.prefs.mic === 'si' ? 'si' : 'preguntar'; })} opts={[['si', 'Sí'], ['no', 'No']]} /></div>
+          <p className="muted small-m">{canListen() ? 'Usan el reconocimiento de voz de tu navegador, que puede enviar el audio a los servidores de su fabricante. Mugi no graba ni guarda tu voz, y no califica la pronunciación.' : 'Este navegador no ofrece reconocimiento de voz: los ejercicios hablados no aparecen.'}</p>
         </section>
         <section className="card" aria-labelledby="mo-t">
           <h2 id="mo-t" className="side-title">Movimiento</h2>
