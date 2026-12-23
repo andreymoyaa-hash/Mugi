@@ -1,15 +1,17 @@
 'use client';
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { strokesOf } from '@/lib/kanaStrokes';
 import type { Stroke } from '@/lib/strokes';
 import { PageHeader } from './AppShell';
 import { Art } from './Art';
 import { Seg } from './Course';
 import { Icon } from './Icon';
 import { AudioButton } from './Japanese';
+import { soundOf, TracePad } from './Produce';
 import { useApp } from './store';
 import { WritingCanvas, type CanvasApi } from './WritingCanvas';
 
-/** Escribí con Sumi: práctica libre. No se evalúa el dibujo ni el orden de trazos. */
+/** Escribí con Sumi. Hiragana: de memoria y con precisión mínima, o libre. Katakana: solo libre, sin evaluar. */
 export function Write() {
   const { idx, route, go, update, state } = useApp();
   /* Caracteres por fila, tal como aparecen en las lecciones (sin las combinaciones de dos kana). */
@@ -33,6 +35,12 @@ export function Write() {
   const pick = (k: string) => go({ page: 'escribir', id: k });
   const lessonN = Number(sel.lesson.slice(1));
   const guide = state.prefs.guide;
+  const [mode, setMode] = useState<'precision' | 'libre'>('precision');
+  const exact = mode === 'precision' && !!strokesOf(sel.k);
+  const [round, setRound] = useState(0);
+  const [done, setDone] = useState<number | null>(null);
+  useEffect(() => { setDone(null); setRound((n) => n + 1); }, [sel.k, exact]);
+  const row = rows[script].flatMap((r) => r.chars), nextChar = row[(row.findIndex((c) => c.k === sel.k) + 1) % row.length];
 
   return (
     <>
@@ -40,14 +48,20 @@ export function Write() {
       <div className="write-tabs">
         <Seg value={script} label="Silabario" opts={[['hira', 'Hiragana'], ['kata', 'Katakana']]}
           onChange={(v) => pick(rows[v][0].chars[0].k)} />
+        {!!strokesOf(sel.k) && <Seg value={mode} label="Tipo de práctica" opts={[['precision', 'Con precisión'], ['libre', 'Libre']]} onChange={setMode} />}
       </div>
       <div className="writing">
         <section className="card write-main" aria-labelledby="wr-t">
           <div className="write-bar">
-            <h2 id="wr-t" className="write-char"><span lang="ja">{sel.k}</span> · {sel.ro}</h2>
-            <AudioButton kana={sel.k} label={sel.k} />
-            <span className="tag">Práctica libre</span>
+            <h2 id="wr-t" className="write-char">{exact && done === null ? <>{soundOf(sel.k, sel.ro)}</> : <><span lang="ja">{sel.k}</span> · {sel.ro}</>}</h2>
+            <AudioButton kana={sel.k} label={sel.ro} />
+            <span className="tag">{exact ? 'De memoria · mínimo 90 %' : 'Práctica libre'}</span>
           </div>
+          {exact ? <>
+            <TracePad key={sel.k + round} char={sel.k} onPass={(p) => setDone(p)} />
+            {done !== null && <div className="row trace-next"><button type="button" className="btn secondary grow" onClick={() => { setDone(null); setRound((n) => n + 1); }}>Repetir</button><button type="button" className="btn primary grow" onClick={() => pick(nextChar.k)}>Siguiente: {soundOf(nextChar.k, nextChar.ro)} <Icon name="arrow-right" /></button></div>}
+            <p className="muted small-m"><Icon name="write" size={18} /> Se mide la forma, el orden y la dirección de cada trazo. Si no sale en tres intentos, aparece un botón de ayuda.</p>
+          </> : <>
           <WritingCanvas char={sel.k} guide={guide} strokes={cur} onChange={setCur} apiRef={api}
             label={`Lienzo para practicar ${sel.k}. ${cur.length} trazo${cur.length === 1 ? '' : 's'} dibujado${cur.length === 1 ? '' : 's'}.`} />
           <div className="write-tools">
@@ -59,6 +73,7 @@ export function Write() {
             </label>
           </div>
           <p className="muted small-m"><Icon name="write" size={18} /> Podés practicar con mouse, lápiz o pantalla táctil. La guía es la forma impresa del carácter, no un orden de trazos.</p>
+          </>}
         </section>
         <aside className="write-aside">
           <section className="card sumi-card">
@@ -71,7 +86,7 @@ export function Write() {
               {rows[script].map((r) => (
                 <div key={r.lesson} className="pk-row" role="group" aria-label={r.t}>
                   {r.chars.map((c) => (
-                    <button key={c.k} type="button" lang="ja" className="pk" aria-pressed={c.k === sel.k} aria-label={`${c.k}, ${c.ro}`} onClick={() => pick(c.k)}>{c.k}</button>
+                    <button key={c.k} type="button" lang="ja" className="pk" aria-pressed={c.k === sel.k} aria-label={`${c.k}, ${c.ro}`} onClick={() => pick(c.k)}>{exact && done === null && c.k === sel.k ? '?' : c.k}</button>
                   ))}
                 </div>
               ))}
@@ -81,9 +96,9 @@ export function Write() {
             <h2 id="be-t" className="side-title">Antes de empezar</h2>
             <ul className="tips">
               <li><span className="tile-icon sm"><Icon name="sound" size={20} /></span>Escuchá el sonido</li>
-              <li><span className="tile-icon sm"><Icon name="image" size={20} /></span>Usá la guía como referencia</li>
+              <li><span className="tile-icon sm"><Icon name="image" size={20} /></span>{exact ? 'Recordá la forma y dibujala sin guía' : 'Usá la guía como referencia'}</li>
             </ul>
-            <p className="muted small-m">Sin dibujar: <span lang="ja">{sel.k}</span> es {script === 'hira' ? 'hiragana' : 'katakana'} y se lee «{sel.ro}». Aparece en la lección {lessonN}; podés escucharlo y compararlo con la guía.</p>
+            {!exact && <p className="muted small-m">Sin dibujar: <span lang="ja">{sel.k}</span> es {script === 'hira' ? 'hiragana' : 'katakana'} y se lee «{sel.ro}». Aparece en la lección {lessonN}; podés escucharlo y compararlo con la guía.</p>}
           </section>
           <a className="btn primary lg wide" href="#/curso"><Icon name="arrow-left" /> Volver al curso</a>
         </aside>

@@ -26,7 +26,7 @@
 - Correcciones respecto de la alfa (heredadas de la β): ぢ/づ marcadas poco frecuentes; L13
   agrega シャ チョ ジュ; L14 contrasta ビル/ビール y おばさん/おばあさん; L18 agrega ここ/あそこ;
   L23 usa この電車は東京に行きますか; 予約しています; 英語が話せますか.
-- Escritura: práctica libre, sin evaluación. No hay datos de orden de trazos incluidos
+- (Hasta 0.6; ver 0.7.) Escritura: práctica libre, sin evaluación. No hay datos de orden de trazos incluidos
   (KanjiVG es CC BY-SA y no se integró), así que se ofrece «Mostrar guía» con la forma impresa.
 
 ## Datos
@@ -38,7 +38,7 @@
 
 ## Pendiente o fuera de alcance
 - Probar en un celular real: voz japonesa, dibujo con el dedo, teclado virtual.
-- Orden de trazos con datos con licencia compatible.
+- Trazos modelo para katakana (el hiragana los tiene desde 0.7).
 - Sincronización entre dispositivos fuera de Claude (se dejó lib/platform.ts como adaptador).
 
 # Versión 0.6 — más difícil, más interactiva (23 de diciembre de 2026)
@@ -72,6 +72,35 @@ Pedido de Andy: más dificultad, contenido, gráficos y movimiento, sin parecers
   original, sin rediseñarlo. `lib/cheer.ts` lleva la coreografía; cola, orejas, cabeza y cordones siguen al
   cuerpo con resortes. Reemplaza la primera versión, que solo giraba el brazo y a Andy le pareció tiesa.
   No tapa botones ni frena el avance. Con animaciones suaves queda asomado y quieto.
+
+# Versión 0.7 — trazar, escribir y hablar (23 de diciembre de 2026)
+Pedido de Andy: ejercicios hablados con el reconocimiento gratuito del navegador, escritura con teclado y
+trazo de hiragana con el dedo; sin 90 % de precisión no se acepta; en el trazo no hay guía a la vista y la
+ayuda aparece solo después de tres intentos fallidos.
+
+## Trazo (lib/kanaStrokes.ts, lib/trace.ts, components/Produce.tsx)
+- Reemplaza lo dicho en 0.5: el hiragana ya se evalúa en forma, orden, dirección y cantidad de trazos.
+  Los trazos modelo son propios, escritos a mano como puntos; no se usa ni se distribuye KanjiVG.
+- Se tolera que la letra quede algo corrida, más chica o con pulso. Un trazo al revés, fuera de orden, de
+  más o de menos nunca llega a 90. Las pruebas comprueban que ninguna letra pase por otra.
+- El enunciado da el sonido, no la letra. お y を suenan igual, así que se aclara cuál es. Tampoco se avisa
+  cuántos trazos lleva. Tras un fallo se marca qué trazo revisar, sin mostrar el modelo.
+- Pasar con ayuda o después de varios fallos cuenta como acierto con ayuda: no sube de caja.
+- «Dejarlo pendiente» permite seguir la lección sin aceptar el ejercicio: cuenta como error y va a Errores.
+- En «Escribir», el hiragana ofrece «Con precisión» y «Libre». El katakana sigue libre: aún no tiene modelos.
+
+## Teclado (lib/keyboard.ts)
+- Acepta teclado japonés (kana o kanji) y letras, que se convierten como en un teclado japonés: を es «wo»
+  y la partícula は es «ha». La precisión es la parte correcta del texto; en respuestas cortas, 90 % exige
+  escribirlas perfectas.
+
+## Voz (lib/speech.ts)
+- Usa SpeechRecognition del navegador: gratis y sin cuenta. No está en todos los navegadores; donde falta,
+  los ejercicios hablados no aparecen. Saltarlos nunca resta.
+- Compara lo entendido con lo esperado (75 % de parecido). No califica la pronunciación, por eso no se le
+  aplica el 90 %. El navegador puede enviar el audio a los servidores de su fabricante: se avisa antes de
+  usar el micrófono por primera vez y se puede apagar en Ajustes.
+- Falta probar con micrófono y voces reales.
 
 # Caricaturas para afinar el oído (23 de diciembre de 2026)
 Pedido de Andy: un video corto de Mugi hablando con Sumi, tipo caricatura, para afinar el oído.

@@ -10,6 +10,7 @@ const fails = [];
 const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if (!cond) fails.push(msg); };
 
 (async () => {
+  const { strokesOf } = await import('../../lib/kanaStrokes.ts');
   const b = await chromium.launch({ executablePath: process.env.CHROME || undefined });
   const ctx = await b.newContext({ viewport: { width: 1366, height: 860 } });
   /* VOZ=1 simula una voz japonesa para recorrer dictado y oraciones de oído. */
@@ -17,6 +18,11 @@ const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if
     window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; } };
     const v = [{ lang: 'ja-JP', name: 'Prueba' }];
     Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: { getVoices: () => v, speak: (u) => setTimeout(() => u.onend && u.onend(), 20), cancel() {}, addEventListener() {} } });
+    /* Reconocimiento de voz simulado: «oye» lo que se deje en window.__say. */
+    window.SpeechRecognition = window.webkitSpeechRecognition = class {
+      start() { setTimeout(() => { const res = [[{ transcript: window.__say || '', confidence: 1 }]]; res[0].isFinal = true; if (window.__say) this.onresult && this.onresult({ resultIndex: 0, results: res }); this.onend && this.onend(); }, 30); }
+      stop() {} abort() {}
+    };
   });
   const kinds = new Set();
   const page = await ctx.newPage();
@@ -25,6 +31,14 @@ const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if
   page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
   const wait = (ms) => page.waitForTimeout(ms);
   const st = () => page.evaluate((k) => JSON.parse(localStorage.getItem(k) || 'null'), KEY);
+  const pad = '.canvas-wrap canvas';
+  /** Traza con el mouse; `lines` son listas de puntos en una cuadrícula de 0 a 100. */
+  async function draw(lines) {
+    await page.locator(pad).scrollIntoViewIfNeeded();
+    const c = await page.locator(pad).boundingBox(), at = ([x, y]) => [c.x + (c.width * x) / 100, c.y + (c.height * y) / 100];
+    for (const l of lines) { await page.mouse.move(...at(l[0])); await page.mouse.down(); for (const p of l.slice(1)) await page.mouse.move(...at(p), { steps: 2 }); await page.mouse.up(); }
+  }
+  const good = (k) => strokesOf(k).map((m) => m.line);
   async function answer(correct) {
     await wait(150);
     const info = await page.evaluate((k) => {
@@ -36,6 +50,7 @@ const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if
       if (step.kind === 'order') { const it = idx.items[step.id], own = it.parts ? it.parts.map((p) => p.t) : it.kana.match(/.[ゃゅょャュョぇェ]?/gu), used = []; own.forEach((t) => used.push(step.tiles.findIndex((x, i) => x === t && !used.includes(i)))); return { kind: 'order', used }; }
       if (step.kind === 'pairs') return { kind: 'pairs', right: step.right };
       if (step.kind === 'gap') return { kind: 'gap', ok: step.opts.indexOf(step.ans), n: step.opts.length };
+      if (step.kind === 'trace' || step.kind === 'keys' || step.kind === 'speak') return { kind: step.kind, kana: idx.items[step.id].kana };
       return { kind: 'mc', ok: step.opts.indexOf(step.ans), n: step.opts.length };
     }, KEY);
     if (!info) return false;
@@ -49,6 +64,15 @@ const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if
       const L = page.locator('.pair-col').nth(0).locator('.pair'), R = page.locator('.pair-col').nth(1).locator('.pair');
       if (!correct) for (let j = 0; j < 2; j++) { await L.nth(0).click(); await R.nth(info.right.indexOf(1)).click(); }
       for (let j = 0; j < info.right.length; j++) { await L.nth(j).click(); await R.nth(info.right.indexOf(j)).click(); }
+    }
+    else if (info.kind === 'trace' || info.kind === 'keys') {
+      if (!correct) await page.click('text=Dejarlo pendiente');
+      else if (info.kind === 'trace') { await draw(good(info.kana)); await page.getByRole('button', { name: 'Comprobar' }).click(); }
+      else { await page.fill('#keys', info.kana); await page.getByRole('button', { name: 'Comprobar' }).click(); }
+    } else if (info.kind === 'speak') {
+      if (!process.env.VOZ) { await page.click('text=/[Ss]altar sin perder puntos/'); return true; }
+      await page.evaluate((t) => { window.__say = t; }, info.kana);
+      await page.click('.mic, .mic-ask .primary'); if (await page.$('.mic-ask .primary')) await page.click('.mic-ask .primary');
     }
     else await page.click(`[data-opt="${correct ? info.ok : (info.ok + 1) % info.n}"]`);
     await page.locator('.feedback button.primary').click();
@@ -111,7 +135,7 @@ const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if
   await run(false); await wait(400); s = await st();
   check(s.lessons.L21.top === 3 && s.xp === 90, 'L21 en Reto: sello 3 y 20 + 10 XP (XP ' + s.xp + ')');
   check(await page.locator('.res-stamp.fresh').isVisible(), 'el resultado muestra el sello nuevo');
-  check(['mc', 'type', 'order', 'gap', 'pairs', 'line', 'scene'].every((k) => kinds.has(k)), 'se recorrieron todos los tipos de ejercicio: ' + [...kinds]);
+  check(['mc', 'type', 'order', 'gap', 'pairs', 'line', 'scene', 'trace', 'keys', 'speak'].every((k) => kinds.has(k)), 'se recorrieron todos los tipos de ejercicio: ' + [...kinds]);
   // Un error en cada tipo nuevo: explica, no avanza solo y vuelve al final (las parejas no)
   await page.click('text=Repetir'); await wait(300);
   const seen = {};
@@ -134,8 +158,33 @@ const check = (cond, msg) => { console.log((cond ? 'ok   ' : 'FAIL ') + msg); if
   await page.screenshot({ path: OUT + '/repasar-1366.png', fullPage: true });
   check(await page.locator('.mode').first().isEnabled(), 'práctica libre de hiragana disponible');
 
-  // Escribir: trazo, deshacer, borrar, cambio de tamaño
+  // Trazo de memoria: sin guía, 90 % como mínimo y ayuda solo después de tres intentos fallidos
+  await page.evaluate((k) => { const s = JSON.parse(localStorage.getItem(k)); s.prefs.guide = true; localStorage.setItem(k, JSON.stringify(s)); }, KEY); await page.reload(); await wait(600);
   await page.goto(URL + '#/escribir/あ'); await wait(600);
+  const px = () => page.evaluate((q) => { const c = document.querySelector(q), d = c.getContext('2d').getImageData(0, 0, c.width, c.height).data; let n = 0; for (let i = 3; i < d.length; i += 4) if (d[i] > 12) n++; return n; }, pad);
+  const blank = await px();
+  await page.click('text=Libre'); await wait(400); const guided = await px();
+  await page.click('text=Con precisión'); await wait(400);
+  /* En el lienzo de precisión solo queda la cuadrícula. */
+  check(blank < guided * 0.4 && !(await page.locator('.write-main').innerText()).includes('あ'), `trazo: ni guía ni letra a la vista (${blank} contra ${guided} con guía)`);
+  const helpBtn = page.getByRole('button', { name: /^Ayuda/ });
+  for (let i = 1; i <= 3; i++) {
+    check((await helpBtn.count()) === 0, `sin ayuda antes del fallo ${i}`);
+    await draw(good('お')); await page.getByRole('button', { name: 'Comprobar' }).click(); await wait(100);
+    check(parseInt(await page.locator('.meter b').innerText()) < 90, `«お» no pasa por «あ» (${await page.locator('.meter b').innerText()})`);
+    if (i < 3) await page.getByRole('button', { name: 'Intentar otra vez' }).click();
+  }
+  await page.screenshot({ path: OUT + '/trazo-fallo-1366.png' });
+  check(await helpBtn.isVisible(), 'la ayuda aparece tras el tercer fallo');
+  await helpBtn.click(); await wait(3200);
+  check((await px()) > blank * 2, 'la ayuda muestra cómo se escribe');
+  await page.screenshot({ path: OUT + '/trazo-ayuda-1366.png' });
+  await draw(good('あ')); await page.getByRole('button', { name: 'Comprobar' }).click(); await wait(200);
+  check(parseInt(await page.locator('.meter b').innerText()) >= 90 && await page.getByRole('button', { name: /^Siguiente/ }).isVisible(), 'con 90 % o más se acepta');
+  await page.screenshot({ path: OUT + '/trazo-ok-1366.png' });
+
+  // Escribir: trazo, deshacer, borrar, cambio de tamaño
+  await page.click('text=Libre'); await wait(300);
   const box = await page.locator('.canvas-wrap canvas').boundingBox();
   const drawLine = async (y) => { await page.mouse.move(box.x + box.width * 0.3, box.y + box.height * y); await page.mouse.down(); for (let i = 1; i <= 10; i++) await page.mouse.move(box.x + box.width * (0.3 + i * 0.04), box.y + box.height * y); await page.mouse.up(); };
   await drawLine(0.3); await drawLine(0.5);

@@ -6,8 +6,14 @@ export interface CanvasApi { undo: () => void; clear: () => void }
 
 /** Lienzo de papel con cuadrícula suave y guía opcional (una fuente impresa, no un orden de trazos).
  * Pointer Events con captura: mouse, lápiz y tacto. touch-action:none solo aquí. */
-export function WritingCanvas({ char, guide, strokes, onChange, apiRef, label }: {
+export function WritingCanvas({ char, guide, strokes, onChange, apiRef, label, locked, tone, overlay }: {
   char: string; guide: boolean; strokes: Stroke[]; onChange: (s: Stroke[]) => void; apiRef: Ref<CanvasApi>; label: string;
+  /** No admite trazos nuevos. */
+  locked?: boolean;
+  /** Color de cada trazo ya hecho (para marcar cuáles revisar). */
+  tone?: (i: number) => string | undefined;
+  /** Dibujo por debajo de la tinta, en píxeles del lienzo. */
+  overlay?: (g: CanvasRenderingContext2D, size: number) => void;
 }) {
   const wrap = useRef<HTMLDivElement>(null);
   const cv = useRef<HTMLCanvasElement>(null);
@@ -35,17 +41,19 @@ export function WritingCanvas({ char, guide, strokes, onChange, apiRef, label }:
       g.fillText(char, size / 2, size * 0.53);
       g.restore();
     }
-    g.lineCap = 'round'; g.lineJoin = 'round'; g.strokeStyle = '#161F2B';
+    if (overlay) { g.save(); overlay(g, size); g.restore(); }
+    g.lineCap = 'round'; g.lineJoin = 'round';
     const all = cur.current ? [...strokesRef.current, cur.current.s] : strokesRef.current;
-    for (const s of all) {
+    for (const [i, s] of all.entries()) {
       if (!s.length) continue;
-      if (s.length === 1) { g.fillStyle = '#161F2B'; g.beginPath(); g.arc(s[0].x * size, s[0].y * size, lineWidth(size, s[0].p) / 2, 0, Math.PI * 2); g.fill(); continue; }
-      for (let i = 1; i < s.length; i++) {
-        g.lineWidth = lineWidth(size, s[i].p);
-        g.beginPath(); g.moveTo(s[i - 1].x * size, s[i - 1].y * size); g.lineTo(s[i].x * size, s[i].y * size); g.stroke();
+      g.strokeStyle = tone?.(i) || '#161F2B';
+      if (s.length === 1) { g.fillStyle = g.strokeStyle; g.beginPath(); g.arc(s[0].x * size, s[0].y * size, lineWidth(size, s[0].p) / 2, 0, Math.PI * 2); g.fill(); continue; }
+      for (let j = 1; j < s.length; j++) {
+        g.lineWidth = lineWidth(size, s[j].p);
+        g.beginPath(); g.moveTo(s[j - 1].x * size, s[j - 1].y * size); g.lineTo(s[j].x * size, s[j].y * size); g.stroke();
       }
     }
-  }, [char, guide]);
+  }, [char, guide, tone, overlay]);
 
   useEffect(() => { draw(); }, [draw, strokes]);
   /* Redibuja al cambiar de tamaño o de zoom (devicePixelRatio); los puntos normalizados se conservan. */
@@ -74,7 +82,7 @@ export function WritingCanvas({ char, guide, strokes, onChange, apiRef, label }:
       <canvas ref={cv} role="img" aria-label={label}
         onPointerDown={(e) => {
           if (e.button !== 0 && e.pointerType === 'mouse') return;
-          if (cur.current) return; /* un solo dedo a la vez */
+          if (locked || cur.current) return; /* un solo dedo a la vez */
           e.currentTarget.setPointerCapture(e.pointerId);
           cur.current = { id: e.pointerId, s: [pos(e)] };
           draw();

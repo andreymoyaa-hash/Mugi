@@ -126,6 +126,8 @@ export interface Prefs {
   guide: boolean;
   level: Level;
   motion: 'completo' | 'suave';
+  /** Micrófono para los ejercicios hablados: se pregunta la primera vez. */
+  mic: 'preguntar' | 'si' | 'no';
 }
 
 export type Dir = 'reading' | 'meaning' | 'listen' | 'toJp' | 'toKana' | 'contrast' | 'typed' | 'dictation' | 'recall';
@@ -138,6 +140,12 @@ export type Step =
   | { kind: 'gap'; id: string; gap: number; opts: string[]; ans: string; retry?: boolean }
   /** Unir parejas: right es el orden de la columna derecha (posiciones de ids). */
   | { kind: 'pairs'; ids: string[]; right: number[]; by: 'reading' | 'meaning' | 'audio'; retry?: boolean; id?: undefined }
+  /** Trazar un hiragana de memoria. */
+  | { kind: 'trace'; id: string; retry?: boolean }
+  /** Escribir en japonés con el teclado: copiando el texto o desde el español. */
+  | { kind: 'keys'; id: string; by: 'copy' | 'es'; retry?: boolean }
+  /** Decir en voz alta: repitiendo o desde el español. */
+  | { kind: 'speak'; id: string; by: 'repeat' | 'es'; retry?: boolean }
   | { kind: 'line'; scene: string; turn: number; retry?: boolean; id?: undefined }
   | { kind: 'scene'; scene: string; turn: number; opts: number[]; picked?: number; retry?: boolean; id?: undefined };
 
@@ -157,7 +165,7 @@ export interface Session {
   bestCombo?: number;
 }
 
-export type ReviewMode = 'due' | 'errors' | 'hira' | 'kata' | 'mix' | 'vocab' | 'frases';
+export type ReviewMode = 'due' | 'errors' | 'hira' | 'kata' | 'mix' | 'vocab' | 'frases' | 'trazo' | 'teclado' | 'voz';
 
 export interface State {
   schema: number;

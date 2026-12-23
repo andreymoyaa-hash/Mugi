@@ -9,10 +9,11 @@ import { Cheer } from './Cheer';
 import { GapStep, OrderStep, PairsStep } from './Exercises';
 import { Icon } from './Icon';
 import { AudioButton, HideFurigana, JapaneseText } from './Japanese';
+import { KeysStep, SpeakLine, SpeakStep, TraceStep } from './Produce';
 import { Backdrop, Journey, LEVEL_NAME, Pic, Stamp } from './Scenery';
 import { useApp } from './store';
 
-interface Ui { answered: boolean; correct?: boolean; choice?: number; hinted?: boolean; hint?: boolean; text?: string; typedHint?: string; order?: 'exacto' | 'orden'; mine?: string[]; failedIds?: string[]; slips?: number; tr: Record<number, boolean> }
+interface Ui { answered: boolean; correct?: boolean; choice?: number; hinted?: boolean; hint?: boolean; text?: string; typedHint?: string; order?: 'exacto' | 'orden'; mine?: string[]; failedIds?: string[]; slips?: number; precision?: number; heard?: string; pending?: boolean; tr: Record<number, boolean> }
 const HINTS: Record<string, string> = {
   long: 'Casi: falta la vocal larga.', sokuon: 'Casi: falta la consonante doble (っ/ッ).',
   particle: 'Casi: la partícula は se lee «wa».', kana: 'El kana no coincide.',
@@ -58,13 +59,14 @@ export function Practice() {
     if (correct && x && x.kind === 'kana' && step.kind === 'mc' && step.dir !== 'listen' && audio.available) say(E.spoken(x));
     if (step.kind === 'order' && step.by === 'es' && x && audio.available) say(E.spoken(x));
   };
+  const skip = () => { update((st) => { if (st.session) E.skipStep(st.session); }, { now: true }); setUi((u) => ({ answered: false, tr: u.tr })); };
   const isLast = s.i + 1 >= s.steps.length;
   const next = () => { if (isLast) { update((st) => { if (st.session) st.session.i++; }); finish(); } else update((st) => { if (st.session) st.session.i++; }, { now: true }); };
   const reto = s.level === 'reto';
   const props = { ui, setUi, answer, headRef };
   /* En Reto no hay furigana hasta pedir la pista, que además evita que el repaso suba de caja. */
   const text = 'id' in step && step.id ? idx.items[step.id].jp : step.kind === 'line' || step.kind === 'scene' ? '{' : '';
-  const canHint = reto && state.prefs.furigana && !ui.answered && !ui.hint && E.hasKanji(text) && !(step.kind === 'type' && step.dir !== 'typed') && !(step.kind === 'mc' && step.dir === 'meaning');
+  const canHint = reto && state.prefs.furigana && !ui.answered && !ui.hint && E.hasKanji(text) && !(step.kind === 'type' && step.dir !== 'typed') && !(step.kind === 'mc' && step.dir === 'meaning') && !((step.kind === 'keys' || step.kind === 'speak') && step.by === 'es');
 
   return (
     <div className="practice">
@@ -82,6 +84,9 @@ export function Practice() {
           {step.kind === 'order' && <OrderStep step={step} {...props} />}
           {step.kind === 'gap' && <GapStep step={step} {...props} />}
           {step.kind === 'pairs' && <PairsStep step={step} {...props} />}
+          {step.kind === 'trace' && <TraceStep step={step} {...props} />}
+          {step.kind === 'keys' && <KeysStep step={step} {...props} />}
+          {step.kind === 'speak' && <SpeakStep step={step} {...props} skip={skip} />}
           {(step.kind === 'line' || step.kind === 'scene') && <SceneStep s={s} step={step} {...props} next={next} isLast={isLast} />}
           {canHint && <button type="button" className="link-btn center" onClick={() => setUi((u) => ({ ...u, hint: true, hinted: true }))}>Pista: ver la lectura de los kanji</button>}
         </div>
@@ -233,6 +238,10 @@ function SceneStep({ s, step, ui, setUi, answer, headRef, next, isLast }: StepPr
                 );
               })}
             </div>
+            {t.who === 'you' && step.kind === 'scene' && !ui.answered && (
+              <SpeakLine opts={step.opts.map((j) => ({ jp: t.opts[j].t, kana: t.opts[j].kana || E.kanaOf(t.opts[j].t) }))}
+                onPick={(i) => { const j = step.opts[i]; update((x) => { const cur = x.session?.steps[x.session.i]; if (cur && cur.kind === 'scene') cur.picked = j; }); answer(t.opts[j].ok, { choice: j }); }} />
+            )}
           </>
         )}
       </div>
@@ -280,20 +289,20 @@ function Feedback({ refEl, s, step, ui, next, isLast }: { refEl: React.RefObject
   } else {
     if (step.kind === 'line') return null;
     const x = idx.items[step.id];
-    const readingQ = step.kind === 'type' || (step.kind === 'mc' && (step.dir === 'reading' || step.dir === 'toKana' || step.listenKana || (step.dir === 'contrast' && x.kind === 'kana')));
-    title = ok ? (step.kind === 'order' && ui.order === 'orden' ? '¡También se vale!' : s.combo && s.combo >= 5 ? '¡Imparable!' : '¡Correcto!') : 'Todavía no';
+    const readingQ = step.kind === 'type' || step.kind === 'trace' || step.kind === 'keys' || (step.kind === 'mc' && (step.dir === 'reading' || step.dir === 'toKana' || step.listenKana || (step.dir === 'contrast' && x.kind === 'kana')));
+    title = ui.pending ? 'Queda pendiente' : ok ? (step.kind === 'order' && ui.order === 'orden' ? '¡También se vale!' : s.combo && s.combo >= 5 ? '¡Imparable!' : '¡Correcto!') : 'Todavía no';
     const g = step.kind === 'gap' ? x.parts?.[step.gap] : undefined;
     const why = g ? PARTICLE_NOTE[g.t + (g.gap?.role ? ':' + g.gap.role : '')] : undefined;
     const lesson = idx.lessons.find((l) => l.id === x.lesson);
     body = ok
-      ? <>{why && <JapaneseText as="p" className="why" jp={why} />}{ui.order === 'orden' && <p>Tu orden es correcto. Lo más común es:</p>}<p><JapaneseText jp={x.jp} className="strong" /> · {x.ro}{x.es && ' · ' + x.es}{ui.hinted && <span className="muted small-m block">Con pista: lo vas a repasar pronto.</span>}</p></>
+      ? <>{ui.precision !== undefined && <p>Precisión: <b>{ui.precision} %</b></p>}{ui.heard && <p>Te entendí: <b lang="ja">{ui.heard}</b></p>}{why && <JapaneseText as="p" className="why" jp={why} />}{ui.order === 'orden' && <p>Tu orden es correcto. Lo más común es:</p>}<p><JapaneseText jp={x.jp} className="strong" /> · {x.ro}{x.es && ' · ' + x.es}{ui.hinted && <span className="muted small-m block">Con ayuda: lo vas a repasar pronto.</span>}</p></>
       : <>
           {why && <JapaneseText as="p" className="why" jp={why} />}
           {step.kind === 'order' && ui.mine && <p>Pusiste: <JapaneseText jp={ui.mine.join('')} /></p>}
           {ui.typedHint && <p><b>{ui.typedHint}</b></p>}
           <p>{readingQ ? <><JapaneseText jp={x.jp} className="strong" /> se lee <b>{x.ro}</b>{x.es && <> y significa «{x.es}»</>}.</> : <><JapaneseText jp={x.jp} className="strong" /> ({x.ro}) significa «{x.es}».</>}</p>
           {step.kind === 'mc' && step.dir === 'contrast' && lesson && <JapaneseText as="p" className="small-m" jp={lesson.n} />}
-          <p className="muted small-m">{step.retry ? 'Quedó en tu lista de errores para repasar.' : 'Va a volver al final de esta práctica.'}</p>
+          <p className="muted small-m">{step.retry || ui.pending ? 'Quedó en tu lista de errores para repasar.' : 'Va a volver al final de esta práctica.'}</p>
         </>;
     audioKana = E.spoken(x);
   }

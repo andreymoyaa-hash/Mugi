@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { content as C } from '../lib/content.ts';
 import * as E from '../lib/engine.ts';
+import { matchSpeech, scoreKeys, toKana, HEARD } from '../lib/keyboard.ts';
 import { createCheer, follow, plan, target } from '../lib/cheer.ts';
 import { PARTICLE_NOTE } from '../lib/extra.ts';
 import { EPISODES, span } from '../lib/episodes.ts';
@@ -298,6 +299,53 @@ test('la coreografía de Mugi aterriza, no da tirones y siempre termina asomado'
     assert.ok(prev.grip === 1 && prev.y < -600 && prev.joy === 0);
     assert.deepEqual(again(P.hide + 1), createCheer(tier)(P.hide + 1));
   }
+});
+
+test('teclado: rōmaji a hiragana como en un teclado japonés', () => {
+  const t: Record<string, string> = { konnichiwa: 'こんにちわ', konnnichiha: 'こんにちは', kitte: 'きって', matcha: 'まっちゃ', "kin'enn": 'きんえん', 'ro-ma': 'ろーま', kyou: 'きょう', nn: 'ん', えき: 'えき' };
+  for (const [a, b] of Object.entries(t)) assert.equal(toKana(a), b);
+});
+
+test('teclado: lo correcto llega a 90 y un error en una respuesta corta no', () => {
+  for (const it of Object.values(idx.items).filter(E.keyable)) {
+    assert.equal(scoreKeys(it, it.kana, idx).precision, 100, it.jp);
+    assert.equal(scoreKeys(it, E.plain(it.jp), idx).precision, 100, it.jp + ' con kanji');
+    assert.equal(scoreKeys(it, '', idx).precision, 0);
+    if (it.kana.length < 10) assert.ok(scoreKeys(it, it.kana.slice(0, -1) + 'ぬ', idx).precision < 90 || it.kana.endsWith('ぬ'), it.jp);
+  }
+  const nihon = Object.values(idx.items).find((x) => x.kana.endsWith('ん') && E.keyable(x) && x.kana.length < 6)!;
+  assert.equal(scoreKeys(nihon, nihon.ro, idx).precision, 100, nihon.ro);
+  const s = idx.items['v:みずをのみます'];
+  assert.equal(scoreKeys(s, 'mizuwonomimasu', idx).precision, 100);
+  assert.equal(scoreKeys(s, 'mizuonomimasu', idx).particle, true);
+});
+
+test('voz: entiende kanji, katakana y alternativas, y distingue frases', () => {
+  const it = idx.items['v:えきはどこですか'];
+  for (const h of ['駅はどこですか', 'えきはどこですか', '駅はどこですか？']) assert.ok(matchSpeech(it, [h], idx).score > 0.95, h);
+  assert.ok(matchSpeech(it, ['ええと', '駅はどこですか'], idx).score > 0.95);
+  assert.ok(matchSpeech(it, ['水をください'], idx).score < HEARD);
+});
+
+test('producir: cada lección suma teclado, y trazo si enseña hiragana; hablar solo si se puede y sin costo al saltar', () => {
+  const mute = new Set<string>();
+  for (const l of C.lessons) for (const lv of E.LEVELS) {
+    const quiet = E.lessonSession(l, idx, rng, lv), loud = E.lessonSession(l, idx, rng, lv, true);
+    assert.ok(quiet.steps.some((q) => q.kind === 'keys'), l.id);
+    assert.ok(!quiet.steps.some((q) => q.kind === 'speak'));
+    if (!loud.steps.some((q) => q.kind === 'speak')) { mute.add(l.id); continue; }
+    if (idx.byLesson[l.id].some((id) => E.traceable(idx.items[id]))) assert.ok(quiet.steps.some((q) => q.kind === 'trace'), l.id + ' sin trazo');
+    loud.i = loud.steps.findIndex((q) => q.kind === 'speak');
+    const n = loud.total, len = loud.steps.length; E.skipStep(loud);
+    assert.equal(loud.total, n - 1); assert.equal(loud.steps.length, len - 1); assert.equal(loud.right, 0);
+  }
+  /* Solo las lecciones de letras sueltas se quedan sin hablar. */
+  for (const id of mute) assert.equal(C.lessons.find((l) => l.id === id)!.mode, 'kana', id);
+  const s = E.emptyState(), sess = E.lessonSession(C.lessons[0], idx, rng);
+  sess.i = sess.steps.findIndex((q) => q.kind === 'trace');
+  const len = sess.steps.length, id = sess.steps[sess.i].id!;
+  E.answerStep(s, sess, idx, false, T);
+  assert.equal(sess.steps.length, len, 'pendiente no se repite'); assert.equal(s.items[id].lapsed, true);
 });
 
 test('caricaturas: tiempos, preguntas y XP una sola vez', () => {

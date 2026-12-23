@@ -1,5 +1,5 @@
 /* Audio japonés: voz ja-JP del dispositivo; dentro de Claude, voz de respaldo.
- * Espera a que carguen las voces (voiceschanged), detiene el audio anterior y nunca pide micrófono.
+ * Espera a que carguen las voces (voiceschanged), detiene el audio anterior. El micrófono va aparte (lib/speech.ts).
  * Si no hay voz, la app cambia la escucha por una lectura equivalente: un fallo de audio no es un error. */
 import { hostTts, type HostTts } from './platform.ts';
 
