@@ -18,7 +18,7 @@ npm run build      # exportación estática en out/
 Prueba de navegador (necesita Playwright y Chrome instalados aparte):
 ```bash
 npx serve out -l 8766 &
-node tests/e2e/journey.cjs
+node tests/e2e/journey.cjs        # VOZ=1 simula voz japonesa y micrófono
 ```
 
 ## Despliegue en Vercel (no publicado todavía)
@@ -35,7 +35,9 @@ una subcarpeta o como vista previa en Claude).
 - `lib/content.ts`: currículo y escenas (datos tipados). `lib/engine.ts`: respuestas, repaso,
   XP, migración e importación. `lib/storage.ts`: guardado local versionado. `lib/audio.ts`: voz ja-JP.
   `lib/strokes.ts`: modelo de trazos. `lib/platform.ts`: extras cuando corre dentro de Claude.
-- `components/`: AppShell (sidebar, riel, drawer y barra móvil), Home (HeroLesson, ReviewCard,
+- `lib/kanaStrokes.ts` y `lib/trace.ts`: trazos modelo del hiragana y su evaluación. `lib/keyboard.ts`: rōmaji a hiragana y precisión al escribir. `lib/speech.ts`: reconocimiento de voz del navegador. `components/Produce.tsx`: los tres ejercicios.
+- `lib/extra.ts`: palabras y oraciones de práctica, con su notación. `lib/mugi.ts` y `lib/cheer.ts`: Mugi articulado y su coreografía de rachas. `lib/pics.ts` y `lib/scenery.ts`: dibujos y paisajes SVG.
+- `components/`: Exercises (armar, partículas, parejas), Scenery (tren, sellos, fondos), AppShell (sidebar, riel, drawer y barra móvil), Home (HeroLesson, ReviewCard,
   WritingCard, UnitCard, ProgressSummary…), Course, Practice (ejercicios y resultado), Review,
   Write + WritingCanvas, Progress + Settings, Japanese (JapaneseText/Furigana, AudioButton).
 - `public/assets/mugi/`: arte y marca del paquete de diseño (PNG originales + WebP en `web/`,

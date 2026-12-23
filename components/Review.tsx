@@ -1,24 +1,31 @@
 'use client';
 import * as E from '@/lib/engine';
+import { canListen } from '@/lib/speech';
 import type { ReviewMode } from '@/lib/types';
 import { PageHeader } from './AppShell';
 import { Art } from './Art';
 import { fmtDay } from './Home';
 import { Icon, type IconName } from './Icon';
 import { JapaneseText } from './Japanese';
+import { LevelPicker } from './Course';
 import { useApp } from './store';
 
-const MODES: { mode: ReviewMode; t: string; d: string; icon: IconName; need: (n: { hira: number; kata: number; vocab: number }) => number }[] = [
+const MODES: { mode: ReviewMode; t: string; d: string; icon: IconName; need: (n: Record<'hira' | 'kata' | 'vocab' | 'frases' | 'trazo' | 'teclado' | 'voz', number>) => number }[] = [
   { mode: 'hira', t: 'Hiragana', d: 'Los que ya aprendiste', icon: 'torii', need: (n) => n.hira },
   { mode: 'kata', t: 'Katakana', d: 'Los que ya aprendiste', icon: 'kata', need: (n) => n.kata },
   { mode: 'mix', t: 'Ambos', d: 'Hiragana y katakana mezclados', icon: 'review', need: (n) => n.hira + n.kata },
   { mode: 'vocab', t: 'Vocabulario', d: 'Palabras y frases aprendidas', icon: 'chat', need: (n) => n.vocab },
+  { mode: 'frases', t: 'Oraciones', d: 'Armar y completar partículas', icon: 'bookmark', need: (n) => n.frases },
+  { mode: 'trazo', t: 'Trazo', d: 'Hiragana de memoria, con 90 % de precisión', icon: 'write', need: (n) => n.trazo },
+  { mode: 'teclado', t: 'Teclado', d: 'Escribir en japonés, con 90 % de precisión', icon: 'keyboard', need: (n) => n.teclado },
+  { mode: 'voz', t: 'Hablar', d: 'Decir palabras y frases en voz alta', icon: 'mic', need: (n) => n.voz },
 ];
 
 export function Review() {
-  const { state, idx, today, startReview } = useApp();
+  const { state, idx, today, startReview, update } = useApp();
   const due = E.dueIds(state, today), errs = E.errorIds(state), learned = E.learnedIds(state, idx);
-  const n = { hira: 0, kata: 0, vocab: 0 };
+  const n = { hira: 0, kata: 0, vocab: 0, frases: E.practicable(state, idx).length, trazo: learned.filter((id) => idx.items[id] && E.traceable(idx.items[id])).length, teclado: E.producible(state, idx, 'teclado').length, voz: E.producible(state, idx, 'voz').length };
+  const noVoice = !canListen() ? 'Este navegador no reconoce voz' : state.prefs.mic === 'no' ? 'Apagado en Ajustes' : null;
   learned.forEach((id) => { const it = idx.items[id]; if (!it || it.rare) return; if (it.script === 'hira') n.hira++; else if (it.script === 'kata') n.kata++; else n.vocab++; });
   const week = E.upcoming(state, today, 7), maxc = Math.max(1, ...week.map((w) => w.c));
   const nextDue = Object.values(state.items).map((r) => r.due).filter((d) => d > today).sort()[0];
@@ -52,14 +59,15 @@ export function Review() {
 
         <section aria-labelledby="pl-t">
           <h2 id="pl-t" className="section-title">Práctica libre</h2>
+          <LevelPicker value={state.prefs.level} onChange={(v) => update((s) => { s.prefs.level = v; })} />
           <div className="modes">
             {MODES.map((m) => {
               const c = m.need(n);
               return (
-                <button key={m.mode} type="button" className="card mode" disabled={!c} onClick={() => startReview(m.mode)}>
+                <button key={m.mode} type="button" className="card mode" disabled={!c || (m.mode === 'voz' && !!noVoice)} onClick={() => startReview(m.mode)}>
                   <span className="tile-icon"><Icon name={m.icon} size={28} /></span>
                   <strong>{m.t}</strong>
-                  <span className="muted small-m">{c ? `${m.d} · ${c}` : 'Aún no aprendiste ninguno'}</span>
+                  <span className="muted small-m">{m.mode === 'voz' && noVoice ? noVoice : c ? `${m.d} · ${c}` : 'Aún no aprendiste ninguno'}</span>
                 </button>
               );
             })}

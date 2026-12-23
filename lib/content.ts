@@ -10,6 +10,7 @@
  * - es: significado de referencia. ctx: nota de uso. legacy: textos de la alfa para migrar errores.
  * - rare: kana poco frecuente que no se pregunta en dirección inversa (ぢ/づ suenan como じ/ず).
  */
+import { MAIN_PARTS, SENTENCES, WORDS } from './extra.ts';
 import type { Content, Lesson, RawItem, Scene, SceneOption, Turn, Unit } from './types.ts';
 
 const kana = (chars: string, romas: string, extra?: Record<string, Partial<RawItem>>): RawItem[] => {
@@ -96,7 +97,7 @@ const drafts: LessonDraft[] = [
     pairs: [['バ', 'パ'], ['ブ', 'プ']] },
   { u: 2, mode: 'kana', script: 'mixed', t: 'Sonidos combinados',
     can: 'Puedo leer きゃ, しょ, ちゅ y combinaciones parecidas.',
-    n: 'ゃ, ゅ y ょ pequeñas se unen al kana anterior en una sola sílaba: き + ゃ = きゃ (kya), no ki-ya. Compare el tamaño: きや (ki-ya) y きゃ (kya).',
+    n: 'ゃ, ゅ y ょ pequeñas se unen al kana anterior en una sola sílaba: き + ゃ = きゃ (kya), no ki-ya. Compará el tamaño: きや (ki-ya) y きゃ (kya).',
     items: kana('きゃ きゅ きょ しゃ しゅ しょ ちゃ ちゅ ちょ りゃ りゅ りょ シャ チョ ジュ',
       'kya kyu kyo sha shu sho cha chu cho rya ryu ryo sha cho ju'),
     pairs: [['しゃ', 'しょ'], ['ちゅ', 'ちょ']] },
@@ -105,9 +106,9 @@ const drafts: LessonDraft[] = [
     n: 'ー alarga la vocal anterior. La ッ pequeña (っ en hiragana) es una pausa breve antes de la consonante: きて (vení) no es lo mismo que きって (estampilla). La duración cambia el significado.',
     items: [v('コーヒー', 'コーヒー', 'kōhī', 'café'), v('ホテル', 'ホテル', 'hoteru', 'hotel'), v('バス', 'バス', 'basu', 'autobús'),
       v('カード', 'カード', 'kādo', 'tarjeta'), v('チケット', 'チケット', 'chiketto', 'boleto (entrada)'), v('タクシー', 'タクシー', 'takushī', 'taxi'),
-      v('ビル', 'ビル', 'biru', 'edificio', { ctx: 'Sin vocal larga. Compare con ビール.' }),
-      v('ビール', 'ビール', 'bīru', 'cerveza', { ctx: 'Con vocal larga. Compare con ビル.' }),
-      v('おばさん', 'おばさん', 'obasan', 'tía / señora', { ctx: 'Compare con おばあさん.' }),
+      v('ビル', 'ビル', 'biru', 'edificio', { ctx: 'Sin vocal larga. Compará con ビール.' }),
+      v('ビール', 'ビール', 'bīru', 'cerveza', { ctx: 'Con vocal larga. Compará con ビル.' }),
+      v('おばさん', 'おばさん', 'obasan', 'tía / señora', { ctx: 'Compará con おばあさん.' }),
       v('おばあさん', 'おばあさん', 'obāsan', 'abuela / señora mayor', { ctx: 'あ larga: dura el doble.' })],
     pairs: [['ビル', 'ビール'], ['おばさん', 'おばあさん']] },
 
@@ -122,7 +123,7 @@ const drafts: LessonDraft[] = [
       v('すみません', 'すみません', 'sumimasen', 'disculpe / perdón', { ctx: 'Sirve para llamar la atención, pedir perdón y también para agradecer una molestia.' })] },
   { u: 3, mode: 'phrase', t: 'Presentarse',
     can: 'Puedo decir mi nombre y de dónde vengo.',
-    n: 'A は B です: «A es B». は funciona como partícula y se lee wa. Lo normal es omitir わたしは cuando ya se sabe de quién se habla.',
+    n: 'A は B です: «A es B». は funciona como partícula y se lee wa. の une dos sustantivos: わたしの名前{なまえ} es «mi nombre». も significa «también». Lo normal es omitir わたしは cuando ya se sabe de quién se habla.',
     items: [v('はじめまして', 'はじめまして', 'hajimemashite', 'mucho gusto (al conocer a alguien)'),
       v('わたしはアンディです', 'わたしはアンディです', 'watashi wa Andi desu', 'soy Andy', { ctx: 'En una presentación real basta con «アンディです».' }),
       v('コスタリカから来{き}ました', 'コスタリカからきました', 'Kosutarika kara kimashita', 'vengo de Costa Rica', { ctx: 'Literalmente «vine de Costa Rica».' }),
@@ -140,20 +141,20 @@ const drafts: LessonDraft[] = [
       v('ここ', 'ここ', 'koko', 'aquí'), v('あそこ', 'あそこ', 'asoko', 'allá')] },
   { u: 3, mode: 'vocab', t: 'Números 1–10',
     can: 'Puedo decir y reconocer los números del 1 al 10.',
-    n: 'Algunos números tienen dos lecturas. Para contar, se prefieren よん (4), なな (7) y きゅう (9); し, しち y く también existen.',
+    n: 'Algunos números tienen dos lecturas. Para contar, se prefieren よん (4), なな (7) y きゅう (9); し, しち y く también existen. Para decir a qué hora pasa algo se agrega に: 七時{しちじ}に, «a las siete».',
     items: [v('一{いち}', 'いち', 'ichi', 'uno'), v('二{に}', 'に', 'ni', 'dos'), v('三{さん}', 'さん', 'san', 'tres'),
       v('四{よん}', 'よん', 'yon', 'cuatro', { alt: ['shi'] }), v('五{ご}', 'ご', 'go', 'cinco'), v('六{ろく}', 'ろく', 'roku', 'seis'),
       v('七{なな}', 'なな', 'nana', 'siete', { alt: ['shichi'] }), v('八{はち}', 'はち', 'hachi', 'ocho'),
       v('九{きゅう}', 'きゅう', 'kyū', 'nueve', { alt: ['ku'] }), v('十{じゅう}', 'じゅう', 'jū', 'diez')] },
   { u: 3, mode: 'phrase', t: 'Verbos cotidianos',
     can: 'Puedo decir que como, bebo, voy, veo y compro.',
-    n: 'La terminación ます es cortés y sirve para presente habitual y futuro: たべます = «como» o «voy a comer».',
+    n: 'La terminación ます es cortés y sirve para presente habitual y futuro: たべます = «como» o «voy a comer». を marca lo que comés, bebés o comprás: パンを食{た}べます.',
     items: [v('食{た}べます', 'たべます', 'tabemasu', 'como / voy a comer'), v('飲{の}みます', 'のみます', 'nomimasu', 'bebo / voy a beber'),
       v('行{い}きます', 'いきます', 'ikimasu', 'voy / iré'), v('見{み}ます', 'みます', 'mimasu', 'veo / voy a ver'),
       v('買{か}います', 'かいます', 'kaimasu', 'compro / voy a comprar')] },
   { u: 3, mode: 'phrase', t: 'Partículas esenciales',
     can: 'Puedo usar を, に y で en frases cortas.',
-    n: 'を (o) marca lo que se come, bebe o compra. に marca el destino. で marca dónde ocurre la acción.',
+    n: 'を (o) marca lo que se come, bebe o compra. に marca el destino. で marca dónde ocurre la acción o en qué viajás. と es «con», から «desde» y まで «hasta».',
     items: [v('水{みず}を飲{の}みます', 'みずをのみます', 'mizu o nomimasu', 'bebo agua', { alt: ['mizu wo nomimasu'] }),
       v('駅{えき}に行{い}きます', 'えきにいきます', 'eki ni ikimasu', 'voy a la estación'),
       v('うちで食{た}べます', 'うちでたべます', 'uchi de tabemasu', 'como en casa'),
@@ -216,7 +217,7 @@ const drafts: LessonDraft[] = [
     scene: 'hotel' },
   { u: 4, mode: 'phrase', t: 'Cuando necesitás ayuda',
     can: 'Puedo pedir que repitan, que hablen más despacio y preguntar por una dirección.',
-    n: 'Pedir que repitan es normal y bien recibido. たすけてください es para emergencias reales; para pedir ayuda cotidiana empiece con すみません.',
+    n: 'Pedir que repitan es normal y bien recibido. たすけてください es para emergencias reales; para pedir ayuda cotidiana empezá con すみません.',
     items: [v('もう一度{いちど}お願{ねが}いします', 'もういちどおねがいします', 'mō ichido onegaishimasu', 'otra vez, por favor'),
       v('ゆっくり話{はな}してください', 'ゆっくりはなしてください', 'yukkuri hanashite kudasai', 'hable más despacio, por favor'),
       v('英語{えいご}が話{はな}せますか', 'えいごがはなせますか', 'eigo ga hanasemasu ka', '¿habla inglés?', { legacy: ['えいごをはなせますか'], ctx: 'También se oye 英語を話せますか.' }),
@@ -242,7 +243,7 @@ export const scenes: Record<string, Scene> = {
     D('Llamá la atención de una persona del personal.', [o('すみません', 1, 'Correcto: すみません sirve para llamar la atención con cortesía.', 'すみません'), o('いただきます', 0, 'いただきます se dice antes de comer.', 'いただきます'), o('おやすみなさい', 0, 'おやすみなさい es «buenas noches» al despedirse.', 'おやすみなさい')]),
     D('Preguntá si este tren va a Tokio.', [o('この電車{でんしゃ}は東京{とうきょう}に行{い}きますか', 1, 'Correcto: confirma el destino del tren.', 'このでんしゃはとうきょうにいきますか'), o('東京{とうきょう}はどこですか', 0, 'Eso pregunta dónde está Tokio, no si este tren va allá.', 'とうきょうはどこですか'), o('東京{とうきょう}が好{す}きです', 0, 'Eso dice «me gusta Tokio».', 'とうきょうがすきです')]),
     S('いいえ、行{い}きません。三番線{さんばんせん}です。', 'いいえ、いきません。さんばんせんです。', 'No, no va. Es el andén 3.'),
-    D('¿Qué hace ahora?', [o('Voy al andén 3', 1, 'Correcto: いいえ (no), 行きません (no va) y 三番線 (andén 3).'), o('Subo a este tren', 0, 'Te dijo いいえ, 行きません: este tren no va a Tokio.'), o('Compro otro boleto', 0, 'No mencionó boletos: te indicó el andén 3 (三番線).')], 'ask'),
+    D('¿Qué hacés ahora?', [o('Voy al andén 3', 1, 'Correcto: いいえ (no), 行きません (no va) y 三番線 (andén 3).'), o('Subo a este tren', 0, 'Te dijo いいえ, 行きません: este tren no va a Tokio.'), o('Compro otro boleto', 0, 'No mencionó boletos: te indicó el andén 3 (三番線).')], 'ask'),
     D('Confirmá el andén antes de irte.', [o('三番線{さんばんせん}ですか', 1, 'Correcto: confirma «¿andén 3?».', 'さんばんせんですか'), o('三時{さんじ}ですか', 0, '三時 es «las 3 en punto», una hora, no un andén.', 'さんじですか'), o('三{みっ}つですか', 0, '三つ cuenta objetos («tres cosas»).', 'みっつですか')]),
     S('はい、そうです。', 'はい、そうです。', 'Sí, así es.'),
     D('Despedite con agradecimiento.', [o('ありがとうございます', 1, 'Correcto: agradece con cortesía.', 'ありがとうございます'), o('はじめまして', 0, 'はじめまして es para presentarse.', 'はじめまして'), o('わかりません', 0, 'Eso significa «no entiendo».', 'わかりません')]),
@@ -258,7 +259,7 @@ export const scenes: Record<string, Scene> = {
   ] },
   menu: { title: 'Leer el menú', setting: 'Mirás el menú de un local de comida casera. Elegí según lo que querés.', turns: [
     D('Querés carne a la parrilla. ¿Qué señalás?', [o('焼肉{やきにく}', 1, 'Correcto: 焼肉 (yakiniku) es carne a la parrilla.', 'やきにく'), o('とんかつ', 0, 'とんかつ es cerdo empanizado.', 'とんかつ'), o('お茶{ちゃ}', 0, 'お茶 es té.', 'おちゃ')]),
-    D('No come cerdo. ¿Qué plato evita?', [o('とんかつ', 1, 'Correcto: とん (ton) viene de cerdo.', 'とんかつ'), o('牛{ぎゅう}カツ', 0, '牛 (gyū) es res: ese sí lo podés comer.', 'ぎゅうかつ'), o('ご飯{はん}', 0, 'ご飯 es arroz.', 'ごはん')]),
+    D('No comés cerdo. ¿Qué plato evitás?', [o('とんかつ', 1, 'Correcto: とん (ton) viene de cerdo.', 'とんかつ'), o('牛{ぎゅう}カツ', 0, '牛 (gyū) es res: ese sí lo podés comer.', 'ぎゅうかつ'), o('ご飯{はん}', 0, 'ご飯 es arroz.', 'ごはん')]),
     D('Querés un plato completo con arroz y sopa. ¿Qué palabra buscás?', [o('定食{ていしょく}', 1, 'Correcto: 定食 es un plato completo, como un casado.', 'ていしょく'), o('お茶{ちゃ}', 0, 'お茶 es té.', 'おちゃ'), o('焼肉{やきにく}', 0, '焼肉 es solo la carne a la parrilla.', 'やきにく')]),
     S('ご飯{はん}は大盛{おおも}りにしますか。', 'ごはんはおおもりにしますか。', '¿Quiere el arroz en porción grande?'),
     D('Estás bien con la porción normal. Respondé con cortesía.', [o('大丈夫{だいじょうぶ}です', 1, 'Correcto: 大丈夫です rechaza con cortesía.', 'だいじょうぶです'), o('お願{ねが}いします', 0, 'Eso acepta la porción grande.', 'おねがいします'), o('わかりません', 0, 'Si no entendiste, mejor pedí que repitan; aquí sí entendiste.', 'わかりません')]),
@@ -274,12 +275,12 @@ export const scenes: Record<string, Scene> = {
   direcciones: { title: 'Buscando la salida', setting: 'Estás dentro de una estación grande y querés salir a la calle.', turns: [
     D('Preguntá dónde está la salida.', [o('出口{でぐち}はどこですか', 1, 'Correcto: 出口 es la salida.', 'でぐちはどこですか'), o('入口{いりぐち}はどこですか', 0, '入口 es la entrada.', 'いりぐちはどこですか'), o('駅{えき}はどこですか', 0, 'Ya estás en la estación: buscás la salida (出口).', 'えきはどこですか')]),
     S('まっすぐ行{い}って、右{みぎ}です。', 'まっすぐいって、みぎです。', 'Siga recto y está a la derecha.'),
-    D('¿Hacia dónde va?', [o('Recto y luego a la derecha', 1, 'Correcto: まっすぐ (recto) y 右 (derecha).'), o('Recto y luego a la izquierda', 0, 'Izquierda es 左 (hidari); dijo 右 (migi).'), o('Hacia atrás', 0, 'Dijo まっすぐ: recto.')], 'ask'),
+    D('¿Hacia dónde vas?', [o('Recto y luego a la derecha', 1, 'Correcto: まっすぐ (recto) y 右 (derecha).'), o('Recto y luego a la izquierda', 0, 'Izquierda es 左 (hidari); dijo 右 (migi).'), o('Hacia atrás', 0, 'Dijo まっすぐ: recto.')], 'ask'),
     S('近{ちか}いですよ。', 'ちかいですよ。', 'Está cerca.'),
     D('¿Está lejos la salida?', [o('No, está cerca', 1, 'Correcto: 近い = cerca.'), o('Sí, está lejos', 0, 'Lejos sería 遠い (tōi). Dijo 近い.'), o('No lo dijo', 0, 'Sí lo dijo: 近いですよ = está cerca.')], 'ask'),
     D('Agradecé.', [o('ありがとうございます', 1, 'Correcto.', 'ありがとうございます'), o('すみません', 0, 'すみません también puede agradecer una molestia, pero aquí ありがとうございます es lo más claro.', 'すみません')]),
   ] },
-  hotel: { title: 'Llegada al hotel', setting: 'Llega a la recepción a la 1 p. m.', turns: [
+  hotel: { title: 'Llegada al hotel', setting: 'Llegás a la recepción a la 1 p. m.', turns: [
     D('Decí que tenés una reserva.', [o('予約{よやく}しています', 1, 'Correcto: «tengo una reserva».', 'よやくしています'), o('予約{よやく}をください', 0, 'Eso pide «una reserva», como si fuera un objeto.', 'よやくをください'), o('部屋{へや}はどこですか', 0, 'Primero confirmá la reserva; luego te van a preguntar por la habitación.', 'へやはどこですか')]),
     S('お名前{なまえ}をお願{ねが}いします。', 'おなまえをおねがいします。', 'Su nombre, por favor.'),
     D('Decí tu nombre.', [o('アンディです', 1, 'Correcto: basta con nombre + です.', 'アンディです'), o('はじめまして', 0, 'Se usa al conocer a alguien; aquí te piden el nombre.', 'はじめまして'), o('わかりません', 0, 'Te pidieron tu nombre: お名前.', 'わかりません')]),
@@ -290,15 +291,15 @@ export const scenes: Record<string, Scene> = {
   ] },
   ayuda: { title: 'No entendí', setting: 'Preguntás una dirección y te responden muy rápido.', turns: [
     S('この先{さき}の交差点{こうさてん}を左{ひだり}に曲{ま}がって、二{ふた}つ目{め}の信号{しんごう}を右{みぎ}です。', 'このさきのこうさてんをひだりにまがって、ふたつめのしんごうをみぎです。', 'Doble a la izquierda en el cruce de adelante y, en el segundo semáforo, a la derecha.'),
-    D('No entendiste. Pedí que repita.', [o('もう一度{いちど}お願{ねが}いします', 1, 'Correcto: «otra vez, por favor».', 'もういちどおねがいします'), o('ありがとうございます', 0, 'Agradecería sin haber entendido.', 'ありがとうございます'), o('大丈夫{だいじょうぶ}です', 0, 'Eso diría que todo está bien.', 'だいじょうぶです')]),
+    D('No entendiste. Pedí que repita.', [o('もう一度{いちど}お願{ねが}いします', 1, 'Correcto: «otra vez, por favor».', 'もういちどおねがいします'), o('ありがとうございます', 0, 'Agradecerías sin haber entendido.', 'ありがとうございます'), o('大丈夫{だいじょうぶ}です', 0, 'Eso diría que todo está bien.', 'だいじょうぶです')]),
     D('Sigue siendo rápido. Pedí que hable más despacio.', [o('ゆっくり話{はな}してください', 1, 'Correcto: «hable más despacio, por favor».', 'ゆっくりはなしてください'), o('助{たす}けてください', 0, 'Es para emergencias reales.', 'たすけてください'), o('見{み}せてください', 0, 'Eso pide «muéstreme»: útil con un mapa, pero no pide hablar despacio.', 'みせてください')]),
     S('左{ひだり}、それから右{みぎ}です。', 'ひだり、それからみぎです。', 'Izquierda, y después derecha.'),
-    D('¿Qué entendió ahora?', [o('Izquierda y después derecha', 1, 'Correcto: 左 (izquierda), それから (después), 右 (derecha).'), o('Derecha y después izquierda', 0, 'El orden fue 左 y luego 右.'), o('Siempre recto', 0, 'Recto sería まっすぐ.')], 'ask'),
+    D('¿Qué entendiste ahora?', [o('Izquierda y después derecha', 1, 'Correcto: 左 (izquierda), それから (después), 右 (derecha).'), o('Derecha y después izquierda', 0, 'El orden fue 左 y luego 右.'), o('Siempre recto', 0, 'Recto sería まっすぐ.')], 'ask'),
   ] },
   reto: { title: 'Reto final: variaciones', setting: 'Tres situaciones nuevas con lo que ya sabés.', turns: [
     D('Ahora vas a Kioto (京都). Preguntá si este tren va allá.', [o('この電車{でんしゃ}は京都{きょうと}に行{い}きますか', 1, 'Correcto: la misma estructura, con otro destino.', 'このでんしゃはきょうとにいきますか'), o('京都{きょうと}はどこですか', 0, 'Eso pregunta dónde está Kioto, no si el tren va.', 'きょうとはどこですか'), o('この電車{でんしゃ}は東京{とうきょう}に行{い}きますか', 0, 'Ese es el destino de antes: ahora va a Kioto.', 'このでんしゃはとうきょうにいきますか')]),
     S('はい、行{い}きます。', 'はい、いきます。', 'Sí, va.'),
-    D('¿Sube?', [o('Sí, subo', 1, 'Correcto: はい、行きます = sí, va.'), o('No, busco otro andén', 0, 'Dijo はい: el tren sí va a Kioto.')], 'ask'),
+    D('¿Subís?', [o('Sí, subo', 1, 'Correcto: はい、行きます = sí, va.'), o('No, busco otro andén', 0, 'Dijo はい: el tren sí va a Kioto.')], 'ask'),
     D('En una tienda, preguntá si aceptan tarjeta.', [o('カードは使{つか}えますか', 1, 'Correcto.', 'カードはつかえますか'), o('いくらですか', 0, 'Eso pregunta el precio.', 'いくらですか')]),
     S('すみません、現金{げんきん}だけです。', 'すみません、げんきんだけです。', 'Lo siento, solo efectivo.'),
     D('¿Cómo pagás?', [o('En efectivo', 1, 'Correcto: 現金だけ = solo efectivo.'), o('Con tarjeta', 0, 'Te dijo すみません (lo siento): no aceptan tarjeta.'), o('No podés comprar', 0, 'Podés pagar en efectivo (現金).')], 'ask'),
@@ -311,4 +312,4 @@ export const scenes: Record<string, Scene> = {
 export const lessons: Lesson[] = drafts.map((l, i) => ({ ...l, id: 'L' + String(i + 1).padStart(2, '0'), index: i }));
 
 
-export const content: Content = { units, lessons, scenes };
+export const content: Content = { units, lessons, scenes, words: WORDS, sentences: SENTENCES, mainParts: MAIN_PARTS };

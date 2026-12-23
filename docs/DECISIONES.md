@@ -26,7 +26,7 @@
 - Correcciones respecto de la alfa (heredadas de la β): ぢ/づ marcadas poco frecuentes; L13
   agrega シャ チョ ジュ; L14 contrasta ビル/ビール y おばさん/おばあさん; L18 agrega ここ/あそこ;
   L23 usa この電車は東京に行きますか; 予約しています; 英語が話せますか.
-- Escritura: práctica libre, sin evaluación. No hay datos de orden de trazos incluidos
+- (Hasta 0.6; ver 0.7.) Escritura: práctica libre, sin evaluación. No hay datos de orden de trazos incluidos
   (KanjiVG es CC BY-SA y no se integró), así que se ofrece «Mostrar guía» con la forma impresa.
 
 ## Datos
@@ -38,5 +38,66 @@
 
 ## Pendiente o fuera de alcance
 - Probar en un celular real: voz japonesa, dibujo con el dedo, teclado virtual.
-- Orden de trazos con datos con licencia compatible.
+- Trazos modelo para katakana (el hiragana los tiene desde 0.7).
 - Sincronización entre dispositivos fuera de Claude (se dejó lib/platform.ts como adaptador).
+
+# Versión 0.6 — más difícil, más interactiva (23 de diciembre de 2026)
+Pedido de Andy: más dificultad, contenido, gráficos y movimiento, sin parecerse a Duolingo.
+
+## Niveles
+- Tranquilo, Normal y Reto cambian los ejercicios, no el contenido. Reto quita rōmaji y furigana, usa
+  distractores parecidos (`LOOKALIKES` y similitud de lectura) y pide más escritura. Pedir la pista de
+  lectura cuenta como acierto con ayuda: no sube de caja.
+- Cambio de regla: el rōmaji en preguntas solo sale solo en Tranquilo; en Normal hay que pedirlo.
+- 20 XP por la primera aprobación, como antes, y 10 XP más la primera vez que se aprueba en Reto.
+  `lessons[id].top` guarda el nivel más alto; lo aprobado antes de 0.6 cuenta como Normal.
+
+## Ejercicios y contenido (lib/extra.ts)
+- Armar: se acepta otro orden de bloques antes del predicado, porque en japonés también es válido.
+- Partículas: nunca se ofrece como error una que ahí también funcionaría (は/も, に/へ, が/を con ciertos verbos).
+- Parejas: un tropiezo no resta; con dos o más no cuenta como acierto. Cada elemento va al repaso.
+- Dictado: sin voz japonesa se convierte en lectura.
+- Palabras de lecciones de kana: solo con kana ya vistos. El rōmaji se comprueba contra el kana en las pruebas.
+- El japonés nuevo lo escribió Claude; falta la revisión de una persona nativa.
+
+## Identidad
+- La práctica es un viaje en tren, el curso son líneas y estaciones, la respuesta es un boleto y el
+  premio es un sello de estación. Sin vidas, ligas ni camino de burbujas.
+- Los dibujos, paisajes y sellos son SVG hechos en código. No hay personajes nuevos: Mugi y Sumi siguen
+  siendo los del paquete de diseño.
+- Movimiento continuo solo en el paisaje; los personajes entran una vez. «Ajustes → Movimiento: Suaves»
+  y la preferencia del sistema lo apagan.
+- Mugi se asoma tras el boleto y festeja a las 3, 5 y 10 aciertos seguidos, y luego cada cinco (`cheerFor`).
+  Mugi es un personaje articulado en canvas (`lib/mugi.ts`): cada pieza está calcada de la ilustración
+  original, sin rediseñarlo. `lib/cheer.ts` lleva la coreografía; cola, orejas, cabeza y cordones siguen al
+  cuerpo con resortes. Reemplaza la primera versión, que solo giraba el brazo y a Andy le pareció tiesa.
+  No tapa botones ni frena el avance. Con animaciones suaves queda asomado y quieto.
+
+# Versión 0.7 — trazar, escribir y hablar (23 de diciembre de 2026)
+Pedido de Andy: ejercicios hablados con el reconocimiento gratuito del navegador, escritura con teclado y
+trazo de hiragana con el dedo; sin 90 % de precisión no se acepta; en el trazo no hay guía a la vista y la
+ayuda aparece solo después de tres intentos fallidos.
+
+## Trazo (lib/kanaStrokes.ts, lib/trace.ts, components/Produce.tsx)
+- Reemplaza lo dicho en 0.5: el hiragana ya se evalúa en forma, orden, dirección y cantidad de trazos.
+  Los trazos modelo son propios, escritos a mano como puntos; no se usa ni se distribuye KanjiVG.
+- Se tolera que la letra quede algo corrida, más chica o con pulso. Un trazo al revés, fuera de orden, de
+  más o de menos nunca llega a 90. Las pruebas comprueban que ninguna letra pase por otra.
+- El enunciado da el sonido, no la letra. お y を suenan igual, así que se aclara cuál es. Tampoco se avisa
+  cuántos trazos lleva. Tras un fallo se marca qué trazo revisar, sin mostrar el modelo.
+- Pasar con ayuda o después de varios fallos cuenta como acierto con ayuda: no sube de caja.
+- «Dejarlo pendiente» permite seguir la lección sin aceptar el ejercicio: cuenta como error y va a Errores.
+- En «Escribir», el hiragana ofrece «Con precisión» y «Libre». El katakana sigue libre: aún no tiene modelos.
+
+## Teclado (lib/keyboard.ts)
+- Acepta teclado japonés (kana o kanji) y letras, que se convierten como en un teclado japonés: を es «wo»
+  y la partícula は es «ha». La precisión es la parte correcta del texto; en respuestas cortas, 90 % exige
+  escribirlas perfectas.
+
+## Voz (lib/speech.ts)
+- Usa SpeechRecognition del navegador: gratis y sin cuenta. No está en todos los navegadores; donde falta,
+  los ejercicios hablados no aparecen. Saltarlos nunca resta.
+- Compara lo entendido con lo esperado (75 % de parecido). No califica la pronunciación, por eso no se le
+  aplica el 90 %. El navegador puede enviar el audio a los servidores de su fabricante: se avisa antes de
+  usar el micrófono por primera vez y se puede apagar en Ajustes.
+- Falta probar con micrófono y voces reales.
