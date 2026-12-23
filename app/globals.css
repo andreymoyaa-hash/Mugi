@@ -350,22 +350,10 @@ rt { font-size: .5em; line-height: 1.3; color: var(--muted); font-weight: 500; p
 .feedback { position: fixed; left: var(--sidebar); right: 0; bottom: 0; z-index: 40; padding: 0 24px calc(18px + env(safe-area-inset-bottom)); pointer-events: none; }
 .ticket { position: relative; pointer-events: auto; max-width: 760px; margin: 0 auto; display: grid; grid-template-columns: 86px minmax(0, 1fr); background: var(--paper); color: var(--ink); border-radius: 14px; box-shadow: 0 18px 50px rgb(4 10 18 / 60%); animation: ticket-in .38s cubic-bezier(.2, .9, .3, 1) both; }
 .tk-wrap { position: relative; max-width: 760px; margin: 0 auto; }
-/* Mugi festeja la racha: la ventana corta justo en el borde del boleto, por eso parece salir de atrás. */
-.cheer { --w: 172px; position: absolute; right: 18px; bottom: 100%; width: calc(var(--w) + 40px); height: 0; pointer-events: none; }
-.cheer.t3 { --w: 204px; }
-.ch-window { position: absolute; inset: auto 0 0; height: calc(var(--w) * 1.35); overflow: hidden; }
-.ch-rise { position: absolute; left: 20px; bottom: 0; width: var(--w); transform: translateY(54%); animation: ch-rise 3s .25s both; }
-.ch-hop { position: relative; transform-origin: 50% 100%; }
-.ch-hop img { display: block; width: 100%; height: auto; }
-.ch-arm, .ch-spark { position: absolute; inset: 0; }
-.ch-body { clip-path: polygon(0 0, 78% 0, 78% 30%, 81% 34%, 75% 44%, 70.5% 50%, 70.5% 66%, 78% 72%, 78% 100%, 0 100%); }
-.ch-arm { clip-path: polygon(74% 45.5%, 76% 42.6%, 78% 40%, 80.6% 38%, 88% 38%, 88% 58%, 76% 66%, 66% 65%, 66% 52%); transform-origin: 70% 57%; animation: ch-wave .34s 1s ease-in-out 5 alternate; }
-.ch-spark { clip-path: polygon(79% 18%, 100% 18%, 100% 35%, 84% 35%, 79% 28%); animation: ch-spark .34s 1s steps(2, jump-none) 6 alternate; }
-.t2 .ch-hop, .t3 .ch-hop { animation: ch-hop .52s 1s cubic-bezier(.3, 0, .4, 1) 2; } .t3 .ch-hop { animation-iteration-count: 3; }
-.ch-sign { position: absolute; right: calc(100% - 14px); bottom: 34px; white-space: nowrap; padding: 6px 14px; border-radius: 8px; background: var(--accent); color: var(--ink); font-size: 19px; box-shadow: 0 6px 18px rgb(4 10 18 / 45%); animation: ch-sign 2.7s .7s both; }
-.ch-petals { position: absolute; left: 50%; bottom: 30px; }
-.ch-petals i { position: absolute; width: 11px; height: 9px; border-radius: 80% 10% 80% 10%; background: #F2B8C6; opacity: 0; animation: ch-petal 1.7s calc(.95s + var(--d)) cubic-bezier(.15, .7, .4, 1); }
-.ch-petals i:nth-child(3n) { background: var(--accent); } .ch-petals i:nth-child(4n) { background: var(--paper); }
+/* Mugi festeja la racha en un lienzo apoyado en el borde del boleto (components/Cheer.tsx). --k = píxeles por unidad del dibujo. */
+.cheer { --k: .17; position: absolute; z-index: 1; right: 0; bottom: 100%; width: min(100%, 420px); height: 0; pointer-events: none; }
+.cheer canvas { position: absolute; right: 0; bottom: -26px; width: 100%; height: 330px; }
+.ch-sign { position: absolute; right: calc(1130px * var(--k) + 10px); bottom: 34px; white-space: nowrap; padding: 6px 14px; border-radius: 8px; background: var(--accent); color: var(--ink); font-size: 19px; box-shadow: 0 6px 18px rgb(4 10 18 / 45%); animation: ch-sign 2.5s both; }
 .tk-stub { position: relative; display: grid; align-content: center; justify-items: center; gap: 6px; border-right: 2px dashed #A9B0B4; border-radius: 14px 0 0 14px; color: var(--tk); background: color-mix(in srgb, var(--tk) 14%, var(--paper)); }
 .tk-stub::before, .tk-stub::after { content: ''; position: absolute; right: -10px; width: 18px; height: 18px; border-radius: 50%; background: var(--bg); }
 .tk-stub::before { top: -9px; } .tk-stub::after { bottom: -9px; }
@@ -585,7 +573,7 @@ rt { font-size: .5em; line-height: 1.3; color: var(--muted); font-weight: 500; p
   .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .review-hero { flex-direction: column-reverse; align-items: stretch; }
   .rh-art { width: 120px; align-self: center; }
-  .cheer { --w: 132px; right: 6px; } .cheer.t3 { --w: 150px; } .ch-sign { font-size: 17px; }
+  .cheer { --k: .135; } .ch-sign { font-size: 17px; }
   .practice { padding-bottom: 300px; } .to-practice { display: inline-flex; } #practicar { scroll-margin-top: 80px; }
   .ticket { grid-template-columns: 58px minmax(0, 1fr); } .tk-mark { width: 42px; height: 42px; font-size: 22px; } .tk-main { padding: 14px 14px 16px; } .fb-head { font-size: 20px; } .fb-body { font-size: 16px; }
   .journey { height: 88px; margin-bottom: 18px; } .j-combo { font-size: 13px; }
@@ -625,12 +613,7 @@ rt { font-size: .5em; line-height: 1.3; color: var(--muted); font-weight: 500; p
 @keyframes steam { 0% { opacity: 0; transform: translateY(6px); } 40% { opacity: .8; } 100% { opacity: 0; transform: translateY(-10px); } }
 @keyframes arrive { from { transform: translateX(-340px); } to { transform: translateX(0); } }
 @keyframes ticket-in { from { opacity: 0; transform: translateY(60px) rotate(1.5deg); } }
-@keyframes ch-rise { 0% { transform: translateY(102%); animation-timing-function: cubic-bezier(.2, 1.2, .4, 1); } 12%, 20% { transform: translateY(54%); animation-timing-function: cubic-bezier(.2, 1.5, .4, 1); } 30%, 86% { transform: translateY(8%); animation-timing-function: cubic-bezier(.5, 0, .3, 1); } 100% { transform: translateY(54%); } }
-@keyframes ch-hop { 0%, 100% { transform: scale(1.04, .95); } 50% { transform: translateY(-17%) scale(.98, 1.03); } }
-@keyframes ch-wave { from { transform: rotate(5deg); } to { transform: rotate(-9deg); } }
-@keyframes ch-spark { from { opacity: 0; } to { opacity: 1; } }
 @keyframes ch-sign { 0% { opacity: 0; transform: translateX(24px) scale(.8); animation-timing-function: cubic-bezier(.2, 1.4, .4, 1); } 12%, 90% { opacity: 1; transform: rotate(-3deg); } 100% { opacity: 0; transform: translateY(6px) rotate(-3deg); } }
-@keyframes ch-petal { 0% { opacity: 0; transform: none; } 12% { opacity: 1; } 55% { opacity: 1; transform: translate(var(--x), var(--y)) rotate(200deg); } 100% { opacity: 0; transform: translate(calc(var(--x) * 1.15), calc(var(--y) + 70px)) rotate(420deg); } }
 @keyframes stamp-in { 0% { opacity: 0; transform: scale(2.4) rotate(18deg); } 60% { opacity: 1; transform: scale(.92); } 100% { transform: none; } }
 @keyframes pop-up { from { opacity: 0; transform: translateY(16px) scale(.92); } }
 @keyframes step-in { from { opacity: 0; transform: translateX(26px); } }
@@ -639,12 +622,12 @@ rt { font-size: .5em; line-height: 1.3; color: var(--muted); font-weight: 500; p
 @keyframes pair-ok { 40% { transform: scale(1.04); } }
 @keyframes caret { to { opacity: 0; } }
 @keyframes beacon { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--line) 60%, transparent); } 70%, 100% { box-shadow: 0 0 0 14px transparent; } }
-[data-motion="suave"] :is(.season, .sc-petal, .ch-petals) { display: none; }
+[data-motion="suave"] :is(.season, .sc-petal) { display: none; }
 [data-motion="suave"] .cheer * { animation: none !important; }
 [data-motion="suave"] :is([class*="sc-"], .next .stop-dot, .q-stage, .bubble, .ticket, .tk-mark, .fb-mugi, .res-art, .lamp, .stamp, .pair, .opt, .tray, .slot) { animation: none !important; }
 @media (max-width: 767px) { .season { inset: 0 0 50%; } }
 @media (prefers-reduced-motion: reduce) {
-  .season, .sc-petal, .ch-petals { display: none; }
+  .season, .sc-petal { display: none; }
   .cheer * { animation: none !important; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }

@@ -68,5 +68,7 @@ Pedido de Andy: más dificultad, contenido, gráficos y movimiento, sin parecers
 - Movimiento continuo solo en el paisaje; los personajes entran una vez. «Ajustes → Movimiento: Suaves»
   y la preferencia del sistema lo apagan.
 - Mugi se asoma tras el boleto y festeja a las 3, 5 y 10 aciertos seguidos, y luego cada cinco (`cheerFor`).
-  `Cheer.tsx` recorta la ilustración original en capas para mover el brazo; no es un dibujo nuevo. No tapa
-  botones ni frena el avance, y con animaciones suaves se queda quieto.
+  Mugi es un personaje articulado en canvas (`lib/mugi.ts`): cada pieza está calcada de la ilustración
+  original, sin rediseñarlo. `lib/cheer.ts` lleva la coreografía; cola, orejas, cabeza y cordones siguen al
+  cuerpo con resortes. Reemplaza la primera versión, que solo giraba el brazo y a Andy le pareció tiesa.
+  No tapa botones ni frena el avance. Con animaciones suaves queda asomado y quieto.

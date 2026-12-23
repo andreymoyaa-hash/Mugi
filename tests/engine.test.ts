@@ -3,6 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { content as C } from '../lib/content.ts';
 import * as E from '../lib/engine.ts';
+import { createCheer, plan, target } from '../lib/cheer.ts';
 import { PARTICLE_NOTE } from '../lib/extra.ts';
 
 const idx = E.indexContent(C);
@@ -278,4 +279,21 @@ test('dictado: acepta rōmaji, kana y kanji', () => {
 
 test('Mugi festeja a las 3, 5 y 10 seguidas, y luego cada cinco', () => {
   assert.deepEqual(Array.from({ length: 21 }, (_, n) => E.cheerFor(n)), [0, 0, 0, 1, 0, 2, 0, 0, 0, 0, 3, 0, 0, 0, 0, 3, 0, 0, 0, 0, 3]);
+});
+
+test('la coreografía de Mugi aterriza, no da tirones y siempre termina asomado', () => {
+  for (const tier of [1, 2, 3] as const) {
+    const P = plan(tier), step = createCheer(tier), again = createCheer(tier);
+    assert.ok(Math.abs(target(P.land, tier).y) < 1, 'cae de pie');
+    let prev = step(0);
+    for (let t = 1 / 60; t < P.hide + 8; t += 1 / 60) {
+      const p = step(t);
+      for (const [k, v] of Object.entries(p)) assert.ok(Number.isFinite(v), `${k} en ${t}`);
+      assert.ok(Math.abs(p.y - prev.y) < 130, `salto de posición en ${t.toFixed(2)} (nivel ${tier})`);
+      assert.ok(Math.abs(p.armL - prev.armL) < 25 && Math.abs(p.headR - prev.headR) < 0.07 && Math.abs(p.lean - prev.lean) < 0.06 && Math.abs(p.x - prev.x) < 20 && Math.abs(p.squash - prev.squash) < 0.16, `tirón en ${t.toFixed(2)} (nivel ${tier})`);
+      prev = p;
+    }
+    assert.ok(prev.grip === 1 && prev.y < -600 && prev.joy === 0);
+    assert.deepEqual(again(P.hide + 1), createCheer(tier)(P.hide + 1));
+  }
 });
