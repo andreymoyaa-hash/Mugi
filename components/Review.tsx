@@ -4,6 +4,7 @@ import { canListen } from '@/lib/speech';
 import type { ReviewMode } from '@/lib/types';
 import { PageHeader } from './AppShell';
 import { Art } from './Art';
+import { EpisodeCard } from './Episode';
 import { fmtDay } from './Home';
 import { Icon, type IconName } from './Icon';
 import { JapaneseText } from './Japanese';
@@ -48,6 +49,8 @@ export function Review() {
           </div>
           <div className="rh-art" aria-hidden="true"><Art name="mugi" sizes="180px" /></div>
         </section>
+
+        <EpisodeCard />
 
         {errs.length > 0 && (
           <section className="card" aria-labelledby="er-t">

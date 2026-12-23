@@ -176,6 +176,8 @@ export interface State {
   prefs: Prefs;
   activity: Record<string, number>;
   session: Session | null;
+  /** Caricaturas vistas: mejor cantidad de aciertos y último día. */
+  episodes?: Record<string, { best: number; last: string }>;
   updatedAt: string | null;
   migratedFrom?: string;
 }

@@ -1,6 +1,7 @@
 'use client';
 import { AppShell } from './AppShell';
 import { Course, LessonView, Missing } from './Course';
+import { EpisodeView } from './Episode';
 import { Home } from './Home';
 import { Practice, ResultView } from './Practice';
 import { Progress, Settings } from './Progress';
@@ -19,6 +20,7 @@ function Router() {
     case 'repasar': return <Review />;
     case 'escribir': return <Write />;
     case 'progreso': return <Progress />;
+    case 'episodio': return <EpisodeView />;
     case 'ajustes': return <Settings />;
     default: return <Missing />;
   }

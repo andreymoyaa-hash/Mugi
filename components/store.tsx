@@ -11,7 +11,7 @@ import { canListen } from '@/lib/speech';
 import { load, save } from '@/lib/storage';
 import type { Index, Level, ReviewMode, Session, State } from '@/lib/types';
 
-export type Page = 'inicio' | 'curso' | 'leccion' | 'practica' | 'resultado' | 'repasar' | 'escribir' | 'progreso' | 'ajustes';
+export type Page = 'inicio' | 'curso' | 'leccion' | 'practica' | 'resultado' | 'repasar' | 'escribir' | 'progreso' | 'ajustes' | 'episodio';
 export interface Route { page: Page; id?: string }
 export interface Result {
   kind: 'lesson' | 'review';
@@ -58,7 +58,7 @@ export const useApp = () => {
   return c;
 };
 
-const PAGES: Page[] = ['inicio', 'curso', 'leccion', 'practica', 'resultado', 'repasar', 'escribir', 'progreso', 'ajustes'];
+const PAGES: Page[] = ['inicio', 'curso', 'leccion', 'practica', 'resultado', 'repasar', 'escribir', 'progreso', 'ajustes', 'episodio'];
 function parseHash(h: string): Route {
   const [p, raw] = h.replace(/^#\/?/, '').split('/');
   let id = raw;
