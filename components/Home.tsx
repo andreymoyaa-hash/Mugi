@@ -4,6 +4,7 @@ import { UNIT_BG } from '@/lib/scenery';
 import type { Lesson } from '@/lib/types';
 import { PageHeader } from './AppShell';
 import { Art } from './Art';
+import { EpisodeCard } from './Episode';
 import { Icon, type IconName } from './Icon';
 import { AudioButton, JapaneseText } from './Japanese';
 import { Backdrop, Pic, Season, hasPic, useParallax } from './Scenery';
@@ -198,6 +199,7 @@ export function Home() {
             <ReviewCard />
             <WritingCard />
           </div>
+          <EpisodeCard />
           <section aria-labelledby="tc-t">
             <h2 id="tc-t" className="section-title">Tu curso</h2>
             <div className="units">{[1, 2, 3, 4].map((u) => <UnitCard key={u} u={u} />)}</div>

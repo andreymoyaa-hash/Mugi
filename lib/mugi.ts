@@ -10,6 +10,12 @@ export interface Pose {
   armL: number; armR: number; reach: number; bendL: number; bendR: number;
   joy: number; blink: number; mouth: number;
   tail: number; curl: number; earL: number; earR: number; strings: number; tuck: number; grip: number;
+  /** Ancho de la boca (1 = normal) y sorpresa: ojos más abiertos y pupila chica. */
+  mouthW?: number; wow?: number;
+  /** Pasos: cuánto sube cada pie (0–1) y cuánto se adelanta, en unidades del dibujo. */
+  liftL?: number; liftR?: number; stepL?: number; stepR?: number;
+  /** Velocidad del personaje por la escena; empuja cola, orejas y cordones hacia atrás. */
+  wind?: number;
 }
 export const REST: Pose = {
   x: 0, y: 0, spin: 0, lean: 0, squash: 1, headR: 0, headX: 0, headY: 0, lookX: 0, lookY: 0,
@@ -17,15 +23,17 @@ export const REST: Pose = {
   tail: 0, curl: 0, earL: 0, earR: 0, strings: 0, tuck: 0, grip: 0,
 };
 
-const INK = '#1D1512', FUR = '#B09E9C', DARK = '#463C3D', MASK = '#3F3536', CREAM = '#F5E4D1', EYE = '#FDF1E2',
+export const INK = '#1D1512';
+const FUR = '#B09E9C', DARK = '#463C3D', MASK = '#3F3536', CREAM = '#F5E4D1', EYE = '#FDF1E2',
   HOODIE = '#B08DBC', SHADE = '#9675A6', SEAM = '#5B3F66', IRIS = '#3A2217';
-const LINE = 18, FLOOR = 1150;
-type Pt = [number, number, boolean];
-type Ctx = CanvasRenderingContext2D;
+export const LINE = 18;
+const FLOOR = 1150;
+export type Pt = [number, number, boolean];
+export type Ctx = CanvasRenderingContext2D;
 
 /** «x,y x,y*»: puntos de una curva suave; el asterisco marca una esquina. */
-const pts = (s: string): Pt[] => s.trim().split(/\s+/).map((p) => { const [x, y] = p.replace('*', '').split(',').map(Number); return [x, y, p.endsWith('*')]; });
-function curve(c: Ctx, p: Pt[], closed = true) {
+export const pts = (s: string): Pt[] => s.trim().split(/\s+/).map((p) => { const [x, y] = p.replace('*', '').split(',').map(Number); return [x, y, p.endsWith('*')]; });
+export function curve(c: Ctx, p: Pt[], closed = true) {
   const n = p.length, at = (i: number) => (closed ? p[(i + n) % n] : p[Math.max(0, Math.min(n - 1, i))]);
   c.moveTo(p[0][0], p[0][1]);
   for (let i = 0; i < (closed ? n : n - 1); i++) {
@@ -58,16 +66,16 @@ const S = {
   belly: pts('628,940 645,990 672,1012 700,1017 740,1010 785,985 805,940'),
 };
 
-const shape = (c: Ctx, p: Pt[], fill: string, line = LINE) => {
+export const shape = (c: Ctx, p: Pt[], fill: string, line = LINE) => {
   c.beginPath(); curve(c, p); c.fillStyle = fill; c.fill();
   if (line) { c.strokeStyle = INK; c.lineWidth = line; c.stroke(); }
 };
-const seam = (c: Ctx, p: Pt[], w = 9, color = SEAM) => { c.beginPath(); curve(c, p, false); c.strokeStyle = color; c.lineWidth = w; c.stroke(); };
-const oval = (c: Ctx, x: number, y: number, rx: number, ry: number, r: number, fill: string, line = 0) => {
+export const seam = (c: Ctx, p: Pt[], w = 9, color = SEAM) => { c.beginPath(); curve(c, p, false); c.strokeStyle = color; c.lineWidth = w; c.stroke(); };
+export const oval = (c: Ctx, x: number, y: number, rx: number, ry: number, r: number, fill: string, line = 0) => {
   c.beginPath(); c.ellipse(x, y, Math.max(0.1, rx), Math.max(0.1, ry), r, 0, 7); c.fillStyle = fill; c.fill();
   if (line) { c.strokeStyle = INK; c.lineWidth = line; c.stroke(); }
 };
-const turn = (c: Ctx, x: number, y: number, r: number, f: () => void) => { c.save(); c.translate(x, y); c.rotate(r); c.translate(-x, -y); f(); c.restore(); };
+export const turn = (c: Ctx, x: number, y: number, r: number, f: () => void) => { c.save(); c.translate(x, y); c.rotate(r); c.translate(-x, -y); f(); c.restore(); };
 
 /** Cola: una cadena de círculos sobre una espina que se curva; cada tramo llega más tarde que el anterior. */
 function tail(c: Ctx, p: Pose) {
@@ -84,21 +92,32 @@ function tail(c: Ctx, p: Pose) {
   dots.reverse().forEach(([dx, dy, r, f]) => { c.fillStyle = f; c.beginPath(); c.arc(dx, dy, r - LINE / 2, 0, 7); c.fill(); });
 }
 
-/** Brazo flexible: manga curva, puño y mano. */
-function arm(c: Ctx, side: 1 | -1, sx: number, sy: number, deg: number, bend: number, reach: number) {
+export interface ArmStyle { fill: string; cuff: string; hand: string; w: number; wide?: boolean }
+const MUGI_ARM: ArmStyle = { fill: HOODIE, cuff: SEAM, hand: DARK, w: 130 };
+/** Brazo flexible: manga curva, puño y mano. Con `wide`, la manga es de kimono: más ancha y abierta en la punta. */
+export function arm(c: Ctx, side: 1 | -1, sx: number, sy: number, deg: number, bend: number, reach: number, st: ArmStyle = MUGI_ARM) {
   const a = (deg * Math.PI) / 180, dx = side * Math.sin(a), dy = Math.cos(a), nx = -dy * side, ny = dx * side, L = 138 * reach;
   const mx = sx + dx * L * 0.55 - nx * bend * 2, my = sy + dy * L * 0.55 - ny * bend * 2;
   /* La mano sigue la curva: apunta en la dirección en que termina la manga. */
   const wx = sx + dx * L, wy = sy + dy * L, h = Math.atan2(wy - my, wx - mx), hx = Math.cos(h), hy = Math.sin(h);
   const sleeve = (w: number, col: string) => { c.beginPath(); c.moveTo(sx, sy); c.quadraticCurveTo(mx, my, wx, wy); c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.stroke(); };
-  sleeve(130, INK); sleeve(130 - LINE * 2, HOODIE);
-  c.beginPath(); c.moveTo(wx - hx * 22 - hy * 44, wy - hy * 22 + hx * 44); c.quadraticCurveTo(wx + hx * 6, wy + hy * 6, wx - hx * 22 + hy * 44, wy - hy * 22 - hx * 44); c.strokeStyle = SEAM; c.lineWidth = 9; c.stroke();
-  c.save(); c.translate(wx + hx * 74, wy + hy * 74); c.rotate(h);
-  oval(c, 0, 0, 58, 49, 0, DARK, LINE);
-  c.restore();
+  const palm = () => { c.save(); c.translate(wx + hx * 74, wy + hy * 74); c.rotate(h); oval(c, 0, 0, 58, 49, 0, st.hand, LINE); c.restore(); };
+  if (st.wide) {
+    /* La boca de la manga cuelga hacia abajo y deja ver el forro oscuro. */
+    const bell = (g: number, col: string) => {
+      c.beginPath(); c.moveTo(sx, sy); c.quadraticCurveTo(mx, my, wx, wy); c.strokeStyle = col; c.lineWidth = st.w + g; c.lineCap = 'round'; c.stroke();
+      c.beginPath(); c.moveTo(mx, my); c.lineTo(wx + hx * 26, wy + hy * 26 - 34); c.lineTo(wx + hx * 26, wy + hy * 26 + 62); c.closePath(); c.fillStyle = c.strokeStyle = col; c.lineWidth = 46 + g; c.stroke(); c.fill();
+    };
+    bell(LINE * 2, INK); bell(0, st.fill);
+    oval(c, wx + hx * 34, wy + hy * 34 + 14, 26, 58, Math.abs(hx) > 0.7 ? 0 : hx * 0.6 + 1.2 * side, st.cuff);
+    palm(); return;
+  }
+  sleeve(st.w, INK); sleeve(st.w - LINE * 2, st.fill);
+  c.beginPath(); c.moveTo(wx - hx * 22 - hy * 44, wy - hy * 22 + hx * 44); c.quadraticCurveTo(wx + hx * 6, wy + hy * 6, wx - hx * 22 + hy * 44, wy - hy * 22 - hx * 44); c.strokeStyle = st.cuff; c.lineWidth = 9; c.stroke();
+  palm();
 }
 
-function eye(c: Ctx, p: Pose, x: number, y: number, rx: number, ry: number, rot: number, ir: [number, number, number, number, number]) {
+export function eye(c: Ctx, p: Pose, x: number, y: number, rx: number, ry: number, rot: number, ir: [number, number, number, number, number]) {
   /* Ojos felices: el ojo se cierra y queda el arco «^». */
   const open = Math.max(0, 1 - Math.max(p.joy * 1.6, p.blink));
   if (open < 0.16) {
@@ -106,12 +125,29 @@ function eye(c: Ctx, p: Pose, x: number, y: number, rx: number, ry: number, rot:
     c.moveTo(x - rx * 0.92, y + 15 * up); c.quadraticCurveTo(x, y - 48 * up, x + rx * 0.92, y + 15 * up);
     c.strokeStyle = CREAM; c.lineWidth = 15; c.stroke(); return;
   }
-  c.save(); c.translate(x, y); c.rotate(rot); c.scale(1 + (1 - open) * 0.12, open); c.translate(-x, -y);
+  const wow = p.wow || 0;
+  c.save(); c.translate(x, y); c.rotate(rot); c.scale(1 + (1 - open) * 0.12 + wow * 0.1, open * (1 + wow * 0.16)); c.translate(-x, -y);
   oval(c, x - 1, y - 4, rx + 5, ry + 6, 0, INK); oval(c, x + 1, y, rx, ry, 0, EYE);
   c.beginPath(); c.ellipse(x + 1, y, rx, ry, 0, 0, 7); c.clip();
   const lx = p.lookX * 16, ly = p.lookY * 13;
-  oval(c, x + ir[0] + lx, y + ir[1] + ly, ir[2], ir[3], 0, IRIS); oval(c, x + ir[0] + lx * 0.8 + ir[4], y + ir[1] - ir[3] * 0.53 + ly * 0.8, ir[2] * 0.23, ir[2] * 0.23, 0, '#FFF');
+  const pk = 1 - wow * 0.45;
+  oval(c, x + ir[0] + lx, y + ir[1] + ly, ir[2] * pk, ir[3] * pk, 0, IRIS); oval(c, x + ir[0] + lx * 0.8 + ir[4], y + ir[1] - ir[3] * 0.53 * pk + ly * 0.8, ir[2] * 0.23, ir[2] * 0.23, 0, '#FFF');
   c.restore();
+}
+
+/** Boca en las coordenadas de Mugi; Sumi usa la misma, sin colmillo. */
+export function mouth(c: Ctx, p: Pose, fang: boolean) {
+  const m = p.mouth, dn = (y: number) => 481 + (y - 481) * m;
+  if (m > 0.22) {
+    const w = (1 + (m - 1) * 0.1) * (p.mouthW ?? 1);
+    c.save(); c.translate(775, 0); c.scale(w, 1); c.translate(-775, 0);
+    const lip: Pt[] = [[728, 480, true], [760, 485, false], [795, 480, false], [824, 466, true], [817, dn(510), false], [800, dn(542), false], [775, dn(554), false], [750, dn(540), false], [735, dn(515), false]];
+    c.beginPath(); curve(c, lip); c.fillStyle = '#692A22'; c.fill(); c.save(); c.clip();
+    oval(c, 774, dn(545), 42, 46 * Math.min(1.1, m), 0, '#F58872');
+    if (fang) { c.beginPath(); c.moveTo(800, 479); c.lineTo(818, 470); c.lineTo(812, 494); c.closePath(); c.fillStyle = '#FFF'; c.fill(); }
+    c.restore();
+    c.strokeStyle = INK; c.lineWidth = 12; c.beginPath(); curve(c, lip); c.stroke(); c.restore();
+  } else seam(c, pts('726,474 755,490 795,487 824,464'), 12, INK);
 }
 
 function head(c: Ctx, p: Pose) {
@@ -129,26 +165,17 @@ function head(c: Ctx, p: Pose) {
   eye(c, p, 634, 415, 51, 53, 0, [13, -1, 37, 44, 1]); eye(c, p, 865, 384, 40, 46, -0.12, [-9, 2, 30, 40, -12]);
   c.translate(fx * 0.6, fy * 0.6);
   oval(c, 791, 435, 26, 16, -0.05, INK);
-  const m = p.mouth, dn = (y: number) => 481 + (y - 481) * m;
-  if (m > 0.22) {
-    const w = 1 + (m - 1) * 0.1;
-    c.save(); c.translate(775, 0); c.scale(w, 1); c.translate(-775, 0);
-    const lip: Pt[] = [[728, 480, true], [760, 485, false], [795, 480, false], [824, 466, true], [817, dn(510), false], [800, dn(542), false], [775, dn(554), false], [750, dn(540), false], [735, dn(515), false]];
-    c.beginPath(); curve(c, lip); c.fillStyle = '#692A22'; c.fill(); c.save(); c.clip();
-    oval(c, 774, dn(545), 42, 46 * Math.min(1.1, m), 0, '#F58872');
-    c.beginPath(); c.moveTo(800, 479); c.lineTo(818, 470); c.lineTo(812, 494); c.closePath(); c.fillStyle = '#FFF'; c.fill(); c.restore();
-    c.strokeStyle = INK; c.lineWidth = 12; c.beginPath(); curve(c, lip); c.stroke(); c.restore();
-  } else seam(c, pts('726,474 755,490 795,487 824,464'), 12, INK);
+  mouth(c, p, true);
   c.restore();
   c.beginPath(); curve(c, S.head); c.strokeStyle = INK; c.lineWidth = LINE; c.stroke();
 }
 
-function leg(c: Ctx, hx: number, ax: number, foot: Pt[], toe: [number, number], tuck: number, tilt: number) {
-  const up = tuck * 62, cx = ax, cy = 1105 - up;
+function leg(c: Ctx, hx: number, ax0: number, foot: Pt[], toe: [number, number], tuck: number, tilt: number, step = 0) {
+  const up = tuck * 62, ax = ax0 + step, cx = ax0, cy = 1105 - up;
   return {
     line: () => { c.beginPath(); c.moveTo(hx, 965); c.quadraticCurveTo(hx, 1020 - up * 0.5, ax, 1070 - up); c.lineCap = 'round'; c.strokeStyle = INK; c.lineWidth = 148; c.stroke(); },
     fill: () => { c.beginPath(); c.moveTo(hx, 965); c.quadraticCurveTo(hx, 1020 - up * 0.5, ax, 1070 - up); c.strokeStyle = FUR; c.lineWidth = 148 - LINE * 2; c.stroke(); },
-    foot: () => { c.save(); c.translate(0, -up); turn(c, cx, cy + up, tilt, () => { shape(c, foot, DARK); seam(c, [[toe[0], 1108, false], [toe[0] + 6 * Math.sign(toe[1]), 1124, false], [toe[0] + 2, 1142, false]], 7, INK); }); c.restore(); },
+    foot: () => { c.save(); c.translate(step, -up); turn(c, cx, cy + up, tilt, () => { shape(c, foot, DARK); seam(c, [[toe[0], 1108, false], [toe[0] + 6 * Math.sign(toe[1]), 1124, false], [toe[0] + 2, 1142, false]], 7, INK); }); c.restore(); },
   };
 }
 
@@ -163,7 +190,8 @@ export function drawMugi(c: Ctx, p: Pose, k: number) {
   c.translate(-690, -FLOOR);
   tail(c, p);
   arm(c, 1, 862, 716, p.armR, p.bendR, p.reach);
-  const l = leg(c, 562, 545, S.footL, [505, -1], p.tuck, p.tuck * 0.35), r = leg(c, 792, 778, S.footR, [822, 1], p.tuck * 0.9, -p.tuck * 0.35);
+  const liftL = p.tuck + (p.liftL || 0), liftR = p.tuck * 0.9 + (p.liftR || 0);
+  const l = leg(c, 562, 545, S.footL, [505, -1], liftL, liftL * 0.35, p.stepL), r = leg(c, 792, 778, S.footR, [822, 1], liftR, -p.tuck * 0.35 + (p.liftR || 0) * 0.35, p.stepR);
   l.line(); r.line(); shape(c, S.pelvis, FUR); l.fill(); r.fill(); shape(c, S.belly, CREAM, 0); l.foot(); r.foot();
   shape(c, S.torso, HOODIE); seam(c, S.hem); seam(c, S.pocket);
   arm(c, -1, 545, 706, p.armL, p.bendL, p.reach);

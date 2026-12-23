@@ -72,3 +72,17 @@ Pedido de Andy: más dificultad, contenido, gráficos y movimiento, sin parecers
   original, sin rediseñarlo. `lib/cheer.ts` lleva la coreografía; cola, orejas, cabeza y cordones siguen al
   cuerpo con resortes. Reemplaza la primera versión, que solo giraba el brazo y a Andy le pareció tiesa.
   No tapa botones ni frena el avance. Con animaciones suaves queda asomado y quieto.
+
+# Caricaturas para afinar el oído (23 de diciembre de 2026)
+Pedido de Andy: un video corto de Mugi hablando con Sumi, tipo caricatura, para afinar el oído.
+
+- No es un archivo de video: el audio está grabado y el dibujo se hace en canvas con su reloj (`lib/toon.ts`).
+  Pesa unos 400 KB, se ve nítido en cualquier pantalla y se puede pausar, frenar al 75 % o repetir frase por frase.
+- Sumi ahora también es articulada (`lib/sumi.ts`), calcada de su ilustración, con las mismas poses que Mugi.
+- Las bocas siguen los tiempos reales de cada sonido (`lib/e1-voz.ts`), que salen del mismo sintetizador que las voces.
+- Orden: ver sin subtítulos, responder solo de oído con la imagen tapada y después leer el guion. Al responder se
+  destapa la escena con subtítulos. El título no adelanta ninguna respuesta.
+- 10 XP la primera vez que se llega a 4 de 5. Se guarda en `episodes`, opcional: el progreso anterior sigue valiendo.
+- Voces: VOICEVOX, gratis también para uso comercial si se da crédito («VOICEVOX:白上虎太郎» y «VOICEVOX:四国めたん»).
+  El crédito está al pie de cada caricatura y no se debe quitar. Se graban con `scripts/episodio-audio.py`.
+- El guion lo escribió Claude; falta la revisión de una persona nativa.

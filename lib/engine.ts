@@ -13,6 +13,8 @@ const READABLE_SCHEMAS = [2, 3];
 export const XP_PER_LESSON = 20;
 /** Extra por aprobar una lección en Reto por primera vez. */
 export const XP_RETO = 10;
+/** La primera vez que se entiende una caricatura (80 % o más). */
+export const XP_EPISODE = 10;
 export const PASS = 0.8;
 export const LEVELS: Level[] = ['tranquilo', 'normal', 'reto'];
 /** Intervalos en días por caja (0 = hoy). Ver docs/DECISIONES.md, repaso espaciado. */
@@ -287,6 +289,7 @@ export function validateState(input: unknown): State {
     motion: p.motion === 'suave' ? 'suave' : 'completo',
   };
   if (isObj(o.activity)) for (const [k, v] of Object.entries(o.activity)) if (isDay(k) && Number.isFinite(+(v as number)) && +(v as number) > 0) s.activity[k] = Math.round(+(v as number));
+  if (isObj(o.episodes)) for (const [k, v] of Object.entries(o.episodes)) if (/^e\d+$/.test(k) && isObj(v) && isDay(v.last) && Number.isFinite(v.best)) (s.episodes = s.episodes || {})[k] = { best: Math.max(0, Math.round(v.best as number)), last: v.last };
   s.session = isObj(o.session) && Array.isArray(o.session.steps) ? (o.session as unknown as Session) : null;
   s.updatedAt = typeof o.updatedAt === 'string' ? o.updatedAt : null;
   if (o.migratedFrom) s.migratedFrom = String(o.migratedFrom);
@@ -571,6 +574,15 @@ export function answerStep(state: State, sess: Session, idx: Index, correct: boo
   touchDay(state, today);
   countActivity(state, today);
   return state;
+}
+/** Cierra las preguntas de una caricatura. Devuelve el XP ganado: solo la primera vez que se llega al 80 %. */
+export function finishEpisode(state: State, id: string, right: number, total: number, today: string): number {
+  const all = (state.episodes = state.episodes || {}), before = all[id]?.best || 0, need = PASS * total;
+  all[id] = { best: Math.max(before, right), last: today };
+  const xp = right >= need && before < need ? XP_EPISODE : 0;
+  state.xp += xp;
+  touchDay(state, today);
+  return xp;
 }
 /** Respuestas por día para la meta diaria; se guardan los últimos 60 días. */
 export function countActivity(state: State, today: string) {

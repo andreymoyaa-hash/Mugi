@@ -12,7 +12,7 @@ const NAV: { page: Page; label: string; icon: IconName }[] = [
   { page: 'progreso', label: 'Progreso', icon: 'progress' },
 ];
 /* La lección y la práctica pertenecen a Curso en la navegación. */
-const section = (p: Page): Page => (p === 'leccion' || p === 'practica' || p === 'resultado' ? 'curso' : p);
+const section = (p: Page): Page => (p === 'leccion' || p === 'practica' || p === 'resultado' ? 'curso' : p === 'episodio' ? 'repasar' : p);
 
 function NavList({ onPick }: { onPick?: () => void }) {
   const { route } = useApp();

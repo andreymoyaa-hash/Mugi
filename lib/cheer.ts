@@ -4,9 +4,9 @@ import { REST, type Pose } from './mugi.ts';
 
 export type Tier = 1 | 2 | 3;
 type Ease = 'in' | 'out' | 'io' | 'back';
-type Key = [t: number, v: number, ease?: Ease];
+export type Key = [t: number, v: number, ease?: Ease];
 const ease = (e: Ease | undefined, u: number) => e === 'in' ? u * u : e === 'out' ? 1 - (1 - u) * (1 - u) : e === 'back' ? 1 + 2.7 * (u - 1) ** 3 + 1.7 * (u - 1) ** 2 : u * u * (3 - 2 * u);
-function track(t: number, k: Key[]) {
+export function track(t: number, k: Key[]) {
   if (t <= k[0][0]) return k[0][1];
   for (let i = 1; i < k.length; i++) if (t < k[i][0]) { const a = k[i - 1], b = k[i]; return a[1] + (b[1] - a[1]) * ease(b[2], (t - a[0]) / (b[0] - a[0])); }
   return k[k.length - 1][1];
@@ -92,19 +92,21 @@ interface Spring { x: number; v: number }
 const pull = (s: Spring, to: number, k: number, d: number, dt: number) => { s.v += ((to - s.x) * k - s.v * d) * dt; s.x += s.v * dt; return s.x; };
 const STEP = 1 / 120;
 
-/** Avanza la simulación a paso fijo: el mismo instante da siempre la misma pose. */
-export function createCheer(tier: Tier) {
-  const s = (): Spring => ({ x: 0, v: 0 });
-  const tail = s(), curl = s(), ear = s(), earY = s(), str = s(), hx = s(), hy = s(), aL: Spring = { x: 60, v: 0 }, aR: Spring = { x: 60, v: 0 };
+export const createCheer = (tier: Tier) => follow((t) => target(t, tier));
+
+/** Inercia de cualquier coreografía: avanza a paso fijo desde t0, así el mismo instante da siempre la misma pose. */
+export function follow(goal: (t: number) => Pose, t0 = 0) {
+  const first = goal(t0), s = (): Spring => ({ x: 0, v: 0 });
+  const tail = s(), curl = s(), ear = s(), earY = s(), str = s(), hx = s(), hy = s(), aL: Spring = { x: first.armL, v: 0 }, aR: Spring = { x: first.armR, v: 0 };
   /* Estos valores cambian de golpe entre una parte y otra; un resorte sin rebote une las partes. */
-  const soft = (['x', 'lean', 'headR', 'bendL', 'bendR', 'reach', 'tuck', 'squash'] as const).map((key) => ({ key, s: { x: target(0, tier)[key], v: 0 } as Spring }));
-  let n = 0, last = target(0, tier), pose = last;
+  const soft = (['x', 'lean', 'headR', 'bendL', 'bendR', 'reach', 'tuck', 'squash'] as const).map((key) => ({ key, s: { x: first[key], v: 0 } as Spring }));
+  let n = 0, last = first, pose = last;
   return (t: number): Pose => {
-    for (; n * STEP < t; n++) {
-      const q = target(n * STEP, tier), top = 600;
+    for (; t0 + n * STEP < t; n++) {
+      const q = goal(t0 + n * STEP), top = 600;
       for (const f of soft) { const w = f.key === 'squash' ? 60 : 28; q[f.key] = pull(f.s, q[f.key], w * w, w * 2, STEP); }
       /* Velocidad del cuerpo a la altura de los hombros, contando la inclinación. */
-      const vx = (q.x + q.lean * top - last.x - last.lean * top) / STEP, vy = (q.y - last.y) / STEP;
+      const vx = (q.x + q.lean * top - last.x - last.lean * top) / STEP + (q.wind || 0), vy = (q.y - last.y) / STEP;
       const cx = Math.max(-2200, Math.min(2200, vx)), cy = Math.max(-3800, Math.min(3800, vy));
       last = q;
       const r = { ...q };

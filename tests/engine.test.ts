@@ -3,8 +3,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { content as C } from '../lib/content.ts';
 import * as E from '../lib/engine.ts';
-import { createCheer, plan, target } from '../lib/cheer.ts';
+import { createCheer, follow, plan, target } from '../lib/cheer.ts';
 import { PARTICLE_NOTE } from '../lib/extra.ts';
+import { EPISODES, span } from '../lib/episodes.ts';
+import { _test } from '../lib/toon.ts';
 
 const idx = E.indexContent(C);
 const T = '2026-12-20';
@@ -295,5 +297,46 @@ test('la coreografía de Mugi aterriza, no da tirones y siempre termina asomado'
     }
     assert.ok(prev.grip === 1 && prev.y < -600 && prev.joy === 0);
     assert.deepEqual(again(P.hide + 1), createCheer(tier)(P.hide + 1));
+  }
+});
+
+test('caricaturas: tiempos, preguntas y XP una sola vez', () => {
+  for (const ep of EPISODES) {
+    ep.lines.forEach((l, i) => {
+      assert.ok(l.end > l.at && l.end < ep.duration, ep.id + ' ' + l.id);
+      if (i) assert.ok(l.at > ep.lines[i - 1].end, 'las frases no se pisan: ' + l.id);
+      l.sounds.forEach(([at, c, v]) => assert.ok(at + c + v <= l.end - l.at + 0.05, 'sonido dentro de la frase ' + l.id));
+    });
+    ep.questions.forEach((q) => {
+      assert.equal(q.opts.filter((o) => o.ok).length, 1, q.prompt);
+      const [a, b] = span(ep, q.from, q.to); assert.ok(a < b);
+      const jp = /[\u3040-\u30ff\u4e00-\u9fff]/; q.opts.forEach((o) => { assert.ok(o.fb); assert.equal(jp.test(o.t), !!q.jp); });
+    });
+  }
+  const s = E.emptyState();
+  assert.equal(E.finishEpisode(s, 'e1', 3, 5, T), 0);
+  assert.equal(E.finishEpisode(s, 'e1', 4, 5, T), E.XP_EPISODE);
+  assert.equal(E.finishEpisode(s, 'e1', 5, 5, T), 0);
+  assert.equal(s.xp, E.XP_EPISODE); assert.deepEqual(s.days, [T]);
+  const back = E.validateState(JSON.parse(JSON.stringify(s)));
+  assert.deepEqual(back.episodes, { e1: { best: 5, last: T } });
+  assert.equal(E.validateState(JSON.parse(JSON.stringify(E.emptyState()))).episodes, undefined);
+});
+
+test('caricatura: Mugi y Sumi se mueven sin saltos y hablan solo en su turno', () => {
+  const { mugiGoal, sumiGoal, mouthAt, MUGI, SUMI } = _test, ep = EPISODES[0];
+  for (const goal of [mugiGoal, sumiGoal]) {
+    const step = follow(goal); let prev = step(0);
+    for (let t = 1 / 60; t < ep.duration; t += 1 / 60) {
+      const p = step(t);
+      for (const [k, v] of Object.entries(p)) assert.ok(Number.isFinite(v), k + ' en ' + t);
+      assert.ok(Math.abs(p.y - prev.y) < 60 && Math.abs(p.armR - prev.armR) < 25 && Math.abs(p.armL - prev.armL) < 25, 'salto brusco en ' + t.toFixed(2));
+      prev = p;
+    }
+  }
+  for (const l of ep.lines) {
+    const mine = l.who === 'mugi' ? MUGI : SUMI, other = l.who === 'mugi' ? SUMI : MUGI;
+    let top = 0; for (let t = l.at; t < l.end; t += 0.02) { top = Math.max(top, mouthAt(t, mine)[0]); assert.ok(mouthAt(t, other)[0] < 0.1, l.id); }
+    assert.ok(top > 0.6, 'abre la boca en ' + l.id);
   }
 });
