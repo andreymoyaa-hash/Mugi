@@ -67,3 +67,6 @@ Pedido de Andy: más dificultad, contenido, gráficos y movimiento, sin parecers
   siendo los del paquete de diseño.
 - Movimiento continuo solo en el paisaje; los personajes entran una vez. «Ajustes → Movimiento: Suaves»
   y la preferencia del sistema lo apagan.
+- Mugi se asoma tras el boleto y festeja a las 3, 5 y 10 aciertos seguidos, y luego cada cinco (`cheerFor`).
+  `Cheer.tsx` recorta la ilustración original en capas para mover el brazo; no es un dibujo nuevo. No tapa
+  botones ni frena el avance, y con animaciones suaves se queda quieto.

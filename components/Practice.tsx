@@ -5,6 +5,7 @@ import { PARTICLE_NOTE } from '@/lib/extra';
 import { SCENE_BG } from '@/lib/scenery';
 import type { Item, Session, Step } from '@/lib/types';
 import { Art } from './Art';
+import { Cheer } from './Cheer';
 import { GapStep, OrderStep, PairsStep } from './Exercises';
 import { Icon } from './Icon';
 import { AudioButton, HideFurigana, JapaneseText } from './Japanese';
@@ -88,7 +89,7 @@ export function Practice() {
       {ui.answered && step.kind !== 'line' && (
         <Feedback refEl={fbRef} s={s} step={step} ui={ui} next={next} isLast={isLast} />
       )}
-      <p className="sr" aria-live="polite">{ui.answered ? (ui.correct ? 'Correcto' : 'Incorrecto') : ''}</p>
+      <p className="sr" aria-live="polite">{ui.answered ? (ui.correct ? 'Correcto' + (!step.retry && E.cheerFor(s.combo || 0) ? `, ${s.combo} seguidas` : '') : 'Incorrecto') : ''}</p>
     </div>
   );
 }
@@ -261,6 +262,8 @@ function Bubble({ who, jp, kana, es, auto, open, toggle }: { who: 'staff' | 'you
 function Feedback({ refEl, s, step, ui, next, isLast }: { refEl: React.RefObject<HTMLDivElement | null>; s: Session; step: Step; ui: Ui; next: () => void; isLast: boolean }) {
   const { idx } = useApp();
   const ok = !!ui.correct;
+  /* Los reintentos no suman a la racha, así que tampoco repiten el festejo. */
+  const cheer = ok && !step.retry ? E.cheerFor(s.combo || 0) : 0;
   let title: string, body: React.ReactNode, audioKana: string | undefined;
   if (step.kind === 'pairs') {
     const bad = (ui.failedIds || []).map((id) => idx.items[id]);
@@ -296,10 +299,12 @@ function Feedback({ refEl, s, step, ui, next, isLast }: { refEl: React.RefObject
   }
   return (
     <div className={'feedback ' + (ok ? 'ok' : 'no')} ref={refEl} tabIndex={-1} role="region" aria-label={title}>
+      <div className="tk-wrap">
+      {cheer > 0 && <Cheer tier={cheer as 1 | 2 | 3} combo={s.combo || 0} />}
       <div className="ticket">
         <div className="tk-stub" aria-hidden="true"><span className="tk-mark" lang="ja">{ok ? '正' : '再'}</span><Icon name={ok ? 'check' : 'review'} size={20} /></div>
         <div className="tk-main">
-          <div className="fb-head"><strong>{title}</strong>{ok && <span className="fb-mugi" aria-hidden="true"><Art name="mugi" sizes="72px" /></span>}</div>
+          <div className="fb-head"><strong>{title}</strong>{ok && !cheer && <span className="fb-mugi" aria-hidden="true"><Art name="mugi" sizes="72px" /></span>}</div>
           <div className="fb-body">{body}</div>
           <div className="row">
             {audioKana && <AudioButton kana={audioKana} />}
@@ -307,6 +312,7 @@ function Feedback({ refEl, s, step, ui, next, isLast }: { refEl: React.RefObject
           </div>
         </div>
         <p className="sr">Paso {s.i + 1} de {s.steps.length}</p>
+      </div>
       </div>
     </div>
   );

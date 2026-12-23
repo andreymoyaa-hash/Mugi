@@ -275,3 +275,7 @@ test('dictado: acepta rōmaji, kana y kanji', () => {
   assert.equal(E.checkTyped(idx.items['v:パンをたべます'], 'pan wo tabemasu').ok, true);
   assert.equal(E.checkTyped(it, '日本語のメニューはありますか').ok, false);
 });
+
+test('Mugi festeja a las 3, 5 y 10 seguidas, y luego cada cinco', () => {
+  assert.deepEqual(Array.from({ length: 21 }, (_, n) => E.cheerFor(n)), [0, 0, 0, 1, 0, 2, 0, 0, 0, 0, 3, 0, 0, 0, 0, 3, 0, 0, 0, 0, 3]);
+});

@@ -545,6 +545,9 @@ export function practicable(state: State, idx: Index): string[] {
 
 /** Registra una respuesta en la sesión y en el repaso. Un fallo vuelve una vez al final, sin puntuar,
  * y no cambia el repaso: el ítem sigue en «Errores» hasta acertarlo en otra pasada. */
+/** Festejo de Mugi por aciertos seguidos: 1 a las 3, 2 a las 5 y 3 cada cinco desde las 10. 0 = sin festejo. */
+export const cheerFor = (combo: number): 0 | 1 | 2 | 3 => (combo === 3 ? 1 : combo === 5 ? 2 : combo >= 10 && combo % 5 === 0 ? 3 : 0);
+
 export function answerStep(state: State, sess: Session, idx: Index, correct: boolean, today: string, hinted?: boolean, failedIds: string[] = []): State {
   const step = sess.steps[sess.i];
   if (!step.retry && step.kind !== 'line' && correct) sess.right++;
