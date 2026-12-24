@@ -1,0 +1,50 @@
+{
+ "id": "location-024-parque-de-ueno",
+ "chapter": 24,
+ "region": "Tokio",
+ "name": "Parque de Ueno",
+ "name_ja": "上野公園",
+ "real_place": true,
+ "summary": "Gran parque de Tokio con museos, un camino de cientos de cerezos y el estanque Shinobazu cubierto de lotos en verano, con el salón octogonal de Benten-dō en su isla.",
+ "research": [
+  "Uno de los lugares más populares de Tokio para el hanami",
+  "Estanque Shinobazu con lotos de verano",
+  "Benten-dō: salón octogonal en una isla del estanque"
+ ],
+ "references": [
+  {
+   "title": "Japan Guide · Ueno Park",
+   "url": "https://japan-guide.com/e/e3019.html"
+  },
+  {
+   "title": "Japan Travel · Shinobazu Pond",
+   "url": "https://www.japan.travel/en/spot/1673/"
+  },
+  {
+   "title": "Lonely Planet · Shinobazu-ike",
+   "url": "https://www.lonelyplanet.com/points-of-interest/shinobazu-ike/1553198"
+  }
+ ],
+ "vocab": [
+  [
+   "花",
+   "はな",
+   "flor"
+  ],
+  [
+   "池",
+   "いけ",
+   "estanque"
+  ],
+  [
+   "森",
+   "もり",
+   "bosque"
+  ],
+  [
+   "公園",
+   "こうえん",
+   "parque"
+  ]
+ ]
+}

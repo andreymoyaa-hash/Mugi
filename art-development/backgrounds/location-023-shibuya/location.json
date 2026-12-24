@@ -1,0 +1,50 @@
+{
+ "id": "location-023-shibuya",
+ "chapter": 23,
+ "region": "Tokio",
+ "name": "Shibuya",
+ "name_ja": "渋谷",
+ "real_place": true,
+ "summary": "El cruce peatonal en diagonal más famoso del mundo, rodeado de pantallas gigantes, el puente del tren y la estatua del perro Hachikō junto a la estación.",
+ "research": [
+  "Scramble Crossing: los semáforos detienen todo el tráfico y se cruza en todas direcciones",
+  "Estatua de bronce de Hachikō, punto de encuentro",
+  "Pantallas de video gigantes en las fachadas"
+ ],
+ "references": [
+  {
+   "title": "Japan Travel · Shibuya Crossing",
+   "url": "https://www.japan.travel/en/spot/2177/"
+  },
+  {
+   "title": "Go Tokyo · Shibuya",
+   "url": "https://www.gotokyo.org/en/spot/86/"
+  },
+  {
+   "title": "Time Out · Hachiko Square",
+   "url": "https://www.timeout.com/tokyo/attractions/hachiko-square"
+  }
+ ],
+ "vocab": [
+  [
+   "道",
+   "みち",
+   "camino, calle"
+  ],
+  [
+   "渡る",
+   "わたる",
+   "cruzar"
+  ],
+  [
+   "犬",
+   "いぬ",
+   "perro"
+  ],
+  [
+   "駅",
+   "えき",
+   "estación"
+  ]
+ ]
+}

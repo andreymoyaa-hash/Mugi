@@ -1,0 +1,153 @@
+{
+ "title": "Atardecer en la pagoda",
+ "style": "premium",
+ "time": "atardecer",
+ "weather": "primavera",
+ "description": "Pagoda de cinco pisos y salón al atardecer, faroles animados y pétalos de cerezo.",
+ "location": "location-021-asakusa-senso-ji",
+ "proposal": "E",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "11_atmosfera"
+ ],
+ "animations": [
+  {
+   "name": "farol",
+   "file": "layers/12_anim_farol.png",
+   "frames": 4,
+   "frameW": 40,
+   "frameH": 40,
+   "fps": 4,
+   "pos": [
+    26,
+    118
+   ]
+  }
+ ],
+ "palette": [
+  "#362A2A",
+  "#2A365A",
+  "#4E4E4E",
+  "#964236",
+  "#5A5A7E",
+  "#7E6666",
+  "#DE4E2A",
+  "#BA5A4E",
+  "#8A7E8A",
+  "#C67E66",
+  "#EA725A",
+  "#A296A2",
+  "#BAAE96",
+  "#D2A2AE",
+  "#F6AE72",
+  "#EAD2BA"
+ ],
+ "unique_colors": 57,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "suelo transitable"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    563,
+    130,
+    614,
+    210
+   ],
+   "note": "hacia el salón principal"
+  }
+ },
+ "mugi_preview_x_2x": 600,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 17,
+   "fidelidad": 15,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 75,
+  "notes": "Pagoda y salón al atardecer con faroles animados; la recomendada.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

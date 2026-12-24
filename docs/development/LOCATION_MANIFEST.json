@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:06:30.700773+00:00",
+ "updated": "2026-12-24T09:24:59.856274+00:00",
  "source": "Mapa del viaje enviado por Andy (24 dic 2026) + estación ficticia Asagao del demo",
  "locations": [
   {
@@ -1087,7 +1087,50 @@
    "region": "Tokio",
    "name": "Asakusa y Sensō-ji",
    "name_ja": "浅草・浅草寺",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "El templo más antiguo de Tokio: la puerta Kaminarimon con su gran farol rojo, la calle de tiendas Nakamise, la puerta Hōzōmon, la pagoda de cinco pisos y la torre Skytree a lo lejos.",
+   "research": [
+    "Kaminarimon con el farol rojo 雷門 y los guardianes del viento y el trueno",
+    "Nakamise: unas 90 tiendas de recuerdos y dulces hasta Hōzōmon",
+    "Incensario frente al salón principal; pagoda de cinco pisos"
+   ],
+   "references": [
+    {
+     "title": "MLIT · calle Nakamise",
+     "url": "https://www.mlit.go.jp/tagengo-db/en/R1-01375.html"
+    },
+    {
+     "title": "Japan Travel · Sensō-ji",
+     "url": "https://www.japan.travel/en/spot/1691/"
+    },
+    {
+     "title": "Lonely Planet · Sensō-ji",
+     "url": "https://www.lonelyplanet.com/points-of-interest/senso-ji/396343"
+    }
+   ],
+   "vocab": [
+    [
+     "門",
+     "もん",
+     "puerta"
+    ],
+    [
+     "寺",
+     "てら",
+     "templo"
+    ],
+    [
+     "雷",
+     "かみなり",
+     "trueno"
+    ],
+    [
+     "入口",
+     "いりぐち",
+     "entrada"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-022-akihabara",
@@ -1095,7 +1138,50 @@
    "region": "Tokio",
    "name": "Akihabara",
    "name_ja": "秋葉原",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Barrio de electrónica y cultura pop: edificios estrechos cubiertos de letreros verticales, vías elevadas con trenes amarillos y la avenida Chūō-dōri.",
+   "research": [
+    "Electric Town: tiendas de electrónica, juegos y anime en edificios altos y angostos",
+    "Letreros verticales de colores en las fachadas",
+    "Vías elevadas de JR cruzando el barrio"
+   ],
+   "references": [
+    {
+     "title": "Go Tokyo · Akihabara",
+     "url": "https://www.gotokyo.org/en/spot/55/index.html"
+    },
+    {
+     "title": "Lonely Planet · Akihabara",
+     "url": "https://www.lonelyplanet.com/articles/tokyo-the-allure-of-akihabara"
+    },
+    {
+     "title": "Wikivoyage · Akihabara",
+     "url": "https://en.wikivoyage.org/wiki/Tokyo/Akihabara"
+    }
+   ],
+   "vocab": [
+    [
+     "電気",
+     "でんき",
+     "electricidad"
+    ],
+    [
+     "電車",
+     "でんしゃ",
+     "tren"
+    ],
+    [
+     "駅",
+     "えき",
+     "estación"
+    ],
+    [
+     "出口",
+     "でぐち",
+     "salida"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-023-shibuya",
@@ -1103,7 +1189,50 @@
    "region": "Tokio",
    "name": "Shibuya",
    "name_ja": "渋谷",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "El cruce peatonal en diagonal más famoso del mundo, rodeado de pantallas gigantes, el puente del tren y la estatua del perro Hachikō junto a la estación.",
+   "research": [
+    "Scramble Crossing: los semáforos detienen todo el tráfico y se cruza en todas direcciones",
+    "Estatua de bronce de Hachikō, punto de encuentro",
+    "Pantallas de video gigantes en las fachadas"
+   ],
+   "references": [
+    {
+     "title": "Japan Travel · Shibuya Crossing",
+     "url": "https://www.japan.travel/en/spot/2177/"
+    },
+    {
+     "title": "Go Tokyo · Shibuya",
+     "url": "https://www.gotokyo.org/en/spot/86/"
+    },
+    {
+     "title": "Time Out · Hachiko Square",
+     "url": "https://www.timeout.com/tokyo/attractions/hachiko-square"
+    }
+   ],
+   "vocab": [
+    [
+     "道",
+     "みち",
+     "camino, calle"
+    ],
+    [
+     "渡る",
+     "わたる",
+     "cruzar"
+    ],
+    [
+     "犬",
+     "いぬ",
+     "perro"
+    ],
+    [
+     "駅",
+     "えき",
+     "estación"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-024-parque-de-ueno",
@@ -1111,7 +1240,50 @@
    "region": "Tokio",
    "name": "Parque de Ueno",
    "name_ja": "上野公園",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Gran parque de Tokio con museos, un camino de cientos de cerezos y el estanque Shinobazu cubierto de lotos en verano, con el salón octogonal de Benten-dō en su isla.",
+   "research": [
+    "Uno de los lugares más populares de Tokio para el hanami",
+    "Estanque Shinobazu con lotos de verano",
+    "Benten-dō: salón octogonal en una isla del estanque"
+   ],
+   "references": [
+    {
+     "title": "Japan Guide · Ueno Park",
+     "url": "https://japan-guide.com/e/e3019.html"
+    },
+    {
+     "title": "Japan Travel · Shinobazu Pond",
+     "url": "https://www.japan.travel/en/spot/1673/"
+    },
+    {
+     "title": "Lonely Planet · Shinobazu-ike",
+     "url": "https://www.lonelyplanet.com/points-of-interest/shinobazu-ike/1553198"
+    }
+   ],
+   "vocab": [
+    [
+     "花",
+     "はな",
+     "flor"
+    ],
+    [
+     "池",
+     "いけ",
+     "estanque"
+    ],
+    [
+     "森",
+     "もり",
+     "bosque"
+    ],
+    [
+     "公園",
+     "こうえん",
+     "parque"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-025-estacion-de-tokio",
@@ -1119,7 +1291,50 @@
    "region": "Tokio",
    "name": "Estación de Tokio",
    "name_ja": "東京駅",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Final del viaje: el edificio de ladrillo rojo de Marunouchi (1914), restaurado en 2012 con sus dos cúpulas, frente a los rascacielos, y los andenes del tren bala.",
+   "research": [
+    "Edificio Marunouchi de ladrillo rojo con franjas blancas, diseñado por Tatsuno Kingo y abierto en 1914",
+    "Las cúpulas sur y norte reconstruidas en la restauración de 2012",
+    "Terminal del Shinkansen; rascacielos de Marunouchi alrededor"
+   ],
+   "references": [
+    {
+     "title": "GLTJP · Marunouchi Station Building",
+     "url": "https://www.gltjp.com/en/directory/item/12405/"
+    },
+    {
+     "title": "Tobunken · restauración del edificio Marunouchi",
+     "url": "https://www.tobunken.go.jp/materials/nenshi-en/1018111.html"
+    },
+    {
+     "title": "Lonely Planet · Tokyo Station",
+     "url": "https://www.lonelyplanet.com/pois/1308223"
+    }
+   ],
+   "vocab": [
+    [
+     "駅",
+     "えき",
+     "estación"
+    ],
+    [
+     "電車",
+     "でんしゃ",
+     "tren"
+    ],
+    [
+     "出口",
+     "でぐち",
+     "salida"
+    ],
+    [
+     "東京",
+     "とうきょう",
+     "Tokio"
+    ]
+   ],
+   "status": "completada"
   }
  ]
 }

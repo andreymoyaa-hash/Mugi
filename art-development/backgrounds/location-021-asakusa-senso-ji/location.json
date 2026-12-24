@@ -1,0 +1,50 @@
+{
+ "id": "location-021-asakusa-senso-ji",
+ "chapter": 21,
+ "region": "Tokio",
+ "name": "Asakusa y Sensō-ji",
+ "name_ja": "浅草・浅草寺",
+ "real_place": true,
+ "summary": "El templo más antiguo de Tokio: la puerta Kaminarimon con su gran farol rojo, la calle de tiendas Nakamise, la puerta Hōzōmon, la pagoda de cinco pisos y la torre Skytree a lo lejos.",
+ "research": [
+  "Kaminarimon con el farol rojo 雷門 y los guardianes del viento y el trueno",
+  "Nakamise: unas 90 tiendas de recuerdos y dulces hasta Hōzōmon",
+  "Incensario frente al salón principal; pagoda de cinco pisos"
+ ],
+ "references": [
+  {
+   "title": "MLIT · calle Nakamise",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R1-01375.html"
+  },
+  {
+   "title": "Japan Travel · Sensō-ji",
+   "url": "https://www.japan.travel/en/spot/1691/"
+  },
+  {
+   "title": "Lonely Planet · Sensō-ji",
+   "url": "https://www.lonelyplanet.com/points-of-interest/senso-ji/396343"
+  }
+ ],
+ "vocab": [
+  [
+   "門",
+   "もん",
+   "puerta"
+  ],
+  [
+   "寺",
+   "てら",
+   "templo"
+  ],
+  [
+   "雷",
+   "かみなり",
+   "trueno"
+  ],
+  [
+   "入口",
+   "いりぐち",
+   "entrada"
+  ]
+ ]
+}

@@ -1300,5 +1300,315 @@
    ],
    "n": "Ocaso con vapor cálido y góndolas animadas; la recomendada."
   }
+ },
+ "location-021-asakusa-senso-ji": {
+  "a": {
+   "s": [
+    16,
+    15,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Kaminarimon con el farol 雷門, tiendas, pagoda y torre lejana; techo y frente de la puerta simplificados."
+  },
+  "b": {
+   "s": [
+    16,
+    14,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Nakamise encendida bajo la lluvia con reflejos; la fila de tiendas es repetitiva."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Relámpago de tinta que escribe かみなり; puerta oscura con poco detalle."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Recorrido completo puerta, tiendas, incensario y salón; arquitectura pequeña para el ancho."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Pagoda y salón al atardecer con faroles animados; la recomendada."
+  }
+ },
+ "location-022-akihabara": {
+  "a": {
+   "s": [
+    16,
+    15,
+    11,
+    12,
+    6,
+    7,
+    5
+   ],
+   "n": "Letreros verticales, vitrinas, vía elevada y cartel 秋葉原; algunos letreros cortan la palabra."
+  },
+  "b": {
+   "s": [
+    17,
+    14,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Neón con lluvia y reflejos; edificios con ventanas uniformes."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    10,
+    11,
+    7,
+    9,
+    4
+   ],
+   "n": "Letreros apagados que se reescriben en kana; buena idea educativa."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Toldos y escalera como plataformas; toldos finos."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Crepúsculo violeta con tren iluminado y letrero animado; la recomendada."
+  }
+ },
+ "location-023-shibuya": {
+  "a": {
+   "s": [
+    15,
+    15,
+    11,
+    12,
+    6,
+    6,
+    5
+   ],
+   "n": "Pantallas, puente del tren y Hachikō; el cruce diagonal se lee poco a esta altura."
+  },
+  "b": {
+   "s": [
+    16,
+    14,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Paraguas de colores bajo la lluvia y reflejos; empata con E."
+  },
+  "c": {
+   "s": [
+    14,
+    12,
+    10,
+    12,
+    7,
+    8,
+    4
+   ],
+   "n": "Franjas que se levantan como puentes de tinta; trazos delgados."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Semáforo interactivo, cruce como arena y paso elevado; fondo plano."
+  },
+  "e": {
+   "s": [
+    16,
+    14,
+    11,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Pantalla animada que cambia de palabra al anochecer; la recomendada por funcionar mejor en juego, multitud esquemática."
+  }
+ },
+ "location-024-parque-de-ueno": {
+  "a": {
+   "s": [
+    16,
+    15,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Túnel de cerezos con farolillos; el museo queda tapado por los árboles."
+  },
+  "b": {
+   "s": [
+    16,
+    15,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Estanque de lotos con Benten-dō y la ciudad detrás; buena lectura del lugar."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Lotos que se abren como kana はすのはな con luciérnagas; fondo oscuro."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    7,
+    5
+   ],
+   "n": "Saltos sobre hojas de loto hasta la isla; ritmo de nivel claro."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Hanami de noche con faroles, luna y pétalos animados; la recomendada."
+  }
+ },
+ "location-025-estacion-de-tokio": {
+  "a": {
+   "s": [
+    16,
+    16,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Fachada de ladrillo con dos cúpulas y rascacielos; cúpulas simplificadas."
+  },
+  "b": {
+   "s": [
+    17,
+    15,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Ventanas encendidas, cúpulas iluminadas y nieve; reflejo convincente."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    10,
+    11,
+    7,
+    9,
+    4
+   ],
+   "n": "Arco de kana de todo el viaje: buen cierre narrativo; fachada desteñida plana."
+  },
+  "d": {
+   "s": [
+    15,
+    14,
+    10,
+    14,
+    6,
+    7,
+    5
+   ],
+   "n": "Plaza, torniquetes, letrero とうきょう y tren bala como salida final; interior simple."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Atardecer de despedida con ventanas animadas; la recomendada."
+  }
  }
 }

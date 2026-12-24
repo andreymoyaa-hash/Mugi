@@ -1,0 +1,50 @@
+{
+ "id": "location-025-estacion-de-tokio",
+ "chapter": 25,
+ "region": "Tokio",
+ "name": "Estación de Tokio",
+ "name_ja": "東京駅",
+ "real_place": true,
+ "summary": "Final del viaje: el edificio de ladrillo rojo de Marunouchi (1914), restaurado en 2012 con sus dos cúpulas, frente a los rascacielos, y los andenes del tren bala.",
+ "research": [
+  "Edificio Marunouchi de ladrillo rojo con franjas blancas, diseñado por Tatsuno Kingo y abierto en 1914",
+  "Las cúpulas sur y norte reconstruidas en la restauración de 2012",
+  "Terminal del Shinkansen; rascacielos de Marunouchi alrededor"
+ ],
+ "references": [
+  {
+   "title": "GLTJP · Marunouchi Station Building",
+   "url": "https://www.gltjp.com/en/directory/item/12405/"
+  },
+  {
+   "title": "Tobunken · restauración del edificio Marunouchi",
+   "url": "https://www.tobunken.go.jp/materials/nenshi-en/1018111.html"
+  },
+  {
+   "title": "Lonely Planet · Tokyo Station",
+   "url": "https://www.lonelyplanet.com/pois/1308223"
+  }
+ ],
+ "vocab": [
+  [
+   "駅",
+   "えき",
+   "estación"
+  ],
+  [
+   "電車",
+   "でんしゃ",
+   "tren"
+  ],
+  [
+   "出口",
+   "でぐち",
+   "salida"
+  ],
+  [
+   "東京",
+   "とうきょう",
+   "Tokio"
+  ]
+ ]
+}

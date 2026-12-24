@@ -1,0 +1,50 @@
+{
+ "id": "location-022-akihabara",
+ "chapter": 22,
+ "region": "Tokio",
+ "name": "Akihabara",
+ "name_ja": "秋葉原",
+ "real_place": true,
+ "summary": "Barrio de electrónica y cultura pop: edificios estrechos cubiertos de letreros verticales, vías elevadas con trenes amarillos y la avenida Chūō-dōri.",
+ "research": [
+  "Electric Town: tiendas de electrónica, juegos y anime en edificios altos y angostos",
+  "Letreros verticales de colores en las fachadas",
+  "Vías elevadas de JR cruzando el barrio"
+ ],
+ "references": [
+  {
+   "title": "Go Tokyo · Akihabara",
+   "url": "https://www.gotokyo.org/en/spot/55/index.html"
+  },
+  {
+   "title": "Lonely Planet · Akihabara",
+   "url": "https://www.lonelyplanet.com/articles/tokyo-the-allure-of-akihabara"
+  },
+  {
+   "title": "Wikivoyage · Akihabara",
+   "url": "https://en.wikivoyage.org/wiki/Tokyo/Akihabara"
+  }
+ ],
+ "vocab": [
+  [
+   "電気",
+   "でんき",
+   "electricidad"
+  ],
+  [
+   "電車",
+   "でんしゃ",
+   "tren"
+  ],
+  [
+   "駅",
+   "えき",
+   "estación"
+  ],
+  [
+   "出口",
+   "でぐち",
+   "salida"
+  ]
+ ]
+}

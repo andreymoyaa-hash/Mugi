@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:06:30.700773+00:00",
+ "updated": "2026-12-24T09:24:59.856274+00:00",
  "order": "por capítulo; cada localización = 5 propuestas A–E + variantes sin tinta y restaurada",
  "tasks": [
   {
@@ -217,50 +217,50 @@
    "chapter": 21,
    "region": "Tokio",
    "name": "Asakusa y Sensō-ji",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_tokyo.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-022-akihabara",
    "chapter": 22,
    "region": "Tokio",
    "name": "Akihabara",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_tokyo.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-023-shibuya",
    "chapter": 23,
    "region": "Tokio",
    "name": "Shibuya",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_tokyo.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-024-parque-de-ueno",
    "chapter": 24,
    "region": "Tokio",
    "name": "Parque de Ueno",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_tokyo2.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-025-estacion-de-tokio",
    "chapter": 25,
    "region": "Tokio",
    "name": "Estación de Tokio",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_tokyo2.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "transition",

@@ -5,7 +5,7 @@ Guía corta para cualquier agente (Claude, ChatGPT u otro) que continúe el proy
 ## Qué hay en este repositorio
 - `app/`, `components/`, `lib/`: app web de lecciones (Next.js, exportación estática). No tocar al trabajar en arte.
 - `art-development/`: propuestas de fondos del juego de plataformas/RPG (rama `dev/background-art`). Nada de aquí está integrado al juego.
-- `docs/development/`: estado del proyecto y continuidad. **Leer primero `docs/development/RESUME.md`.**
+- `docs/development/`: estado del proyecto y continuidad. **Leer primero `docs/development/RESUME.md`**, luego `PROJECT_STATE.md` y `FINAL_REPORT.md`.
 - `DEV/`: intercambio de recursos. `DEV/inventory/` se versiona; `DEV/archivos-originales/` y `DEV/extracted/` no (ver `.gitignore`).
 
 ## Reglas que no se negocian

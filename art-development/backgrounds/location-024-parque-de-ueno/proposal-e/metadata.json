@@ -1,0 +1,148 @@
+{
+ "title": "Hanami de noche",
+ "style": "premium",
+ "time": "noche",
+ "weather": "primavera",
+ "description": "Cerezos iluminados por faroles, luna, pétalos animados y el camino cubierto de rosa.",
+ "location": "location-024-parque-de-ueno",
+ "proposal": "E",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "05_vegetacion",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "10_iluminacion",
+  "11_atmosfera"
+ ],
+ "animations": [
+  {
+   "name": "petalos",
+   "file": "layers/12_anim_petalos.png",
+   "frames": 6,
+   "frameW": 48,
+   "frameH": 48,
+   "fps": 8,
+   "pos": [
+    0,
+    0
+   ]
+  }
+ ],
+ "palette": [
+  "#12122A",
+  "#2A2A4E",
+  "#42362A",
+  "#5A4E4E",
+  "#A28A96",
+  "#02DE96",
+  "#02EAEA",
+  "#C6BAA2",
+  "#DEBAC6",
+  "#F6D2D2"
+ ],
+ "unique_colors": 56,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "suelo transitable"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    563,
+    130,
+    614,
+    210
+   ],
+   "note": "fin del camino de cerezos"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 17,
+   "fidelidad": 15,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 75,
+  "notes": "Hanami de noche con faroles, luna y pétalos animados; la recomendada.",
+  "status": "terminada (por debajo de 85)"
+ }
+}
