@@ -1,0 +1,135 @@
+{
+ "title": "Sendero de faroles",
+ "style": "autenticidad",
+ "time": "día",
+ "weather": "despejado",
+ "description": "Fila de faroles de piedra con musgo bajo cedros altos y la galería bermellón con faroles de bronce.",
+ "location": "location-013-kasuga-taisha",
+ "proposal": "A",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [],
+ "palette": [
+  "#2A4236",
+  "#4E362A",
+  "#4E6642",
+  "#7E664E",
+  "#DE4E2A",
+  "#727E66",
+  "#7E968A",
+  "#BAAEA2",
+  "#AEC6C6",
+  "#C6DED2",
+  "#F6EADE"
+ ],
+ "unique_colors": 55,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    210
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 15,
+   "fidelidad": 15,
+   "coherencia_mugi": 10,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 6,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 69,
+  "notes": "Corredor bermellón y faroles de piedra; la valla blanca repetitiva distrae.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

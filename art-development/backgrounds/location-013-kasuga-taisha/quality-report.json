@@ -1,0 +1,78 @@
+{
+ "location": "location-013-kasuga-taisha",
+ "target": 85,
+ "proposals": {
+  "a": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 15,
+    "coherencia_mugi": 10,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 6,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 69,
+   "notes": "Corredor bermellón y faroles de piedra; la valla blanca repetitiva distrae.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "b": {
+   "scores": {
+    "calidad_artistica": 17,
+    "fidelidad": 15,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 73,
+   "notes": "Mantōrō: faroles encendidos de noche; la recomendada.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "c": {
+   "scores": {
+    "calidad_artistica": 16,
+    "fidelidad": 12,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 7,
+    "originalidad": 8,
+    "optimizacion": 4
+   },
+   "total": 68,
+   "notes": "Faroles colgando con kana ひかり; ramas de tinta delgadas.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "d": {
+   "scores": {
+    "calidad_artistica": 14,
+    "fidelidad": 14,
+    "coherencia_mugi": 10,
+    "funcionalidad": 14,
+    "iluminacion_composicion": 6,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 69,
+   "notes": "Torii, sendero de faroles y salón; fondo de bosque uniforme.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "e": {
+   "scores": {
+    "calidad_artistica": 16,
+    "fidelidad": 14,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 7,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 70,
+   "notes": "Otoño con rayos de luz entre cedros; zócalo del corredor con patrón ajedrezado poco natural.",
+   "status": "terminada (por debajo de 85)"
+  }
+ },
+ "method": "inspección visual de la hoja de contacto a 2x y del mapa funcional; puntaje sin inflar",
+ "recommended": "b"
+}

@@ -1,0 +1,167 @@
+{
+ "title": "Sendero volcánico",
+ "style": "exploración RPG",
+ "time": "día",
+ "weather": "despejado",
+ "description": "Nivel ancho: pasarelas de madera, respiraderos de vapor como peligro, aviso 危険, puesto de huevos y estación.",
+ "location": "location-020-owakudani",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano",
+  "11_atmosfera"
+ ],
+ "animations": [],
+ "palette": [
+  "#121E1E",
+  "#2A2A36",
+  "#4E4236",
+  "#72665A",
+  "#C64236",
+  "#667296",
+  "#7E8AAE",
+  "#968A72",
+  "#7EA2D2",
+  "#A2AEBA",
+  "#BAAE8A",
+  "#A2C6DE",
+  "#D2C672",
+  "#F6D242",
+  "#D2DEDE",
+  "#F6F6F6"
+ ],
+ "unique_colors": 125,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    230
+   ],
+   "note": "sendero volcánico"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    140,
+    70,
+    226
+   ],
+   "note": "estación del teleférico"
+  },
+  "plataforma:pasarelas": {
+   "rect": [
+    120,
+    168,
+    720,
+    194
+   ],
+   "note": "pasarelas de madera"
+  },
+  "interactivo:aviso": {
+   "rect": [
+    270,
+    150,
+    310,
+    166
+   ],
+   "note": "aviso 危険 (peligro)"
+  },
+  "interactivo:vapor": {
+   "rect": [
+    300,
+    140,
+    780,
+    210
+   ],
+   "note": "respiraderos de vapor: dañan si se tocan"
+  },
+  "combate": {
+   "rect": [
+    560,
+    100,
+    800,
+    226
+   ],
+   "note": "llano"
+  },
+  "enemigo": {
+   "rect": [
+    740,
+    110,
+    800,
+    206
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    140,
+    150,
+    920,
+    200
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    120,
+    4,
+    700,
+    36
+   ],
+   "note": "cielo bajo el cable"
+  },
+  "salida": {
+   "rect": [
+    950,
+    160,
+    990,
+    206
+   ],
+   "note": "estación siguiente"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 14,
+   "fidelidad": 14,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 69,
+  "notes": "Pasarelas, respiraderos como peligro, aviso 危険; terreno uniforme.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

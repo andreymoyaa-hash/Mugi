@@ -3,6 +3,10 @@ import os, sys, json, glob
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else "/home/user/ad/out"
 BG = os.path.join(ROOT, "backgrounds")
+# modo artefacto: index en la raíz de DEST, imágenes bajo bg/, sin enlaces a capas sueltas
+ART = "--artifact" in sys.argv
+DEST = sys.argv[sys.argv.index("--artifact") + 1] if ART else None
+PREFIX = "bg/" if ART else "../backgrounds/"
 STYLE = {"A": "Autenticidad", "B": "Cinematográfica", "C": "Aventura mágica", "D": "Exploración RPG", "E": "Premium"}
 
 locs = []
@@ -15,7 +19,7 @@ for ld in sorted(glob.glob(os.path.join(BG, "location-*"))):
     props = []
     for pd in sorted(glob.glob(os.path.join(ld, "proposal-*"))):
         m = json.load(open(os.path.join(pd, "metadata.json")))
-        rel = "../backgrounds/" + os.path.basename(ld) + "/" + os.path.basename(pd) + "/"
+        rel = PREFIX + os.path.basename(ld) + "/" + os.path.basename(pd) + "/"
         f = m["files"]
         props.append({
             "p": m["proposal"], "title": m.get("title"), "style": m.get("style"), "desc": m.get("description"),
@@ -25,15 +29,30 @@ for ld in sorted(glob.glob(os.path.join(BG, "location-*"))):
             "img": {"main": rel + f["optimized"], "mugi": rel + f["preview"], "map": rel + f["map"], "layers": rel + f["layers_sheet"],
                     "combat": rel + f.get("combat", f["preview"]), "lost": rel + m["variants"]["sin_tinta"],
                     "rest": rel + m["variants"]["restaurada"], "orig": rel + f["original"]},
-            "layer_files": [rel + "layers/" + k + ".png" for k in m.get("layers", [])],
+            "layer_files": [] if ART else [rel + "layers/" + k + ".png" for k in m.get("layers", [])],
         })
     L["proposals"] = props
     L["recommended"] = q.get("recommended", "").upper() if q else None
     locs.append(L)
 
 data = {"locations": locs, "styles": STYLE}
-gdir = os.path.join(ROOT, "gallery")
+gdir = DEST if ART else os.path.join(ROOT, "gallery")
 os.makedirs(gdir, exist_ok=True)
+import base64
+if ART:
+    for f in glob.glob(os.path.join(gdir, "bg-*.js")):
+        os.remove(f)
+    for L in locs:
+        parts = []
+        for p in L["proposals"]:
+            for k, v in p["img"].items():
+                src = os.path.join(BG, v[len(PREFIX):])
+                mime = "image/webp" if v.endswith(".webp") else "image/png"
+                b = base64.b64encode(open(src, "rb").read()).decode()
+                parts.append(json.dumps(v) + ':"data:' + mime + ';base64,' + b + '"')
+        with open(os.path.join(gdir, "bg-" + L["id"] + ".js"), "w") as fh:
+            fh.write("Object.assign(window.IMG,{" + ",".join(parts) + "});window.IMG_DONE(" + json.dumps(L["id"]) + ");\n")
+    data["artifact"] = True
 with open(os.path.join(gdir, "data.js"), "w") as fh:
     fh.write("window.GALLERY = " + json.dumps(data, ensure_ascii=False) + ";\n")
 
@@ -43,6 +62,7 @@ HTML = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mugi · propuestas de escenarios</title>
+<meta name="claude:search" content="Galería de propuestas de fondos en pixel art para un juego educativo de japonés, organizada por región y capítulo de un viaje por Japón. Cada lugar tiene cinco propuestas que se amplían, se comparan lado a lado y se marcan como favoritas, con vistas de escala, combate, mapa de juego, capas y estados sin tinta y restaurado.">
 <style>
 :root{--bg:#161F2B;--panel:#223143;--panel2:#1B2736;--text:#F4F1E9;--muted:#AEB8C6;--mint:#8ED9CB;--warm:#EAA078;--lav:#AEA0C9;--line:#33465C}
 *{box-sizing:border-box}
@@ -142,12 +162,19 @@ details summary{cursor:pointer;color:var(--text)}
   <div class="stage" id="lbStage"><img id="lbImg" alt=""></div>
   <div class="info" id="lbInfo"></div>
 </div>
+<div id="exp" style="position:fixed;inset:0;background:rgba(5,8,12,.92);z-index:70;display:none;align-items:center;justify-content:center;padding:16px"><div style="background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;max-width:720px;width:100%"><b>Tus favoritas en JSON</b><p class="legend">Copialas y pegalas en el chat, o guardalas como archivo .json.</p><textarea id="expTxt" style="width:100%;height:260px;font:13px/1.4 ui-monospace,monospace;background:#101823;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px"></textarea><div style="display:flex;gap:8px;margin-top:8px"><button id="expCopy" class="primary">Copiar</button><button id="expDl">Descargar archivo</button><span class="legend" id="expMsg"></span><span style="flex:1"></span><button id="expClose">Cerrar</button></div></div></div>
 <div id="tray"><span id="trayTxt"></span><button id="cmpOpen" class="primary">Comparar lado a lado</button><button id="cmpClear">Vaciar</button></div>
 <div id="cmp"><div class="bar" style="display:flex;gap:6px;padding:10px;flex-wrap:wrap;align-items:center"><b>Comparación</b><span id="cmpViews"></span><span style="flex:1"></span><button id="cmpClose">Cerrar</button></div><div class="two" id="cmpTwo"></div></div>
 <script src="data.js"></script>
 <script>
 (function(){
 const G = window.GALLERY, KEY = "mugi.fondos.favoritos.v1";
+const ARTM = !!G.artifact; window.IMG = window.IMG || {}; const loaded = {}, loading = {};
+const S = p => ARTM ? (window.IMG[p] || "") : p;
+let cmpView = null, lbState = null;
+window.IMG_DONE = id => { loaded[id] = true; document.querySelectorAll('img[data-k]').forEach(im => { const v = window.IMG[im.dataset.k]; if (v && im.getAttribute("src") !== v) im.src = v; }); if (lbState && document.querySelector("#lb").classList.contains("open")) openLB(lbState.id, lbState.p, lbState.view); if (cmpView && document.querySelector("#cmp").classList.contains("open")) showCmp(cmpView); };
+function ensureLoc(id){ if (!ARTM || loaded[id] || loading[id]) return; loading[id] = true; const s = document.createElement("script"); s.src = "bg-" + id + ".js"; document.body.appendChild(s); }
+const io = ("IntersectionObserver" in window) ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) ensureLoc(e.target.id); }), {rootMargin: "600px"}) : null;
 const VIEWS = [["main","Escenario"],["mugi","Con Mugi"],["combat","Combate"],["map","Mapa de juego"],["layers","Capas"],["lost","Sin tinta"],["rest","Restaurada"]];
 let favs = {}; try { favs = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e) { favs = {}; }
 let compare = [];
@@ -157,7 +184,7 @@ const regions = [...new Set(G.locations.map(l => l.region))];
 regions.forEach(r => $("#fRegion").insertAdjacentHTML("beforeend", `<option>${esc(r)}</option>`));
 G.locations.forEach(l => $("#fLoc").insertAdjacentHTML("beforeend", `<option value="${esc(l.id)}">${l.chapter}. ${esc(l.name)}</option>`));
 Object.entries(G.styles).forEach(([k,v]) => $("#fStyle").insertAdjacentHTML("beforeend", `<option value="${k}">${k} · ${esc(v)}</option>`));
-function saveFavs(){ localStorage.setItem(KEY, JSON.stringify(favs)); $("#favCount").textContent = Object.keys(favs).length + " de " + G.locations.length + " lugares con favorita"; }
+function saveFavs(){ try { localStorage.setItem(KEY, JSON.stringify(favs)); } catch(e) {} $("#favCount").textContent = Object.keys(favs).length + " de " + G.locations.length + " lugares con favorita"; }
 function render(){
   const fr = $("#fRegion").value, fl = $("#fLoc").value, fs = $("#fStyle").value, rec = $("#fRec").checked;
   let html = "", cur = null;
@@ -175,13 +202,14 @@ function render(){
       <div class="grid">` + props.map(p => card(l,p)).join("") + `</div></section>`;
   });
   $("#list").innerHTML = html || `<div class="empty">Nada coincide con el filtro.</div>`;
+  document.querySelectorAll("section.loc").forEach(sec => { if (io) io.observe(sec); else ensureLoc(sec.id); });
 }
 function card(l,p){
   const q = p.q || {}, isRec = p.p === l.recommended, isFav = favs[l.id] && favs[l.id].proposal === p.p;
   const pal = (p.palette||[]).slice(0,12).map(c => `<span style="background:${esc(c)}" title="${esc(c)}"></span>`).join("");
   const views = VIEWS.slice(1).map(([k,n]) => `<button data-open="${esc(l.id)}|${p.p}|${k}">${n}</button>`).join("");
   return `<article class="card ${isRec?"rec":""} ${isFav?"isfav":""}">
-    <div class="thumb" data-open="${esc(l.id)}|${p.p}|main"><img loading="lazy" src="${esc(p.img.main)}" alt="Propuesta ${p.p}: ${esc(p.title)}"><span class="badge">${p.p} · ${esc(G.styles[p.p])}</span>${isRec?'<span class="badge recb">Recomendada</span>':""}</div>
+    <div class="thumb" data-open="${esc(l.id)}|${p.p}|main"><img loading="lazy" data-k="${esc(p.img.main)}" src="${esc(S(p.img.main))}" alt="Propuesta ${p.p}: ${esc(p.title)}"><span class="badge">${p.p} · ${esc(G.styles[p.p])}</span>${isRec?'<span class="badge recb">Recomendada</span>':""}</div>
     <div class="body"><div class="t">${esc(p.title)}</div><div class="st">${esc(p.time||"")} · ${esc(p.weather||"")}</div>
       <div class="d">${esc(p.desc)}</div><div class="pal">${pal}</div>
       <div class="score">Puntaje <b>${q.total!=null?q.total:"–"}</b>/100 · ${esc(q.notes||"")}</div>
@@ -190,16 +218,15 @@ function card(l,p){
     </div></article>`;
 }
 function find(id,p){ const l = G.locations.find(x => x.id === id); return [l, l && l.proposals.find(x => x.p === p)]; }
-let lbState = null;
 function openLB(id,p,view){
   const [l,pr] = find(id,p); if(!pr) return; lbState = {id,p,view};
   $("#lbTitle").textContent = `${l.chapter}. ${l.name} · ${p} ${G.styles[p]} · ${pr.title}`;
   $("#lbViews").innerHTML = VIEWS.map(([k,n]) => `<button class="${k===view?"on":""}" data-lbv="${k}">${n}</button>`).join(" ");
-  $("#lbImg").src = pr.img[view]; $("#lbImg").alt = `${l.name}, ${p}, ${view}`;
+  ensureLoc(id); $("#lbImg").src = S(pr.img[view]); $("#lbImg").alt = `${l.name}, ${p}, ${view}`;
   const q = pr.q && pr.q.scores ? Object.entries(pr.q.scores).map(([k,v]) => `<tr><td>${esc(k.replace(/_/g," "))}</td><td>${v}</td></tr>`).join("") : "";
   const lf = pr.layer_files.map(f => `<a href="${esc(f)}" target="_blank">${esc(f.split("/").pop())}</a>`).join(" · ");
   $("#lbInfo").innerHTML = `<p>${esc(pr.desc)}</p><table>${q}<tr><td><b>total</b></td><td><b>${pr.q?pr.q.total:"–"}</b></td></tr></table>
-    <p>Capas: ${lf || "–"}${pr.anims.length? "<br>Animaciones: "+pr.anims.map(esc).join(", "):""}<br>Tamaño: ${pr.size?pr.size.join("×"):""} · <a href="${esc(pr.img.orig)}" target="_blank">original 1×</a></p>`;
+    <p>Capas: ${lf || "–"}${pr.anims.length? "<br>Animaciones: "+pr.anims.map(esc).join(", "):""}<br>Tamaño: ${pr.size?pr.size.join("×"):""} · ${ARTM ? "original 1× en el repositorio" : `<a href="${esc(pr.img.orig)}" target="_blank">original 1×</a>`}</p>`;
   $("#lb").classList.add("open"); $("#lbStage").classList.remove("zoom");
 }
 function step(d){ if(!lbState) return; const flat = []; G.locations.forEach(l => l.proposals.forEach(p => flat.push([l.id,p.p])));
@@ -212,9 +239,9 @@ document.addEventListener("click", e => {
   const cv = e.target.closest("[data-cmpv]"); if (cv) { showCmp(cv.dataset.cmpv); return; }
 });
 function tray(){ $("#tray").classList.toggle("show", compare.length>0); $("#trayTxt").textContent = "Para comparar: " + compare.map(k => { const [id,p]=k.split("|"); const [l]=find(id,p); return l.name+" "+p; }).join(" y ") + (compare.length<2?" (elegí otra)":""); }
-function showCmp(view){
+function showCmp(view){ cmpView = view; compare.forEach(k => ensureLoc(k.split("|")[0]));
   $("#cmpViews").innerHTML = VIEWS.map(([k,n]) => `<button class="${k===view?"on":""}" data-cmpv="${k}">${n}</button>`).join(" ");
-  $("#cmpTwo").innerHTML = compare.map(k => { const [id,p]=k.split("|"); const [l,pr]=find(id,p); return `<figure><img src="${esc(pr.img[view])}" alt=""><figcaption>${esc(l.name)} · ${p} ${esc(G.styles[p])} · ${esc(pr.title)} · ${pr.q?pr.q.total:"–"}/100</figcaption></figure>`; }).join("");
+  $("#cmpTwo").innerHTML = compare.map(k => { const [id,p]=k.split("|"); const [l,pr]=find(id,p); return `<figure><img src="${esc(S(pr.img[view]))}" alt=""><figcaption>${esc(l.name)} · ${p} ${esc(G.styles[p])} · ${esc(pr.title)} · ${pr.q?pr.q.total:"–"}/100</figcaption></figure>`; }).join("");
   $("#cmp").classList.add("open");
 }
 $("#cmpOpen").onclick = () => { if (compare.length) showCmp("main"); };
@@ -227,10 +254,12 @@ document.addEventListener("keydown", e => { if (!$("#lb").classList.contains("op
 ["#fRegion","#fLoc","#fStyle","#fRec"].forEach(s => $(s).addEventListener("change", render));
 $("#exportBtn").onclick = () => {
   const out = {app:"Mugi Aprende Japonés", kind:"favoritos de escenarios", exported_at:new Date().toISOString(), total_locations:G.locations.length, favorites:favs};
-  const blob = new Blob([JSON.stringify(out,null,2)], {type:"application/json"});
-  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "mugi-favoritos-escenarios.json"; document.body.appendChild(a); a.click(); a.remove();
-  if (navigator.clipboard) navigator.clipboard.writeText(JSON.stringify(out,null,2)).catch(()=>{});
+  $("#expTxt").value = JSON.stringify(out, null, 2); $("#expMsg").textContent = ""; $("#exp").style.display = "flex";
 };
+$("#expClose").onclick = () => { $("#exp").style.display = "none"; };
+$("#expCopy").onclick = async () => { try { await navigator.clipboard.writeText($("#expTxt").value); $("#expMsg").textContent = "Copiado."; } catch(e) { $("#expTxt").select(); $("#expMsg").textContent = "Seleccioná el texto y copialo."; } };
+$("#expDl").onclick = () => { try { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([$("#expTxt").value], {type:"application/json"})); a.download = "mugi-favoritos-escenarios.json"; document.body.appendChild(a); a.click(); a.remove(); $("#expMsg").textContent = "Si no se descargó, usá Copiar."; } catch(e) { $("#expMsg").textContent = "Este visor no permite descargas: usá Copiar."; } };
+if (ARTM) $("#expDl").style.display = "none";
 saveFavs(); render();
 })();
 </script>

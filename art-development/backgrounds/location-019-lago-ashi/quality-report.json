@@ -1,0 +1,78 @@
+{
+ "location": "location-019-lago-ashi",
+ "target": 85,
+ "proposals": {
+  "a": {
+   "scores": {
+    "calidad_artistica": 16,
+    "fidelidad": 15,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 7,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 72,
+   "notes": "Torii en el agua, barco galeón y montes de Hakone; velas como bloques.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "b": {
+   "scores": {
+    "calidad_artistica": 17,
+    "fidelidad": 14,
+    "coherencia_mugi": 10,
+    "funcionalidad": 10,
+    "iluminacion_composicion": 9,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 72,
+   "notes": "Torii grande en la niebla con lluvia; la mejor atmósfera, menos jugable.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "c": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 12,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 7,
+    "originalidad": 8,
+    "optimizacion": 4
+   },
+   "total": 67,
+   "notes": "Barco y torii de tinta con みずうみ; borde menta algo duro.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "d": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 14,
+    "coherencia_mugi": 10,
+    "funcionalidad": 14,
+    "iluminacion_composicion": 6,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 70,
+   "notes": "Avenida de cedros, muelle, barco y torii como salida; buen recorrido.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "e": {
+   "scores": {
+    "calidad_artistica": 17,
+    "fidelidad": 15,
+    "coherencia_mugi": 11,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 74,
+   "notes": "Atardecer de otoño con reflejo animado del torii; la recomendada.",
+   "status": "terminada (por debajo de 85)"
+  }
+ },
+ "method": "inspección visual de la hoja de contacto a 2x y del mapa funcional; puntaje sin inflar",
+ "recommended": "e"
+}

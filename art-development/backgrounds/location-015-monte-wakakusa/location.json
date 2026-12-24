@@ -1,0 +1,50 @@
+{
+ "id": "location-015-monte-wakakusa",
+ "chapter": 15,
+ "region": "Nara",
+ "name": "Monte Wakakusa",
+ "name_ja": "若草山",
+ "real_place": true,
+ "summary": "Colina cubierta de pasto, de perfil suave en tres lomas, con ciervos y vista sobre la ciudad de Nara; en enero se quema el pasto en el festival Yamayaki con fuegos artificiales.",
+ "research": [
+  "Colina de 342 m cubierta de césped, con tres lomas",
+  "Vista panorámica de Nara, Tōdai-ji y la llanura",
+  "Yamayaki: quema del pasto en enero con fuegos artificiales"
+ ],
+ "references": [
+  {
+   "title": "Japan Guide · Yamayaki (23 ene 2027)",
+   "url": "https://www.japan-guide.com/e/e4118.html"
+  },
+  {
+   "title": "Japan Travel · monte Wakakusa",
+   "url": "https://www.japan.travel/en/spot/1007/"
+  },
+  {
+   "title": "Wikipedia · Mount Wakakusa",
+   "url": "https://en.wikipedia.org/wiki/Mount_Wakakusa"
+  }
+ ],
+ "vocab": [
+  [
+   "山",
+   "やま",
+   "montaña"
+  ],
+  [
+   "山頂",
+   "さんちょう",
+   "cima"
+  ],
+  [
+   "草",
+   "くさ",
+   "pasto"
+  ],
+  [
+   "火",
+   "ひ",
+   "fuego"
+  ]
+ ]
+}

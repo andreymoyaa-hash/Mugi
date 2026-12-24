@@ -1,0 +1,46 @@
+{
+ "id": "location-013-kasuga-taisha",
+ "chapter": 13,
+ "region": "Nara",
+ "name": "Kasuga Taisha",
+ "name_ja": "春日大社",
+ "real_place": true,
+ "summary": "Santuario en el bosque de cedros con miles de faroles de piedra cubiertos de musgo y faroles de bronce colgados en galerías bermellón de muros blancos.",
+ "research": [
+  "Unos 3.000 faroles de piedra y de bronce donados",
+  "Galerías bermellón con muros blancos y celosías verdes",
+  "Mantōrō: festival en que se encienden todos los faroles (febrero y agosto)"
+ ],
+ "references": [
+  {
+   "title": "Nippon.com · Kasuga Taisha",
+   "url": "https://nippon.com/en/guide-to-japan/gu900252"
+  },
+  {
+   "title": "Japan Travel · Kasuga Taisha",
+   "url": "https://jal.japantravel.com/nara/kasuga-taisha-shrine/13428"
+  }
+ ],
+ "vocab": [
+  [
+   "神社",
+   "じんじゃ",
+   "santuario sintoísta"
+  ],
+  [
+   "灯籠",
+   "とうろう",
+   "farol"
+  ],
+  [
+   "光",
+   "ひかり",
+   "luz"
+  ],
+  [
+   "森",
+   "もり",
+   "bosque"
+  ]
+ ]
+}

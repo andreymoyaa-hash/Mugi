@@ -1,0 +1,167 @@
+{
+ "title": "Muelle y corredor de arces",
+ "style": "exploración RPG",
+ "time": "día",
+ "weather": "despejado",
+ "description": "Nivel ancho: cartel 河口湖, muelle, botes cisne como plataformas y corredor de arces hasta la parada del autobús.",
+ "location": "location-016-lago-kawaguchiko",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "05_vegetacion",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#7E3636",
+  "#365A7E",
+  "#AE362A",
+  "#5A6696",
+  "#5A8A42",
+  "#D25A42",
+  "#967E5A",
+  "#668AA2",
+  "#A2967E",
+  "#72A2D2",
+  "#EA8A4E",
+  "#96A2BA",
+  "#BAAE96",
+  "#96BADE",
+  "#C6DEEA",
+  "#F6F6F6"
+ ],
+ "unique_colors": 69,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    230
+   ],
+   "note": "orilla"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    140,
+    70,
+    226
+   ],
+   "note": "inicio"
+  },
+  "interactivo:cartel": {
+   "rect": [
+    240,
+    176,
+    284,
+    206
+   ],
+   "note": "cartel 河口湖 (lago Kawaguchi)"
+  },
+  "plataforma:muelle": {
+   "rect": [
+    300,
+    190,
+    500,
+    200
+   ],
+   "note": "muelle"
+  },
+  "plataforma:botes": {
+   "rect": [
+    506,
+    186,
+    630,
+    206
+   ],
+   "note": "botes cisne"
+  },
+  "combate": {
+   "rect": [
+    640,
+    100,
+    900,
+    226
+   ],
+   "note": "corredor de arces"
+  },
+  "enemigo": {
+   "rect": [
+    840,
+    110,
+    900,
+    206
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    110,
+    150,
+    920,
+    200
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    20,
+    10,
+    300,
+    60
+   ],
+   "note": "cielo"
+  },
+  "salida": {
+   "rect": [
+    950,
+    160,
+    990,
+    206
+   ],
+   "note": "parada del autobús del lago"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 14,
+   "fidelidad": 14,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 69,
+  "notes": "Muelle, botes cisne y arces; el Fuji compite con el corredor de arces.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "title": "Callejón de bancos y tejados",
+ "style": "exploración RPG",
+ "time": "día",
+ "weather": "despejado",
+ "description": "Nivel ancho: bancos y tejados bajos como plataformas, macetas, cartel ならまち y salida por una puerta de machiya.",
+ "location": "location-014-naramachi",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "04_arquitectura_principal",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#2A1E1E",
+  "#2A364E",
+  "#4E3636",
+  "#424E5A",
+  "#7E4E36",
+  "#427242",
+  "#C6362A",
+  "#66665A",
+  "#8A7E7E",
+  "#AE8A4E",
+  "#8AAED2",
+  "#AEC6DE",
+  "#8ADEC6",
+  "#C6C6BA",
+  "#EAEAD2"
+ ],
+ "unique_colors": 45,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    230
+   ],
+   "note": "callejón"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    140,
+    70,
+    226
+   ],
+   "note": "inicio"
+  },
+  "plataforma:tejados": {
+   "rect": [
+    0,
+    140,
+    1000,
+    152
+   ],
+   "note": "tejados bajos"
+  },
+  "plataforma:bancos": {
+   "rect": [
+    210,
+    188,
+    640,
+    198
+   ],
+   "note": "bancos"
+  },
+  "interactivo:cartel": {
+   "rect": [
+    470,
+    170,
+    516,
+    206
+   ],
+   "note": "cartel ならまち"
+  },
+  "interactivo:monos": {
+   "rect": [
+    0,
+    176,
+    1000,
+    206
+   ],
+   "note": "amuletos de mono"
+  },
+  "combate": {
+   "rect": [
+    520,
+    100,
+    800,
+    226
+   ],
+   "note": "callejón ancho"
+  },
+  "enemigo": {
+   "rect": [
+    740,
+    110,
+    800,
+    206
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    120,
+    130,
+    980,
+    200
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    200,
+    10,
+    800,
+    60
+   ],
+   "note": "cielo"
+  },
+  "salida": {
+   "rect": [
+    950,
+    170,
+    990,
+    206
+   ],
+   "note": "puerta de machiya"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 14,
+   "fidelidad": 14,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 69,
+  "notes": "Nivel con cartel ならまち y objetos; edificios pequeños para el ancho.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

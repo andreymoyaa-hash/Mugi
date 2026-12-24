@@ -1,0 +1,154 @@
+{
+ "title": "Reflejo en el manantial",
+ "style": "premium",
+ "time": "atardecer",
+ "weather": "primavera",
+ "description": "Fuji rosado reflejado en el estanque cristalino, cerezos y koi animado.",
+ "location": "location-018-oshino-hakkai",
+ "proposal": "E",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "05_vegetacion",
+  "07_superficie",
+  "09_primer_plano",
+  "11_atmosfera"
+ ],
+ "animations": [
+  {
+   "name": "koi",
+   "file": "layers/12_anim_koi.png",
+   "frames": 4,
+   "frameW": 40,
+   "frameH": 16,
+   "fps": 4,
+   "pos": [
+    280,
+    240
+   ]
+  }
+ ],
+ "palette": [
+  "#362A1E",
+  "#42425A",
+  "#5A4236",
+  "#2A6672",
+  "#425A8A",
+  "#5A5A66",
+  "#8A724E",
+  "#4E8A96",
+  "#7E8AAE",
+  "#66A2A2",
+  "#A2968A",
+  "#96BABA",
+  "#DEBAA2",
+  "#F6BAC6",
+  "#D2D2C6",
+  "#F6EAEA"
+ ],
+ "unique_colors": 98,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    196,
+    640,
+    214
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    210
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    210
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    198
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    188,
+    384,
+    206
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    200
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 520,
+ "mugi_ground": 212,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 17,
+   "fidelidad": 15,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 75,
+  "notes": "Fuji rosado reflejado en el estanque y koi animado; la recomendada.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

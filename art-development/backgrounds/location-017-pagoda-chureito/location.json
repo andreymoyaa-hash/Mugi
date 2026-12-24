@@ -1,0 +1,50 @@
+{
+ "id": "location-017-pagoda-chureito",
+ "chapter": 17,
+ "region": "Monte Fuji y Hakone",
+ "name": "Pagoda Chūreitō",
+ "name_ja": "忠霊塔",
+ "real_place": true,
+ "summary": "Pagoda de cinco pisos bermellón de 1963 en el monte Arakura, a casi 400 escalones del santuario, con el Fuji detrás y la ciudad de Fujiyoshida abajo.",
+ "research": [
+  "Pagoda de cinco pisos, monumento de paz del santuario Arakura Sengen",
+  "Casi 400 escalones desde el santuario",
+  "Cerezos a mediados de abril y arces a inicios de noviembre"
+ ],
+ "references": [
+  {
+   "title": "Japan Guide · Chureito Pagoda",
+   "url": "https://japan-guide.com/e/e6917.html"
+  },
+  {
+   "title": "Gobierno de Japón · Highlighting Japan",
+   "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202301/202301_05_en.html"
+  },
+  {
+   "title": "Tokyo Weekender · Arakurayama Sengen Park",
+   "url": "https://www.tokyoweekender.com/location/arakurayama-sengen-park/"
+  }
+ ],
+ "vocab": [
+  [
+   "塔",
+   "とう",
+   "torre, pagoda"
+  ],
+  [
+   "桜",
+   "さくら",
+   "cerezo"
+  ],
+  [
+   "山",
+   "やま",
+   "montaña"
+  ],
+  [
+   "階段",
+   "かいだん",
+   "escalera"
+  ]
+ ]
+}

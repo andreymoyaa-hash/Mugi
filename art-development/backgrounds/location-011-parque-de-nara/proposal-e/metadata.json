@@ -1,0 +1,155 @@
+{
+ "title": "Reverencia al atardecer",
+ "style": "premium",
+ "time": "atardecer",
+ "weather": "otoño",
+ "description": "Pagoda a contraluz, arces, hojas en el aire y un ciervo animado que hace la reverencia.",
+ "location": "location-011-parque-de-nara",
+ "proposal": "E",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "05_vegetacion",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano",
+  "10_iluminacion",
+  "11_atmosfera"
+ ],
+ "animations": [
+  {
+   "name": "ciervo_reverencia",
+   "file": "layers/12_anim_ciervo_reverencia.png",
+   "frames": 4,
+   "frameW": 50,
+   "frameH": 40,
+   "fps": 3,
+   "pos": [
+    400,
+    168
+   ]
+  }
+ ],
+ "palette": [
+  "#4E362A",
+  "#424E66",
+  "#664E4E",
+  "#C6422A",
+  "#965A36",
+  "#7E727E",
+  "#D27242",
+  "#A28A4E",
+  "#A28A8A",
+  "#D28A72",
+  "#EA8A4E",
+  "#BAA266",
+  "#D2AE8A",
+  "#F6BA7E",
+  "#F6D2A2",
+  "#F6EADE"
+ ],
+ "unique_colors": 77,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    210
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 18,
+   "fidelidad": 15,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 76,
+  "notes": "Otoño al atardecer con pagoda en contraluz; la recomendada.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

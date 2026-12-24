@@ -1,0 +1,152 @@
+{
+ "title": "Atardecer en Naramachi",
+ "style": "premium",
+ "time": "atardecer",
+ "weather": "despejado",
+ "description": "Luz naranja, pagoda a contraluz, faroles encendidos y amuletos de mono animados.",
+ "location": "location-014-naramachi",
+ "proposal": "E",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [
+  {
+   "name": "monos_meciendose",
+   "file": "layers/12_anim_monos_meciendose.png",
+   "frames": 4,
+   "frameW": 10,
+   "frameH": 30,
+   "fps": 3,
+   "pos": [
+    10,
+    176
+   ]
+  }
+ ],
+ "palette": [
+  "#362A1E",
+  "#4E4242",
+  "#72362A",
+  "#424E66",
+  "#C6362A",
+  "#7E5A36",
+  "#666666",
+  "#7E728A",
+  "#AE8A4E",
+  "#A2968A",
+  "#D29672",
+  "#C6C6BA",
+  "#F6C672",
+  "#F6D2A2",
+  "#EADED2"
+ ],
+ "unique_colors": 52,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    210
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 17,
+   "fidelidad": 15,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 75,
+  "notes": "Atardecer cálido con pagoda; la recomendada.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

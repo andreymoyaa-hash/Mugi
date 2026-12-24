@@ -680,5 +680,625 @@
    ],
    "n": "Vista desde el escenario original; la sala queda cortada."
   }
+ },
+ "location-011-parque-de-nara": {
+  "a": {
+   "s": [
+    16,
+    15,
+    11,
+    12,
+    6,
+    6,
+    5
+   ],
+   "n": "Ciervos, pagoda de Kōfuku-ji y puesto de senbei bien leídos; árboles repetidos y suelo plano."
+  },
+  "b": {
+   "s": [
+    17,
+    14,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Niebla matinal con bosque en capas; ciervos algo pálidos contra el fondo."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Árbol que escribe しかのもり con buena idea; fondo oscuro poco detallado."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Recorrido completo con rocas, estanque y puesto; composición dispersa."
+  },
+  "e": {
+   "s": [
+    18,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Otoño al atardecer con pagoda en contraluz; la recomendada."
+  }
+ },
+ "location-012-todai-ji": {
+  "a": {
+   "s": [
+    15,
+    14,
+    10,
+    12,
+    6,
+    6,
+    5
+   ],
+   "n": "Gran Salón legible con shibi dorados; techo superior aún algo redondeado frente al real."
+  },
+  "b": {
+   "s": [
+    14,
+    13,
+    10,
+    11,
+    7,
+    6,
+    5
+   ],
+   "n": "Nandaimon en penumbra; los guardianes Niō quedaron como siluetas simples."
+  },
+  "c": {
+   "s": [
+    16,
+    12,
+    10,
+    11,
+    8,
+    8,
+    4
+   ],
+   "n": "Ventana del Buda con rayos de luz y だいぶつ; fuerte como escena de capítulo."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Nivel de puerta a salón con cartel 東大寺; arquitectura pequeña en un nivel ancho."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Nieve y estanque Kagami-ike con reflejo; la recomendada."
+  }
+ },
+ "location-013-kasuga-taisha": {
+  "a": {
+   "s": [
+    15,
+    15,
+    10,
+    12,
+    6,
+    6,
+    5
+   ],
+   "n": "Corredor bermellón y faroles de piedra; la valla blanca repetitiva distrae."
+  },
+  "b": {
+   "s": [
+    17,
+    15,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Mantōrō: faroles encendidos de noche; la recomendada."
+  },
+  "c": {
+   "s": [
+    16,
+    12,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Faroles colgando con kana ひかり; ramas de tinta delgadas."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Torii, sendero de faroles y salón; fondo de bosque uniforme."
+  },
+  "e": {
+   "s": [
+    16,
+    14,
+    10,
+    11,
+    7,
+    7,
+    5
+   ],
+   "n": "Otoño con rayos de luz entre cedros; zócalo del corredor con patrón ajedrezado poco natural."
+  }
+ },
+ "location-014-naramachi": {
+  "a": {
+   "s": [
+    16,
+    15,
+    11,
+    12,
+    6,
+    6,
+    5
+   ],
+   "n": "Calle de machiya con migawari-zaru rojos y pagoda; filas muy repetidas."
+  },
+  "b": {
+   "s": [
+    16,
+    14,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Noche con farolas y luna; cielo vacío en la mitad superior."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    10,
+    11,
+    7,
+    9,
+    4
+   ],
+   "n": "Monitos de la suerte que flotan como globos con さる; calle desaturada con intención."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Nivel con cartel ならまち y objetos; edificios pequeños para el ancho."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Atardecer cálido con pagoda; la recomendada."
+  }
+ },
+ "location-015-monte-wakakusa": {
+  "a": {
+   "s": [
+    16,
+    15,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Vista desde la colina al Gran Salón y la ciudad; franja pálida entre ciudad y colina."
+  },
+  "b": {
+   "s": [
+    18,
+    15,
+    10,
+    10,
+    9,
+    9,
+    5
+   ],
+   "n": "Yamayaki: la colina en llamas con fuegos artificiales; la recomendada."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Trazo de tinta sobre la loma con ciervos; textura de pasto ruidosa."
+  },
+  "d": {
+   "s": [
+    13,
+    13,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Terrazas jugables claras pero muy geométricas y planas."
+  },
+  "e": {
+   "s": [
+    16,
+    14,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Ciervos en contraluz y luces animadas de la ciudad; colina simple."
+  }
+ },
+ "location-016-lago-kawaguchiko": {
+  "a": {
+   "s": [
+    16,
+    15,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Fuji y reflejo con lavanda del parque Oishi; el Fuji ocupa demasiado y sus flancos son lisos."
+  },
+  "b": {
+   "s": [
+    17,
+    15,
+    10,
+    11,
+    9,
+    7,
+    5
+   ],
+   "n": "Beni-fuji al amanecer con barca y pinos; muy cerca de E."
+  },
+  "c": {
+   "s": [
+    14,
+    12,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Reflejo que se escapa en hilos de tinta; los hilos se ven pequeños."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Muelle, botes cisne y arces; el Fuji compite con el corredor de arces."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Arces enmarcando el Fuji y reflejo animado; la recomendada."
+  }
+ },
+ "location-017-pagoda-chureito": {
+  "a": {
+   "s": [
+    16,
+    16,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "La composición clásica pagoda, cerezos, pueblo y Fuji; ladera plana."
+  },
+  "b": {
+   "s": [
+    16,
+    14,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Vía láctea y pagoda iluminada; la ladera queda como bloque oscuro."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Cerezos sin color y pétalos de tinta con さくら; buena idea, poco contraste."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Subida por tramos de escalones hasta la pagoda; el Fuji casi oculto por la loma."
+  },
+  "e": {
+   "s": [
+    18,
+    16,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Fuji rosado, nubes de cerezos y pétalos animados; la recomendada."
+  }
+ },
+ "location-018-oshino-hakkai": {
+  "a": {
+   "s": [
+    16,
+    15,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Estanque transparente con plantas y koi, casas de paja y molino; techos de paja lisos."
+  },
+  "b": {
+   "s": [
+    17,
+    14,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Techos nevados y vapor sobre el agua; el vapor se ve en bandas."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Kana de agua みずのいずみ sobre el estanque luminoso; casas planas."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Puentes de losas sobre tres estanques; estanques rectangulares poco naturales."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Fuji rosado reflejado en el estanque y koi animado; la recomendada."
+  }
+ },
+ "location-019-lago-ashi": {
+  "a": {
+   "s": [
+    16,
+    15,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Torii en el agua, barco galeón y montes de Hakone; velas como bloques."
+  },
+  "b": {
+   "s": [
+    17,
+    14,
+    10,
+    10,
+    9,
+    7,
+    5
+   ],
+   "n": "Torii grande en la niebla con lluvia; la mejor atmósfera, menos jugable."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Barco y torii de tinta con みずうみ; borde menta algo duro."
+  },
+  "d": {
+   "s": [
+    15,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Avenida de cedros, muelle, barco y torii como salida; buen recorrido."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Atardecer de otoño con reflejo animado del torii; la recomendada."
+  }
+ },
+ "location-020-owakudani": {
+  "a": {
+   "s": [
+    15,
+    15,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Laderas de azufre, vapor, teleférico, puesto de 黒たまご y aviso; vapor algo rígido."
+  },
+  "b": {
+   "s": [
+    16,
+    14,
+    10,
+    11,
+    8,
+    8,
+    5
+   ],
+   "n": "Vista desde la cabina del teleférico; vapor en primer plano tapa parte del valle."
+  },
+  "c": {
+   "s": [
+    16,
+    12,
+    10,
+    11,
+    8,
+    8,
+    4
+   ],
+   "n": "Dragón de vapor original con crestas; el cielo es plano."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Pasarelas, respiraderos como peligro, aviso 危険; terreno uniforme."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Ocaso con vapor cálido y góndolas animadas; la recomendada."
+  }
  }
 }

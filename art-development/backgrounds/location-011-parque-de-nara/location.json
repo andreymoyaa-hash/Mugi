@@ -1,0 +1,50 @@
+{
+ "id": "location-011-parque-de-nara",
+ "chapter": 11,
+ "region": "Nara",
+ "name": "Parque de Nara",
+ "name_ja": "奈良公園",
+ "real_place": true,
+ "summary": "Praderas y bosques con más de mil ciervos sika que se inclinan, puestos de galletas para ciervos y la pagoda de cinco pisos de Kōfuku-ji.",
+ "research": [
+  "Ciervos sika en libertad, considerados mensajeros de los dioses; se inclinan ante quien les ofrece shika senbei",
+  "Pagoda de cinco pisos de Kōfuku-ji junto al parque",
+  "Montes Kasuga y Wakakusa al fondo"
+ ],
+ "references": [
+  {
+   "title": "Turismo de la ciudad de Nara · parque de Nara",
+   "url": "https://narashikanko.or.jp/en/spot/park/narakoen/"
+  },
+  {
+   "title": "JR West · parque de Nara",
+   "url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-nara/nara-park/"
+  },
+  {
+   "title": "Wikipedia · Nara Park",
+   "url": "https://www.Wikipedia.com/wiki/Nara_Park"
+  }
+ ],
+ "vocab": [
+  [
+   "鹿",
+   "しか",
+   "ciervo"
+  ],
+  [
+   "公園",
+   "こうえん",
+   "parque"
+  ],
+  [
+   "森",
+   "もり",
+   "bosque"
+  ],
+  [
+   "せんべい",
+   "せんべい",
+   "galleta de arroz"
+  ]
+ ]
+}

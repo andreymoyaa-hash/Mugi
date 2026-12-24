@@ -1,0 +1,142 @@
+{
+ "title": "Mirador de primavera",
+ "style": "autenticidad",
+ "time": "día",
+ "weather": "primavera",
+ "description": "Pagoda bermellón en la ladera, cerezos, el pueblo abajo y el Fuji nevado; barandilla del mirador.",
+ "location": "location-017-pagoda-chureito",
+ "proposal": "A",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "05_vegetacion",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "11_atmosfera"
+ ],
+ "animations": [],
+ "palette": [
+  "#423636",
+  "#8A362A",
+  "#664E5A",
+  "#4E6642",
+  "#5A6696",
+  "#7E7266",
+  "#DE4E2A",
+  "#96968A",
+  "#72A2D2",
+  "#96A2BA",
+  "#BAAEA2",
+  "#96BADE",
+  "#F6C672",
+  "#F6BAC6",
+  "#C6DEEA",
+  "#F6F6F6"
+ ],
+ "unique_colors": 49,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    340,
+    140,
+    390,
+    226
+   ],
+   "note": "mirador"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    210
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 720,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 16,
+   "fidelidad": 16,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 7,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 73,
+  "notes": "La composición clásica pagoda, cerezos, pueblo y Fuji; ladera plana.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

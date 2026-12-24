@@ -1,0 +1,50 @@
+{
+ "id": "location-018-oshino-hakkai",
+ "chapter": 18,
+ "region": "Monte Fuji y Hakone",
+ "name": "Oshino Hakkai",
+ "name_ja": "忍野八海",
+ "real_place": true,
+ "summary": "Ocho estanques de agua de manantial del Fuji, transparentes y turquesa, con plantas y peces visibles, casas de techo de paja, molino de agua y el Fuji al fondo.",
+ "research": [
+  "Agua de deshielo del Fuji filtrada durante décadas: estanques muy claros",
+  "Casas tradicionales de techo de paja (kayabuki) y molino",
+  "Vista del Fuji desde la aldea; nieve en invierno"
+ ],
+ "references": [
+  {
+   "title": "Japan Travel · Oshino Hakkai",
+   "url": "https://www.japan.travel/en/spot/1327/"
+  },
+  {
+   "title": "Japan Guide · Oshino Hakkai",
+   "url": "https://japan-guide.com/e/e6915.html"
+  },
+  {
+   "title": "Gobierno de Japón · Highlighting Japan",
+   "url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/202301/202301_04_en.html"
+  }
+ ],
+ "vocab": [
+  [
+   "水",
+   "みず",
+   "agua"
+  ],
+  [
+   "泉",
+   "いずみ",
+   "manantial"
+  ],
+  [
+   "池",
+   "いけ",
+   "estanque"
+  ],
+  [
+   "魚",
+   "さかな",
+   "pez"
+  ]
+ ]
+}

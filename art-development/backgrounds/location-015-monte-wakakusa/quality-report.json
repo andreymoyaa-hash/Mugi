@@ -1,0 +1,78 @@
+{
+ "location": "location-015-monte-wakakusa",
+ "target": 85,
+ "proposals": {
+  "a": {
+   "scores": {
+    "calidad_artistica": 16,
+    "fidelidad": 15,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 7,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 72,
+   "notes": "Vista desde la colina al Gran Salón y la ciudad; franja pálida entre ciudad y colina.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "b": {
+   "scores": {
+    "calidad_artistica": 18,
+    "fidelidad": 15,
+    "coherencia_mugi": 10,
+    "funcionalidad": 10,
+    "iluminacion_composicion": 9,
+    "originalidad": 9,
+    "optimizacion": 5
+   },
+   "total": 76,
+   "notes": "Yamayaki: la colina en llamas con fuegos artificiales; la recomendada.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "c": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 12,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 7,
+    "originalidad": 8,
+    "optimizacion": 4
+   },
+   "total": 67,
+   "notes": "Trazo de tinta sobre la loma con ciervos; textura de pasto ruidosa.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "d": {
+   "scores": {
+    "calidad_artistica": 13,
+    "fidelidad": 13,
+    "coherencia_mugi": 10,
+    "funcionalidad": 14,
+    "iluminacion_composicion": 6,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 67,
+   "notes": "Terrazas jugables claras pero muy geométricas y planas.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "e": {
+   "scores": {
+    "calidad_artistica": 16,
+    "fidelidad": 14,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 73,
+   "notes": "Ciervos en contraluz y luces animadas de la ciudad; colina simple.",
+   "status": "terminada (por debajo de 85)"
+  }
+ },
+ "method": "inspección visual de la hoja de contacto a 2x y del mapa funcional; puntaje sin inflar",
+ "recommended": "b"
+}

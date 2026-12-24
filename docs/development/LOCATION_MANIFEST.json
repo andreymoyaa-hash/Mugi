@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:32:10.828114+00:00",
+ "updated": "2026-12-24T09:06:30.700773+00:00",
  "source": "Mapa del viaje enviado por Andy (24 dic 2026) + estación ficticia Asagao del demo",
  "locations": [
   {
@@ -581,7 +581,50 @@
    "region": "Nara",
    "name": "Parque de Nara",
    "name_ja": "奈良公園",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Praderas y bosques con más de mil ciervos sika que se inclinan, puestos de galletas para ciervos y la pagoda de cinco pisos de Kōfuku-ji.",
+   "research": [
+    "Ciervos sika en libertad, considerados mensajeros de los dioses; se inclinan ante quien les ofrece shika senbei",
+    "Pagoda de cinco pisos de Kōfuku-ji junto al parque",
+    "Montes Kasuga y Wakakusa al fondo"
+   ],
+   "references": [
+    {
+     "title": "Turismo de la ciudad de Nara · parque de Nara",
+     "url": "https://narashikanko.or.jp/en/spot/park/narakoen/"
+    },
+    {
+     "title": "JR West · parque de Nara",
+     "url": "https://www.westjr.co.jp/travel-information/en/explore-west-japan/destinations-nara/nara-park/"
+    },
+    {
+     "title": "Wikipedia · Nara Park",
+     "url": "https://www.Wikipedia.com/wiki/Nara_Park"
+    }
+   ],
+   "vocab": [
+    [
+     "鹿",
+     "しか",
+     "ciervo"
+    ],
+    [
+     "公園",
+     "こうえん",
+     "parque"
+    ],
+    [
+     "森",
+     "もり",
+     "bosque"
+    ],
+    [
+     "せんべい",
+     "せんべい",
+     "galleta de arroz"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-012-todai-ji",
@@ -589,7 +632,50 @@
    "region": "Nara",
    "name": "Tōdai-ji",
    "name_ja": "東大寺",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "El Nandaimon de estilo daibutsu con sus guardianes Niō y el Gran Salón del Buda, con dos niveles de techo, shibi dorados y la ventana central que deja ver la cara del Buda.",
+   "research": [
+    "Nandaimon: cinco vanos, techo doble de cadera y gablete, 25 m sobre su plinto; guardianes Niō de 8,4 m",
+    "Daibutsuden: enorme salón de madera con shibi dorados y ventana sobre el karahafu",
+    "Pilar con agujero que los visitantes atraviesan"
+   ],
+   "references": [
+    {
+     "title": "Tōdai-ji · Nandaimon (sitio oficial)",
+     "url": "https://www.todaiji.or.jp/en/information/nandaimon/"
+    },
+    {
+     "title": "Japan Guide · Tōdai-ji",
+     "url": "https://www.japan-guide.com/e/e4100.html"
+    },
+    {
+     "title": "Nippon.com · Tōdaiji",
+     "url": "https://www.nippon.com/en/guide-to-japan/gu900248"
+    }
+   ],
+   "vocab": [
+    [
+     "寺",
+     "てら",
+     "templo budista"
+    ],
+    [
+     "大仏",
+     "だいぶつ",
+     "gran Buda"
+    ],
+    [
+     "門",
+     "もん",
+     "puerta"
+    ],
+    [
+     "大きい",
+     "おおきい",
+     "grande"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-013-kasuga-taisha",
@@ -597,7 +683,46 @@
    "region": "Nara",
    "name": "Kasuga Taisha",
    "name_ja": "春日大社",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Santuario en el bosque de cedros con miles de faroles de piedra cubiertos de musgo y faroles de bronce colgados en galerías bermellón de muros blancos.",
+   "research": [
+    "Unos 3.000 faroles de piedra y de bronce donados",
+    "Galerías bermellón con muros blancos y celosías verdes",
+    "Mantōrō: festival en que se encienden todos los faroles (febrero y agosto)"
+   ],
+   "references": [
+    {
+     "title": "Nippon.com · Kasuga Taisha",
+     "url": "https://nippon.com/en/guide-to-japan/gu900252"
+    },
+    {
+     "title": "Japan Travel · Kasuga Taisha",
+     "url": "https://jal.japantravel.com/nara/kasuga-taisha-shrine/13428"
+    }
+   ],
+   "vocab": [
+    [
+     "神社",
+     "じんじゃ",
+     "santuario sintoísta"
+    ],
+    [
+     "灯籠",
+     "とうろう",
+     "farol"
+    ],
+    [
+     "光",
+     "ひかり",
+     "luz"
+    ],
+    [
+     "森",
+     "もり",
+     "bosque"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-014-naramachi",
@@ -605,7 +730,50 @@
    "region": "Nara",
    "name": "Naramachi",
    "name_ja": "ならまち",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Antiguo barrio de comerciantes con casas machiya de celosía y, bajo los aleros, filas de amuletos rojos de mono (migawari-zaru) que protegen a la familia.",
+   "research": [
+    "Casas de comerciantes de la era Edo con fachadas de celosía",
+    "Migawari-zaru: monos rojos de tela colgados que reciben la desgracia en lugar de los habitantes",
+    "Calles estrechas cerca de Kōfuku-ji y su pagoda"
+   ],
+   "references": [
+    {
+     "title": "Turismo de Nara · Naramachi",
+     "url": "https://narashikanko.or.jp/en/feature/naramachi/"
+    },
+    {
+     "title": "Japan Travel · migawari-zaru de Naramachi",
+     "url": "https://en.japantravel.com/nara/the-migawari-zaru-of-naramachi/37025"
+    },
+    {
+     "title": "Japan Times · amuletos de mono",
+     "url": "https://www.japantimes.co.jp/news/2016/01/13/national/nara-districts-monkey-charms-win-locals-visitors/"
+    }
+   ],
+   "vocab": [
+    [
+     "町",
+     "まち",
+     "barrio, pueblo"
+    ],
+    [
+     "さる",
+     "さる",
+     "mono"
+    ],
+    [
+     "家",
+     "いえ",
+     "casa"
+    ],
+    [
+     "赤",
+     "あか",
+     "rojo"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-015-monte-wakakusa",
@@ -613,7 +781,50 @@
    "region": "Nara",
    "name": "Monte Wakakusa",
    "name_ja": "若草山",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Colina cubierta de pasto, de perfil suave en tres lomas, con ciervos y vista sobre la ciudad de Nara; en enero se quema el pasto en el festival Yamayaki con fuegos artificiales.",
+   "research": [
+    "Colina de 342 m cubierta de césped, con tres lomas",
+    "Vista panorámica de Nara, Tōdai-ji y la llanura",
+    "Yamayaki: quema del pasto en enero con fuegos artificiales"
+   ],
+   "references": [
+    {
+     "title": "Japan Guide · Yamayaki (23 ene 2027)",
+     "url": "https://www.japan-guide.com/e/e4118.html"
+    },
+    {
+     "title": "Japan Travel · monte Wakakusa",
+     "url": "https://www.japan.travel/en/spot/1007/"
+    },
+    {
+     "title": "Wikipedia · Mount Wakakusa",
+     "url": "https://en.wikipedia.org/wiki/Mount_Wakakusa"
+    }
+   ],
+   "vocab": [
+    [
+     "山",
+     "やま",
+     "montaña"
+    ],
+    [
+     "山頂",
+     "さんちょう",
+     "cima"
+    ],
+    [
+     "草",
+     "くさ",
+     "pasto"
+    ],
+    [
+     "火",
+     "ひ",
+     "fuego"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-016-lago-kawaguchiko",
@@ -621,7 +832,50 @@
    "region": "Monte Fuji y Hakone",
    "name": "Lago Kawaguchiko",
    "name_ja": "河口湖",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Lago al norte del Fuji con la montaña reflejada en el agua, flores en el parque Oishi y un corredor de arces en otoño.",
+   "research": [
+    "Uno de los cinco lagos del Fuji; reflejo de la montaña en días calmos",
+    "Parque Oishi con lavanda y kochia en la orilla norte",
+    "Corredor de arces rojos en otoño"
+   ],
+   "references": [
+    {
+     "title": "Turismo de Yamanashi · lavanda en Kawaguchiko",
+     "url": "https://www.yamanashi-kankou.jp/english/explore-by-area/fujisan-fujigoko/lavender-lake-kawaguchiko.html"
+    },
+    {
+     "title": "GLTJP · parque Oishi",
+     "url": "https://www.gltjp.com/en/directory/item/14551/"
+    },
+    {
+     "title": "Tokyo Weekender · lago Kawaguchi",
+     "url": "https://www.tokyoweekender.com/location/lake-kawaguchi/"
+    }
+   ],
+   "vocab": [
+    [
+     "山",
+     "やま",
+     "montaña"
+    ],
+    [
+     "湖",
+     "みずうみ",
+     "lago"
+    ],
+    [
+     "水",
+     "みず",
+     "agua"
+    ],
+    [
+     "富士山",
+     "ふじさん",
+     "monte Fuji"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-017-pagoda-chureito",
@@ -629,7 +883,50 @@
    "region": "Monte Fuji y Hakone",
    "name": "Pagoda Chūreitō",
    "name_ja": "忠霊塔",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Pagoda de cinco pisos bermellón de 1963 en el monte Arakura, a casi 400 escalones del santuario, con el Fuji detrás y la ciudad de Fujiyoshida abajo.",
+   "research": [
+    "Pagoda de cinco pisos, monumento de paz del santuario Arakura Sengen",
+    "Casi 400 escalones desde el santuario",
+    "Cerezos a mediados de abril y arces a inicios de noviembre"
+   ],
+   "references": [
+    {
+     "title": "Japan Guide · Chureito Pagoda",
+     "url": "https://japan-guide.com/e/e6917.html"
+    },
+    {
+     "title": "Gobierno de Japón · Highlighting Japan",
+     "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202301/202301_05_en.html"
+    },
+    {
+     "title": "Tokyo Weekender · Arakurayama Sengen Park",
+     "url": "https://www.tokyoweekender.com/location/arakurayama-sengen-park/"
+    }
+   ],
+   "vocab": [
+    [
+     "塔",
+     "とう",
+     "torre, pagoda"
+    ],
+    [
+     "桜",
+     "さくら",
+     "cerezo"
+    ],
+    [
+     "山",
+     "やま",
+     "montaña"
+    ],
+    [
+     "階段",
+     "かいだん",
+     "escalera"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-018-oshino-hakkai",
@@ -637,7 +934,50 @@
    "region": "Monte Fuji y Hakone",
    "name": "Oshino Hakkai",
    "name_ja": "忍野八海",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Ocho estanques de agua de manantial del Fuji, transparentes y turquesa, con plantas y peces visibles, casas de techo de paja, molino de agua y el Fuji al fondo.",
+   "research": [
+    "Agua de deshielo del Fuji filtrada durante décadas: estanques muy claros",
+    "Casas tradicionales de techo de paja (kayabuki) y molino",
+    "Vista del Fuji desde la aldea; nieve en invierno"
+   ],
+   "references": [
+    {
+     "title": "Japan Travel · Oshino Hakkai",
+     "url": "https://www.japan.travel/en/spot/1327/"
+    },
+    {
+     "title": "Japan Guide · Oshino Hakkai",
+     "url": "https://japan-guide.com/e/e6915.html"
+    },
+    {
+     "title": "Gobierno de Japón · Highlighting Japan",
+     "url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/202301/202301_04_en.html"
+    }
+   ],
+   "vocab": [
+    [
+     "水",
+     "みず",
+     "agua"
+    ],
+    [
+     "泉",
+     "いずみ",
+     "manantial"
+    ],
+    [
+     "池",
+     "いけ",
+     "estanque"
+    ],
+    [
+     "魚",
+     "さかな",
+     "pez"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-019-lago-ashi",
@@ -645,7 +985,50 @@
    "region": "Monte Fuji y Hakone",
    "name": "Lago Ashi",
    "name_ja": "芦ノ湖",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Lago de cráter entre montañas boscosas de Hakone, con el torii bermellón del santuario de Hakone en el agua, barcos turísticos con forma de galeón y el Fuji al fondo en días claros.",
+   "research": [
+    "Torii de la paz del santuario de Hakone, en la orilla y el agua",
+    "Barcos turísticos con forma de barco pirata",
+    "Avenida de cedros antiguos en Moto-Hakone"
+   ],
+   "references": [
+    {
+     "title": "Time Out · guía de Hakone",
+     "url": "https://www.timeout.com/tokyo/travel/guide-to-hakone"
+    },
+    {
+     "title": "Japan Travel · lago Ashi",
+     "url": "https://jal.japantravel.com/places/kanagawa/lake-ashi/11"
+    },
+    {
+     "title": "Lonely Planet · qué hacer en Hakone",
+     "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-hakone"
+    }
+   ],
+   "vocab": [
+    [
+     "湖",
+     "みずうみ",
+     "lago"
+    ],
+    [
+     "神社",
+     "じんじゃ",
+     "santuario sintoísta"
+    ],
+    [
+     "船",
+     "ふね",
+     "barco"
+    ],
+    [
+     "鳥居",
+     "とりい",
+     "torii"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-020-owakudani",
@@ -653,7 +1036,50 @@
    "region": "Monte Fuji y Hakone",
    "name": "Ōwakudani",
    "name_ja": "大涌谷",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Valle volcánico de Hakone con laderas amarillas de azufre, columnas de vapor, el teleférico que lo cruza y los huevos negros cocidos en las aguas termales.",
+   "research": [
+    "Respiraderos de vapor y azufre en un cráter activo",
+    "Teleférico de Hakone cruzando el valle",
+    "Kuro-tamago: huevos que se vuelven negros al cocerse en las aguas"
+   ],
+   "references": [
+    {
+     "title": "MLIT · sendero de Ōwakudani",
+     "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00690.html"
+    },
+    {
+     "title": "Lonely Planet · atracciones de Hakone",
+     "url": "https://www.lonelyplanet.com/japan/west-of-tokyo/hakone/attractions"
+    },
+    {
+     "title": "Time Out · guía de Hakone",
+     "url": "https://www.timeout.com/tokyo/travel/guide-to-hakone"
+    }
+   ],
+   "vocab": [
+    [
+     "湯気",
+     "ゆげ",
+     "vapor"
+    ],
+    [
+     "卵",
+     "たまご",
+     "huevo"
+    ],
+    [
+     "黒い",
+     "くろい",
+     "negro"
+    ],
+    [
+     "危険",
+     "きけん",
+     "peligro"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-021-asakusa-senso-ji",

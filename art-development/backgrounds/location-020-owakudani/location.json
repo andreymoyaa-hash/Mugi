@@ -1,0 +1,50 @@
+{
+ "id": "location-020-owakudani",
+ "chapter": 20,
+ "region": "Monte Fuji y Hakone",
+ "name": "Ōwakudani",
+ "name_ja": "大涌谷",
+ "real_place": true,
+ "summary": "Valle volcánico de Hakone con laderas amarillas de azufre, columnas de vapor, el teleférico que lo cruza y los huevos negros cocidos en las aguas termales.",
+ "research": [
+  "Respiraderos de vapor y azufre en un cráter activo",
+  "Teleférico de Hakone cruzando el valle",
+  "Kuro-tamago: huevos que se vuelven negros al cocerse en las aguas"
+ ],
+ "references": [
+  {
+   "title": "MLIT · sendero de Ōwakudani",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00690.html"
+  },
+  {
+   "title": "Lonely Planet · atracciones de Hakone",
+   "url": "https://www.lonelyplanet.com/japan/west-of-tokyo/hakone/attractions"
+  },
+  {
+   "title": "Time Out · guía de Hakone",
+   "url": "https://www.timeout.com/tokyo/travel/guide-to-hakone"
+  }
+ ],
+ "vocab": [
+  [
+   "湯気",
+   "ゆげ",
+   "vapor"
+  ],
+  [
+   "卵",
+   "たまご",
+   "huevo"
+  ],
+  [
+   "黒い",
+   "くろい",
+   "negro"
+  ],
+  [
+   "危険",
+   "きけん",
+   "peligro"
+  ]
+ ]
+}

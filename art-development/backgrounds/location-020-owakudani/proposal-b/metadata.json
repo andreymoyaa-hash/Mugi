@@ -1,0 +1,139 @@
+{
+ "title": "Dentro del teleférico",
+ "style": "cinematográfica",
+ "time": "día",
+ "weather": "vapor",
+ "description": "Mugi viaja dentro de la cabina: el valle humeante y el Fuji vistos por la ventana.",
+ "location": "location-020-owakudani",
+ "proposal": "B",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#363642",
+  "#4E4E5A",
+  "#66667E",
+  "#AE4E4E",
+  "#727E96",
+  "#8A7E72",
+  "#DE5A4E",
+  "#7E96AE",
+  "#DE7E66",
+  "#AEA27E",
+  "#8AAEC6",
+  "#C6BAAE",
+  "#AEC6D2",
+  "#D2C67E",
+  "#D2DEDE",
+  "#EAF6F6"
+ ],
+ "unique_colors": 89,
+ "zones": {
+  "suelo": {
+   "rect": [
+    12,
+    206,
+    628,
+    232
+   ],
+   "note": "piso de la cabina del teleférico"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    560,
+    150,
+    620,
+    206
+   ],
+   "note": "puerta de la cabina"
+  }
+ },
+ "mugi_preview_x_2x": 400,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 16,
+   "fidelidad": 14,
+   "coherencia_mugi": 10,
+   "funcionalidad": 11,
+   "iluminacion_composicion": 8,
+   "originalidad": 8,
+   "optimizacion": 5
+  },
+  "total": 72,
+  "notes": "Vista desde la cabina del teleférico; vapor en primer plano tapa parte del valle.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

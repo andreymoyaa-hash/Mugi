@@ -1,0 +1,50 @@
+{
+ "id": "location-012-todai-ji",
+ "chapter": 12,
+ "region": "Nara",
+ "name": "Tōdai-ji",
+ "name_ja": "東大寺",
+ "real_place": true,
+ "summary": "El Nandaimon de estilo daibutsu con sus guardianes Niō y el Gran Salón del Buda, con dos niveles de techo, shibi dorados y la ventana central que deja ver la cara del Buda.",
+ "research": [
+  "Nandaimon: cinco vanos, techo doble de cadera y gablete, 25 m sobre su plinto; guardianes Niō de 8,4 m",
+  "Daibutsuden: enorme salón de madera con shibi dorados y ventana sobre el karahafu",
+  "Pilar con agujero que los visitantes atraviesan"
+ ],
+ "references": [
+  {
+   "title": "Tōdai-ji · Nandaimon (sitio oficial)",
+   "url": "https://www.todaiji.or.jp/en/information/nandaimon/"
+  },
+  {
+   "title": "Japan Guide · Tōdai-ji",
+   "url": "https://www.japan-guide.com/e/e4100.html"
+  },
+  {
+   "title": "Nippon.com · Tōdaiji",
+   "url": "https://www.nippon.com/en/guide-to-japan/gu900248"
+  }
+ ],
+ "vocab": [
+  [
+   "寺",
+   "てら",
+   "templo budista"
+  ],
+  [
+   "大仏",
+   "だいぶつ",
+   "gran Buda"
+  ],
+  [
+   "門",
+   "もん",
+   "puerta"
+  ],
+  [
+   "大きい",
+   "おおきい",
+   "grande"
+  ]
+ ]
+}

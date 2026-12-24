@@ -1,0 +1,50 @@
+{
+ "id": "location-016-lago-kawaguchiko",
+ "chapter": 16,
+ "region": "Monte Fuji y Hakone",
+ "name": "Lago Kawaguchiko",
+ "name_ja": "河口湖",
+ "real_place": true,
+ "summary": "Lago al norte del Fuji con la montaña reflejada en el agua, flores en el parque Oishi y un corredor de arces en otoño.",
+ "research": [
+  "Uno de los cinco lagos del Fuji; reflejo de la montaña en días calmos",
+  "Parque Oishi con lavanda y kochia en la orilla norte",
+  "Corredor de arces rojos en otoño"
+ ],
+ "references": [
+  {
+   "title": "Turismo de Yamanashi · lavanda en Kawaguchiko",
+   "url": "https://www.yamanashi-kankou.jp/english/explore-by-area/fujisan-fujigoko/lavender-lake-kawaguchiko.html"
+  },
+  {
+   "title": "GLTJP · parque Oishi",
+   "url": "https://www.gltjp.com/en/directory/item/14551/"
+  },
+  {
+   "title": "Tokyo Weekender · lago Kawaguchi",
+   "url": "https://www.tokyoweekender.com/location/lake-kawaguchi/"
+  }
+ ],
+ "vocab": [
+  [
+   "山",
+   "やま",
+   "montaña"
+  ],
+  [
+   "湖",
+   "みずうみ",
+   "lago"
+  ],
+  [
+   "水",
+   "みず",
+   "agua"
+  ],
+  [
+   "富士山",
+   "ふじさん",
+   "monte Fuji"
+  ]
+ ]
+}

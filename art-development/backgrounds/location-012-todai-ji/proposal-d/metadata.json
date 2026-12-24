@@ -1,0 +1,175 @@
+{
+ "title": "Del portón al salón",
+ "style": "exploración RPG",
+ "time": "día",
+ "weather": "despejado",
+ "description": "Nivel ancho: Nandaimon, pilar con agujero, cartel 東大寺, ciervos y escalinata hasta el Gran Salón.",
+ "location": "location-012-todai-ji",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "04_arquitectura_principal",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#121E1E",
+  "#4E2A1E",
+  "#363642",
+  "#4E4E5A",
+  "#8A5A36",
+  "#5A7E5A",
+  "#7E7266",
+  "#AE7E4E",
+  "#A2A28A",
+  "#7EAED2",
+  "#C6A272",
+  "#BAAEA2",
+  "#DEBA4E",
+  "#A2C6DE",
+  "#EADED2",
+  "#F6F6EA"
+ ],
+ "unique_colors": 48,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    232
+   ],
+   "note": "camino de piedra"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    140,
+    70,
+    228
+   ],
+   "note": "inicio"
+  },
+  "salida:nandaimon": {
+   "rect": [
+    140,
+    120,
+    180,
+    206
+   ],
+   "note": "paso bajo el Nandaimon"
+  },
+  "interactivo:pilar": {
+   "rect": [
+    466,
+    120,
+    490,
+    206
+   ],
+   "note": "pilar con agujero (atravesarlo = buena suerte)"
+  },
+  "interactivo:cartel": {
+   "rect": [
+    500,
+    176,
+    540,
+    206
+   ],
+   "note": "cartel 東大寺"
+  },
+  "plataforma:escalones": {
+   "rect": [
+    640,
+    186,
+    1000,
+    206
+   ],
+   "note": "escalinata del Gran Salón"
+  },
+  "combate": {
+   "rect": [
+    260,
+    100,
+    640,
+    228
+   ],
+   "note": "explanada"
+  },
+  "enemigo": {
+   "rect": [
+    580,
+    110,
+    640,
+    206
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    80,
+    100,
+    920,
+    200
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    300,
+    10,
+    680,
+    60
+   ],
+   "note": "cielo"
+  },
+  "salida": {
+   "rect": [
+    784,
+    150,
+    816,
+    196
+   ],
+   "note": "entrada del Gran Salón"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 14,
+   "fidelidad": 14,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 69,
+  "notes": "Nivel de puerta a salón con cartel 東大寺; arquitectura pequeña en un nivel ancho.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

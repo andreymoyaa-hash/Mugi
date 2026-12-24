@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:32:10.828114+00:00",
+ "updated": "2026-12-24T09:06:30.700773+00:00",
  "order": "por capítulo; cada localización = 5 propuestas A–E + variantes sin tinta y restaurada",
  "tasks": [
   {
@@ -117,100 +117,100 @@
    "chapter": 11,
    "region": "Nara",
    "name": "Parque de Nara",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_nara.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-012-todai-ji",
    "chapter": 12,
    "region": "Nara",
    "name": "Tōdai-ji",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_nara.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-013-kasuga-taisha",
    "chapter": 13,
    "region": "Nara",
    "name": "Kasuga Taisha",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_nara.py",
-   "recommended": null
+   "recommended": "b"
   },
   {
    "id": "location-014-naramachi",
    "chapter": 14,
    "region": "Nara",
    "name": "Naramachi",
-   "status": "pendiente",
-   "proposals": 0,
-   "module": "art-development/tools/reg_nara2.py",
-   "recommended": null
+   "status": "completada",
+   "proposals": 5,
+   "module": "art-development/tools/reg_nara.py",
+   "recommended": "e"
   },
   {
    "id": "location-015-monte-wakakusa",
    "chapter": 15,
    "region": "Nara",
    "name": "Monte Wakakusa",
-   "status": "pendiente",
-   "proposals": 0,
-   "module": "art-development/tools/reg_nara2.py",
-   "recommended": null
+   "status": "completada",
+   "proposals": 5,
+   "module": "art-development/tools/reg_nara.py",
+   "recommended": "b"
   },
   {
    "id": "location-016-lago-kawaguchiko",
    "chapter": 16,
    "region": "Monte Fuji y Hakone",
    "name": "Lago Kawaguchiko",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_fuji.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-017-pagoda-chureito",
    "chapter": 17,
    "region": "Monte Fuji y Hakone",
    "name": "Pagoda Chūreitō",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_fuji.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-018-oshino-hakkai",
    "chapter": 18,
    "region": "Monte Fuji y Hakone",
    "name": "Oshino Hakkai",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_fuji.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-019-lago-ashi",
    "chapter": 19,
    "region": "Monte Fuji y Hakone",
    "name": "Lago Ashi",
-   "status": "pendiente",
-   "proposals": 0,
-   "module": "art-development/tools/reg_fuji2.py",
-   "recommended": null
+   "status": "completada",
+   "proposals": 5,
+   "module": "art-development/tools/reg_fuji.py",
+   "recommended": "e"
   },
   {
    "id": "location-020-owakudani",
    "chapter": 20,
    "region": "Monte Fuji y Hakone",
    "name": "Ōwakudani",
-   "status": "pendiente",
-   "proposals": 0,
-   "module": "art-development/tools/reg_fuji2.py",
-   "recommended": null
+   "status": "completada",
+   "proposals": 5,
+   "module": "art-development/tools/reg_fuji.py",
+   "recommended": "e"
   },
   {
    "id": "location-021-asakusa-senso-ji",

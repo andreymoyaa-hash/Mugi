@@ -1,0 +1,153 @@
+{
+ "title": "La vista icónica",
+ "style": "premium",
+ "time": "amanecer",
+ "weather": "primavera",
+ "description": "Pagoda, nubes de cerezos y el Fuji rosado al amanecer, con pétalos animados.",
+ "location": "location-017-pagoda-chureito",
+ "proposal": "E",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "05_vegetacion",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "10_iluminacion",
+  "11_atmosfera"
+ ],
+ "animations": [
+  {
+   "name": "petalos",
+   "file": "layers/12_anim_petalos.png",
+   "frames": 6,
+   "frameW": 48,
+   "frameH": 48,
+   "fps": 8,
+   "pos": [
+    0,
+    0
+   ]
+  }
+ ],
+ "palette": [
+  "#5A4E4E",
+  "#964236",
+  "#726672",
+  "#5A72A2",
+  "#DE5A36",
+  "#8A7E66",
+  "#AE968A",
+  "#96A2BA",
+  "#C6AE4E",
+  "#C6AEA2",
+  "#F6C672",
+  "#EAC6BA",
+  "#F6EAEA"
+ ],
+ "unique_colors": 50,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    340,
+    140,
+    390,
+    226
+   ],
+   "note": "mirador"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    210
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 720,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 18,
+   "fidelidad": 16,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 77,
+  "notes": "Fuji rosado, nubes de cerezos y pétalos animados; la recomendada.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

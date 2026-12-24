@@ -1,0 +1,50 @@
+{
+ "id": "location-019-lago-ashi",
+ "chapter": 19,
+ "region": "Monte Fuji y Hakone",
+ "name": "Lago Ashi",
+ "name_ja": "芦ノ湖",
+ "real_place": true,
+ "summary": "Lago de cráter entre montañas boscosas de Hakone, con el torii bermellón del santuario de Hakone en el agua, barcos turísticos con forma de galeón y el Fuji al fondo en días claros.",
+ "research": [
+  "Torii de la paz del santuario de Hakone, en la orilla y el agua",
+  "Barcos turísticos con forma de barco pirata",
+  "Avenida de cedros antiguos en Moto-Hakone"
+ ],
+ "references": [
+  {
+   "title": "Time Out · guía de Hakone",
+   "url": "https://www.timeout.com/tokyo/travel/guide-to-hakone"
+  },
+  {
+   "title": "Japan Travel · lago Ashi",
+   "url": "https://jal.japantravel.com/places/kanagawa/lake-ashi/11"
+  },
+  {
+   "title": "Lonely Planet · qué hacer en Hakone",
+   "url": "https://www.lonelyplanet.com/articles/top-things-to-do-in-hakone"
+  }
+ ],
+ "vocab": [
+  [
+   "湖",
+   "みずうみ",
+   "lago"
+  ],
+  [
+   "神社",
+   "じんじゃ",
+   "santuario sintoísta"
+  ],
+  [
+   "船",
+   "ふね",
+   "barco"
+  ],
+  [
+   "鳥居",
+   "とりい",
+   "torii"
+  ]
+ ]
+}

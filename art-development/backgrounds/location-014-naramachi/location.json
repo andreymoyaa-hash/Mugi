@@ -1,0 +1,50 @@
+{
+ "id": "location-014-naramachi",
+ "chapter": 14,
+ "region": "Nara",
+ "name": "Naramachi",
+ "name_ja": "ならまち",
+ "real_place": true,
+ "summary": "Antiguo barrio de comerciantes con casas machiya de celosía y, bajo los aleros, filas de amuletos rojos de mono (migawari-zaru) que protegen a la familia.",
+ "research": [
+  "Casas de comerciantes de la era Edo con fachadas de celosía",
+  "Migawari-zaru: monos rojos de tela colgados que reciben la desgracia en lugar de los habitantes",
+  "Calles estrechas cerca de Kōfuku-ji y su pagoda"
+ ],
+ "references": [
+  {
+   "title": "Turismo de Nara · Naramachi",
+   "url": "https://narashikanko.or.jp/en/feature/naramachi/"
+  },
+  {
+   "title": "Japan Travel · migawari-zaru de Naramachi",
+   "url": "https://en.japantravel.com/nara/the-migawari-zaru-of-naramachi/37025"
+  },
+  {
+   "title": "Japan Times · amuletos de mono",
+   "url": "https://www.japantimes.co.jp/news/2016/01/13/national/nara-districts-monkey-charms-win-locals-visitors/"
+  }
+ ],
+ "vocab": [
+  [
+   "町",
+   "まち",
+   "barrio, pueblo"
+  ],
+  [
+   "さる",
+   "さる",
+   "mono"
+  ],
+  [
+   "家",
+   "いえ",
+   "casa"
+  ],
+  [
+   "赤",
+   "あか",
+   "rojo"
+  ]
+ ]
+}

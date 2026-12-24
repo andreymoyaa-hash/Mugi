@@ -1,0 +1,177 @@
+{
+ "title": "Pradera y estanque",
+ "style": "exploración RPG",
+ "time": "día",
+ "weather": "despejado",
+ "description": "Nivel ancho: rocas y tocón como plataformas, estanque Sarusawa, ciervos interactivos y puesto de galletas al final.",
+ "location": "location-011-parque-de-nara",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "05_vegetacion",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#121E1E",
+  "#364E42",
+  "#5A4236",
+  "#4E7266",
+  "#8A664E",
+  "#5A8A42",
+  "#AE7E4E",
+  "#8A8A7E",
+  "#7EA25A",
+  "#96AE72",
+  "#7EAED2",
+  "#C6A272",
+  "#AEBABA",
+  "#A2C6DE",
+  "#D2DEDE",
+  "#EADEBA"
+ ],
+ "unique_colors": 58,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    230
+   ],
+   "note": "pradera"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    140,
+    70,
+    226
+   ],
+   "note": "inicio"
+  },
+  "plataforma:rocas": {
+   "rect": [
+    180,
+    180,
+    480,
+    206
+   ],
+   "note": "rocas"
+  },
+  "plataforma:tocon": {
+   "rect": [
+    510,
+    182,
+    532,
+    206
+   ],
+   "note": "tocón"
+  },
+  "plataforma:estanque": {
+   "rect": [
+    620,
+    186,
+    760,
+    206
+   ],
+   "note": "estanque Sarusawa (agua)"
+  },
+  "interactivo:ciervos": {
+   "rect": [
+    330,
+    170,
+    900,
+    206
+   ],
+   "note": "ciervos"
+  },
+  "combate": {
+   "rect": [
+    260,
+    100,
+    520,
+    226
+   ],
+   "note": "pradera abierta"
+  },
+  "enemigo": {
+   "rect": [
+    460,
+    110,
+    520,
+    206
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    180,
+    160,
+    880,
+    200
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    20,
+    10,
+    520,
+    60
+   ],
+   "note": "cielo"
+  },
+  "salida": {
+   "rect": [
+    960,
+    160,
+    996,
+    206
+   ],
+   "note": "camino a Tōdai-ji"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 14,
+   "fidelidad": 14,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 69,
+  "notes": "Recorrido completo con rocas, estanque y puesto; composición dispersa.",
+  "status": "terminada (por debajo de 85)"
+ }
+}
