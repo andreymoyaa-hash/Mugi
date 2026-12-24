@@ -1,0 +1,55 @@
+{
+ "id": "location-007-arashiyama",
+ "chapter": 7,
+ "region": "Kioto",
+ "name": "Arashiyama",
+ "name_ja": "嵐山",
+ "real_place": true,
+ "summary": "Sendero del bosque de bambú de Sagano con cercas de ramas secas, el santuario Nonomiya con su torii de madera, y el puente Togetsukyō sobre el río Katsura.",
+ "research": [
+  "Sendero entre tallos altos de bambú con cercas shibagaki",
+  "Togetsukyō: largo puente de madera frente a los montes de Arashiyama",
+  "Hanatōro: iluminación con faroles bajos en diciembre"
+ ],
+ "references": [
+  {
+   "title": "Japan Travel · bosque de bambú de Arashiyama",
+   "url": "https://www.japan.travel/en/spot/1141/"
+  },
+  {
+   "title": "Kyoto Travel · puente Togetsukyō",
+   "url": "https://kyoto.travel/en/destinations/togetsukyo-bridge/"
+  },
+  {
+   "title": "Gobierno de Japón · Sagano",
+   "url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/202208/202208_02_en.html"
+  }
+ ],
+ "vocab": [
+  [
+   "竹",
+   "たけ",
+   "bambú"
+  ],
+  [
+   "竹林",
+   "ちくりん",
+   "bosque de bambú"
+  ],
+  [
+   "川",
+   "かわ",
+   "río"
+  ],
+  [
+   "橋",
+   "はし",
+   "puente"
+  ],
+  [
+   "森",
+   "もり",
+   "bosque"
+  ]
+ ]
+}

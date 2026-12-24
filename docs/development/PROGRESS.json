@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T08:03:43.820892+00:00",
+ "updated": "2026-12-24T08:32:10.828114+00:00",
  "locations_total": 26,
- "locations_completed": 6,
- "proposals_generated": 30,
+ "locations_completed": 11,
+ "proposals_generated": 55,
  "proposals_target": 130,
  "variants_per_proposal": 2
 }

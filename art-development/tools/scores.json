@@ -1,38 +1,684 @@
 {
-"location-000-estacion-asagao": {
- "a": {"s": [16,14,10,12,6,6,5], "n": "Lectura clara del andén japonés; edificios del fondo con ventanas repetitivas."},
- "b": {"s": [17,13,10,11,8,7,5], "n": "Buena atmósfera de lluvia; el tren tapa casi todo el andén."},
- "c": {"s": [15,12,9,11,7,8,4], "n": "Idea narrativa fuerte (asagao de tinta); las enredaderas se ven delgadas y la vía de tinta es plana."},
- "d": {"s": [14,13,10,14,6,6,5], "n": "Recorrido jugable completo; iluminación plana."},
- "e": {"s": [18,15,11,12,8,7,5], "n": "La más completa: Fuji, luz rasante y animación; ciudad algo uniforme."}},
-"location-001-estacion-de-osaka": {
- "a": {"s": [17,15,11,12,7,7,5], "n": "La cubierta arqueada hace reconocible la estación; torres del fondo simples."},
- "b": {"s": [15,13,10,10,7,7,5], "n": "Buena idea del puente y el reloj; franja inferior oscura vacía."},
- "c": {"s": [13,11,9,10,6,8,4], "n": "El tren que se deshace se entiende poco; cartel encima del tren."},
- "d": {"s": [13,14,10,14,5,6,5], "n": "Útil para jugar (salidas reales, ekiben, torniquetes); muro plano."},
- "e": {"s": [18,15,11,12,9,8,5], "n": "Franjas de luz dorada y tres planos de profundidad: la mejor composición."}},
-"location-002-dotonbori": {
- "a": {"s": [17,16,11,12,7,7,5], "n": "Carteles de comida legibles y paseo junto al canal; muchas fachadas con la misma estructura."},
- "b": {"s": [15,12,10,10,8,7,4], "n": "Perspectiva distinta y lluvia; aún con ventanas en cuadrícula."},
- "c": {"s": [15,13,10,11,7,8,4], "n": "El pulpo de tinta original funciona como jefe; tentáculos finos."},
- "d": {"s": [15,15,10,14,6,6,5], "n": "Puestos, barcas y puente: buen diseño de nivel."},
- "e": {"s": [17,16,11,12,8,7,5], "n": "Atardecer cálido y faroles; barandilla rosa algo dura."}},
-"location-003-castillo-de-osaka": {
- "a": {"s": [17,16,11,12,7,6,5], "n": "Torre reconocible (cobre verde, oro, piso oscuro); muro de piedra muy geométrico."},
- "b": {"s": [16,15,11,11,8,7,5], "n": "Reflectores y reflejo dorado; faroles del sendero repetitivos."},
- "c": {"s": [13,12,9,10,6,9,4], "n": "Concepto de torre a medio pintar; el corte vertical se ve rígido."},
- "d": {"s": [14,14,10,14,6,6,5], "n": "Muros como plataformas y portón de salida; vegetación simple."},
- "e": {"s": [18,16,11,12,8,7,5], "n": "Ginkgos dorados y luz de otoño: la más bonita."}},
-"location-004-shinsekai": {
- "a": {"s": [15,15,11,12,6,7,5], "n": "Torre y calle de kushikatsu reconocibles; cielo y suelo vacíos."},
- "b": {"s": [16,14,10,11,8,7,5], "n": "Torre de colores bien enmarcada; halo grande."},
- "c": {"s": [14,12,10,11,7,8,4], "n": "Torbellino con つうてんかく; la torre queda escondida."},
- "d": {"s": [14,14,10,14,6,7,5], "n": "Galería 射的 como minijuego; edificios repetidos."},
- "e": {"s": [17,15,11,12,8,7,5], "n": "Composición centrada con guirnalda curva; la mejor."}},
-"location-005-acuario-kaiyukan": {
- "a": {"s": [15,14,11,12,6,6,5], "n": "Bandas de color y noria; edificio todavía sencillo frente al real."},
- "b": {"s": [15,12,10,10,7,6,5], "n": "Rayos de luz y cardúmenes; el tiburón ballena se parece a un tiburón común."},
- "c": {"s": [15,11,10,11,7,8,5], "n": "Fondo marino caminable y さかな brillante; buena idea."},
- "d": {"s": [14,12,10,14,6,7,5], "n": "Espiral de rampas jugable con carteles; fondo repetido de B."},
- "e": {"s": [16,14,11,12,8,7,5], "n": "Bahía al atardecer con noria iluminada; agua algo ruidosa."}}
+ "location-000-estacion-asagao": {
+  "a": {
+   "s": [
+    16,
+    14,
+    10,
+    12,
+    6,
+    6,
+    5
+   ],
+   "n": "Lectura clara del andén japonés; edificios del fondo con ventanas repetitivas."
+  },
+  "b": {
+   "s": [
+    17,
+    13,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Buena atmósfera de lluvia; el tren tapa casi todo el andén."
+  },
+  "c": {
+   "s": [
+    15,
+    12,
+    9,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Idea narrativa fuerte (asagao de tinta); las enredaderas se ven delgadas y la vía de tinta es plana."
+  },
+  "d": {
+   "s": [
+    14,
+    13,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Recorrido jugable completo; iluminación plana."
+  },
+  "e": {
+   "s": [
+    18,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "La más completa: Fuji, luz rasante y animación; ciudad algo uniforme."
+  }
+ },
+ "location-001-estacion-de-osaka": {
+  "a": {
+   "s": [
+    17,
+    15,
+    11,
+    12,
+    7,
+    7,
+    5
+   ],
+   "n": "La cubierta arqueada hace reconocible la estación; torres del fondo simples."
+  },
+  "b": {
+   "s": [
+    15,
+    13,
+    10,
+    10,
+    7,
+    7,
+    5
+   ],
+   "n": "Buena idea del puente y el reloj; franja inferior oscura vacía."
+  },
+  "c": {
+   "s": [
+    13,
+    11,
+    9,
+    10,
+    6,
+    8,
+    4
+   ],
+   "n": "El tren que se deshace se entiende poco; cartel encima del tren."
+  },
+  "d": {
+   "s": [
+    13,
+    14,
+    10,
+    14,
+    5,
+    6,
+    5
+   ],
+   "n": "Útil para jugar (salidas reales, ekiben, torniquetes); muro plano."
+  },
+  "e": {
+   "s": [
+    18,
+    15,
+    11,
+    12,
+    9,
+    8,
+    5
+   ],
+   "n": "Franjas de luz dorada y tres planos de profundidad: la mejor composición."
+  }
+ },
+ "location-002-dotonbori": {
+  "a": {
+   "s": [
+    17,
+    16,
+    11,
+    12,
+    7,
+    7,
+    5
+   ],
+   "n": "Carteles de comida legibles y paseo junto al canal; muchas fachadas con la misma estructura."
+  },
+  "b": {
+   "s": [
+    15,
+    12,
+    10,
+    10,
+    8,
+    7,
+    4
+   ],
+   "n": "Perspectiva distinta y lluvia; aún con ventanas en cuadrícula."
+  },
+  "c": {
+   "s": [
+    15,
+    13,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "El pulpo de tinta original funciona como jefe; tentáculos finos."
+  },
+  "d": {
+   "s": [
+    15,
+    15,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Puestos, barcas y puente: buen diseño de nivel."
+  },
+  "e": {
+   "s": [
+    17,
+    16,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Atardecer cálido y faroles; barandilla rosa algo dura."
+  }
+ },
+ "location-003-castillo-de-osaka": {
+  "a": {
+   "s": [
+    17,
+    16,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Torre reconocible (cobre verde, oro, piso oscuro); muro de piedra muy geométrico."
+  },
+  "b": {
+   "s": [
+    16,
+    15,
+    11,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Reflectores y reflejo dorado; faroles del sendero repetitivos."
+  },
+  "c": {
+   "s": [
+    13,
+    12,
+    9,
+    10,
+    6,
+    9,
+    4
+   ],
+   "n": "Concepto de torre a medio pintar; el corte vertical se ve rígido."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Muros como plataformas y portón de salida; vegetación simple."
+  },
+  "e": {
+   "s": [
+    18,
+    16,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Ginkgos dorados y luz de otoño: la más bonita."
+  }
+ },
+ "location-004-shinsekai": {
+  "a": {
+   "s": [
+    15,
+    15,
+    11,
+    12,
+    6,
+    7,
+    5
+   ],
+   "n": "Torre y calle de kushikatsu reconocibles; cielo y suelo vacíos."
+  },
+  "b": {
+   "s": [
+    16,
+    14,
+    10,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Torre de colores bien enmarcada; halo grande."
+  },
+  "c": {
+   "s": [
+    14,
+    12,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Torbellino con つうてんかく; la torre queda escondida."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    7,
+    5
+   ],
+   "n": "Galería 射的 como minijuego; edificios repetidos."
+  },
+  "e": {
+   "s": [
+    17,
+    15,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Composición centrada con guirnalda curva; la mejor."
+  }
+ },
+ "location-005-acuario-kaiyukan": {
+  "a": {
+   "s": [
+    15,
+    14,
+    11,
+    12,
+    6,
+    6,
+    5
+   ],
+   "n": "Bandas de color y noria; edificio todavía sencillo frente al real."
+  },
+  "b": {
+   "s": [
+    15,
+    12,
+    10,
+    10,
+    7,
+    6,
+    5
+   ],
+   "n": "Rayos de luz y cardúmenes; el tiburón ballena se parece a un tiburón común."
+  },
+  "c": {
+   "s": [
+    15,
+    11,
+    10,
+    11,
+    7,
+    8,
+    5
+   ],
+   "n": "Fondo marino caminable y さかな brillante; buena idea."
+  },
+  "d": {
+   "s": [
+    14,
+    12,
+    10,
+    14,
+    6,
+    7,
+    5
+   ],
+   "n": "Espiral de rampas jugable con carteles; fondo repetido de B."
+  },
+  "e": {
+   "s": [
+    16,
+    14,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Bahía al atardecer con noria iluminada; agua algo ruidosa."
+  }
+ },
+ "location-006-fushimi-inari": {
+  "a": {
+   "s": [
+    17,
+    17,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Torii y Rōmon reconocibles; zorros pequeños y bosque de fondo plano."
+  },
+  "b": {
+   "s": [
+    17,
+    16,
+    11,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Columnata en dos planos con tōrō; puede sentirse repetitiva al recorrerla."
+  },
+  "c": {
+   "s": [
+    15,
+    13,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Contraste color/gris claro para la mecánica; corrientes de tinta simples."
+  },
+  "d": {
+   "s": [
+    15,
+    15,
+    10,
+    14,
+    6,
+    7,
+    5
+   ],
+   "n": "Buen nivel con santuario y minitorii; cedros algo uniformes."
+  },
+  "e": {
+   "s": [
+    18,
+    16,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "Mirador con arces y luz de otoño; la más atmosférica."
+  }
+ },
+ "location-007-arashiyama": {
+  "a": {
+   "s": [
+    16,
+    17,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Bambú denso y cerca de ramas: reconocible; muy uniforme."
+  },
+  "b": {
+   "s": [
+    17,
+    16,
+    11,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Togetsukyō y montaña de otoño, composición clara."
+  },
+  "c": {
+   "s": [
+    15,
+    13,
+    10,
+    11,
+    7,
+    9,
+    4
+   ],
+   "n": "Sumi-e original; hojas de pincel toscas."
+  },
+  "d": {
+   "s": [
+    14,
+    15,
+    10,
+    14,
+    6,
+    7,
+    5
+   ],
+   "n": "Nonomiya, cartel y río; tramo del río algo vacío."
+  },
+  "e": {
+   "s": [
+    18,
+    16,
+    11,
+    12,
+    9,
+    8,
+    5
+   ],
+   "n": "Hanatōro con faroles bajos: la más memorable."
+  }
+ },
+ "location-008-kinkaku-ji": {
+  "a": {
+   "s": [
+    17,
+    17,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Pabellón y estanque reconocibles; islas pequeñas."
+  },
+  "b": {
+   "s": [
+    18,
+    17,
+    11,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "La vista nevada funciona muy bien."
+  },
+  "c": {
+   "s": [
+    15,
+    13,
+    10,
+    11,
+    8,
+    8,
+    4
+   ],
+   "n": "Oro que gotea: idea clara para la mecánica."
+  },
+  "d": {
+   "s": [
+    14,
+    14,
+    10,
+    14,
+    6,
+    6,
+    5
+   ],
+   "n": "Jardín jugable con piedras y cascada; pabellón lejano pequeño."
+  },
+  "e": {
+   "s": [
+    18,
+    16,
+    11,
+    12,
+    9,
+    7,
+    5
+   ],
+   "n": "Reflejo dorado y arces; la recomendada."
+  }
+ },
+ "location-009-gion": {
+  "a": {
+   "s": [
+    16,
+    17,
+    11,
+    12,
+    7,
+    6,
+    5
+   ],
+   "n": "Machiya con inuyarai y muro rojo reconocibles; casas muy parecidas entre sí."
+  },
+  "b": {
+   "s": [
+    17,
+    16,
+    11,
+    11,
+    8,
+    7,
+    5
+   ],
+   "n": "Lluvia y reflejos en las losas, ambiente fuerte."
+  },
+  "c": {
+   "s": [
+    15,
+    13,
+    10,
+    11,
+    7,
+    8,
+    4
+   ],
+   "n": "Faroles-pez originales; pagoda en sombra poco detallada."
+  },
+  "d": {
+   "s": [
+    14,
+    15,
+    10,
+    14,
+    6,
+    7,
+    5
+   ],
+   "n": "Calle y canal con puente Tatsumi; sauces simples."
+  },
+  "e": {
+   "s": [
+    18,
+    16,
+    11,
+    12,
+    9,
+    8,
+    5
+   ],
+   "n": "Shirakawa con cerezos de noche y pagoda: la mejor."
+  }
+ },
+ "location-010-kiyomizu-dera": {
+  "a": {
+   "s": [
+    18,
+    17,
+    11,
+    12,
+    8,
+    7,
+    5
+   ],
+   "n": "El escenario sobre pilares se reconoce enseguida."
+  },
+  "b": {
+   "s": [
+    17,
+    16,
+    11,
+    11,
+    9,
+    7,
+    5
+   ],
+   "n": "Haz de luz azul y arces encendidos; muy cinematográfica."
+  },
+  "c": {
+   "s": [
+    15,
+    13,
+    10,
+    11,
+    7,
+    9,
+    4
+   ],
+   "n": "Pintura de tinta con cascada; árboles grises algo planos."
+  },
+  "d": {
+   "s": [
+    15,
+    15,
+    10,
+    14,
+    6,
+    7,
+    5
+   ],
+   "n": "Subida completa hasta el escenario; terraza de piedra plana."
+  },
+  "e": {
+   "s": [
+    16,
+    15,
+    11,
+    12,
+    8,
+    8,
+    5
+   ],
+   "n": "Vista desde el escenario original; la sala queda cortada."
+  }
+ }
 }

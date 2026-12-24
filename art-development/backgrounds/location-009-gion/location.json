@@ -1,0 +1,50 @@
+{
+ "id": "location-009-gion",
+ "chapter": 9,
+ "region": "Kioto",
+ "name": "Gion (Hanamikoji y Shirakawa)",
+ "name_ja": "祇園",
+ "real_place": true,
+ "summary": "Calle Hanamikoji con casas machiya de celosía de madera, cercas inuyarai de bambú, faroles y losas; el canal Shirakawa con sauces y la pagoda de Yasaka cerca.",
+ "research": [
+  "Machiya de dos pisos con kōshi (celosía), mushiko-mado y aleros de teja",
+  "Inuyarai: cercas curvas de bambú al pie de las fachadas",
+  "Canal Shirakawa con sauces, cerezos y el puente Tatsumi; pagoda de Yasaka (Hōkan-ji)"
+ ],
+ "references": [
+  {
+   "title": "GLTJP · Hanamikoji-dori",
+   "url": "https://www.gltjp.com/en/directory/item/12624/"
+  },
+  {
+   "title": "Japan Experience · Gion",
+   "url": "https://www.japan-experience.com/all-about-japan/kyoto/attractions-and-excursions/gion-kyoto"
+  },
+  {
+   "title": "Wikipedia · Gion",
+   "url": "https://en.wikipedia.org/wiki/Gion"
+  }
+ ],
+ "vocab": [
+  [
+   "祇園",
+   "ぎおん",
+   "Gion"
+  ],
+  [
+   "町家",
+   "まちや",
+   "casa de comerciantes"
+  ],
+  [
+   "雨",
+   "あめ",
+   "lluvia"
+  ],
+  [
+   "桜",
+   "さくら",
+   "cerezo"
+  ]
+ ]
+}

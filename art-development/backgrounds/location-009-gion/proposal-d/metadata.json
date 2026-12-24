@@ -1,0 +1,177 @@
+{
+ "title": "Calle y canal",
+ "style": "exploración RPG",
+ "time": "día",
+ "weather": "despejado",
+ "description": "Nivel ancho: tejados bajos y bancos como plataformas, cartel 祇園, canal Shirakawa con sauces y puente Tatsumi.",
+ "location": "location-009-gion",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "04_arquitectura_principal",
+  "05_vegetacion",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#2A1E1E",
+  "#4E3636",
+  "#36424E",
+  "#5A5A4E",
+  "#7E4E36",
+  "#BA4236",
+  "#727272",
+  "#5A8A42",
+  "#6696BA",
+  "#AE8A4E",
+  "#96968A",
+  "#7EAE5A",
+  "#96AEC6",
+  "#BAAEA2",
+  "#C6C6BA",
+  "#EAEAD2"
+ ],
+ "unique_colors": 69,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    232
+   ],
+   "note": "calle de piedra"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    140,
+    70,
+    228
+   ],
+   "note": "inicio"
+  },
+  "plataforma:tejados": {
+   "rect": [
+    0,
+    140,
+    560,
+    152
+   ],
+   "note": "tejados bajos de las machiya"
+  },
+  "plataforma:bancos": {
+   "rect": [
+    150,
+    186,
+    370,
+    196
+   ],
+   "note": "bancos de madera"
+  },
+  "interactivo:cartel": {
+   "rect": [
+    560,
+    176,
+    600,
+    206
+   ],
+   "note": "cartel 祇園"
+  },
+  "plataforma:puente": {
+   "rect": [
+    800,
+    186,
+    860,
+    206
+   ],
+   "note": "puente Tatsumi"
+  },
+  "combate": {
+   "rect": [
+    380,
+    100,
+    640,
+    228
+   ],
+   "note": "cruce de la calle"
+  },
+  "enemigo": {
+   "rect": [
+    580,
+    110,
+    640,
+    206
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    90,
+    130,
+    940,
+    200
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    560,
+    10,
+    940,
+    60
+   ],
+   "note": "cielo"
+  },
+  "salida": {
+   "rect": [
+    930,
+    160,
+    970,
+    206
+   ],
+   "note": "puerta de casa de té"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 14,
+   "fidelidad": 15,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 71,
+  "notes": "Calle y canal con puente Tatsumi; sauces simples.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

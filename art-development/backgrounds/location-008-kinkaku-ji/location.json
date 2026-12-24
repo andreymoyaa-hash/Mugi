@@ -1,0 +1,50 @@
+{
+ "id": "location-008-kinkaku-ji",
+ "chapter": 8,
+ "region": "Kioto",
+ "name": "Kinkaku-ji (Pabellón Dorado)",
+ "name_ja": "金閣寺",
+ "real_place": true,
+ "summary": "Pabellón de tres pisos junto al estanque Kyōko-chi: el primero de madera natural y los dos superiores cubiertos de pan de oro, con un fénix dorado en la cima.",
+ "research": [
+  "Primer piso estilo shinden (madera y yeso), segundo estilo samurái y tercero estilo templo zen, estos dos dorados",
+  "Estanque espejo con islas de pinos",
+  "Vista famosa con nieve en invierno"
+ ],
+ "references": [
+  {
+   "title": "Japan Guide · Kinkakuji",
+   "url": "https://www.japan-guide.com/e/e3908.html"
+  },
+  {
+   "title": "Japan Travel · Kinkaku-ji",
+   "url": "https://www.japan.travel/en/spot/1152/"
+  },
+  {
+   "title": "Agencia de Asuntos Culturales · Rokuon-ji",
+   "url": "https://online.bunka.go.jp/suisensyo/kyoto/MAINTEXT/3b-M.html"
+  }
+ ],
+ "vocab": [
+  [
+   "金",
+   "きん",
+   "oro"
+  ],
+  [
+   "寺",
+   "てら",
+   "templo budista"
+  ],
+  [
+   "池",
+   "いけ",
+   "estanque"
+  ],
+  [
+   "雪",
+   "ゆき",
+   "nieve"
+  ]
+ ]
+}

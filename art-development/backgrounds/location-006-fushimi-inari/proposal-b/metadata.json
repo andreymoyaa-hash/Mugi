@@ -1,0 +1,136 @@
+{
+ "title": "Túnel al anochecer",
+ "style": "cinematográfica",
+ "time": "anochecer",
+ "weather": "despejado",
+ "description": "Columnata de torii en dos planos con luz cálida entre pilares y tōrō encendidos en la penumbra.",
+ "location": "location-006-fushimi-inari",
+ "proposal": "B",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [],
+ "palette": [
+  "#1E1E1E",
+  "#363642",
+  "#4E422A",
+  "#A2362A",
+  "#5A5A4E",
+  "#8A4E42",
+  "#AE5A36",
+  "#7E724E",
+  "#C6724E",
+  "#A28A66",
+  "#DEAE72"
+ ],
+ "unique_colors": 94,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    210,
+    640,
+    230
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    212
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    202,
+    384,
+    220
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    214
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 460,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 17,
+   "fidelidad": 16,
+   "coherencia_mugi": 11,
+   "funcionalidad": 11,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 75,
+  "notes": "Columnata en dos planos con tōrō; puede sentirse repetitiva al recorrerla.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

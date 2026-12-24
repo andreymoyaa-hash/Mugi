@@ -1,0 +1,155 @@
+{
+ "title": "Reflejo de otoño",
+ "style": "premium",
+ "time": "atardecer",
+ "weather": "otoño",
+ "description": "Atardecer con arces rojos, el pabellón encendido y su reflejo dorado animado en el agua.",
+ "location": "location-008-kinkaku-ji",
+ "proposal": "E",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "04_arquitectura_principal",
+  "05_vegetacion",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "10_iluminacion",
+  "11_atmosfera"
+ ],
+ "animations": [
+  {
+   "name": "reflejo_dorado",
+   "file": "layers/12_anim_reflejo_dorado.png",
+   "frames": 4,
+   "frameW": 120,
+   "frameH": 30,
+   "fps": 5,
+   "pos": [
+    300,
+    172
+   ]
+  }
+ ],
+ "palette": [
+  "#4E3636",
+  "#365A42",
+  "#8A3636",
+  "#664E42",
+  "#4E5A72",
+  "#4E724E",
+  "#726666",
+  "#C65A42",
+  "#7E728A",
+  "#7E9672",
+  "#DE8A42",
+  "#D29672",
+  "#C6AE8A",
+  "#EABA4E",
+  "#F6BA8A",
+  "#EADEC6"
+ ],
+ "unique_colors": 193,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    32,
+    6,
+    256,
+    60
+   ],
+   "note": "cielo sobre el estanque"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    210
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 18,
+   "fidelidad": 16,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 9,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 78,
+  "notes": "Reflejo dorado y arces; la recomendada.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

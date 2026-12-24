@@ -1,0 +1,141 @@
+{
+ "title": "El escenario en otoño",
+ "style": "autenticidad",
+ "time": "día",
+ "weather": "otoño",
+ "description": "La sala sobre su rejilla de pilares, colina con arces, pagoda de tres pisos y sendero de losas.",
+ "location": "location-010-kiyomizu-dera",
+ "proposal": "A",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "05_vegetacion",
+  "07_superficie",
+  "09_primer_plano",
+  "11_atmosfera"
+ ],
+ "animations": [],
+ "palette": [
+  "#4E3636",
+  "#7E4236",
+  "#AE362A",
+  "#4E6642",
+  "#72665A",
+  "#D25A42",
+  "#A27E5A",
+  "#8A8A7E",
+  "#DE8A36",
+  "#7EA2D2",
+  "#AEA296",
+  "#EAA24E",
+  "#C6AE7E",
+  "#A2C6DE",
+  "#D2DEDE",
+  "#EAEAF6"
+ ],
+ "unique_colors": 64,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    210
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 18,
+   "fidelidad": 17,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 78,
+  "notes": "El escenario sobre pilares se reconoce enseguida.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "title": "La subida al escenario",
+ "style": "exploración RPG",
+ "time": "día",
+ "weather": "despejado",
+ "description": "Nivel ancho: Niōmon, escaleras, terraza de la pagoda, cartel 清水寺 y pasarela hasta el escenario como arena final.",
+ "location": "location-010-kiyomizu-dera",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "04_arquitectura_principal",
+  "05_vegetacion",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#423636",
+  "#7E3636",
+  "#5A4E42",
+  "#4E5A66",
+  "#AE362A",
+  "#72665A",
+  "#DE4E2A",
+  "#8A7E72",
+  "#AE7E5A",
+  "#7EA2D2",
+  "#A2A28A",
+  "#A2AEBA",
+  "#C6AE7E",
+  "#A2C6DE",
+  "#D2DEDE",
+  "#F6F6EA"
+ ],
+ "unique_colors": 59,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    230
+   ],
+   "note": "acceso"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    140,
+    70,
+    226
+   ],
+   "note": "inicio"
+  },
+  "interactivo:niomon": {
+   "rect": [
+    95,
+    150,
+    185,
+    206
+   ],
+   "note": "Niōmon"
+  },
+  "plataforma:escaleras": {
+   "rect": [
+    220,
+    150,
+    420,
+    206
+   ],
+   "note": "escaleras de piedra"
+  },
+  "plataforma:terraza": {
+   "rect": [
+    402,
+    150,
+    620,
+    160
+   ],
+   "note": "terraza de la pagoda"
+  },
+  "interactivo:cartel": {
+   "rect": [
+    420,
+    140,
+    460,
+    156
+   ],
+   "note": "cartel 清水寺"
+  },
+  "plataforma:pasarela": {
+   "rect": [
+    620,
+    128,
+    700,
+    138
+   ],
+   "note": "pasarela al escenario"
+  },
+  "combate": {
+   "rect": [
+    700,
+    60,
+    940,
+    136
+   ],
+   "note": "escenario de madera"
+  },
+  "enemigo": {
+   "rect": [
+    880,
+    70,
+    940,
+    130
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    60,
+    110,
+    800,
+    200
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    560,
+    4,
+    940,
+    40
+   ],
+   "note": "cielo"
+  },
+  "salida": {
+   "rect": [
+    950,
+    90,
+    990,
+    136
+   ],
+   "note": "salida del escenario"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 15,
+   "fidelidad": 15,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 72,
+  "notes": "Subida completa hasta el escenario; terraza de piedra plana.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

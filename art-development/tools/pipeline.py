@@ -1,6 +1,6 @@
 """pipeline.py · exporta una propuesta: capas, compuesto, versión 2x, vistas previas,
 mapa funcional, hoja de capas, paleta y metadatos."""
-import json, os, hashlib
+import json, os, hashlib, math
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from pxl import *
@@ -142,7 +142,7 @@ def export(scene, outdir, meta, mugi_x=None, variants=None):
     meta.update({
         "size_base": [scene.w, scene.h], "size_2x": [scene.w * 2, scene.h * 2], "ground_y_base": GROUND_Y,
         "layers": used, "animations": anim_files, "palette": pal, "unique_colors": ncolors,
-        "zones": scene.meta["zones"], "mugi_preview_x_2x": mx,
+        "zones": scene.meta["zones"], "mugi_preview_x_2x": mx, "mugi_ground": scene.meta.get("mugi_ground"),
         "files": {"original": "original_1x.png", "optimized": "optimizada_2x.webp",
                   "preview": "preview/con_mugi.webp", "map": "preview/mapa_funcional.webp",
                   "layers_sheet": "preview/capas.webp"},
@@ -200,3 +200,47 @@ def restored(comp, scene, seed=2, door_rect=None, glowc=(143, 230, 214)):
         L.fill(outline_of(erode(m, 2)), glowc)
     ink_motes(L, rng, 70, [glowc, (242, 196, 109), (244, 241, 233)], (0, 20, comp.w, comp.h - 30))
     return L
+
+
+def combat_preview(img2x, meta):
+    """vista de combate de prueba: Mugi, un monstruo de tinta genérico (maqueta), proyectil y el lienzo vacío"""
+    from PIL import ImageDraw
+    z = meta.get("zones", {})
+    gy = (meta.get("mugi_ground") or GROUND_Y) * 2
+    mx = meta.get("mugi_preview_x_2x", 280)
+    im = with_mugi(img2x, mx, ground=gy)
+    d = ImageDraw.Draw(im, "RGBA")
+    en = z.get("enemigo", {}).get("rect")
+    if en:
+        x0, y0, x1, y1 = [v * 2 for v in en]
+        cx, cy = (x0 + x1) / 2, y1 - 60
+        d.ellipse([cx - 52, cy - 48, cx + 52, cy + 56], fill=(11, 15, 22, 235))
+        for k in range(7):
+            a = k / 7 * 6.283
+            d.ellipse([cx + 50 * math.cos(a) - 14, cy + 46 * math.sin(a) - 12, cx + 50 * math.cos(a) + 14, cy + 46 * math.sin(a) + 12], fill=(11, 15, 22, 235))
+        for s in (-1, 1):
+            d.ellipse([cx + s * 18 - 9, cy - 16, cx + s * 18 + 9, cy + 2], fill=(244, 241, 233, 255))
+            d.ellipse([cx + s * 18 - 3, cy - 10, cx + s * 18 + 3, cy - 4], fill=(11, 15, 22, 255))
+        # barra de vida
+        d.rectangle([cx - 60, y0 - 4, cx + 60, y0 + 6], fill=(20, 24, 32, 220))
+        d.rectangle([cx - 58, y0 - 2, cx + 20, y0 + 4], fill=(232, 115, 74, 255))
+        # proyectil de tinta desde el pincel
+        sx, sy = mx + 60, gy - 90
+        for i in range(10):
+            t = i / 9
+            px, py = sx + (cx - 60 - sx) * t, sy + (cy - sy) * t
+            r = 4 + 10 * t
+            d.ellipse([px - r, py - r, px + r, py + r], fill=(143, 217, 203, int(80 + 150 * t)))
+    w = z.get("escritura", {}).get("rect")
+    if w:
+        x0, y0, x1, y1 = [v * 2 for v in w]
+        cxw, cyw = (x0 + x1) / 2, (y0 + y1) / 2
+        hw = min(150, (x1 - x0) / 2)
+        hh = min(90, max(50, (y1 - y0) / 2))
+        d.rounded_rectangle([cxw - hw, cyw - hh, cxw + hw, cyw + hh], 10, fill=(241, 228, 207, 215), outline=(142, 217, 203, 255), width=3)
+        f = ImageFont.truetype(FONT_GOTHIC, 16)
+        d.text((cxw - hw + 10, cyw - hh + 8), "lienzo de escritura (vacío)", font=f, fill=(34, 49, 67, 255))
+    # corazones
+    for i in range(3):
+        d.ellipse([20 + i * 30, 18, 40 + i * 30, 38], fill=(242, 166, 90, 255))
+    return im

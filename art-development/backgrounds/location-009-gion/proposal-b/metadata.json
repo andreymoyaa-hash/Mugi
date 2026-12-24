@@ -1,0 +1,140 @@
+{
+ "title": "Noche de lluvia",
+ "style": "cinematográfica",
+ "time": "noche",
+ "weather": "lluvia",
+ "description": "Faroles que se reflejan en las losas mojadas, fachadas en penumbra y un paraguas de papel rojo.",
+ "location": "location-009-gion",
+ "proposal": "B",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano",
+  "10_iluminacion",
+  "11_atmosfera"
+ ],
+ "animations": [],
+ "palette": [
+  "#12121E",
+  "#1E2A36",
+  "#422A1E",
+  "#42424E",
+  "#5A4E2A",
+  "#7E4236",
+  "#5A5A5A",
+  "#C64236",
+  "#72727E",
+  "#8A725A",
+  "#BA6666",
+  "#A28A4E",
+  "#968A7E",
+  "#D2BA96",
+  "#F6DEAE"
+ ],
+ "unique_colors": 141,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    232
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    228
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    228
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    210
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 17,
+   "fidelidad": 16,
+   "coherencia_mugi": 11,
+   "funcionalidad": 11,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 75,
+  "notes": "Lluvia y reflejos en las losas, ambiente fuerte.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

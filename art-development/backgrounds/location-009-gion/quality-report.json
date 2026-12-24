@@ -1,0 +1,78 @@
+{
+ "location": "location-009-gion",
+ "target": 85,
+ "proposals": {
+  "a": {
+   "scores": {
+    "calidad_artistica": 16,
+    "fidelidad": 17,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 7,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 74,
+   "notes": "Machiya con inuyarai y muro rojo reconocibles; casas muy parecidas entre sí.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "b": {
+   "scores": {
+    "calidad_artistica": 17,
+    "fidelidad": 16,
+    "coherencia_mugi": 11,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 75,
+   "notes": "Lluvia y reflejos en las losas, ambiente fuerte.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "c": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 13,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 7,
+    "originalidad": 8,
+    "optimizacion": 4
+   },
+   "total": 68,
+   "notes": "Faroles-pez originales; pagoda en sombra poco detallada.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "d": {
+   "scores": {
+    "calidad_artistica": 14,
+    "fidelidad": 15,
+    "coherencia_mugi": 10,
+    "funcionalidad": 14,
+    "iluminacion_composicion": 6,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 71,
+   "notes": "Calle y canal con puente Tatsumi; sauces simples.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "e": {
+   "scores": {
+    "calidad_artistica": 18,
+    "fidelidad": 16,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 9,
+    "originalidad": 8,
+    "optimizacion": 5
+   },
+   "total": 79,
+   "notes": "Shirakawa con cerezos de noche y pagoda: la mejor.",
+   "status": "terminada (por debajo de 85)"
+  }
+ },
+ "method": "inspección visual de la hoja de contacto a 2x y del mapa funcional; puntaje sin inflar",
+ "recommended": "e"
+}

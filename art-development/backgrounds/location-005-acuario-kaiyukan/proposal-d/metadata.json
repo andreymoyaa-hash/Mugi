@@ -139,7 +139,8 @@
   "optimized": "optimizada_2x.webp",
   "preview": "preview/con_mugi.webp",
   "map": "preview/mapa_funcional.webp",
-  "layers_sheet": "preview/capas.webp"
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
  },
  "variants": {
   "sin_tinta": "variants/sin_tinta.webp",
@@ -158,5 +159,6 @@
   "total": 68,
   "notes": "Espiral de rampas jugable con carteles; fondo repetido de B.",
   "status": "terminada (por debajo de 85)"
- }
+ },
+ "mugi_ground": 130
 }

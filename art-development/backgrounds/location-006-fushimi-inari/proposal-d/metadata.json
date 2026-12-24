@@ -1,0 +1,166 @@
+{
+ "title": "Ladera del monte Inari",
+ "style": "exploración RPG",
+ "time": "día",
+ "weather": "despejado",
+ "description": "Nivel ancho: túnel, escalones de piedra, santuario con minitorii apilados como plataforma, cartel 神社 y túnel alto hacia Yotsutsuji.",
+ "location": "location-006-fushimi-inari",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "04_arquitectura_principal",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#121E1E",
+  "#2A4236",
+  "#4E362A",
+  "#4E5A42",
+  "#A24236",
+  "#DE4E2A",
+  "#7E8A66",
+  "#8A7E8A",
+  "#DE724E",
+  "#A29696",
+  "#8AAED2",
+  "#BAAEA2",
+  "#AEC6DE",
+  "#8ADEC6",
+  "#D2DEDE",
+  "#F6F6EA"
+ ],
+ "unique_colors": 49,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    230
+   ],
+   "note": "sendero"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    140,
+    70,
+    226
+   ],
+   "note": "inicio en el túnel"
+  },
+  "plataforma:escalones": {
+   "rect": [
+    380,
+    150,
+    720,
+    206
+   ],
+   "note": "escalones de piedra"
+  },
+  "plataforma:santuario": {
+   "rect": [
+    500,
+    110,
+    620,
+    158
+   ],
+   "note": "santuario con minitorii"
+  },
+  "interactivo:cartel": {
+   "rect": [
+    430,
+    170,
+    470,
+    200
+   ],
+   "note": "cartel 神社"
+  },
+  "combate": {
+   "rect": [
+    720,
+    90,
+    960,
+    158
+   ],
+   "note": "túnel alto"
+  },
+  "enemigo": {
+   "rect": [
+    900,
+    100,
+    960,
+    158
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    140,
+    130,
+    900,
+    200
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    300,
+    10,
+    700,
+    60
+   ],
+   "note": "cielo entre cedros"
+  },
+  "salida": {
+   "rect": [
+    950,
+    110,
+    990,
+    158
+   ],
+   "note": "salida hacia Yotsutsuji"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "mugi_ground": 206,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 15,
+   "fidelidad": 15,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 72,
+  "notes": "Buen nivel con santuario y minitorii; cedros algo uniformes.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

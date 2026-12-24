@@ -1,0 +1,150 @@
+{
+ "title": "Hanatōro de diciembre",
+ "style": "premium",
+ "time": "noche",
+ "weather": "invierno",
+ "description": "Bambú iluminado desde abajo por faroles de suelo, luciérnagas de luz y faroles animados.",
+ "location": "location-007-arashiyama",
+ "proposal": "E",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano",
+  "10_iluminacion",
+  "11_atmosfera"
+ ],
+ "animations": [
+  {
+   "name": "andon_titila",
+   "file": "layers/12_anim_andon_titila.png",
+   "frames": 4,
+   "frameW": 12,
+   "frameH": 16,
+   "fps": 3,
+   "pos": [
+    0,
+    0
+   ]
+  }
+ ],
+ "palette": [
+  "#121E12",
+  "#2A4E36",
+  "#664E36",
+  "#426642",
+  "#72664E",
+  "#5A8A4E",
+  "#8A7E5A",
+  "#A29672",
+  "#02EABA",
+  "#C6DE8A",
+  "#F6DEAE"
+ ],
+ "unique_colors": 105,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "sendero de piedra"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    243,
+    100,
+    460,
+    226
+   ],
+   "note": "tramo amplio del sendero"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    120,
+    460,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    4,
+    416,
+    36
+   ],
+   "note": "franja superior"
+  },
+  "salida": {
+   "rect": [
+    550,
+    130,
+    608,
+    210
+   ],
+   "note": "torii de salida"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "mugi_ground": null,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp",
+  "combat": "preview/combate.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 18,
+   "fidelidad": 16,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 9,
+   "originalidad": 8,
+   "optimizacion": 5
+  },
+  "total": 79,
+  "notes": "Hanatōro con faroles bajos: la más memorable.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

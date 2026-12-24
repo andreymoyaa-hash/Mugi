@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:03:43.820892+00:00",
+ "updated": "2026-12-24T08:32:10.828114+00:00",
  "order": "por capítulo; cada localización = 5 propuestas A–E + variantes sin tinta y restaurada",
  "tasks": [
   {
@@ -67,50 +67,50 @@
    "chapter": 6,
    "region": "Kioto",
    "name": "Fushimi Inari",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_kyoto.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-007-arashiyama",
    "chapter": 7,
    "region": "Kioto",
    "name": "Arashiyama",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_kyoto.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-008-kinkaku-ji",
    "chapter": 8,
    "region": "Kioto",
    "name": "Kinkaku-ji",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_kyoto.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-009-gion",
    "chapter": 9,
    "region": "Kioto",
    "name": "Gion",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_kyoto2.py",
-   "recommended": null
+   "recommended": "e"
   },
   {
    "id": "location-010-kiyomizu-dera",
    "chapter": 10,
    "region": "Kioto",
    "name": "Kiyomizu-dera",
-   "status": "pendiente",
-   "proposals": 0,
+   "status": "completada",
+   "proposals": 5,
    "module": "art-development/tools/reg_kyoto2.py",
-   "recommended": null
+   "recommended": "a"
   },
   {
    "id": "location-011-parque-de-nara",

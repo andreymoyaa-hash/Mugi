@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:03:43.820892+00:00",
+ "updated": "2026-12-24T08:32:10.828114+00:00",
  "source": "Mapa del viaje enviado por Andy (24 dic 2026) + estación ficticia Asagao del demo",
  "locations": [
   {
@@ -319,9 +319,52 @@
    "id": "location-006-fushimi-inari",
    "chapter": 6,
    "region": "Kioto",
-   "name": "Fushimi Inari",
+   "name": "Fushimi Inari Taisha",
    "name_ja": "伏見稲荷大社",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Miles de torii bermellón con base y kasagi negros forman túneles por el monte Inari; zorros de piedra con babero rojo, Rōmon y el cruce Yotsutsuji.",
+   "research": [
+    "Senbon torii: dos filas paralelas y densas al empezar el sendero; la densidad baja al subir",
+    "Cada torii lleva el nombre del donante y la fecha atrás",
+    "Zorros (mensajeros de Inari) en todo el recinto; minitorii apilados en santuarios pequeños; Rōmon de 1589"
+   ],
+   "references": [
+    {
+     "title": "Japan Guide · Fushimi Inari",
+     "url": "https://www.japan-guide.com/e//e3915.html"
+    },
+    {
+     "title": "Biblioteca Nacional de la Dieta · Fushimi Inari",
+     "url": "https://www.ndl.go.jp/en/landmarks/column/fushimiinari"
+    },
+    {
+     "title": "Gobierno de Japón · Highlighting Japan",
+     "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202010/202010_07_en.html"
+    }
+   ],
+   "vocab": [
+    [
+     "神社",
+     "じんじゃ",
+     "santuario sintoísta"
+    ],
+    [
+     "鳥居",
+     "とりい",
+     "torii"
+    ],
+    [
+     "きつね",
+     "きつね",
+     "zorro"
+    ],
+    [
+     "山",
+     "やま",
+     "montaña"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-007-arashiyama",
@@ -329,23 +372,157 @@
    "region": "Kioto",
    "name": "Arashiyama",
    "name_ja": "嵐山",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Sendero del bosque de bambú de Sagano con cercas de ramas secas, el santuario Nonomiya con su torii de madera, y el puente Togetsukyō sobre el río Katsura.",
+   "research": [
+    "Sendero entre tallos altos de bambú con cercas shibagaki",
+    "Togetsukyō: largo puente de madera frente a los montes de Arashiyama",
+    "Hanatōro: iluminación con faroles bajos en diciembre"
+   ],
+   "references": [
+    {
+     "title": "Japan Travel · bosque de bambú de Arashiyama",
+     "url": "https://www.japan.travel/en/spot/1141/"
+    },
+    {
+     "title": "Kyoto Travel · puente Togetsukyō",
+     "url": "https://kyoto.travel/en/destinations/togetsukyo-bridge/"
+    },
+    {
+     "title": "Gobierno de Japón · Sagano",
+     "url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/202208/202208_02_en.html"
+    }
+   ],
+   "vocab": [
+    [
+     "竹",
+     "たけ",
+     "bambú"
+    ],
+    [
+     "竹林",
+     "ちくりん",
+     "bosque de bambú"
+    ],
+    [
+     "川",
+     "かわ",
+     "río"
+    ],
+    [
+     "橋",
+     "はし",
+     "puente"
+    ],
+    [
+     "森",
+     "もり",
+     "bosque"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-008-kinkaku-ji",
    "chapter": 8,
    "region": "Kioto",
-   "name": "Kinkaku-ji",
+   "name": "Kinkaku-ji (Pabellón Dorado)",
    "name_ja": "金閣寺",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Pabellón de tres pisos junto al estanque Kyōko-chi: el primero de madera natural y los dos superiores cubiertos de pan de oro, con un fénix dorado en la cima.",
+   "research": [
+    "Primer piso estilo shinden (madera y yeso), segundo estilo samurái y tercero estilo templo zen, estos dos dorados",
+    "Estanque espejo con islas de pinos",
+    "Vista famosa con nieve en invierno"
+   ],
+   "references": [
+    {
+     "title": "Japan Guide · Kinkakuji",
+     "url": "https://www.japan-guide.com/e/e3908.html"
+    },
+    {
+     "title": "Japan Travel · Kinkaku-ji",
+     "url": "https://www.japan.travel/en/spot/1152/"
+    },
+    {
+     "title": "Agencia de Asuntos Culturales · Rokuon-ji",
+     "url": "https://online.bunka.go.jp/suisensyo/kyoto/MAINTEXT/3b-M.html"
+    }
+   ],
+   "vocab": [
+    [
+     "金",
+     "きん",
+     "oro"
+    ],
+    [
+     "寺",
+     "てら",
+     "templo budista"
+    ],
+    [
+     "池",
+     "いけ",
+     "estanque"
+    ],
+    [
+     "雪",
+     "ゆき",
+     "nieve"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-009-gion",
    "chapter": 9,
    "region": "Kioto",
-   "name": "Gion",
+   "name": "Gion (Hanamikoji y Shirakawa)",
    "name_ja": "祇園",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Calle Hanamikoji con casas machiya de celosía de madera, cercas inuyarai de bambú, faroles y losas; el canal Shirakawa con sauces y la pagoda de Yasaka cerca.",
+   "research": [
+    "Machiya de dos pisos con kōshi (celosía), mushiko-mado y aleros de teja",
+    "Inuyarai: cercas curvas de bambú al pie de las fachadas",
+    "Canal Shirakawa con sauces, cerezos y el puente Tatsumi; pagoda de Yasaka (Hōkan-ji)"
+   ],
+   "references": [
+    {
+     "title": "GLTJP · Hanamikoji-dori",
+     "url": "https://www.gltjp.com/en/directory/item/12624/"
+    },
+    {
+     "title": "Japan Experience · Gion",
+     "url": "https://www.japan-experience.com/all-about-japan/kyoto/attractions-and-excursions/gion-kyoto"
+    },
+    {
+     "title": "Wikipedia · Gion",
+     "url": "https://en.wikipedia.org/wiki/Gion"
+    }
+   ],
+   "vocab": [
+    [
+     "祇園",
+     "ぎおん",
+     "Gion"
+    ],
+    [
+     "町家",
+     "まちや",
+     "casa de comerciantes"
+    ],
+    [
+     "雨",
+     "あめ",
+     "lluvia"
+    ],
+    [
+     "桜",
+     "さくら",
+     "cerezo"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-010-kiyomizu-dera",
@@ -353,7 +530,50 @@
    "region": "Kioto",
    "name": "Kiyomizu-dera",
    "name_ja": "清水寺",
-   "status": "pendiente"
+   "real_place": true,
+   "summary": "Sala principal con techo de corteza de ciprés sobre un escenario de madera sostenido por una rejilla de pilares (kakezukuri), Niōmon y pagoda de tres pisos bermellón, con vistas sobre Kioto.",
+   "research": [
+    "Escenario sobre estructura kakezukuri de pilares y travesaños sin clavos",
+    "Niōmon y pagoda de tres pisos bermellón",
+    "Iluminación de otoño con haz de luz azul; cascada Otowa"
+   ],
+   "references": [
+    {
+     "title": "Kiyomizu-dera · sitio oficial",
+     "url": "https://www.kiyomizudera.or.jp/en/learn"
+    },
+    {
+     "title": "Agencia de Asuntos Culturales · Kiyomizu-dera",
+     "url": "https://online.bunka.go.jp/suisensyo/kyoto/MAINTEXT/3b-D.html"
+    },
+    {
+     "title": "World History · Kiyomizu-dera",
+     "url": "https://www.worldhistory.org/Kiyomizu-dera"
+    }
+   ],
+   "vocab": [
+    [
+     "寺",
+     "てら",
+     "templo budista"
+    ],
+    [
+     "清水",
+     "きよみず",
+     "agua pura"
+    ],
+    [
+     "水",
+     "みず",
+     "agua"
+    ],
+    [
+     "門",
+     "もん",
+     "puerta"
+    ]
+   ],
+   "status": "completada"
   },
   {
    "id": "location-011-parque-de-nara",

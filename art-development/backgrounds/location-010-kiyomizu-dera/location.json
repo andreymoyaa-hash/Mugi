@@ -1,0 +1,50 @@
+{
+ "id": "location-010-kiyomizu-dera",
+ "chapter": 10,
+ "region": "Kioto",
+ "name": "Kiyomizu-dera",
+ "name_ja": "清水寺",
+ "real_place": true,
+ "summary": "Sala principal con techo de corteza de ciprés sobre un escenario de madera sostenido por una rejilla de pilares (kakezukuri), Niōmon y pagoda de tres pisos bermellón, con vistas sobre Kioto.",
+ "research": [
+  "Escenario sobre estructura kakezukuri de pilares y travesaños sin clavos",
+  "Niōmon y pagoda de tres pisos bermellón",
+  "Iluminación de otoño con haz de luz azul; cascada Otowa"
+ ],
+ "references": [
+  {
+   "title": "Kiyomizu-dera · sitio oficial",
+   "url": "https://www.kiyomizudera.or.jp/en/learn"
+  },
+  {
+   "title": "Agencia de Asuntos Culturales · Kiyomizu-dera",
+   "url": "https://online.bunka.go.jp/suisensyo/kyoto/MAINTEXT/3b-D.html"
+  },
+  {
+   "title": "World History · Kiyomizu-dera",
+   "url": "https://www.worldhistory.org/Kiyomizu-dera"
+  }
+ ],
+ "vocab": [
+  [
+   "寺",
+   "てら",
+   "templo budista"
+  ],
+  [
+   "清水",
+   "きよみず",
+   "agua pura"
+  ],
+  [
+   "水",
+   "みず",
+   "agua"
+  ],
+  [
+   "門",
+   "もん",
+   "puerta"
+  ]
+ ]
+}

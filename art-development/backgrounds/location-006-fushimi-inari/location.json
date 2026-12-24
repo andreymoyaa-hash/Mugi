@@ -1,0 +1,50 @@
+{
+ "id": "location-006-fushimi-inari",
+ "chapter": 6,
+ "region": "Kioto",
+ "name": "Fushimi Inari Taisha",
+ "name_ja": "伏見稲荷大社",
+ "real_place": true,
+ "summary": "Miles de torii bermellón con base y kasagi negros forman túneles por el monte Inari; zorros de piedra con babero rojo, Rōmon y el cruce Yotsutsuji.",
+ "research": [
+  "Senbon torii: dos filas paralelas y densas al empezar el sendero; la densidad baja al subir",
+  "Cada torii lleva el nombre del donante y la fecha atrás",
+  "Zorros (mensajeros de Inari) en todo el recinto; minitorii apilados en santuarios pequeños; Rōmon de 1589"
+ ],
+ "references": [
+  {
+   "title": "Japan Guide · Fushimi Inari",
+   "url": "https://www.japan-guide.com/e//e3915.html"
+  },
+  {
+   "title": "Biblioteca Nacional de la Dieta · Fushimi Inari",
+   "url": "https://www.ndl.go.jp/en/landmarks/column/fushimiinari"
+  },
+  {
+   "title": "Gobierno de Japón · Highlighting Japan",
+   "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202010/202010_07_en.html"
+  }
+ ],
+ "vocab": [
+  [
+   "神社",
+   "じんじゃ",
+   "santuario sintoísta"
+  ],
+  [
+   "鳥居",
+   "とりい",
+   "torii"
+  ],
+  [
+   "きつね",
+   "きつね",
+   "zorro"
+  ],
+  [
+   "山",
+   "やま",
+   "montaña"
+  ]
+ ]
+}
