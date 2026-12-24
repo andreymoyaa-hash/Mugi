@@ -1,0 +1,302 @@
+{
+ "updated": "2026-12-24T08:03:37.921958+00:00",
+ "order": "por capítulo; cada localización = 5 propuestas A–E + variantes sin tinta y restaurada",
+ "tasks": [
+  {
+   "id": "location-000-estacion-asagao",
+   "chapter": 0,
+   "region": "Prólogo (demo)",
+   "name": "Estación Asagao (ficticia)",
+   "status": "completada",
+   "proposals": 5,
+   "module": "art-development/tools/loc_asagao.py",
+   "recommended": "e"
+  },
+  {
+   "id": "location-001-estacion-de-osaka",
+   "chapter": 1,
+   "region": "Osaka",
+   "name": "Estación de Osaka",
+   "status": "completada",
+   "proposals": 5,
+   "module": "art-development/tools/reg_osaka.py",
+   "recommended": "e"
+  },
+  {
+   "id": "location-002-dotonbori",
+   "chapter": 2,
+   "region": "Osaka",
+   "name": "Dōtonbori",
+   "status": "completada",
+   "proposals": 5,
+   "module": "art-development/tools/reg_osaka.py",
+   "recommended": "e"
+  },
+  {
+   "id": "location-003-castillo-de-osaka",
+   "chapter": 3,
+   "region": "Osaka",
+   "name": "Castillo de Osaka",
+   "status": "completada",
+   "proposals": 5,
+   "module": "art-development/tools/reg_osaka2.py",
+   "recommended": "e"
+  },
+  {
+   "id": "location-004-shinsekai",
+   "chapter": 4,
+   "region": "Osaka",
+   "name": "Shinsekai y Tsūtenkaku",
+   "status": "completada",
+   "proposals": 5,
+   "module": "art-development/tools/reg_osaka2.py",
+   "recommended": "e"
+  },
+  {
+   "id": "location-005-acuario-kaiyukan",
+   "chapter": 5,
+   "region": "Osaka",
+   "name": "Acuario Kaiyukan",
+   "status": "completada",
+   "proposals": 5,
+   "module": "art-development/tools/reg_osaka2.py",
+   "recommended": "e"
+  },
+  {
+   "id": "location-006-fushimi-inari",
+   "chapter": 6,
+   "region": "Kioto",
+   "name": "Fushimi Inari",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_kyoto.py",
+   "recommended": null
+  },
+  {
+   "id": "location-007-arashiyama",
+   "chapter": 7,
+   "region": "Kioto",
+   "name": "Arashiyama",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_kyoto.py",
+   "recommended": null
+  },
+  {
+   "id": "location-008-kinkaku-ji",
+   "chapter": 8,
+   "region": "Kioto",
+   "name": "Kinkaku-ji",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_kyoto.py",
+   "recommended": null
+  },
+  {
+   "id": "location-009-gion",
+   "chapter": 9,
+   "region": "Kioto",
+   "name": "Gion",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_kyoto2.py",
+   "recommended": null
+  },
+  {
+   "id": "location-010-kiyomizu-dera",
+   "chapter": 10,
+   "region": "Kioto",
+   "name": "Kiyomizu-dera",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_kyoto2.py",
+   "recommended": null
+  },
+  {
+   "id": "location-011-parque-de-nara",
+   "chapter": 11,
+   "region": "Nara",
+   "name": "Parque de Nara",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_nara.py",
+   "recommended": null
+  },
+  {
+   "id": "location-012-todai-ji",
+   "chapter": 12,
+   "region": "Nara",
+   "name": "Tōdai-ji",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_nara.py",
+   "recommended": null
+  },
+  {
+   "id": "location-013-kasuga-taisha",
+   "chapter": 13,
+   "region": "Nara",
+   "name": "Kasuga Taisha",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_nara.py",
+   "recommended": null
+  },
+  {
+   "id": "location-014-naramachi",
+   "chapter": 14,
+   "region": "Nara",
+   "name": "Naramachi",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_nara2.py",
+   "recommended": null
+  },
+  {
+   "id": "location-015-monte-wakakusa",
+   "chapter": 15,
+   "region": "Nara",
+   "name": "Monte Wakakusa",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_nara2.py",
+   "recommended": null
+  },
+  {
+   "id": "location-016-lago-kawaguchiko",
+   "chapter": 16,
+   "region": "Monte Fuji y Hakone",
+   "name": "Lago Kawaguchiko",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_fuji.py",
+   "recommended": null
+  },
+  {
+   "id": "location-017-pagoda-chureito",
+   "chapter": 17,
+   "region": "Monte Fuji y Hakone",
+   "name": "Pagoda Chūreitō",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_fuji.py",
+   "recommended": null
+  },
+  {
+   "id": "location-018-oshino-hakkai",
+   "chapter": 18,
+   "region": "Monte Fuji y Hakone",
+   "name": "Oshino Hakkai",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_fuji.py",
+   "recommended": null
+  },
+  {
+   "id": "location-019-lago-ashi",
+   "chapter": 19,
+   "region": "Monte Fuji y Hakone",
+   "name": "Lago Ashi",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_fuji2.py",
+   "recommended": null
+  },
+  {
+   "id": "location-020-owakudani",
+   "chapter": 20,
+   "region": "Monte Fuji y Hakone",
+   "name": "Ōwakudani",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_fuji2.py",
+   "recommended": null
+  },
+  {
+   "id": "location-021-asakusa-senso-ji",
+   "chapter": 21,
+   "region": "Tokio",
+   "name": "Asakusa y Sensō-ji",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_tokyo.py",
+   "recommended": null
+  },
+  {
+   "id": "location-022-akihabara",
+   "chapter": 22,
+   "region": "Tokio",
+   "name": "Akihabara",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_tokyo.py",
+   "recommended": null
+  },
+  {
+   "id": "location-023-shibuya",
+   "chapter": 23,
+   "region": "Tokio",
+   "name": "Shibuya",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_tokyo.py",
+   "recommended": null
+  },
+  {
+   "id": "location-024-parque-de-ueno",
+   "chapter": 24,
+   "region": "Tokio",
+   "name": "Parque de Ueno",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_tokyo2.py",
+   "recommended": null
+  },
+  {
+   "id": "location-025-estacion-de-tokio",
+   "chapter": 25,
+   "region": "Tokio",
+   "name": "Estación de Tokio",
+   "status": "pendiente",
+   "proposals": 0,
+   "module": "art-development/tools/reg_tokyo2.py",
+   "recommended": null
+  },
+  {
+   "id": "transition",
+   "name": "Shinkansen Shin-Osaka → Kioto (interior y ventana)",
+   "status": "pendiente (opcional)",
+   "proposals": 0
+  },
+  {
+   "id": "transition",
+   "name": "Tren Kintetsu Kioto → Nara",
+   "status": "pendiente (opcional)",
+   "proposals": 0
+  },
+  {
+   "id": "transition",
+   "name": "Autobús/tren a Kawaguchiko",
+   "status": "pendiente (opcional)",
+   "proposals": 0
+  },
+  {
+   "id": "transition",
+   "name": "Teleférico de Hakone sobre Ōwakudani",
+   "status": "pendiente (opcional)",
+   "proposals": 0
+  },
+  {
+   "id": "transition",
+   "name": "Romancecar / Shinkansen Odawara → Tokio",
+   "status": "pendiente (opcional)",
+   "proposals": 0
+  },
+  {
+   "id": "transition",
+   "name": "Estación rural (andén de una vía)",
+   "status": "pendiente (opcional)",
+   "proposals": 0
+  }
+ ]
+}
