@@ -3,3 +3,9 @@ node_modules/
 out/
 *.tsbuildinfo
 next-env.d.ts
+
+# recursos pesados y temporales de DEV
+DEV/archivos-originales/
+DEV/extracted/
+*.zip
+__pycache__/
