@@ -1,0 +1,78 @@
+{
+ "location": "location-003-castillo-de-osaka",
+ "target": 85,
+ "proposals": {
+  "a": {
+   "scores": {
+    "calidad_artistica": 17,
+    "fidelidad": 16,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 7,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 74,
+   "notes": "Torre reconocible (cobre verde, oro, piso oscuro); muro de piedra muy geométrico.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "b": {
+   "scores": {
+    "calidad_artistica": 16,
+    "fidelidad": 15,
+    "coherencia_mugi": 11,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 73,
+   "notes": "Reflectores y reflejo dorado; faroles del sendero repetitivos.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "c": {
+   "scores": {
+    "calidad_artistica": 13,
+    "fidelidad": 12,
+    "coherencia_mugi": 9,
+    "funcionalidad": 10,
+    "iluminacion_composicion": 6,
+    "originalidad": 9,
+    "optimizacion": 4
+   },
+   "total": 63,
+   "notes": "Concepto de torre a medio pintar; el corte vertical se ve rígido.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "d": {
+   "scores": {
+    "calidad_artistica": 14,
+    "fidelidad": 14,
+    "coherencia_mugi": 10,
+    "funcionalidad": 14,
+    "iluminacion_composicion": 6,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 69,
+   "notes": "Muros como plataformas y portón de salida; vegetación simple.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "e": {
+   "scores": {
+    "calidad_artistica": 18,
+    "fidelidad": 16,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 77,
+   "notes": "Ginkgos dorados y luz de otoño: la más bonita.",
+   "status": "terminada (por debajo de 85)"
+  }
+ },
+ "method": "inspección visual de la hoja de contacto a 2x y del mapa funcional; puntaje sin inflar",
+ "recommended": "e"
+}

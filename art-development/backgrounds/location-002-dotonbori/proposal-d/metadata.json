@@ -1,0 +1,172 @@
+{
+ "title": "Ruta de puestos y barcas",
+ "style": "exploración RPG",
+ "time": "noche",
+ "weather": "despejado",
+ "description": "Nivel ancho: puestos de たこ焼き y 串カツ como plataformas, barcas sobre el agua, escalera al puente Ebisu y salida arriba.",
+ "location": "location-002-dotonbori",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "04_arquitectura_principal",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#121E2A",
+  "#363642",
+  "#7E2A2A",
+  "#2A4E66",
+  "#724E42",
+  "#2A668A",
+  "#8A664E",
+  "#AE5A7E",
+  "#5A7EAE",
+  "#42968A",
+  "#8A7E72",
+  "#72A266",
+  "#AE8A5A",
+  "#F6AE36",
+  "#EABA66",
+  "#F6DEA2"
+ ],
+ "unique_colors": 249,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    196,
+    1000,
+    222
+   ],
+   "note": "paseo"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    140,
+    70,
+    216
+   ],
+   "note": "inicio"
+  },
+  "plataforma:puesto": {
+   "rect": [
+    150,
+    176,
+    220,
+    182
+   ],
+   "note": "techo del puesto de takoyaki"
+  },
+  "plataforma:barcas": {
+   "rect": [
+    300,
+    216,
+    480,
+    230
+   ],
+   "note": "barcas"
+  },
+  "plataforma:puente": {
+   "rect": [
+    700,
+    142,
+    960,
+    196
+   ],
+   "note": "escalera y puente"
+  },
+  "interactivo:menu": {
+   "rect": [
+    520,
+    156,
+    590,
+    196
+   ],
+   "note": "puesto 串カツ: vocabulario"
+  },
+  "combate": {
+   "rect": [
+    240,
+    100,
+    500,
+    218
+   ],
+   "note": "paseo"
+  },
+  "enemigo": {
+   "rect": [
+    440,
+    110,
+    500,
+    196
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    150,
+    130,
+    900,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    240,
+    10,
+    520,
+    50
+   ],
+   "note": "lienzo"
+  },
+  "salida": {
+   "rect": [
+    900,
+    100,
+    960,
+    150
+   ],
+   "note": "salida sobre el puente"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 15,
+   "fidelidad": 15,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 71,
+  "notes": "Puestos, barcas y puente: buen diseño de nivel.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

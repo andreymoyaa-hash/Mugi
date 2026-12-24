@@ -1,0 +1,176 @@
+{
+ "title": "Recorrido del andén",
+ "style": "exploración RPG",
+ "description": "Nivel ancho de izquierda a derecha: bajar del tren, saltar banco y cajas, juntar gotas de tinta, arena entre columnas y escalera al vestíbulo con el torniquete faltante.",
+ "time": "tarde",
+ "weather": "despejado",
+ "location": "location-000-estacion-asagao",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [],
+ "palette": [
+  "#121E1E",
+  "#2A2A36",
+  "#36425A",
+  "#4E5A66",
+  "#667272",
+  "#727E96",
+  "#42A272",
+  "#BA8A5A",
+  "#4EBA96",
+  "#BA9696",
+  "#A2A2AE",
+  "#C6BAAE",
+  "#EABA8A",
+  "#EAC64E",
+  "#C6D2D2",
+  "#EAEADE"
+ ],
+ "unique_colors": 116,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    229
+   ],
+   "note": "andén transitable"
+  },
+  "inicio": {
+   "rect": [
+    60,
+    150,
+    110,
+    222
+   ],
+   "note": "puerta del tren"
+  },
+  "plataforma:banco": {
+   "rect": [
+    270,
+    186,
+    330,
+    196
+   ],
+   "note": "salto sobre el banco"
+  },
+  "plataforma:cajas": {
+   "rect": [
+    620,
+    172,
+    648,
+    206
+   ],
+   "note": "cajas apiladas"
+  },
+  "plataforma:escalera": {
+   "rect": [
+    820,
+    158,
+    1000,
+    206
+   ],
+   "note": "escalera al vestíbulo"
+  },
+  "tinta": {
+   "rect": [
+    290,
+    160,
+    660,
+    200
+   ],
+   "note": "gotas de tinta coleccionables"
+  },
+  "combate": {
+   "rect": [
+    400,
+    110,
+    600,
+    224
+   ],
+   "note": "arena entre columnas"
+  },
+  "enemigo": {
+   "rect": [
+    540,
+    130,
+    600,
+    210
+   ],
+   "note": "Borrón aparece"
+  },
+  "escritura": {
+   "rect": [
+    380,
+    30,
+    640,
+    110
+   ],
+   "note": "lienzo de hiragana"
+  },
+  "salida": {
+   "rect": [
+    925,
+    110,
+    958,
+    158
+   ],
+   "note": "torniquete faltante"
+  },
+  "interactivo:cartel": {
+   "rect": [
+    400,
+    60,
+    480,
+    100
+   ],
+   "note": "cartel de estación: aprender あ"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 14,
+   "fidelidad": 13,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 68,
+  "notes": "Recorrido jugable completo; iluminación plana.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

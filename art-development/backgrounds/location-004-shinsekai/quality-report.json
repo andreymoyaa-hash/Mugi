@@ -1,0 +1,78 @@
+{
+ "location": "location-004-shinsekai",
+ "target": 85,
+ "proposals": {
+  "a": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 15,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 6,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 71,
+   "notes": "Torre y calle de kushikatsu reconocibles; cielo y suelo vacíos.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "b": {
+   "scores": {
+    "calidad_artistica": 16,
+    "fidelidad": 14,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 71,
+   "notes": "Torre de colores bien enmarcada; halo grande.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "c": {
+   "scores": {
+    "calidad_artistica": 14,
+    "fidelidad": 12,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 7,
+    "originalidad": 8,
+    "optimizacion": 4
+   },
+   "total": 66,
+   "notes": "Torbellino con つうてんかく; la torre queda escondida.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "d": {
+   "scores": {
+    "calidad_artistica": 14,
+    "fidelidad": 14,
+    "coherencia_mugi": 10,
+    "funcionalidad": 14,
+    "iluminacion_composicion": 6,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 70,
+   "notes": "Galería 射的 como minijuego; edificios repetidos.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "e": {
+   "scores": {
+    "calidad_artistica": 17,
+    "fidelidad": 15,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 75,
+   "notes": "Composición centrada con guirnalda curva; la mejor.",
+   "status": "terminada (por debajo de 85)"
+  }
+ },
+ "method": "inspección visual de la hoja de contacto a 2x y del mapa funcional; puntaje sin inflar",
+ "recommended": "e"
+}

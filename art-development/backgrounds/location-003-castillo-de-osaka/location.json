@@ -1,0 +1,50 @@
+{
+ "id": "location-003-castillo-de-osaka",
+ "chapter": 3,
+ "region": "Osaka",
+ "name": "Castillo de Osaka",
+ "name_ja": "大阪城",
+ "real_place": true,
+ "summary": "Torre principal (tenshu) con muros blancos, techos de cobre verde, adornos dorados y el piso alto oscuro con relieves de oro, sobre muros de piedra y foso.",
+ "research": [
+  "Tenshu reconstruido: muros blancos, tejas de cobre verde, shachihoko y relieves dorados",
+  "Muros de piedra (ishigaki) de perfil cóncavo y foso con agua",
+  "Parque con pinos, cerezos y ginkgos"
+ ],
+ "references": [
+  {
+   "title": "MLIT · torre principal del castillo de Osaka",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R1-01758.html"
+  },
+  {
+   "title": "Osaka Info · castillo de Osaka",
+   "url": "https://osaka-info.jp/en/discover-kansai/osaka-castle/"
+  },
+  {
+   "title": "Wikipedia · Osaka Castle",
+   "url": "https://en.wikipedia.org/wiki/Osaka_Castle"
+  }
+ ],
+ "vocab": [
+  [
+   "城",
+   "しろ",
+   "castillo"
+  ],
+  [
+   "石",
+   "いし",
+   "piedra"
+  ],
+  [
+   "門",
+   "もん",
+   "puerta"
+  ],
+  [
+   "松",
+   "まつ",
+   "pino"
+  ]
+ ]
+}

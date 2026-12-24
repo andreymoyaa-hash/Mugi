@@ -1,0 +1,78 @@
+{
+ "location": "location-005-acuario-kaiyukan",
+ "target": 85,
+ "proposals": {
+  "a": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 14,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 6,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 69,
+   "notes": "Bandas de color y noria; edificio todavía sencillo frente al real.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "b": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 12,
+    "coherencia_mugi": 10,
+    "funcionalidad": 10,
+    "iluminacion_composicion": 7,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 65,
+   "notes": "Rayos de luz y cardúmenes; el tiburón ballena se parece a un tiburón común.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "c": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 11,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 7,
+    "originalidad": 8,
+    "optimizacion": 5
+   },
+   "total": 67,
+   "notes": "Fondo marino caminable y さかな brillante; buena idea.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "d": {
+   "scores": {
+    "calidad_artistica": 14,
+    "fidelidad": 12,
+    "coherencia_mugi": 10,
+    "funcionalidad": 14,
+    "iluminacion_composicion": 6,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 68,
+   "notes": "Espiral de rampas jugable con carteles; fondo repetido de B.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "e": {
+   "scores": {
+    "calidad_artistica": 16,
+    "fidelidad": 14,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 73,
+   "notes": "Bahía al atardecer con noria iluminada; agua algo ruidosa.",
+   "status": "terminada (por debajo de 85)"
+  }
+ },
+ "method": "inspección visual de la hoja de contacto a 2x y del mapa funcional; puntaje sin inflar",
+ "recommended": "e"
+}

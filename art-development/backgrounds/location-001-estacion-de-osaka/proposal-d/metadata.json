@@ -1,0 +1,164 @@
+{
+ "title": "Vestíbulo de torniquetes",
+ "style": "exploración RPG",
+ "time": "interior",
+ "weather": "interior",
+ "description": "Nivel ancho: salidas 中央口, 御堂筋口 y 桜橋口, puesto de 駅弁 y 売店, taquillas como plataforma, escalera al andén y fila de torniquetes con el hueco.",
+ "location": "location-001-estacion-de-osaka",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "07_superficie",
+  "08_interactivos",
+  "10_iluminacion"
+ ],
+ "animations": [],
+ "palette": [
+  "#2A3642",
+  "#424E5A",
+  "#2A5A7E",
+  "#7E4E36",
+  "#5A6672",
+  "#8A8A7E",
+  "#72A25A",
+  "#8AA2BA",
+  "#A2A296",
+  "#DE8A96",
+  "#8AC696",
+  "#EAA266",
+  "#BABAAE",
+  "#EAC64E",
+  "#C6D2D2",
+  "#F6F6EA"
+ ],
+ "unique_colors": 67,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    226
+   ],
+   "note": "vestíbulo"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    150,
+    70,
+    222
+   ],
+   "note": "entrada al vestíbulo"
+  },
+  "interactivo:tienda": {
+   "rect": [
+    110,
+    112,
+    230,
+    206
+   ],
+   "note": "ekiben: vocabulario de comida"
+  },
+  "plataforma:taquillas": {
+   "rect": [
+    300,
+    156,
+    364,
+    206
+   ],
+   "note": "taquillas"
+  },
+  "plataforma:escalera": {
+   "rect": [
+    376,
+    164,
+    440,
+    206
+   ],
+   "note": "escalera"
+  },
+  "combate": {
+   "rect": [
+    450,
+    110,
+    690,
+    224
+   ],
+   "note": "zona amplia del vestíbulo"
+  },
+  "enemigo": {
+   "rect": [
+    620,
+    130,
+    690,
+    210
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    140,
+    140,
+    660,
+    200
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    440,
+    50,
+    700,
+    110
+   ],
+   "note": "lienzo"
+  },
+  "salida": {
+   "rect": [
+    782,
+    160,
+    812,
+    206
+   ],
+   "note": "torniquete faltante"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 13,
+   "fidelidad": 14,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 5,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 67,
+  "notes": "Útil para jugar (salidas reales, ekiben, torniquetes); muro plano.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

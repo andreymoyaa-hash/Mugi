@@ -1,0 +1,133 @@
+{
+ "title": "Frente al gran tanque",
+ "style": "cinematográfica",
+ "time": "interior",
+ "weather": "agua",
+ "description": "Ventanal enorme con rayos de luz, cardúmenes y el tiburón ballena pasando; visitantes en silueta.",
+ "location": "location-005-acuario-kaiyukan",
+ "proposal": "B",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [],
+ "palette": [
+  "#121E2A",
+  "#124266",
+  "#2A4E4E",
+  "#4E668A",
+  "#2A7EA2",
+  "#4E7E66",
+  "#728A96",
+  "#EAC666",
+  "#F6D28A",
+  "#C6DEEA"
+ ],
+ "unique_colors": 24,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "pasarela del acuario"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    150,
+    80,
+    226
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    224,
+    100,
+    480,
+    226
+   ],
+   "note": "frente al gran tanque"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    110,
+    480,
+    206
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    256,
+    196,
+    384,
+    214
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    64,
+    10,
+    288,
+    60
+   ],
+   "note": "agua abierta"
+  },
+  "salida": {
+   "rect": [
+    563,
+    140,
+    614,
+    206
+   ],
+   "note": "rampa espiral"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 15,
+   "fidelidad": 12,
+   "coherencia_mugi": 10,
+   "funcionalidad": 10,
+   "iluminacion_composicion": 7,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 65,
+  "notes": "Rayos de luz y cardúmenes; el tiburón ballena se parece a un tiburón común.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

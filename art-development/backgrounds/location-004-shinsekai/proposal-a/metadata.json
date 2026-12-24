@@ -1,0 +1,137 @@
+{
+ "title": "Mañana en la calle de kushikatsu",
+ "style": "autenticidad",
+ "time": "mañana",
+ "weather": "despejado",
+ "description": "Calle peatonal con carteles 串カツ, どて焼, 将棋, 射的, faroles rojos, cables eléctricos y la torre de celosía al fondo.",
+ "location": "location-004-shinsekai",
+ "proposal": "A",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#2A1E1E",
+  "#7E2A2A",
+  "#8A3666",
+  "#2A668A",
+  "#5A5A4E",
+  "#368A5A",
+  "#7E7272",
+  "#8A8A8A",
+  "#7EA2D2",
+  "#EAA236",
+  "#BAAE96",
+  "#A2BAD2",
+  "#DEC6AE",
+  "#F6C672",
+  "#D2DEDE",
+  "#EAEAF6"
+ ],
+ "unique_colors": 71,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    232
+   ],
+   "note": "calle peatonal"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    228
+   ],
+   "note": "entrada de la calle"
+  },
+  "combate": {
+   "rect": [
+    224,
+    110,
+    480,
+    228
+   ],
+   "note": "calle"
+  },
+  "enemigo": {
+   "rect": [
+    396,
+    130,
+    480,
+    208
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    268,
+    198,
+    384,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    32,
+    10,
+    256,
+    60
+   ],
+   "note": "cielo"
+  },
+  "salida": {
+   "rect": [
+    550,
+    140,
+    608,
+    210
+   ],
+   "note": "salida"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 15,
+   "fidelidad": 15,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 6,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 71,
+  "notes": "Torre y calle de kushikatsu reconocibles; cielo y suelo vacíos.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

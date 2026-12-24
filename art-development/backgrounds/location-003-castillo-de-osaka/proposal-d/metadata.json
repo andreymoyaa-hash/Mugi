@@ -1,0 +1,157 @@
+{
+ "title": "Subida por los muros",
+ "style": "exploración RPG",
+ "time": "día",
+ "weather": "despejado",
+ "description": "Nivel ancho: muros de piedra escalonados como plataformas, cartel 城, explanada bajo la torre y portón Ōte-mon como salida.",
+ "location": "location-003-castillo-de-osaka",
+ "proposal": "D",
+ "size_base": [
+  1000,
+  270
+ ],
+ "size_2x": [
+  2000,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "05_vegetacion",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano"
+ ],
+ "animations": [],
+ "palette": [
+  "#020202",
+  "#121E1E",
+  "#2A4E5A",
+  "#664E36",
+  "#426666",
+  "#4E7E7E",
+  "#8A667E",
+  "#5A8A5A",
+  "#7EA272",
+  "#96968A",
+  "#7EAED2",
+  "#96BAA2",
+  "#C6BA96",
+  "#A2C6DE",
+  "#EAAEBA",
+  "#D2DEEA"
+ ],
+ "unique_colors": 69,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    1000,
+    230
+   ],
+   "note": "sendero"
+  },
+  "inicio": {
+   "rect": [
+    20,
+    150,
+    70,
+    226
+   ],
+   "note": "inicio"
+  },
+  "plataforma:muros": {
+   "rect": [
+    180,
+    120,
+    560,
+    206
+   ],
+   "note": "muros de piedra escalonados"
+  },
+  "combate": {
+   "rect": [
+    580,
+    110,
+    840,
+    226
+   ],
+   "note": "explanada bajo la torre"
+  },
+  "enemigo": {
+   "rect": [
+    780,
+    130,
+    840,
+    206
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    200,
+    110,
+    780,
+    200
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    200,
+    10,
+    560,
+    70
+   ],
+   "note": "cielo"
+  },
+  "salida": {
+   "rect": [
+    898,
+    176,
+    922,
+    206
+   ],
+   "note": "portón Ōte-mon"
+  },
+  "interactivo:cartel": {
+   "rect": [
+    560,
+    170,
+    600,
+    206
+   ],
+   "note": "cartel 城 (castillo)"
+  }
+ },
+ "mugi_preview_x_2x": 120,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 14,
+   "fidelidad": 14,
+   "coherencia_mugi": 10,
+   "funcionalidad": 14,
+   "iluminacion_composicion": 6,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 69,
+  "notes": "Muros como plataformas y portón de salida; vegetación simple.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

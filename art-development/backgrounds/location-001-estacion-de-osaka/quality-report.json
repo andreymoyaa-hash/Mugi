@@ -1,0 +1,78 @@
+{
+ "location": "location-001-estacion-de-osaka",
+ "target": 85,
+ "proposals": {
+  "a": {
+   "scores": {
+    "calidad_artistica": 17,
+    "fidelidad": 15,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 7,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 74,
+   "notes": "La cubierta arqueada hace reconocible la estación; torres del fondo simples.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "b": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 13,
+    "coherencia_mugi": 10,
+    "funcionalidad": 10,
+    "iluminacion_composicion": 7,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 67,
+   "notes": "Buena idea del puente y el reloj; franja inferior oscura vacía.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "c": {
+   "scores": {
+    "calidad_artistica": 13,
+    "fidelidad": 11,
+    "coherencia_mugi": 9,
+    "funcionalidad": 10,
+    "iluminacion_composicion": 6,
+    "originalidad": 8,
+    "optimizacion": 4
+   },
+   "total": 61,
+   "notes": "El tren que se deshace se entiende poco; cartel encima del tren.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "d": {
+   "scores": {
+    "calidad_artistica": 13,
+    "fidelidad": 14,
+    "coherencia_mugi": 10,
+    "funcionalidad": 14,
+    "iluminacion_composicion": 5,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 67,
+   "notes": "Útil para jugar (salidas reales, ekiben, torniquetes); muro plano.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "e": {
+   "scores": {
+    "calidad_artistica": 18,
+    "fidelidad": 15,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 9,
+    "originalidad": 8,
+    "optimizacion": 5
+   },
+   "total": 78,
+   "notes": "Franjas de luz dorada y tres planos de profundidad: la mejor composición.",
+   "status": "terminada (por debajo de 85)"
+  }
+ },
+ "method": "inspección visual de la hoja de contacto a 2x y del mapa funcional; puntaje sin inflar",
+ "recommended": "e"
+}

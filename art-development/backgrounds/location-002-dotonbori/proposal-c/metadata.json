@@ -1,0 +1,137 @@
+{
+ "title": "El letrero-pulpo de tinta",
+ "style": "aventura mágica",
+ "time": "noche",
+ "weather": "mágico",
+ "description": "Un letrero de pulpo original hecho de tinta cobra vida sobre el canal con la た brillando; neones verde jade y motas de tinta.",
+ "location": "location-002-dotonbori",
+ "proposal": "C",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "04_arquitectura_principal",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano",
+  "11_atmosfera"
+ ],
+ "animations": [],
+ "palette": [
+  "#121E2A",
+  "#2A3636",
+  "#1E4E4E",
+  "#7E2A2A",
+  "#4E4E36",
+  "#2A6666",
+  "#725A4E",
+  "#42968A",
+  "#AE8A36",
+  "#72A266",
+  "#4EC6BA",
+  "#F6AE36",
+  "#EABA66",
+  "#A2DE7E",
+  "#C6EA96",
+  "#F6DEA2"
+ ],
+ "unique_colors": 185,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    196,
+    640,
+    222
+   ],
+   "note": "paseo"
+  },
+  "inicio": {
+   "rect": [
+    40,
+    140,
+    90,
+    216
+   ],
+   "note": "inicio"
+  },
+  "enemigo": {
+   "rect": [
+    290,
+    60,
+    370,
+    150
+   ],
+   "note": "letrero-pulpo de tinta (jefe)"
+  },
+  "combate": {
+   "rect": [
+    180,
+    120,
+    480,
+    218
+   ],
+   "note": "paseo"
+  },
+  "tinta": {
+   "rect": [
+    220,
+    186,
+    440,
+    204
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    420,
+    10,
+    640,
+    60
+   ],
+   "note": "lienzo"
+  },
+  "salida": {
+   "rect": [
+    560,
+    140,
+    620,
+    196
+   ],
+   "note": "salida"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 15,
+   "fidelidad": 13,
+   "coherencia_mugi": 10,
+   "funcionalidad": 11,
+   "iluminacion_composicion": 7,
+   "originalidad": 8,
+   "optimizacion": 4
+  },
+  "total": 68,
+  "notes": "El pulpo de tinta original funciona como jefe; tentáculos finos.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

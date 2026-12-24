@@ -1,0 +1,78 @@
+{
+ "location": "location-000-estacion-asagao",
+ "target": 85,
+ "proposals": {
+  "a": {
+   "scores": {
+    "calidad_artistica": 16,
+    "fidelidad": 14,
+    "coherencia_mugi": 10,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 6,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 69,
+   "notes": "Lectura clara del andén japonés; edificios del fondo con ventanas repetitivas.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "b": {
+   "scores": {
+    "calidad_artistica": 17,
+    "fidelidad": 13,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 71,
+   "notes": "Buena atmósfera de lluvia; el tren tapa casi todo el andén.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "c": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 12,
+    "coherencia_mugi": 9,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 7,
+    "originalidad": 8,
+    "optimizacion": 4
+   },
+   "total": 66,
+   "notes": "Idea narrativa fuerte (asagao de tinta); las enredaderas se ven delgadas y la vía de tinta es plana.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "d": {
+   "scores": {
+    "calidad_artistica": 14,
+    "fidelidad": 13,
+    "coherencia_mugi": 10,
+    "funcionalidad": 14,
+    "iluminacion_composicion": 6,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 68,
+   "notes": "Recorrido jugable completo; iluminación plana.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "e": {
+   "scores": {
+    "calidad_artistica": 18,
+    "fidelidad": 15,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 76,
+   "notes": "La más completa: Fuji, luz rasante y animación; ciudad algo uniforme.",
+   "status": "terminada (por debajo de 85)"
+  }
+ },
+ "method": "inspección visual de la hoja de contacto a 2x y del mapa funcional; puntaje sin inflar",
+ "recommended": "e"
+}

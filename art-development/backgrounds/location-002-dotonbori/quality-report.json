@@ -1,0 +1,78 @@
+{
+ "location": "location-002-dotonbori",
+ "target": 85,
+ "proposals": {
+  "a": {
+   "scores": {
+    "calidad_artistica": 17,
+    "fidelidad": 16,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 7,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 75,
+   "notes": "Carteles de comida legibles y paseo junto al canal; muchas fachadas con la misma estructura.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "b": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 12,
+    "coherencia_mugi": 10,
+    "funcionalidad": 10,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 4
+   },
+   "total": 66,
+   "notes": "Perspectiva distinta y lluvia; aún con ventanas en cuadrícula.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "c": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 13,
+    "coherencia_mugi": 10,
+    "funcionalidad": 11,
+    "iluminacion_composicion": 7,
+    "originalidad": 8,
+    "optimizacion": 4
+   },
+   "total": 68,
+   "notes": "El pulpo de tinta original funciona como jefe; tentáculos finos.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "d": {
+   "scores": {
+    "calidad_artistica": 15,
+    "fidelidad": 15,
+    "coherencia_mugi": 10,
+    "funcionalidad": 14,
+    "iluminacion_composicion": 6,
+    "originalidad": 6,
+    "optimizacion": 5
+   },
+   "total": 71,
+   "notes": "Puestos, barcas y puente: buen diseño de nivel.",
+   "status": "terminada (por debajo de 85)"
+  },
+  "e": {
+   "scores": {
+    "calidad_artistica": 17,
+    "fidelidad": 16,
+    "coherencia_mugi": 11,
+    "funcionalidad": 12,
+    "iluminacion_composicion": 8,
+    "originalidad": 7,
+    "optimizacion": 5
+   },
+   "total": 76,
+   "notes": "Atardecer cálido y faroles; barandilla rosa algo dura.",
+   "status": "terminada (por debajo de 85)"
+  }
+ },
+ "method": "inspección visual de la hoja de contacto a 2x y del mapa funcional; puntaje sin inflar",
+ "recommended": "e"
+}

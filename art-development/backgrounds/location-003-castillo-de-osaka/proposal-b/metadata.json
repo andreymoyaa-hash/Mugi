@@ -1,0 +1,137 @@
+{
+ "title": "Torre iluminada",
+ "style": "cinematográfica",
+ "time": "noche",
+ "weather": "despejado",
+ "description": "Contrapicado nocturno con reflectores, luna y reflejo dorado en el foso; tōrō encendidos en el sendero.",
+ "location": "location-003-castillo-de-osaka",
+ "proposal": "B",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "04_arquitectura_principal",
+  "05_vegetacion",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [],
+ "palette": [
+  "#121E36",
+  "#1E364E",
+  "#364E36",
+  "#4E4E5A",
+  "#66725A",
+  "#668A7E",
+  "#8A7E72",
+  "#A28A5A",
+  "#02D296",
+  "#AEA27E",
+  "#96AE96",
+  "#DEBA4E",
+  "#AEC6DE",
+  "#EAC67E",
+  "#DEDEDE"
+ ],
+ "unique_colors": 127,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    230
+   ],
+   "note": "sendero del parque"
+  },
+  "inicio": {
+   "rect": [
+    40,
+    140,
+    90,
+    224
+   ],
+   "note": "entrada del parque"
+  },
+  "combate": {
+   "rect": [
+    256,
+    120,
+    480,
+    226
+   ],
+   "note": "explanada"
+  },
+  "enemigo": {
+   "rect": [
+    396,
+    130,
+    480,
+    210
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    288,
+    198,
+    396,
+    216
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    32,
+    10,
+    256,
+    70
+   ],
+   "note": "cielo despejado"
+  },
+  "salida": {
+   "rect": [
+    550,
+    140,
+    608,
+    212
+   ],
+   "note": "puerta Ōte-mon"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 16,
+   "fidelidad": 15,
+   "coherencia_mugi": 11,
+   "funcionalidad": 11,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 73,
+  "notes": "Reflectores y reflejo dorado; faroles del sendero repetitivos.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "title": "Andén al atardecer",
+ "style": "autenticidad",
+ "description": "Andén elevado con marquesina de acero, puertas de andén, cartel あさがお, banco, máquina expendedora y torniquetes con señal 出口 a la derecha. Luz cálida de fin de tarde.",
+ "time": "atardecer",
+ "weather": "despejado",
+ "location": "location-000-estacion-asagao",
+ "proposal": "A",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [],
+ "palette": [
+  "#2A2A36",
+  "#36425A",
+  "#4E4E42",
+  "#5A668A",
+  "#72665A",
+  "#8A727E",
+  "#42A272",
+  "#AE8A7E",
+  "#4EBA96",
+  "#969696",
+  "#A2AEBA",
+  "#DEA27E",
+  "#C6BAAE",
+  "#EAC64E",
+  "#C6D2D2",
+  "#F6F6EA"
+ ],
+ "unique_colors": 119,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    229
+   ],
+   "note": "superficie transitable del andén"
+  },
+  "inicio": {
+   "rect": [
+    40,
+    150,
+    90,
+    222
+   ],
+   "note": "Mugi baja del tren"
+  },
+  "combate": {
+   "rect": [
+    243,
+    120,
+    460,
+    224
+   ],
+   "note": "espacio libre de columnas para combatir"
+  },
+  "enemigo": {
+   "rect": [
+    384,
+    130,
+    460,
+    210
+   ],
+   "note": "aparición de Borrón"
+  },
+  "tinta": {
+   "rect": [
+    288,
+    196,
+    384,
+    214
+   ],
+   "note": "gotas de tinta al vencer"
+  },
+  "escritura": {
+   "rect": [
+    192,
+    30,
+    396,
+    120
+   ],
+   "note": "zona despejada para el lienzo de hiragana"
+  },
+  "salida": {
+   "rect": [
+    576,
+    160,
+    616,
+    222
+   ],
+   "note": "hueco del torniquete / puerta que emerge"
+  }
+ },
+ "mugi_preview_x_2x": 300,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 16,
+   "fidelidad": 14,
+   "coherencia_mugi": 10,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 6,
+   "originalidad": 6,
+   "optimizacion": 5
+  },
+  "total": 69,
+  "notes": "Lectura clara del andén japonés; edificios del fondo con ventanas repetitivas.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

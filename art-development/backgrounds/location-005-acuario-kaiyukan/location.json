@@ -1,0 +1,50 @@
+{
+ "id": "location-005-acuario-kaiyukan",
+ "chapter": 5,
+ "region": "Osaka",
+ "name": "Acuario Kaiyukan y puerto de Tempozan",
+ "name_ja": "海遊館",
+ "real_place": true,
+ "summary": "Edificio con bloques rojo-naranja, azul y negro junto al puerto, la gran noria de Tempozan y el tanque central del Pacífico con tiburón ballena.",
+ "research": [
+  "Fachada con bandas de color y mosaico de peces",
+  "Gran noria de Tempozan junto al acuario",
+  "Recorrido en espiral alrededor del gran tanque del Pacífico, con tiburones ballena"
+ ],
+ "references": [
+  {
+   "title": "Nippon.com · Osaka Aquarium Kaiyukan",
+   "url": "https://www.nippon.com/en/guide-to-japan/gu900193"
+  },
+  {
+   "title": "Japan Travel · Kaiyukan y noria de Tempozan",
+   "url": "https://en.japantravel.com/osaka/kaiyukan-osaka-aquarium-and-tempozan-giant-ferris-wheel/782"
+  },
+  {
+   "title": "Wikipedia · Kaiyukan",
+   "url": "https://en.wikipedia.org/wiki/Kaiyukan"
+  }
+ ],
+ "vocab": [
+  [
+   "海",
+   "うみ",
+   "mar"
+  ],
+  [
+   "魚",
+   "さかな",
+   "pez"
+  ],
+  [
+   "水",
+   "みず",
+   "agua"
+  ],
+  [
+   "さめ",
+   "さめ",
+   "tiburón"
+  ]
+ ]
+}

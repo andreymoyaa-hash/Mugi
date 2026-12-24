@@ -1,0 +1,50 @@
+{
+ "id": "location-002-dotonbori",
+ "chapter": 2,
+ "region": "Osaka",
+ "name": "Dōtonbori",
+ "name_ja": "道頓堀",
+ "real_place": true,
+ "summary": "Canal del siglo XVII con el paseo de madera Tombori, el puente Ebisu y fachadas cubiertas de carteles luminosos de comida.",
+ "research": [
+  "Canal artificial del siglo XVII; paseo Tombori junto al agua",
+  "Puente Ebisu como punto de referencia",
+  "Restaurantes compiten con neones y carteles 3D. Se evitan marcas registradas (Glico, Kani Doraku): solo palabras de comida reales"
+ ],
+ "references": [
+  {
+   "title": "MLIT · Dotonbori",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R4-00636.html"
+  },
+  {
+   "title": "MLIT · paseo en barco por el canal",
+   "url": "https://www.mlit.go.jp/tagengo-db/en/R4-00635.html"
+  },
+  {
+   "title": "Lonely Planet · Dōtombori",
+   "url": "https://www.lonelyplanet.com/japan/osaka/attractions/dotombori/a/poi-sig/1318652/356689"
+  }
+ ],
+ "vocab": [
+  [
+   "たこ焼き",
+   "たこやき",
+   "bolitas de pulpo"
+  ],
+  [
+   "寿司",
+   "すし",
+   "sushi"
+  ],
+  [
+   "水",
+   "みず",
+   "agua"
+  ],
+  [
+   "橋",
+   "はし",
+   "puente"
+  ]
+ ]
+}

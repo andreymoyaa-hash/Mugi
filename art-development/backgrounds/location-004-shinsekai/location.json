@@ -1,0 +1,45 @@
+{
+ "id": "location-004-shinsekai",
+ "chapter": 4,
+ "region": "Osaka",
+ "name": "Shinsekai y torre Tsūtenkaku",
+ "name_ja": "新世界・通天閣",
+ "real_place": true,
+ "summary": "Barrio retro con la torre de celosía Tsūtenkaku iluminada, restaurantes de kushikatsu con carteles enormes, faroles y galerías de tiro.",
+ "research": [
+  "Tsūtenkaku: torre de acero de unos 103 m con mirador, iluminada de noche con colores",
+  "Calles de kushikatsu y Jan Jan Yokochō con carteles grandes",
+  "Se evitan marcas y la figura registrada Billiken"
+ ],
+ "references": [
+  {
+   "title": "Japan Travel · Shinsekai",
+   "url": "https://www.japan.travel/de/spot/36/"
+  },
+  {
+   "title": "JRailPass · Shinsekai",
+   "url": "https://www.jrailpass.com/blog/shinsekai-osaka"
+  },
+  {
+   "title": "MLIT · Shinsekai (PDF)",
+   "url": "https://www.mlit.go.jp/tagengo-db/common/001654496.pdf"
+  }
+ ],
+ "vocab": [
+  [
+   "通天閣",
+   "つうてんかく",
+   "torre Tsūtenkaku"
+  ],
+  [
+   "串カツ",
+   "くしかつ",
+   "brochetas fritas"
+  ],
+  [
+   "新世界",
+   "しんせかい",
+   "nuevo mundo"
+  ]
+ ]
+}

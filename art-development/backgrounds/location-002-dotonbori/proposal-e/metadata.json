@@ -1,0 +1,152 @@
+{
+ "title": "Atardecer de faroles",
+ "style": "premium",
+ "time": "atardecer",
+ "weather": "despejado",
+ "description": "Cielo de atardecer, fila de chōchin rojos, barandilla, puente y reflejos dorados con tira animada de agua.",
+ "location": "location-002-dotonbori",
+ "proposal": "E",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [
+  {
+   "name": "reflejo_agua",
+   "file": "layers/12_anim_reflejo_agua.png",
+   "frames": 4,
+   "frameW": 64,
+   "frameH": 16,
+   "fps": 6,
+   "pos": [
+    200,
+    236
+   ]
+  }
+ ],
+ "palette": [
+  "#1E1E2A",
+  "#2A365A",
+  "#423636",
+  "#7E2A2A",
+  "#5A4E42",
+  "#AE4242",
+  "#AE5A7E",
+  "#5A7EAE",
+  "#96725A",
+  "#42968A",
+  "#AE8A36",
+  "#72A266",
+  "#BA965A",
+  "#DE8A7E",
+  "#EABA66",
+  "#F6DEA2"
+ ],
+ "unique_colors": 297,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    196,
+    640,
+    222
+   ],
+   "note": "paseo Tombori"
+  },
+  "inicio": {
+   "rect": [
+    30,
+    140,
+    80,
+    216
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    160,
+    110,
+    380,
+    218
+   ],
+   "note": "paseo"
+  },
+  "enemigo": {
+   "rect": [
+    320,
+    120,
+    380,
+    200
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    180,
+    186,
+    360,
+    204
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    160,
+    10,
+    420,
+    40
+   ],
+   "note": "cielo del atardecer"
+  },
+  "salida": {
+   "rect": [
+    560,
+    140,
+    620,
+    196
+   ],
+   "note": "salida"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 17,
+   "fidelidad": 16,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 76,
+  "notes": "Atardecer cálido y faroles; barandilla rosa algo dura.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "title": "Bahía al atardecer",
+ "style": "premium",
+ "time": "atardecer",
+ "weather": "despejado",
+ "description": "Noria iluminada con luces animadas, acuario encendido, montes al fondo y galeón turístico en el reflejo del puerto.",
+ "location": "location-005-acuario-kaiyukan",
+ "proposal": "E",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [
+  {
+   "name": "luces_noria",
+   "file": "layers/12_anim_luces_noria.png",
+   "frames": 4,
+   "frameW": 24,
+   "frameH": 24,
+   "fps": 4,
+   "pos": [
+    458,
+    88
+   ]
+  }
+ ],
+ "palette": [
+  "#1E1E36",
+  "#2A364E",
+  "#4E4E72",
+  "#3672A2",
+  "#DE5A36",
+  "#96728A",
+  "#6696C6",
+  "#A28A72",
+  "#9696A2",
+  "#F67E4E",
+  "#02EAC6",
+  "#DE967E",
+  "#BAAEBA",
+  "#F6C68A",
+  "#DED2D2",
+  "#F6EADE"
+ ],
+ "unique_colors": 88,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    228
+   ],
+   "note": "muelle"
+  },
+  "inicio": {
+   "rect": [
+    330,
+    150,
+    380,
+    224
+   ],
+   "note": "inicio"
+  },
+  "combate": {
+   "rect": [
+    380,
+    110,
+    620,
+    224
+   ],
+   "note": "muelle"
+  },
+  "enemigo": {
+   "rect": [
+    560,
+    130,
+    620,
+    206
+   ],
+   "note": "monstruo"
+  },
+  "tinta": {
+   "rect": [
+    400,
+    196,
+    540,
+    214
+   ],
+   "note": "gotas"
+  },
+  "escritura": {
+   "rect": [
+    60,
+    10,
+    380,
+    60
+   ],
+   "note": "cielo"
+  },
+  "salida": {
+   "rect": [
+    166,
+    180,
+    194,
+    206
+   ],
+   "note": "puerta del acuario"
+  }
+ },
+ "mugi_preview_x_2x": 720,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 16,
+   "fidelidad": 14,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 8,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 73,
+  "notes": "Bahía al atardecer con noria iluminada; agua algo ruidosa.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

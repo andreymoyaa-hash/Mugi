@@ -1,0 +1,139 @@
+{
+ "title": "Mañana bajo la gran cubierta",
+ "style": "autenticidad",
+ "time": "mañana",
+ "weather": "despejado",
+ "description": "Andén bajo el arco de vidrio, tren de la línea circular con franja naranja, cartel おおさか con banda azul de JR West, tablero 環状線 y torres de Umeda difuminadas.",
+ "location": "location-001-estacion-de-osaka",
+ "proposal": "A",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [],
+ "palette": [
+  "#2A2A36",
+  "#5A4E4E",
+  "#4E5A72",
+  "#0672BA",
+  "#727E7E",
+  "#8A96A2",
+  "#72A2D2",
+  "#BAA242",
+  "#F68A2A",
+  "#A2AEC6",
+  "#8ABADE",
+  "#EAC64E",
+  "#C6C6BA",
+  "#F6D272",
+  "#D2D2DE",
+  "#EAEAF6"
+ ],
+ "unique_colors": 97,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    229
+   ],
+   "note": "andén"
+  },
+  "inicio": {
+   "rect": [
+    40,
+    150,
+    100,
+    222
+   ],
+   "note": "puerta del tren"
+  },
+  "combate": {
+   "rect": [
+    256,
+    120,
+    480,
+    224
+   ],
+   "note": "andén despejado"
+  },
+  "enemigo": {
+   "rect": [
+    396,
+    130,
+    480,
+    210
+   ],
+   "note": "aparición del monstruo"
+  },
+  "tinta": {
+   "rect": [
+    288,
+    196,
+    396,
+    214
+   ],
+   "note": "gotas de tinta"
+  },
+  "escritura": {
+   "rect": [
+    192,
+    20,
+    416,
+    70
+   ],
+   "note": "lienzo de hiragana (bajo el arco)"
+  },
+  "salida": {
+   "rect": [
+    590,
+    160,
+    634,
+    222
+   ],
+   "note": "puerta / torniquete"
+  }
+ },
+ "mugi_preview_x_2x": 300,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 17,
+   "fidelidad": 15,
+   "coherencia_mugi": 11,
+   "funcionalidad": 12,
+   "iluminacion_composicion": 7,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 74,
+  "notes": "La cubierta arqueada hace reconocible la estación; torres del fondo simples.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

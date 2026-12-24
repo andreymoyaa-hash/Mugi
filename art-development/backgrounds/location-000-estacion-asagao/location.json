@@ -1,0 +1,57 @@
+{
+ "id": "location-000-estacion-asagao",
+ "chapter": 0,
+ "region": "Prólogo (demo)",
+ "name": "Estación Asagao (ficticia)",
+ "name_ja": "あさがお駅",
+ "real_place": false,
+ "summary": "Estación ficticia del demo. Andén elevado de una línea urbana de Tokio con torniquetes automáticos.",
+ "research": [
+  "Puertas de andén de media altura y bloques táctiles amarillos: JR East, seguridad en andenes",
+  "Torniquetes automáticos con lector IC y señalización amarilla de salida (出口)",
+  "Cartel de estación (駅名標) con el nombre en hiragana grande, kanji y rōmaji"
+ ],
+ "references": [
+  {
+   "title": "JR East · medidas de seguridad en andenes",
+   "url": "https://www.jreast.co.jp/en/company/csr/safe-cx/safety-efforts/platform/"
+  },
+  {
+   "title": "JR East · accesibilidad (bloques táctiles)",
+   "url": "https://www.jreast.co.jp/multi/en/customer_support/accessibility.html"
+  },
+  {
+   "title": "Gobierno de Japón · bloques táctiles",
+   "url": "https://gov-online.go.jp/eng/publicity/book/hlj/html/202006/202006_03_en.html"
+  }
+ ],
+ "vocab": [
+  [
+   "駅",
+   "えき",
+   "estación"
+  ],
+  [
+   "電車",
+   "でんしゃ",
+   "tren"
+  ],
+  [
+   "出口",
+   "でぐち",
+   "salida"
+  ],
+  [
+   "朝顔",
+   "あさがお",
+   "flor asagao (dondiego)"
+  ]
+ ],
+ "palette_hint": [
+  "#161F2B",
+  "#223143",
+  "#F4F1E9",
+  "#8ED9CB",
+  "#EAA078"
+ ]
+}

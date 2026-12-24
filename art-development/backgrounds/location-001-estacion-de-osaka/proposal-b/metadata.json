@@ -1,0 +1,149 @@
+{
+ "title": "Noche desde el puente",
+ "style": "cinematográfica",
+ "time": "noche",
+ "weather": "despejado",
+ "description": "Paseo sobre el puente de la plaza elevada, con barandilla de vidrio, reloj dorado y dos trenes iluminados pasando por debajo.",
+ "location": "location-001-estacion-de-osaka",
+ "proposal": "B",
+ "size_base": [
+  640,
+  270
+ ],
+ "size_2x": [
+  1280,
+  540
+ ],
+ "ground_y_base": 220,
+ "layers": [
+  "01_cielo",
+  "02_paisaje_lejano",
+  "03_arquitectura_lejana",
+  "04_arquitectura_principal",
+  "06_elementos_intermedios",
+  "07_superficie",
+  "08_interactivos",
+  "09_primer_plano",
+  "10_iluminacion"
+ ],
+ "animations": [],
+ "palette": [
+  "#121E2A",
+  "#2A3642",
+  "#424E66",
+  "#5A4E42",
+  "#0672BA",
+  "#5A6672",
+  "#72664E",
+  "#EA4236",
+  "#7E7E72",
+  "#BA722A",
+  "#8A96A2",
+  "#F68A2A",
+  "#D2A242",
+  "#A2C6EA",
+  "#C6D2D2",
+  "#F6EAD2"
+ ],
+ "unique_colors": 94,
+ "zones": {
+  "suelo": {
+   "rect": [
+    0,
+    206,
+    640,
+    229
+   ],
+   "note": "andén"
+  },
+  "inicio": {
+   "rect": [
+    40,
+    150,
+    100,
+    222
+   ],
+   "note": "puerta del tren"
+  },
+  "combate": {
+   "rect": [
+    256,
+    120,
+    480,
+    224
+   ],
+   "note": "andén despejado"
+  },
+  "enemigo": {
+   "rect": [
+    396,
+    130,
+    480,
+    210
+   ],
+   "note": "aparición del monstruo"
+  },
+  "tinta": {
+   "rect": [
+    288,
+    196,
+    396,
+    214
+   ],
+   "note": "gotas de tinta"
+  },
+  "escritura": {
+   "rect": [
+    192,
+    20,
+    416,
+    70
+   ],
+   "note": "lienzo de hiragana (bajo el arco)"
+  },
+  "salida": {
+   "rect": [
+    550,
+    160,
+    594,
+    222
+   ],
+   "note": "puerta / torniquete"
+  },
+  "interactivo:reloj": {
+   "rect": [
+    470,
+    76,
+    504,
+    176
+   ],
+   "note": "reloj del Toki no Hiroba"
+  }
+ },
+ "mugi_preview_x_2x": 240,
+ "files": {
+  "original": "original_1x.png",
+  "optimized": "optimizada_2x.webp",
+  "preview": "preview/con_mugi.webp",
+  "map": "preview/mapa_funcional.webp",
+  "layers_sheet": "preview/capas.webp"
+ },
+ "variants": {
+  "sin_tinta": "variants/sin_tinta.webp",
+  "restaurada": "variants/restaurada.webp"
+ },
+ "quality": {
+  "scores": {
+   "calidad_artistica": 15,
+   "fidelidad": 13,
+   "coherencia_mugi": 10,
+   "funcionalidad": 10,
+   "iluminacion_composicion": 7,
+   "originalidad": 7,
+   "optimizacion": 5
+  },
+  "total": 67,
+  "notes": "Buena idea del puente y el reloj; franja inferior oscura vacía.",
+  "status": "terminada (por debajo de 85)"
+ }
+}

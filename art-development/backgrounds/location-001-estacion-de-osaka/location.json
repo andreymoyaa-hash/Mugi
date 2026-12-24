@@ -1,0 +1,55 @@
+{
+ "id": "location-001-estacion-de-osaka",
+ "chapter": 1,
+ "region": "Osaka",
+ "name": "Estación de Osaka",
+ "name_ja": "大阪駅",
+ "real_place": true,
+ "summary": "Andenes bajo la gran cubierta arqueada de Osaka Station City, con trenes de la línea circular (naranja) y señalización de JR West.",
+ "research": [
+  "Gran techo de vidrio y acero que cubre los andenes; plaza elevada Toki no Hiroba con relojes",
+  "Línea circular de Osaka: color naranja",
+  "JR West usa azul corporativo en señalización"
+ ],
+ "references": [
+  {
+   "title": "Osaka Info · Osaka Station City",
+   "url": "https://osaka-info.jp/experience/en/osaka/spot/544"
+  },
+  {
+   "title": "Japan Guide · Osaka Station",
+   "url": "https://www.japan-guide.com/e/e4020.html"
+  },
+  {
+   "title": "Muza-chan · techo de vidrio de la estación de Osaka",
+   "url": "https://muza-chan.net/japan/index.php/blog/japanese-modern-architecture-osaka-station-glass-roof"
+  }
+ ],
+ "vocab": [
+  [
+   "駅",
+   "えき",
+   "estación"
+  ],
+  [
+   "電車",
+   "でんしゃ",
+   "tren"
+  ],
+  [
+   "大阪",
+   "おおさか",
+   "Osaka"
+  ],
+  [
+   "出口",
+   "でぐち",
+   "salida"
+  ],
+  [
+   "駅弁",
+   "えきべん",
+   "comida de estación"
+  ]
+ ]
+}
