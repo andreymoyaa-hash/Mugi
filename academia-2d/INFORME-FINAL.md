@@ -40,8 +40,8 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
 
 - En el arte real de Mugi: la cabeza «respira» ±2,7 % entre fotogramas y los pies cambian 1–2 px de
   fila. En idle pasa; en una caminata se nota.
-- La identidad pedida pone el puntero de Sumi en la mano derecha; la ilustración de la app lo tiene
-  en la izquierda. Hay que elegir la referencia oficial.
+- La ilustración de la app (`sumi-writing.png`) tiene el puntero en la mano izquierda. **Andy decidió
+  la derecha**: esa ilustración queda marcada como la que no coincide.
 - Sobre las poses de Sumi: ocho hipótesis ordenadas, cada una con la prueba que la confirma
   (`evaluaciones/diagnostico-mugi-sumi.md`). La de mayor peso coincide con el diagnóstico previo
   (07–12 sin alternancia), pero no la di por cierta sin ver las poses.
@@ -68,7 +68,7 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
 
 ## Recursos que necesitamos dibujar
 
-1. Poses 07–12 de Sumi (o las 12) según la guía. 2. Idle de Sumi y transición a caminata.
+1. Poses 07–12 de Sumi (puntero en la mano derecha) (o las 12) según la guía. 2. Idle de Sumi y transición a caminata.
 3. Opcional: capas de Sumi para cola, haori, libro y puntero. 4. Subir la caminata v14 de Mugi.
 
 ## Limitaciones

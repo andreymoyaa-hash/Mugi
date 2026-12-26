@@ -34,8 +34,10 @@ y correr `python3 academia-2d/herramientas/analizar_ciclo.py` (ver `REANUDAR.md`
 
 ## Arte que hace falta dibujar o decidir
 
-1. **Decidir la referencia oficial de la mano del puntero.** La identidad pedida dice mano derecha;
-   `sumi-writing.png` lo muestra en la izquierda.
+1. **Decidido por Andy (2026-12-26): el puntero va en la mano derecha anatómica de Sumi.**
+   `public/assets/mugi/characters/sumi-writing.png` (y su versión de la escena del banco, si la usa)
+   **no coincide**: lo muestra en la mano izquierda. No usarla como referencia de manos; corregirla
+   más adelante si se decide.
 2. **Poses 07–12 de Sumi** (o las 12) con la otra pierna adelante, siguiendo
    `animacion/guia-sumi-caminata/GUIA.md`. Pierna lejana 15–20 % más oscura.
 3. **Idle de Sumi** (4–6 fotogramas) y **transición idle → caminata** (2–3 fotogramas).

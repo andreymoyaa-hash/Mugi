@@ -19,7 +19,7 @@ description: "Reglas de dirección de arte de Sumi (tanuki maestro, puntero y li
 
 ## Errores frecuentes
 - Copiar 01–06 como 07–12 (misma pata)
-- Puntero en la mano izquierda (así está en `sumi-writing.png`: decidir referencia oficial)
+- Puntero en la mano izquierda: así está en `sumi-writing.png`, que no coincide (Andy decidió la derecha el 2026-12-26)
 - Cola con anillos (es de Mugi)
 - Cabeza que crece en la segunda mitad
 

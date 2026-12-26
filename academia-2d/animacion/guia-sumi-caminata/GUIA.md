@@ -8,7 +8,9 @@ posición**, no de estilo. El estilo y el diseño salen del arte aprobado de Sum
 
 - Tanuki robusto, ~2 cabezas de alto. Cabeza ≈ 0,56 del alto total de ancho.
 - Haori verde abierto, túnica crema debajo. Cola corta, gruesa, **sin anillos**.
-- **Puntero en la mano derecha anatómica, libro en la izquierda.** Mirando a la derecha, la derecha
+- **Puntero en la mano derecha anatómica, libro en la izquierda** (decisión de Andy, 2026-12-26).
+  Ojo: la ilustración `sumi-writing.png` de la app lo tiene en la izquierda y **no coincide**; no la
+  uses como referencia de manos. Mirando a la derecha, la derecha
   es la mano cercana: el puntero queda delante del cuerpo y el libro detrás, tapado en parte.
 - Antifaz con manchas separadas en los ojos (no un antifaz continuo como Mugi).
 
@@ -48,13 +50,15 @@ Datos completos por fotograma: `poses-sumi-12.json`. Para Mugi: `poses-mugi-12.j
 
 ## Pedido para ChatGPT o Gemini (plantilla)
 
-Adjuntar: el arte aprobado de Sumi (diseño y estilo), `hoja-referencia-sumi-12.png` (posición) y,
+Adjuntar: el arte aprobado de Sumi (diseño y estilo; si es `sumi-writing.png`, avisar que sus manos
+están invertidas), `hoja-referencia-sumi-12.png` (posición) y,
 si existe, la pose aprobada de caminata (`sumi_pose_caminata_v05`).
 
 > Dibujá a Sumi, el tanuki de la imagen de diseño adjunta, en la pose **{número y nombre}** de una
 > caminata de 12 fotogramas vista de perfil, mirando a la derecha. Usá la hoja de referencia adjunta
 > solo para la posición de piernas, cadera y cabeza; el diseño, los colores y el estilo deben ser
-> exactamente los de la imagen de diseño. Conservá: haori verde, túnica crema, cola corta sin anillos,
+> exactamente los de la imagen de diseño, salvo las manos: en la imagen de diseño el puntero está en la
+> mano izquierda y eso está mal; en esta pose va en la mano derecha. Conservá: haori verde, túnica crema, cola corta sin anillos,
 > puntero en la mano derecha (la cercana, delante del cuerpo), libro en la mano izquierda (la lejana,
 > detrás). La pierna izquierda (lejana) es un 15–20 % más oscura que la derecha. Pie {cercano/lejano}
 > adelante. Lienzo {ancho} × {alto} px, fondo transparente, el mismo encuadre que las otras poses: la

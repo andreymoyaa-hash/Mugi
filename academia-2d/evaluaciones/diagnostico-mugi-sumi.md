@@ -32,8 +32,8 @@ estén los PNG. No acepto ni rechazo el diagnóstico previo (07–12 sin alterna
 4. **El puntero de la ilustración de la app está en la mano izquierda de Sumi (visual).** En
    `sumi-writing.png` (vista frontal) Sumi sostiene el puntero con la mano que queda a la derecha del
    espectador, es decir, su mano **izquierda** anatómica, y la pizarra con la derecha. La identidad
-   pedida dice «puntero en mano derecha anatómica, libro en la izquierda». Hay que decidir cuál es la
-   referencia oficial antes de redibujar; la guía de dibujo sigue la identidad pedida.
+   pedida dice «puntero en mano derecha anatómica, libro en la izquierda». **Decisión de Andy
+   (2026-12-26): mano derecha.** `sumi-writing.png` queda marcada como ilustración que no coincide.
 5. **Mirando a la derecha, la mano derecha es la cercana.** Para un personaje de perfil hacia la
    derecha, su lado derecho queda hacia la cámara. Entonces: Sumi lleva el puntero en la mano
    **cercana** y el libro en la **lejana** (parcialmente tapado). Mugi, zurdo, lleva el pincel en la
