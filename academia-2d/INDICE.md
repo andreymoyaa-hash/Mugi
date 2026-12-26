@@ -2,7 +2,7 @@
 
 | Carpeta | Qué hay |
 | --- | --- |
-| `investigacion/` | 01 animación y caminata · 02 pixel art y dibujo · 03 programación · 04 game feel y VFX · 05 juegos de referencia · 06 aprendizaje de japonés · 07 vara de calidad · 08 narrativa · 09 diseño de juego · 10 didáctica · 11 producción y pruebas · 12 accesibilidad · 13 sonido |
+| `investigacion/` | 01 animación y caminata · 02 pixel art y dibujo · 03 programación · 04 game feel y VFX · 05 juegos de referencia · 06 aprendizaje de japonés · 07 vara de calidad · 08 narrativa · 09 diseño de juego · 10 didáctica · 11 producción y pruebas · 12 accesibilidad · 13 sonido · 14 contenidos por estación |
 | `motores/comparacion.md` | Canvas 2D, PixiJS, Phaser y Godot para este proyecto |
 | `animacion/guia-sumi-caminata/` | Guía de dibujo de 12 poses, hoja de referencia, tablas de poses de Sumi y Mugi |
 | `herramientas/` | Animation Studio, CLI de análisis, pruebas y regeneración |

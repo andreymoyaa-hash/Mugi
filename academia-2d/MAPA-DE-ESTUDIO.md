@@ -15,7 +15,7 @@ Lo ya estudiado está en `investigacion/01` a `11`.
 | 8 | Animación facial y lip-sync simple | Escenas de diálogo con vida | *The Illusion of Life* (Thomas y Johnston); hojas de bocas | ChatGPT o Gemini dibujan; Claude arma | Set de expresiones |
 | 9 | Rendimiento en teléfonos (pasos de medición listos: `optimizacion/notas.md`) | El juego se usa en el teléfono | web.dev, rendimiento de renderizado; MDN Canvas | Claude | Medición con el perfilador |
 | 10 | Historia completa por estaciones | El juego necesita su arco | `narrativa/GUIA-HISTORIA.md`; Kishōtenketsu | Andy decide; Claude escribe | Capítulos en `CANON.md` |
-| 11 | Katakana y kanji básicos | Siguiente etapa del aprendizaje | Tofugu, guías de katakana; Japan Foundation, Marugoto | Claude | Plan de contenidos |
+| 11 | Katakana y kanji básicos (propuesta por estación: `investigacion/14-contenidos-por-estacion.md`) | Siguiente etapa del aprendizaje | Tofugu, guías de katakana; Japan Foundation, Marugoto | Claude | Plan de contenidos |
 | 12 | Monetización ética y publicación | Solo cuando Andy decida publicar | Políticas de las tiendas de apps; leyes de privacidad para menores | Andy decide; Claude investiga | Informe de opciones |
 
 ## Cómo seguir

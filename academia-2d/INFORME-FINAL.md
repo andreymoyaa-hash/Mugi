@@ -21,9 +21,9 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
 - **Guía de dibujo** de las 12 poses de Sumi con hoja de referencia y plantilla para ChatGPT o Gemini.
 - **34 skills** de Claude Code en `.claude/skills/` con índice, y las mismas en formato portátil para
   ChatGPT y Gemini (`relevo/skills/`).
-- Investigación con fuentes en 13 documentos: animación, pixel art, programación, game feel, referencias,
+- Investigación con fuentes en 14 documentos: animación, pixel art, programación, game feel, referencias,
   japonés, **vara de calidad** (Celeste, Cuphead, Octopath), **narrativa**, **diseño de juego**, **didáctica**
-  **producción con pruebas de jugadores**, **accesibilidad** y **sonido con licencias seguras**. Prototipo de
+  **producción con pruebas de jugadores**, **accesibilidad**, **sonido con licencias seguras** y **contenidos por estación**. Prototipo de
   **repaso espaciado (FSRS)** que elige el kana del monstruo, con 7 comprobaciones que pasan. Experimentos de **física de plataformas** y de **game feel**.
 - **Narrativa**: canon de lo ya decidido y guía para escribir la historia juntos.
 - **Relevo**: prompt maestro y 8 prompts listos para que ChatGPT y Gemini sigan si Claude se queda sin cuota.
