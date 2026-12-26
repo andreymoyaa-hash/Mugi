@@ -19,9 +19,15 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
 - **Laboratorio v02** (`pruebas/mugi-sumi-laboratorio-v02/`): antes/después, Mugi y Sumi caminando
   juntos en la estación Asagao con cuatro modos de avance, y carga de los PNG reales.
 - **Guía de dibujo** de las 12 poses de Sumi con hoja de referencia y plantilla para ChatGPT o Gemini.
-- **25 skills** de Claude Code en `.claude/skills/` con índice.
-- Investigación con fuentes (animación, pixel art, programación, game feel, referencias, japonés),
-  experimentos de **física de plataformas** y de **game feel**.
+- **32 skills** de Claude Code en `.claude/skills/` con índice, y las mismas en formato portátil para
+  ChatGPT y Gemini (`relevo/skills/`).
+- Investigación con fuentes en 11 documentos: animación, pixel art, programación, game feel, referencias,
+  japonés, **vara de calidad** (Celeste, Cuphead, Octopath), **narrativa**, **diseño de juego**, **didáctica**
+  y **producción con pruebas de jugadores**. Experimentos de **física de plataformas** y de **game feel**.
+- **Narrativa**: canon de lo ya decidido y guía para escribir la historia juntos.
+- **Relevo**: prompt maestro y 8 prompts listos para que ChatGPT y Gemini sigan si Claude se queda sin cuota.
+- **Lo que vamos a necesitar** (plugins, skills, software, conectores y quién hace qué), **cómo rendir las
+  cuotas** sin pagar más y un **mapa de estudio** con lo que falta aprender y en qué orden.
 
 ## Qué verifiqué y cómo
 
@@ -66,6 +72,38 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
 | CLI de análisis | `academia-2d/herramientas/cli/analizar-carpeta.cjs` |
 | Guía de dibujo de Sumi | `academia-2d/animacion/guia-sumi-caminata/GUIA.md` |
 
+## Lo que vamos a necesitar y quién hace qué
+
+Lista completa en [`NECESIDADES.md`](NECESIDADES.md). No instalé ni contraté nada.
+
+- **Plugins y conectores**: GitHub y Vercel (ya conectados), Context7 (documentación), Figma (hojas de
+  modelo y maquetas), Claude in Chrome (probar demos en un navegador real), Remote Control (analizar la carpeta
+  compartida en tu PC), Remotion (tráiler, más adelante). Unity y Meshy no hacen falta.
+- **Skills**: las 32 del repositorio.
+- **Software gratis**: Krita, Pixelorama, LibreSprite, Piskel, Tiled, DragonBones, Audacity, jsfxr, Node y
+  Python. **De pago y opcional**: Aseprite (US$19,99) y Spine Professional (US$379), precios vistos hoy.
+- **Equipo**: Andy decide historia, arte y prioridades, y hace el merge. **Claude hace la mayor parte**: código,
+  herramientas, revisión de animaciones, investigación, historia y diálogos con Andy. ChatGPT y Gemini generan
+  las imágenes, leen documentos enormes (Gemini) y siguen el trabajo si Claude se queda sin cuota.
+
+## Cómo rendir las cuotas sin pagar más
+
+Guía en [`USO-DE-CUOTAS.md`](USO-DE-CUOTAS.md), con fuentes oficiales de hoy. Lo más importante:
+una tarea por chat, mensaje completo al empezar, trabajar en bloques seguidos, cerrar con el resumen de
+`relevo/prompts/99-cerrar-sesion.md`, y en ChatGPT usar el modelo Instant para texto simple (no gasta cuota).
+En Claude Duet, si tu cuenta es elegible, hay crédito promocional semanal hasta el 8 de enero de 2027; se ve en
+Ajustes > Uso.
+
+## Narrativa, relevo y mapa de estudio
+
+- [`narrativa/CANON.md`](narrativa/CANON.md): lo ya decidido, con un conflicto pendiente (el documento de
+  diseño dice chaqueta y tablilla; vos dijiste haori, puntero y libro).
+- [`narrativa/GUIA-HISTORIA.md`](narrativa/GUIA-HISTORIA.md): decisiones que te tocan, arco en tres actos y
+  kishōtenketsu por estación.
+- [`relevo/README.md`](relevo/README.md) y [`relevo/PROMPT-MAESTRO.md`](relevo/PROMPT-MAESTRO.md): cómo armar
+  el GPT o el Gem y los prompts de cada tarea.
+- [`MAPA-DE-ESTUDIO.md`](MAPA-DE-ESTUDIO.md): 12 temas pendientes, en orden, con fuentes y responsable.
+
 ## Recursos que necesitamos dibujar
 
 1. Poses 07–12 de Sumi (puntero en la mano derecha) (o las 12) según la guía. 2. Idle de Sumi y transición a caminata.
@@ -84,4 +122,5 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
 2. Redibujar solo lo que el informe marque, una pose por pedido con la guía.
 3. Integrar en el juego la fase por distancia para Sumi (no se tocó la app).
 4. Seguir con Canvas 2D; considerar PixiJS si los efectos crecen.
-5. Probar escritura con personas reales antes de seguir aflojando el reconocedor.
+5. Probar la estación Asagao con 3–5 personas antes de seguir aflojando el reconocedor (`investigacion/11-produccion-y-pruebas.md`).
+6. Seguir el orden de `MAPA-DE-ESTUDIO.md`.

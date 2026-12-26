@@ -24,5 +24,9 @@ Entorno: contenedor en la nube (Linux), clon de `andreymoyaa-hash/mugi`. La comp
 | 08:55 | 25 skills en `.claude/skills/` con índice y generador | hecho |
 | 08:58 | Experimentos de plataformas y game feel; investigación 02–06; motores | hecho |
 | 09:02 | CLAUDE.md, índices, informes finales y Pull Request #3 (sin merge) | hecho |
+| 09:10 | Sumi: puntero en la mano derecha (decisión de Andy) | hecho |
+| 09:12 | Vara de calidad (Celeste, Cuphead, Octopath), narrativa, 29 skills profundizadas, skills para ChatGPT y Gemini | hecho |
+| 09:25 | Diseño de juego, didáctica, producción y pruebas; 32 skills | hecho |
+| 09:35 | Relevo completo (prompt maestro y 8 prompts), necesidades, guía de cuotas, mapa de estudio | hecho |
 
 Las horas son del reloj del contenedor (UTC).

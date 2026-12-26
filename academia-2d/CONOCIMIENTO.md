@@ -15,3 +15,11 @@ Marca: **[C]** comprobado por cálculo o prueba automática · **[V]** visto en 
 - [C] Física de plataformas con paso fijo: mismo salto a 30/60/144 Hz; coyote y buffer funcionan.
 - [D] Tolerancias de Celeste, trauma² para el temblor, FSRS con retención 0,9.
 - [D] PixiJS sería el siguiente paso si los efectos crecen; no migrar sin autorización.
+- [D] Andy decidió que el puntero de Sumi va en la mano derecha anatómica (26 dic 2026).
+- [D] Enseñar cada mecánica como World 1-1: sola y sin peligro → combinada → prueba → giro.
+- [D] Competencia y autonomía predicen disfrute y ganas de seguir (Ryan, Rigby y Przybylski, 2006).
+- [D] Una mecánica nueva por escena, explicación pegada a lo que explica, ayuda que se retira (carga cognitiva).
+- [D] Recompensar dominio y no volumen; sin rachas punitivas ni ligas (caso de estudio de 2022).
+- [D] Probar con 3–5 personas en cada etapa; la rebanada vertical es Asagao.
+- [D] En ChatGPT, los chats de texto en Instant no gastan cuota; en Claude, los proyectos se cachean y la
+  caché vence tras un rato sin uso (guías oficiales, 26 dic 2026).

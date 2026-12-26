@@ -53,3 +53,7 @@ y correr `python3 academia-2d/herramientas/analizar_ciclo.py` (ver `REANUDAR.md`
 - [ ] Decidir si se integra la elección de kana por FSRS en el combate (propuesta, sin tocar la app).
 - [ ] Las páginas HTML no se ven renderizadas en GitHub: abrirlas después de `git pull` (doble clic)
       o con `npx serve` en la raíz del repositorio.
+- [ ] Decidir el conflicto de vestuario de Sumi entre el documento de diseño (chaqueta y tablilla) y lo que dijo Andy (haori, puntero y libro): ver `narrativa/CANON.md`.
+- [ ] Armar el GPT de ChatGPT y el Gem de Gemini con `relevo/README.md` (lo hace Andy, sin costo extra).
+- [ ] Primera prueba con 3–5 jugadores en la estación Asagao (`investigacion/11-produccion-y-pruebas.md`).
+- [ ] Seguir `MAPA-DE-ESTUDIO.md` en orden.

@@ -28,7 +28,7 @@
 <nav>
   <a href="#resumen">Resumen</a><a href="#verificado">Qué verifiqué</a><a href="#errores">Errores y soluciones</a>
   <a href="#demo">Demo v02</a><a href="#herramientas">Herramientas</a><a href="#skills">Skills</a>
-  <a href="#investigacion">Investigación</a><a href="#arte">Arte que falta</a><a href="#limites">Limitaciones</a><a href="#seguir">Cómo seguir</a>
+  <a href="#necesidades">Lo que necesitamos</a><a href="#cuotas">Cuotas</a><a href="#relevo">Narrativa y relevo</a><a href="#investigacion">Investigación</a><a href="#arte">Arte que falta</a><a href="#limites">Limitaciones</a><a href="#seguir">Cómo seguir</a>
 </nav>
 <main>
   <h1>Academia 2D nocturna</h1>
@@ -38,7 +38,8 @@
   <h2 id="resumen">Resumen</h2>
   <div class="grid">
     <div class="card"><b>10 / 10</b>pruebas del analizador: detecta los cinco defectos reportados sin falsos positivos</div>
-    <div class="card"><b>25</b>skills de Claude Code en <code>.claude/skills/</code>, con índice</div>
+    <div class="card"><b>32</b>skills de Claude Code en <code>.claude/skills/</code>, también en formato para ChatGPT y Gemini</div>
+    <div class="card"><b>11</b>documentos de investigación con fuentes, de animación a didáctica y pruebas con jugadores</div>
     <div class="card"><b>4</b>páginas: Animation Studio, laboratorio v02, plataformas y game feel</div>
     <div class="card"><b class="warn">Faltan</b>la caminata v14 de Mugi y las poses de Sumi: no están en GitHub</div>
   </div>
@@ -109,8 +110,29 @@
   <p><a class="btn" href="animacion/guia-sumi-caminata/GUIA.md">Abrir la guía y la plantilla para ChatGPT o Gemini</a></p>
 
   <h2 id="skills">Skills creadas</h2>
-  <p>25 skills en <code>.claude/skills/</code>. Índice: <a href="INDICE-SKILLS.md">INDICE-SKILLS.md</a>.</p>
-  <p class="muted">P0: walk-cycle-animation, animation-quality-control, character-consistency, sprite-animation · P1: mugi-art-direction, sumi-art-direction, companion-ai · P2: sprite-sheet-production, game-debugging · P3: pixel-art-production, character-design, character-rigging, facial-animation, environment-art, parallax-backgrounds · P4: 2d-game-development, platformer-physics, combat-design, game-ui-design · P5: game-feel, magical-vfx, cinematic-direction · P6: japanese-learning-games, handwriting-recognition · P7: game-performance</p>
+  <p>32 skills en <code>.claude/skills/</code>. Índice: <a href="INDICE-SKILLS.md">INDICE-SKILLS.md</a>.</p>
+  <p class="muted">P0: walk-cycle-animation, animation-quality-control, character-consistency, sprite-animation · P1: mugi-art-direction, sumi-art-direction, companion-ai · P2: sprite-sheet-production, game-debugging · P3: pixel-art-production, character-design, character-rigging, facial-animation, environment-art, parallax-backgrounds · P4: 2d-game-development, platformer-physics, combat-design, game-ui-design · P5: game-feel, magical-vfx, cinematic-direction · P6: japanese-learning-games, handwriting-recognition · P7: game-performance · Calidad y equipo: quality-bar, game-narrative, dialogue-writing, ai-team-handoff · Diseño y aprendizaje: game-design-loops, learning-design, production-playtesting</p>
+
+  <h2 id="necesidades">Lo que vamos a necesitar y quién hace qué</h2>
+  <p>Lista completa en <a href="NECESIDADES.md">NECESIDADES.md</a>. No instalé ni contraté nada.</p>
+  <table>
+    <tr><td>Plugins y conectores</td><td>GitHub y Vercel (ya conectados), Context7, Figma, Claude in Chrome, Remote Control, Remotion más adelante. Unity y Meshy no hacen falta.</td></tr>
+    <tr><td>Software gratis</td><td>Krita, Pixelorama, LibreSprite, Piskel, Tiled, DragonBones, Audacity, jsfxr, Node, Python</td></tr>
+    <tr><td>De pago y opcional</td><td>Aseprite (US$19,99) y Spine Professional (US$379), precios vistos hoy</td></tr>
+    <tr><td>Andy</td><td>Decide historia, arte y prioridades; sube el arte; prueba en el teléfono; hace el merge</td></tr>
+    <tr><td>Claude</td><td>La mayor parte: código, herramientas, revisión de animaciones, investigación, historia y diálogos con Andy</td></tr>
+    <tr><td>ChatGPT y Gemini</td><td>Generan imágenes; Gemini lee documentos enormes; ambos siguen el trabajo si Claude se queda sin cuota</td></tr>
+  </table>
+
+  <h2 id="cuotas">Cómo rendir las cuotas sin pagar más</h2>
+  <p>Guía con fuentes oficiales de hoy: <a href="USO-DE-CUOTAS.md">USO-DE-CUOTAS.md</a>. Una tarea por chat, mensaje completo al empezar, bloques de trabajo seguidos, cierre con resumen, y en ChatGPT el modelo Instant para texto simple porque no gasta cuota.</p>
+
+  <h2 id="relevo">Narrativa, relevo y mapa de estudio</h2>
+  <ul>
+    <li><a href="narrativa/CANON.md">CANON.md</a> y <a href="narrativa/GUIA-HISTORIA.md">GUIA-HISTORIA.md</a>: lo decidido y cómo escribimos la historia juntos.</li>
+    <li><a href="relevo/README.md">Relevo</a> y <a href="relevo/PROMPT-MAESTRO.md">prompt maestro</a>: para armar el GPT o el Gem, con 8 prompts por tarea.</li>
+    <li><a href="MAPA-DE-ESTUDIO.md">MAPA-DE-ESTUDIO.md</a>: 12 temas pendientes en orden, con fuentes y responsable.</li>
+  </ul>
 
   <h2 id="investigacion">Investigación y fuentes</h2>
   <table>
@@ -120,9 +142,14 @@
     <tr><td><a href="investigacion/04-game-feel-y-vfx.md">04 Game feel y VFX</a></td><td>Valores de partida y feedback según precisión</td></tr>
     <tr><td><a href="investigacion/05-juegos-de-referencia.md">05 Juegos de referencia</a></td><td>Qué tomar de cada uno sin copiar</td></tr>
     <tr><td><a href="investigacion/06-aprendizaje-japones.md">06 Aprender japonés jugando</a></td><td>Recuperación activa, FSRS y siete propuestas para el combate</td></tr>
+    <tr><td><a href="investigacion/07-vara-de-calidad.md">07 Vara de calidad</a></td><td>Celeste, Cuphead y Octopath: criterios medibles en 11 áreas</td></tr>
+    <tr><td><a href="investigacion/08-narrativa.md">08 Narrativa</a></td><td>Estructura, kishōtenketsu, arcos y diálogo</td></tr>
+    <tr><td><a href="investigacion/09-diseno-de-juego.md">09 Diseño de juego</a></td><td>Bucles, enseñar sin texto, motivación, dificultad, retención sana</td></tr>
+    <tr><td><a href="investigacion/10-didactica.md">10 Didáctica</a></td><td>Carga cognitiva, andamiaje, feedback, espaciado</td></tr>
+    <tr><td><a href="investigacion/11-produccion-y-pruebas.md">11 Producción y pruebas</a></td><td>Rebanada vertical y cinco pruebas con jugadores</td></tr>
     <tr><td><a href="motores/comparacion.md">Motores</a></td><td>Canvas 2D, PixiJS, Phaser, Godot (sin migrar)</td></tr>
   </table>
-  <p class="muted">Fuentes leídas esta noche: Glenn Fiedler («Fix Your Timestep!»), Maddy Thorson («Celeste & Forgiveness»), Monmouth University y ACM SIGGRAPH sobre caminatas, Wikipedia («Walk cycle»), 80.lv sobre Dead Cells, resumen de FSRS. Las demás son referencias clásicas citadas como tales.</p>
+  <p class="muted">Fuentes leídas esta noche: Glenn Fiedler («Fix Your Timestep!»), Maddy Thorson («Celeste & Forgiveness»), Monmouth University y ACM SIGGRAPH sobre caminatas, Wikipedia («Walk cycle»), 80.lv sobre Dead Cells, resumen de FSRS. Segunda ronda: Game Developer sobre Celeste y Cuphead, Unreal sobre Octopath, Ryan, Rigby y Przybylski (2006), revisión sobre carga cognitiva (PMC), arXiv 2203.16175, Games User Research y las guías oficiales de uso de Claude, ChatGPT y Gemini. Las demás son referencias clásicas citadas como tales.</p>
 
   <h2 id="arte">Arte que necesitamos dibujar o decidir</h2>
   <ol>
@@ -146,6 +173,8 @@
     <li>Subir los archivos de Sumi y v14, y correr el analizador (pasos en <a href="REANUDAR.md">REANUDAR.md</a>).</li>
     <li>Redibujar solo lo que el informe marque, una pose por pedido con la guía.</li>
     <li>Cuando Sumi esté lista: integrar en el juego la animación por distancia (decisión tuya).</li>
+    <li>Probar la estación Asagao con 3–5 personas.</li>
+    <li>Seguir el orden de <a href="MAPA-DE-ESTUDIO.md">MAPA-DE-ESTUDIO.md</a>.</li>
   </ol>
 </main>
 </body>

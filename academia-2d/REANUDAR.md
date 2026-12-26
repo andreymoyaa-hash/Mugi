@@ -3,6 +3,8 @@
 1. `git fetch origin && git checkout claude/academia-2d-nocturna`
 2. Leer `academia-2d/CLAUDE.md`, luego `PROGRESO.md` y `PENDIENTES.md`.
 3. Primera tarea abierta: analizar los archivos reales en cuanto estén en el repositorio.
+4. Después, seguir `MAPA-DE-ESTUDIO.md` en orden (un tema por sesión) y cuidar la cuota con `USO-DE-CUOTAS.md`.
+5. Si sigue ChatGPT o Gemini: `relevo/README.md` y `relevo/prompts/00-retomar.md`.
 
 ## Si llegaron las poses de Sumi y la caminata v14
 ```bash
@@ -20,5 +22,10 @@ Luego completar la tabla de hipótesis de `evaluaciones/diagnostico-mugi-sumi.md
 node --test test/analisis.test.cjs          # 10 pruebas del analizador
 node ../experimentos/plataformas/prueba.cjs # física a 30/60/144 Hz
 ./regenerar.sh                              # regenera evaluaciones, guía y capturas
-python3 ../skills/generar_skills.py         # desde la raíz: regenera las 25 skills
+python3 ../skills/generar_skills.py         # desde la raíz: regenera las 32 skills
 ```
+
+## Mapa de estudio (resumen; detalle en MAPA-DE-ESTUDIO.md)
+1. Caminata con el arte real · 2. Prueba con jugadores de Asagao · 3. Calibrar el reconocedor con trazos reales ·
+4. Repaso espaciado FSRS · 5. Sonido original · 6. Accesibilidad · 7. Luces estilo HD-2D · 8. Animación facial ·
+9. Rendimiento en teléfonos · 10. Historia completa · 11. Katakana y kanji · 12. Publicación (cuando Andy decida).

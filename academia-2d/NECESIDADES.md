@@ -18,10 +18,10 @@ Solo es una lista: no se instaló ni se contrató nada en la cuenta de Andy. Pre
 
 ## Skills (ya en el repositorio)
 
-29 skills en `.claude/skills/` (índice: `INDICE-SKILLS.md`), y la misma información para ChatGPT y
+32 skills en `.claude/skills/` (índice: `INDICE-SKILLS.md`), y la misma información para ChatGPT y
 Gemini en `relevo/skills/`. Las clave: `walk-cycle-animation`, `animation-quality-control`,
 `quality-bar`, `sumi-art-direction`, `mugi-art-direction`, `game-narrative`, `dialogue-writing`,
-`ai-team-handoff`.
+`ai-team-handoff`, `game-design-loops`, `learning-design`, `production-playtesting`.
 
 ## Software
 
@@ -44,9 +44,12 @@ Gemini en `relevo/skills/`. Las clave: `walk-cycle-animation`, `animation-qualit
 | Integrante | Le toca |
 | --- | --- |
 | **Andy** | Decidir dirección de arte e historia (`narrativa/GUIA-HISTORIA.md`, tabla de decisiones), subir el arte a GitHub, probar en el teléfono, revisar y hacer merge de los Pull Requests |
-| **Claude** | Código, integración en el juego, analizador y pruebas, revisión de cada animación nueva, skills y documentación, guiones a partir de las decisiones de Andy |
+| **Claude** (la mayor parte del trabajo) | Código, integración en el juego, analizador y pruebas, revisión de cada animación nueva, skills y documentación, guiones a partir de las decisiones de Andy, investigación, diseño de juego y didáctica |
 | **ChatGPT** | Generar o corregir poses con el prompt de `animacion/guia-sumi-caminata/GUIA.md`, borradores de diálogo, correr `analizar_ciclo.py` con su intérprete de Python |
 | **Gemini** | Generar o editar imágenes de poses y fondos con las mismas guías, revisar el repositorio completo por su contexto largo, lluvia de ideas de historia |
 
 Todo lo que hagan ChatGPT o Gemini entra al repositorio a través de Andy (o de Claude), con el origen
 anotado, y pasa el analizador antes de usarse. Detalle en `relevo/README.md`.
+
+## Cuotas de uso
+Cómo rendir la cuota de cada IA sin pagar más, y qué tarea mandarle a cada una: `USO-DE-CUOTAS.md`.
