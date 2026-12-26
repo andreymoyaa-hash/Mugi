@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio v02 · Mugi y Sumi caminan juntos</title>
+<style>
+  :root { --bg:#17151f; --panel:#221f2d; --line:#3a3550; --text:#ece9f5; --muted:#a49fb8; --ok:#6fd3a0; --bad:#ff8b7b; --accent:#b79fdc; }
+  * { box-sizing: border-box; } body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  header, section { max-width: 1180px; margin: 0 auto; padding: 14px 20px; }
+  h1 { font-size: 22px; margin: 6px 0; } h2 { font-size: 17px; margin: 0 0 6px; } p { margin: 6px 0; }
+  .muted { color: var(--muted); } .ok { color: var(--ok); } .bad { color: var(--bad); }
+  .banner { background:#2c2338; border:1px solid #5b4a78; border-radius:10px; padding:10px 14px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; margin-bottom:14px; }
+  .lanes { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  canvas { image-rendering: pixelated; display:block; max-width:100%; border-radius:8px; background:#0f0e14; }
+  .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:8px 0; }
+  button, select, input { background:#2f2a40; color:var(--text); border:1px solid var(--line); border-radius:6px; padding:4px 9px; font:inherit; }
+  ul.checks { list-style:none; padding:0; margin:6px 0; font-size:13px; } ul.checks li { padding:2px 0; }
+  table { border-collapse: collapse; font-size: 13px; width: 100%; } td, th { border-bottom:1px solid var(--line); padding:4px 6px; text-align:left; vertical-align: top; }
+  @media (max-width: 820px) { .lanes { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Laboratorio v02 · Mugi y Sumi caminan juntos</h1>
+  <div class="banner">
+    <b>Qué es y qué no es.</b> Las figuras de esta página son <b>maquetas de blocking</b> dibujadas por código
+    (esqueleto 2D con las proporciones medidas en el arte de la app), no arte final de Mugi ni de Sumi.
+    Las poses reales de Sumi (<code>sumi_caminata_12_v01</code>) y la caminata v14 de Mugi no están en el repositorio:
+    la sección 3 las analiza y corrige en cuanto las cargués. Nada de esta página tapa errores con partículas, desenfoque ni cámara.
+  </div>
+</header>
+
+<section>
+  <div class="card">
+    <h2>1. Antes y después (maqueta de Sumi)</h2>
+    <p class="muted">Izquierda: los síntomas reportados reproducidos a propósito (07–12 repiten la pata de 01–06, la cabeza crece
+      en la segunda mitad, alturas ajustadas a mano en 09–10 y el fotograma 12 igual al 01). Derecha: el mismo personaje con el ciclo correcto.
+      Debajo de cada lado, lo que encuentra el analizador.</p>
+    <div class="row">
+      <button id="p1">❚❚ Pausa</button>
+      <label>Velocidad <select id="sp1"><option value="1">1×</option><option value="0.5">0,5×</option><option value="0.25">0,25×</option></select></label>
+      <label><input type="checkbox" id="dbg1"> Mostrar pies y suelo</label>
+      <span class="muted" id="f1"></span>
+    </div>
+    <div class="lanes">
+      <div><canvas id="before" width="480" height="300"></canvas><ul class="checks" id="beforeChecks"></ul></div>
+      <div><canvas id="after" width="480" height="300"></canvas><ul class="checks" id="afterChecks"></ul></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>2. Caminando juntos en la estación Asagao</h2>
+    <p class="muted">Los dos avanzan a la misma velocidad. Sumi tiene piernas más cortas y un cuerpo más pesado: da
+      <b>más pasos por segundo</b>, no pasos más largos. Probá los tres modos de avance para ver de dónde sale el patinaje.</p>
+    <div class="row">
+      <label>Modo <select id="mode">
+        <option value="distance">Fase por distancia (sin patinaje)</option>
+        <option value="frameStep">12 fotogramas, el mundo avanza por fotograma (pies fijos)</option>
+        <option value="timeSmooth">12 fotogramas por tiempo, mundo continuo (micro-patinaje)</option>
+        <option value="sameCadence">Error: misma cadencia para los dos (Sumi patina)</option>
+      </select></label>
+      <label>Velocidad <input id="v" type="range" min="10" max="80" value="40"> <span id="vOut"></span></label>
+      <label><input type="checkbox" id="dbg2" checked> Marcar pies apoyados</label>
+      <button id="p2">❚❚ Pausa</button>
+    </div>
+    <canvas id="world" width="960" height="405"></canvas>
+    <p id="timing" class="muted"></p>
+  </div>
+
+  <div class="card">
+    <h2>3. Tus fotogramas reales</h2>
+    <p>Cargá los PNG de la caminata de Mugi v14 y las 12 poses de Sumi (mismo lienzo para todos los fotogramas de un personaje,
+      sin recortar). La página los ordena por nombre, los analiza, propone correcciones que <b>no redibujan</b>
+      (bajar o subir cada fotograma al suelo y corregir derivas pequeñas de escala) y los reproduce lado a lado.</p>
+    <div class="row">
+      <label>Mugi v14 <input type="file" id="inMugi" multiple accept="image/png,image/webp"></label>
+      <label>Sumi 12 poses <input type="file" id="inSumi" multiple accept="image/png,image/webp"></label>
+      <label>Mirando <select id="facing"><option value="1">a la derecha</option><option value="-1">a la izquierda</option></select></label>
+      <label>fps <input id="fps3" type="number" value="12" min="1" max="30" style="width:4em"></label>
+    </div>
+    <div class="row">
+      <label>Orden de Sumi <input id="order" size="46" placeholder="01 02 03 04 05 06 07 08 09 10 11 12"></label>
+      <button id="applyOrder">Probar orden</button>
+      <label><input type="checkbox" id="fixes" checked> Aplicar correcciones de suelo y escala</label>
+    </div>
+    <div class="lanes">
+      <div><canvas id="real" width="480" height="300"></canvas></div>
+      <div id="realReport" class="muted">Todavía no cargaste fotogramas.</div>
+    </div>
+  </div>
+</section>
+
+<script src="../../academia-2d/herramientas/animation-studio/js/analysis.js"></script>
+<script src="../../academia-2d/herramientas/animation-studio/js/rig.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>

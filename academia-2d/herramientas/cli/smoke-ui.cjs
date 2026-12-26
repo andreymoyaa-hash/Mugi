@@ -36,6 +36,13 @@ window.HTMLCanvasElement.prototype.getContext = function () {
   return this._ctx;
 };
 Object.defineProperty(window.HTMLCanvasElement.prototype, 'clientWidth', { get() { return this.width; } });
+// Imágenes locales: <img>/new Image() con src relativo se cargan desde el disco con @napi-rs/canvas.
+window.Image = class {
+  constructor() { this.complete = false; this.naturalWidth = 0; }
+  set src(v) { this._src = v; try { const im = new Image(); im.src = fs.readFileSync(path.join(dir, decodeURI(v))); this._im = im; this.width = this.naturalWidth = im.width; this.height = im.height; this.complete = true; setTimeout(() => this.onload && this.onload()); } catch (e) { setTimeout(() => this.onerror && this.onerror(e)); } }
+  get src() { return this._src; }
+  _backing() { return this._im; }
+};
 
 const scripts = [...html.matchAll(/<script src="([^"]+)"><\/script>/g)].map(m => m[1]);
 for (const s of scripts) {
