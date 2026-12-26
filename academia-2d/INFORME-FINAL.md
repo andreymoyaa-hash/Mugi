@@ -13,7 +13,7 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
   pude hacer caminar a la Sumi real: construí todo lo necesario para hacerlo en cuanto estén.
 - Construí un **analizador de ciclos** que detecta los cinco defectos reportados (misma pata dos
   veces, cabeza que cambia, enlace 12→01, alturas a mano, patinaje). Lo probé con un maniquí de
-  laboratorio que tiene esos defectos a propósito: 14 de 14 pruebas pasan.
+  laboratorio que tiene esos defectos a propósito: 15 de 15 pruebas pasan.
 - **Animation Studio**: visor de sprites con onion skin, comparación A/B, superposición, avance en
   el mundo para ver patinaje, paletas, semitransparencias, costuras e informes JSON/Markdown.
 - **Laboratorio v02** (`pruebas/mugi-sumi-laboratorio-v02/`): antes/después, Mugi y Sumi caminando

@@ -94,7 +94,9 @@
     let c1 = Math.min(...body.map(p => p.l)), c2 = Math.max(...body.map(p => p.l));
     // La guía pide la pierna lejana 15–20 % más oscura. Se exige al menos un 10 % de diferencia relativa:
     // así un pie solo con sombreado suave no se parte en dos, y dos pies superpuestos con poco contraste sí.
-    const contraste = (a, b) => Math.abs(a - b) / Math.max(1, a, b);
+    // También hace falta una diferencia absoluta mínima: en pies muy oscuros, 20 contra 30 ya es un 33 %.
+    // Es una heurística: un pie con sombreado fuerte puede seguir confundiéndose; la revisión final es visual.
+    const contraste = (a, b) => Math.abs(a - b) < 12 ? 0 : Math.abs(a - b) / Math.max(1, a, b);
     if (contraste(c1, c2) < 0.1) return null;
     for (let it = 0; it < 8; it++) {
       let s1 = 0, n1 = 0, s2 = 0, n2 = 0;

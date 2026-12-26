@@ -57,3 +57,11 @@ test('dos pies superpuestos con la pierna lejana apenas más oscura (14 %) sí s
   const m = A.frameMetrics(x.getImageData(0, 0, 120, 120));
   assert.strictEqual(m.feet.length, 2, 'encontró ' + m.feet.length);
 });
+test('un pie muy oscuro con sombreado no se parte en dos', () => {
+  const c = createCanvas(120, 120), x = c.getContext('2d');
+  x.fillStyle = '#7d8fa3'; x.fillRect(50, 20, 20, 80);
+  x.fillStyle = 'rgb(5,5,5)'; x.fillRect(38, 98, 40, 16);          // contorno
+  x.fillStyle = 'rgb(30,30,30)'; x.fillRect(40, 100, 18, 12);      // pie oscuro
+  x.fillStyle = 'rgb(20,20,20)'; x.fillRect(58, 100, 18, 12);      // su sombra
+  assert.strictEqual(A.frameMetrics(x.getImageData(0, 0, 120, 120)).feet.length, 1);
+});

@@ -19,7 +19,7 @@ Luego completar la tabla de hipótesis de `evaluaciones/diagnostico-mugi-sumi.md
 
 ## Para comprobar que nada se rompió
 ```bash
-node --test test/analisis.test.cjs          # 14 pruebas del analizador
+node --test test/analisis.test.cjs          # 15 pruebas del analizador
 node ../experimentos/plataformas/prueba.cjs # física a 30/60/144 Hz
 node ../experimentos/repaso-fsrs/prueba.cjs  # repaso espaciado (7 comprobaciones)
 ./regenerar.sh                              # regenera evaluaciones, guía y capturas
