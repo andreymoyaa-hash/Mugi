@@ -1,6 +1,6 @@
 # Informe final · Academia 2D nocturna
 
-Rama `claude/academia-2d-nocturna` · entrega: sábado 26 de diciembre de 2026, 11:00 a. m. de Costa Rica · trabajo hecho en la nube.
+Rama `claude/academia-2d-nocturna` · entrega: sábado 26 de diciembre de 2026, 7:00 p. m. de Costa Rica · trabajo hecho en la nube.
 Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (abrirla después de `git pull`).
 
 > Buenos días, Andy. Terminé mi entrenamiento nocturno en desarrollo de videojuegos 2D. Estos son los

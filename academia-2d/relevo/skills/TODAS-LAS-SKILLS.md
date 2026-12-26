@@ -1505,3 +1505,143 @@ No medí en un dispositivo real esta noche.
 ## Fuentes
 - PixiJS y Phaser docs (batching)
 - Esoteric Software, «Mesh weight workflows» (consultada)
+
+
+---
+
+
+# game-design-loops
+
+**Propósito.** Diseñar bucles, niveles, progresión, dificultad y retención sana para Mugi Aprende Japonés: enseñar cada mecánica sin texto y recompensar el dominio, no el volumen.
+
+**Cuándo usarla.** Al diseñar una estación, una mecánica, un jefe, el álbum o cualquier sistema de progreso o recompensa.
+
+## Procedimiento
+1. Escribí los tres bucles que toca: central (segundos), capítulo (minutos), meta (días). Cada uno cierra con una recompensa visible.
+2. Enseñá cada mecánica como World 1-1: sola y sin peligro → combinada con algo conocido → puesta a prueba → con un giro.
+3. Revisá competencia y autonomía (autodeterminación): ¿el jugador entiende por qué falló? ¿elige algo?
+4. Dificultad: ajustes que el jugador elige (exigencia del trazo, pistas, velocidad) antes que una dificultad que cambia a escondidas.
+5. Retención: sin rachas diarias punitivas, sin ligas, sin premiar repetición fácil. Premiar el color recuperado.
+6. Probá con la skill production-playtesting antes de agrandar el sistema.
+
+## Errores frecuentes
+- Tutorial de texto antes de jugar
+- Recompensas por cantidad que invitan a hacer trampa
+- Castigo por no entrar un día
+- Subir la dificultad sin decirle al jugador
+
+## Criterios de calidad
+- Cada mecánica tiene su escena de introducción sin peligro
+- Cada bucle cierra con algo visible
+- Ningún sistema premia el volumen sobre el dominio
+
+## Ejemplo práctico
+Asagao: caminar → saltar el banco (sin peligro) → saltar maletas y hueco (prueba) → la puerta desaparece (giro) → escribir あ la devuelve.
+
+## Herramientas
+- investigacion/09-diseno-de-juego.md
+- experimentos/plataformas
+
+## Validación
+Ficha del capítulo con los tres bucles y la escalera de introducción; prueba con jugadores.
+
+## Limitaciones conocidas
+Diseño en papel hasta que se pruebe con personas.
+
+## Fuentes
+- Wikipedia, World 1-1 (consultada)
+- Ryan, Rigby y Przybylski (2006), Motivation and Emotion (consultada)
+- Engadget sobre Jenova Chen y flOw (consultada)
+- arXiv 2203.16175 (consultada)
+- Game Accessibility Guidelines (consultada)
+
+
+---
+
+
+# learning-design
+
+**Propósito.** Aplicar didáctica con evidencia al juego: recuperación activa, espaciado, carga cognitiva, andamiaje decreciente y feedback que explica, para que jugar a Mugi enseñe de verdad.
+
+**Cuándo usarla.** Al diseñar una lección, un combate, una pista, un repaso o la interfaz de escritura.
+
+## Procedimiento
+1. Un kana nuevo por escena; el resto de la pantalla quieta mientras se escribe (carga cognitiva).
+2. Primero ejemplo resuelto (lección animada de Sumi), después práctica guiada, después de memoria en combate.
+3. Ayuda decreciente: guía animada → números de trazo → solo el sonido (reversión por pericia).
+4. Explicación pegada a lo que explica (números sobre el trazo), sin repetir la misma frase en voz y texto.
+5. Feedback que dice qué corregir («tiene 3 trazos y dibujaste 2»), nunca solo «mal».
+6. Repaso espaciado con FSRS: el monstruo trae el kana de menor probabilidad de recuerdo.
+7. Intercalar parecidos (あ/お) solo cuando cada uno se domina.
+
+## Errores frecuentes
+- El aprendizaje como interrupción del juego
+- Mucho texto mientras el jugador escribe
+- Ayuda que nunca se retira
+- Castigar el error
+
+## Criterios de calidad
+- Cada kana pasa por ejemplo → guiado → de memoria
+- Cada error del jugador recibe una pista concreta
+- El repaso usa la memoria del jugador, no un orden fijo
+
+## Ejemplo práctico
+Combate de あ: después de dos fallos, Sumi muestra solo el trazo que falla, animado, y desaparece.
+
+## Herramientas
+- investigacion/10-didactica.md
+- investigacion/06-aprendizaje-japones.md
+
+## Validación
+Prueba con jugadores: ¿recuerdan el kana al día siguiente sin ayuda?
+
+## Limitaciones conocidas
+La eficacia real solo se sabe midiendo a jugadores reales.
+
+## Fuentes
+- PMC 7940870, revisión sobre carga cognitiva (consultada)
+- Roediger y Karpicke (2006)
+- Cepeda et al. (2006)
+- open-spaced-repetition/FSRS (consultada)
+
+
+---
+
+
+# production-playtesting
+
+**Propósito.** Planificar la producción de Mugi como equipo pequeño (Andy y tres IA) y probar con jugadores en cada etapa: rebanada vertical, pruebas uno a uno, encuestas y métricas.
+
+**Cuándo usarla.** Al decidir qué hacer primero, al terminar una estación o una mecánica, o antes de agrandar un sistema.
+
+## Procedimiento
+1. Elegí la rebanada vertical: una estación completa al nivel final (Asagao).
+2. Escribí qué querés aprender de la prueba (¿se entiende? ¿es divertido? ¿se aprende?).
+3. Probá con 3–5 personas en el teléfono, en voz alta, sin ayudarlas.
+4. Anotá dónde dudan, qué kana fallan, qué no entendieron. Guardá sus trazos para calibrar el reconocedor.
+5. Arreglá lo que más se repite y volvé a probar. Registrá todo en PROGRESO.md.
+
+## Errores frecuentes
+- Producir todas las estaciones antes de probar una
+- Ayudar al jugador durante la prueba
+- Preguntar «¿te gustó?» en vez de observar
+
+## Criterios de calidad
+- Cada etapa tiene su prueba con personas
+- Cada cambio grande sale de algo observado
+
+## Ejemplo práctico
+Prueba 1 de Asagao: 4 personas; 3 no entendieron que la foto era la puerta → agregar un brillo en la foto antes de que Sumi hable.
+
+## Herramientas
+- investigacion/11-produccion-y-pruebas.md
+- Botón «Copiar mis trazos» de la app
+
+## Validación
+Notas de cada prueba en el repositorio.
+
+## Limitaciones conocidas
+Las pruebas con personas las organiza Andy; Claude prepara el guion y analiza las notas.
+
+## Fuentes
+- Games User Research, Five essential playtests (consultada)

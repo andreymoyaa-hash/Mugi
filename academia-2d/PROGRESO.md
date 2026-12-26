@@ -1,7 +1,7 @@
 # Progreso de la Academia 2D nocturna
 
 Rama: `claude/academia-2d-nocturna` · Inicio: 2026-12-26 08:29 UTC (02:29 Costa Rica)
-Entrega: sábado 26 de diciembre de 2026, 11:00 a. m. de Costa Rica (17:00 UTC). Todo quedó listo a las 09:02 UTC.
+Entrega: sábado 26 de diciembre de 2026, 7:00 p. m. de Costa Rica (01:00 UTC del 27; Andy amplió el plazo). Todo quedó listo a las 09:02 UTC.
 Entorno: contenedor en la nube (Linux), clon de `andreymoyaa-hash/mugi`. La computadora de Andy no se usa.
 
 | Hora UTC | Etapa | Estado |

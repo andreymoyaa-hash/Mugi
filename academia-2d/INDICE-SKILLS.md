@@ -34,3 +34,6 @@ Generadas con `python3 academia-2d/skills/generar_skills.py`; editá `academia-2
 | P6 | [`handwriting-recognition`](../.claude/skills/handwriting-recognition/SKILL.md) | Al ajustar el reconocedor de escritura o diseñar ejercicios de trazo. |
 | P6 | [`japanese-learning-games`](../.claude/skills/japanese-learning-games/SKILL.md) | Al diseñar qué kana aparecen, cuándo se repiten y cómo se recompensan. |
 | P7 | [`game-performance`](../.claude/skills/game-performance/SKILL.md) | Si hay tirones, en Android de gama media, o antes de agregar muchos efectos. |
+| – | [`game-design-loops`](../.claude/skills/game-design-loops/SKILL.md) | Al diseñar una estación, una mecánica, un jefe, el álbum o cualquier sistema de progreso o recompensa. |
+| – | [`learning-design`](../.claude/skills/learning-design/SKILL.md) | Al diseñar una lección, un combate, una pista, un repaso o la interfaz de escritura. |
+| – | [`production-playtesting`](../.claude/skills/production-playtesting/SKILL.md) | Al decidir qué hacer primero, al terminar una estación o una mecánica, o antes de agrandar un sistema. |

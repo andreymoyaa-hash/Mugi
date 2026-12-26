@@ -44,3 +44,36 @@ ejemplo='Gemini genera la pose 07 de Sumi con el prompt de la guía; Andy la sub
 herr=['academia-2d/relevo/', 'academia-2d/relevo/herramientas/analizar_ciclo.py (versión en Python para ChatGPT o Gemini)'],
 fuentes=['Experiencia de esta sesión'],
 codigo='—', valid='Una IA sin contexto previo puede contestar «¿qué sigue?» con solo leer el relevo.', limites='ChatGPT y Gemini no pueden hacer push al repositorio por sí solos: Andy sube sus resultados.')
+
+S['game-design-loops'] = dict(
+desc='Diseñar bucles, niveles, progresión, dificultad y retención sana para Mugi Aprende Japonés: enseñar cada mecánica sin texto y recompensar el dominio, no el volumen.',
+cuando='Al diseñar una estación, una mecánica, un jefe, el álbum o cualquier sistema de progreso o recompensa.',
+pasos=['Escribí los tres bucles que toca: central (segundos), capítulo (minutos), meta (días). Cada uno cierra con una recompensa visible.', 'Enseñá cada mecánica como World 1-1: sola y sin peligro → combinada con algo conocido → puesta a prueba → con un giro.', 'Revisá competencia y autonomía (autodeterminación): ¿el jugador entiende por qué falló? ¿elige algo?', 'Dificultad: ajustes que el jugador elige (exigencia del trazo, pistas, velocidad) antes que una dificultad que cambia a escondidas.', 'Retención: sin rachas diarias punitivas, sin ligas, sin premiar repetición fácil. Premiar el color recuperado.', 'Probá con la skill production-playtesting antes de agrandar el sistema.'],
+errores=['Tutorial de texto antes de jugar', 'Recompensas por cantidad que invitan a hacer trampa', 'Castigo por no entrar un día', 'Subir la dificultad sin decirle al jugador'],
+criterios=['Cada mecánica tiene su escena de introducción sin peligro', 'Cada bucle cierra con algo visible', 'Ningún sistema premia el volumen sobre el dominio'],
+ejemplo='Asagao: caminar → saltar el banco (sin peligro) → saltar maletas y hueco (prueba) → la puerta desaparece (giro) → escribir あ la devuelve.',
+herr=['investigacion/09-diseno-de-juego.md', 'experimentos/plataformas'],
+fuentes=['Wikipedia, World 1-1 (consultada)', 'Ryan, Rigby y Przybylski (2006), Motivation and Emotion (consultada)', 'Engadget sobre Jenova Chen y flOw (consultada)', 'arXiv 2203.16175 (consultada)', 'Game Accessibility Guidelines (consultada)'],
+codigo='—', valid='Ficha del capítulo con los tres bucles y la escalera de introducción; prueba con jugadores.', limites='Diseño en papel hasta que se pruebe con personas.')
+
+S['learning-design'] = dict(
+desc='Aplicar didáctica con evidencia al juego: recuperación activa, espaciado, carga cognitiva, andamiaje decreciente y feedback que explica, para que jugar a Mugi enseñe de verdad.',
+cuando='Al diseñar una lección, un combate, una pista, un repaso o la interfaz de escritura.',
+pasos=['Un kana nuevo por escena; el resto de la pantalla quieta mientras se escribe (carga cognitiva).', 'Primero ejemplo resuelto (lección animada de Sumi), después práctica guiada, después de memoria en combate.', 'Ayuda decreciente: guía animada → números de trazo → solo el sonido (reversión por pericia).', 'Explicación pegada a lo que explica (números sobre el trazo), sin repetir la misma frase en voz y texto.', 'Feedback que dice qué corregir («tiene 3 trazos y dibujaste 2»), nunca solo «mal».', 'Repaso espaciado con FSRS: el monstruo trae el kana de menor probabilidad de recuerdo.', 'Intercalar parecidos (あ/お) solo cuando cada uno se domina.'],
+errores=['El aprendizaje como interrupción del juego', 'Mucho texto mientras el jugador escribe', 'Ayuda que nunca se retira', 'Castigar el error'],
+criterios=['Cada kana pasa por ejemplo → guiado → de memoria', 'Cada error del jugador recibe una pista concreta', 'El repaso usa la memoria del jugador, no un orden fijo'],
+ejemplo='Combate de あ: después de dos fallos, Sumi muestra solo el trazo que falla, animado, y desaparece.',
+herr=['investigacion/10-didactica.md', 'investigacion/06-aprendizaje-japones.md'],
+fuentes=['PMC 7940870, revisión sobre carga cognitiva (consultada)', 'Roediger y Karpicke (2006)', 'Cepeda et al. (2006)', 'open-spaced-repetition/FSRS (consultada)'],
+codigo='—', valid='Prueba con jugadores: ¿recuerdan el kana al día siguiente sin ayuda?', limites='La eficacia real solo se sabe midiendo a jugadores reales.')
+
+S['production-playtesting'] = dict(
+desc='Planificar la producción de Mugi como equipo pequeño (Andy y tres IA) y probar con jugadores en cada etapa: rebanada vertical, pruebas uno a uno, encuestas y métricas.',
+cuando='Al decidir qué hacer primero, al terminar una estación o una mecánica, o antes de agrandar un sistema.',
+pasos=['Elegí la rebanada vertical: una estación completa al nivel final (Asagao).', 'Escribí qué querés aprender de la prueba (¿se entiende? ¿es divertido? ¿se aprende?).', 'Probá con 3–5 personas en el teléfono, en voz alta, sin ayudarlas.', 'Anotá dónde dudan, qué kana fallan, qué no entendieron. Guardá sus trazos para calibrar el reconocedor.', 'Arreglá lo que más se repite y volvé a probar. Registrá todo en PROGRESO.md.'],
+errores=['Producir todas las estaciones antes de probar una', 'Ayudar al jugador durante la prueba', 'Preguntar «¿te gustó?» en vez de observar'],
+criterios=['Cada etapa tiene su prueba con personas', 'Cada cambio grande sale de algo observado'],
+ejemplo='Prueba 1 de Asagao: 4 personas; 3 no entendieron que la foto era la puerta → agregar un brillo en la foto antes de que Sumi hable.',
+herr=['investigacion/11-produccion-y-pruebas.md', 'Botón «Copiar mis trazos» de la app'],
+fuentes=['Games User Research, Five essential playtests (consultada)'],
+codigo='—', valid='Notas de cada prueba en el repositorio.', limites='Las pruebas con personas las organiza Andy; Claude prepara el guion y analiza las notas.')
