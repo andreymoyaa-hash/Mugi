@@ -12,7 +12,7 @@ Suelo donde se camina: calle estrecha de asfalto viejo con bordes de piedra, rec
 Primer plano: el alero de una casa en la esquina superior derecha, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, faroles cálidos y ventanas encendidas. Colores propios del lugar: madera oscura, rojo intenso de los amuletos.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes carteles con letras. Tampoco dibujes los amuletos que se mecen, si se animan: el juego los agrega aparte.
+No dibujes carteles con letras.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

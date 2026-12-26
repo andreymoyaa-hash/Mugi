@@ -6,13 +6,13 @@ Guardá las imágenes como `016-escena`, `016-lejano`, `016-medio` y `016-frente
 ## Pedido 1 · Escena completa
 ```
 LUGAR: Lago Kawaguchiko. Fondo en el estilo fijo de arriba, panorámica 21:9.
-Lejos: el monte Fuji nevado y su reflejo en el lago calmo, con montes bajos a los lados.
+Lejos: el monte Fuji nevado en el tercio derecho y su reflejo en el lago calmo, con montes bajos a los lados.
 Plano medio: árboles de la orilla con arces rojos y una franja de flores de lavanda.
 Suelo donde se camina: sendero de la orilla con borde de piedra, recto y plano, en la franja de 76 % a 85 % de la altura.
 Primer plano: ramas de arce rojo en el borde superior, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, la nieve del Fuji teñida de durazno. Colores propios del lugar: blanco nieve, azul lago, rojo de arces y lavanda.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes barcos con letras. Tampoco dibujes hojas que caen y el brillo del agua: el juego los agrega aparte.
+No dibujes barcos con letras. Tampoco dibujes hojas que caen: el juego los agrega aparte.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

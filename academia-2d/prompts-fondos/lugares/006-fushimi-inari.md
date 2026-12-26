@@ -9,7 +9,7 @@ LUGAR: Fushimi Inari Taisha. Fondo en el estilo fijo de arriba, panorámica 21:9
 Lejos: monte boscoso de cedros en capas de bruma azul y cielo violeta.
 Plano medio: una galería de torii bermellón muy juntos, vistos de costado, con bases y vigas superiores negras, formando un túnel sobre el sendero; faroles de piedra encendidos y zorros de piedra con babero rojo al pie.
 Suelo donde se camina: sendero de tierra apisonada con piedras planas, recto y plano, en la franja de 76 % a 85 % de la altura.
-Primer plano: los pilares de dos torii cercanos en los bordes izquierdo y derecho, dejando libre el centro, sin tapar la zona de combate del centro.
+Primer plano: los pilares de dos torii cercanos en los bordes izquierdo y derecho, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, luz cálida que se cuela entre los pilares. Colores propios del lugar: bermellón de los torii, negro de sus bases y remates, rojo de los baberos.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
 No dibujes inscripciones en los torii. Tampoco dibujes hojas que caen: el juego los agrega aparte.
@@ -27,5 +27,5 @@ Con la escena completa: dejá solo el plano medio y el suelo, iguales y en el mi
 
 ## Pedido 4 (opcional) · Primer plano, sobre magenta
 ```
-Con la escena completa: dejá solo el primer plano (los pilares de dos torii cercanos en los bordes izquierdo y derecho, dejando libre el centro), igual y en el mismo lugar. Todo lo demás en magenta puro #FF00FF plano. Bordes nítidos.
+Con la escena completa: dejá solo el primer plano (los pilares de dos torii cercanos en los bordes izquierdo y derecho), igual y en el mismo lugar. Todo lo demás en magenta puro #FF00FF plano. Bordes nítidos.
 ```

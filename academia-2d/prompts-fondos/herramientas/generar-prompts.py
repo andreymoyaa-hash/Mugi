@@ -7,7 +7,11 @@ LUGARES = json.loads((BASE / "herramientas" / "lugares.json").read_text(encoding
 def no_dibujar(l):
     texto = l["evitar"] + "."
     if not l["aparte"].startswith("nada"):
-        texto += f" Tampoco dibujes {l['aparte']}: el juego los agrega aparte."
+        aparte = l["aparte"]
+        if " y " in aparte:  # «A, B y C» -> «A, B ni C» después de una negación
+            cabeza, cola = aparte.rsplit(" y ", 1)
+            aparte = f"{cabeza} ni {cola}"
+        texto += f" Tampoco dibujes {aparte}: el juego los agrega aparte."
     return texto
 
 def pedidos(l):

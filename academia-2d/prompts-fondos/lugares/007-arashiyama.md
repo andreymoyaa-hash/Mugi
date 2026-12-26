@@ -12,7 +12,7 @@ Suelo donde se camina: sendero de tierra apisonada, recto y plano, en la franja 
 Primer plano: dos tallos de bambú cercanos en los bordes, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, faroles de suelo que iluminan los tallos desde abajo. Colores propios del lugar: verdes del bambú y luz ámbar de faroles bajos.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes vallas modernas. Tampoco dibujes hojas de bambú que se mecen y luciérnagas de luz: el juego los agrega aparte.
+No dibujes vallas modernas. Tampoco dibujes hojas de bambú que se mecen ni luciérnagas de luz: el juego los agrega aparte.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

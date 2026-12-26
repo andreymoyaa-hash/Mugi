@@ -12,7 +12,7 @@ Suelo donde se camina: muelle de madera con barandilla baja junto al agua, recto
 Primer plano: un bolardo de amarre en la esquina inferior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, luces de colores de la noria reflejadas en el puerto. Colores propios del lugar: rojo anaranjado, azul y negro del edificio, luces de la noria.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes el nombre del acuario ni logotipos. Tampoco dibujes gaviotas y el barco turístico: el juego los agrega aparte.
+No dibujes el nombre del acuario ni logotipos. Tampoco dibujes gaviotas ni el barco turístico: el juego los agrega aparte.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

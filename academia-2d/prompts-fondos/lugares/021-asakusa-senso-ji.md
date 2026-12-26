@@ -6,7 +6,7 @@ Guardá las imágenes como `021-escena`, `021-lejano`, `021-medio` y `021-frente
 ## Pedido 1 · Escena completa
 ```
 LUGAR: Asakusa y Sensō-ji. Fondo en el estilo fijo de arriba, panorámica 21:9.
-Lejos: una torre de transmisión muy alta y delgada en silueta muy lejos y el cielo de hora azul.
+Lejos: una torre de transmisión muy alta y delgada en silueta, muy lejos en el tercio izquierdo, y el cielo de hora azul.
 Plano medio: a la derecha, una gran puerta de templo roja con techo de tejas y un farol rojo enorme sin letras colgado en el centro; a la izquierda, una calle de puestos de recuerdos con toldos y una pagoda de cinco pisos al fondo.
 Suelo donde se camina: calle de losas de piedra, recto y plano, en la franja de 76 % a 85 % de la altura.
 Primer plano: faroles colgados del borde superior, sin tapar la zona de combate del centro.

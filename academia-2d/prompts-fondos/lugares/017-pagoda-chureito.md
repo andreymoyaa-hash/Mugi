@@ -6,7 +6,7 @@ Guardá las imágenes como `017-escena`, `017-lejano`, `017-medio` y `017-frente
 ## Pedido 1 · Escena completa
 ```
 LUGAR: Pagoda Chūreitō. Fondo en el estilo fijo de arriba, panorámica 21:9.
-Lejos: el monte Fuji nevado grande al fondo y el pueblo abajo con luces.
+Lejos: el monte Fuji nevado grande en el tercio izquierdo y el pueblo abajo con luces.
 Plano medio: en el tercio derecho, una pagoda bermellón de cinco pisos en la ladera entre cerezos en flor.
 Suelo donde se camina: terraza de mirador de piedra con barandilla baja, recto y plano, en la franja de 76 % a 85 % de la altura.
 Primer plano: ramas de cerezo en el borde superior, sin tapar la zona de combate del centro.

@@ -12,7 +12,7 @@ Suelo donde se camina: calle de losas de piedra, recto y plano, en la franja de 
 Primer plano: una rama de sauce colgando en la esquina superior derecha, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, faroles de papel cálidos sobre la madera oscura. Colores propios del lugar: madera oscura, rojo de una casa de té y luz de faroles de papel.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes letras en noren y faroles.
+No dibujes letras en las cortinas ni en los faroles.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

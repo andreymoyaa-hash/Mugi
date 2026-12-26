@@ -12,7 +12,7 @@ Suelo donde se camina: andén de concreto gris azulado con una línea de bloques
 Primer plano: la viga de la marquesina cruzando el borde superior y un poste en la esquina inferior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, luz cálida bajo la marquesina y el resplandor frío de la ciudad. Colores propios del lugar: verde jade apagado de las flores asagao y amarillo de los bloques táctiles.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes logotipos o colores de compañías ferroviarias reales. Tampoco dibujes el tren, la puerta que aparece, las gotas de tinta, Borrón y la foto del álbum: el juego los agrega aparte.
+No dibujes logotipos o colores de compañías ferroviarias reales. Tampoco dibujes el tren, la puerta que aparece, las gotas de tinta, Borrón ni la foto del álbum: el juego los agrega aparte.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

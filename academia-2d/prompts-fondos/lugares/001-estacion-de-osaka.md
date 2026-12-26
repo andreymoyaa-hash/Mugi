@@ -12,7 +12,7 @@ Suelo donde se camina: andén de piedra clara con bloques táctiles amarillos, r
 Primer plano: una columna de acero en el borde izquierdo, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, franjas de luz dorada que entran por la cubierta. Colores propios del lugar: naranja de la línea circular y azul de la señalización.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes logotipos de JR ni nombres de marcas. Tampoco dibujes el tren de la línea circular con franja naranja y las palomas: el juego los agrega aparte.
+No dibujes logotipos de JR ni nombres de marcas. Tampoco dibujes el tren de la línea circular con franja naranja ni las palomas: el juego los agrega aparte.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

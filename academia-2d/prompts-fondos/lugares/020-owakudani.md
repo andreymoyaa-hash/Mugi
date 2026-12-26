@@ -12,7 +12,7 @@ Suelo donde se camina: sendero de piedra volcánica con barandilla baja, recto y
 Primer plano: una roca volcánica en la esquina inferior derecha, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, vapor iluminado de durazno por la última luz. Colores propios del lugar: amarillo azufre, gris volcánico y blanco del vapor.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes carteles de aviso con letras. Tampoco dibujes las cabinas del teleférico y el vapor animado: el juego los agrega aparte.
+No dibujes carteles de aviso con letras. Tampoco dibujes las cabinas del teleférico: el juego los agrega aparte.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

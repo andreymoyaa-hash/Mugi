@@ -12,7 +12,7 @@ Suelo donde se camina: la cresta plana de pasto corto, como un sendero, recto y 
 Primer plano: pasto alto en la esquina inferior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, contraluz cálido del atardecer y la ciudad encendida. Colores propios del lugar: verde y ocre del pasto, violeta de los montes.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes fuego en la colina. Tampoco dibujes los ciervos y los fuegos artificiales: el juego los agrega aparte.
+No dibujes fuego en la colina. Tampoco dibujes los ciervos ni los fuegos artificiales: el juego los agrega aparte.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

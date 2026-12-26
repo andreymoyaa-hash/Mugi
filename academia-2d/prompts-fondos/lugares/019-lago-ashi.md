@@ -12,7 +12,7 @@ Suelo donde se camina: muelle de madera en la orilla, recto y plano, en la franj
 Primer plano: ramas de cedro en la esquina superior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, el torii iluminado y su reflejo en el agua. Colores propios del lugar: bermellón del torii, verde bosque y azul lago.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes barcos dibujados en el fondo. Tampoco dibujes el barco turístico con forma de galeón: el juego los agrega aparte.
+No dibujes carteles con letras. Tampoco dibujes el barco turístico con forma de galeón: el juego los agrega aparte.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

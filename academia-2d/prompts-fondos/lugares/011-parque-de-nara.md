@@ -12,7 +12,7 @@ Suelo donde se camina: pradera de césped corto con un sendero de tierra, recto 
 Primer plano: hojas del árbol en la esquina superior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, luz cálida rasante entre los árboles. Colores propios del lugar: verde pradera, ocre y rojo de la pagoda.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes ciervos dibujados en el fondo. Tampoco dibujes los ciervos, que el juego anima por separado: el juego los agrega aparte.
+No dibujes carteles con letras. Tampoco dibujes los ciervos: el juego los agrega aparte.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

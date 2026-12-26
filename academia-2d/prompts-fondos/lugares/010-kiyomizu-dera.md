@@ -10,7 +10,7 @@ Lejos: la ciudad de Kioto en la bruma, montes lejanos y cielo.
 Plano medio: en la ladera de la derecha, una gran sala con techo curvo de corteza de ciprés sobre un escenario de madera sostenido por una rejilla alta de pilares y travesaños; una pagoda bermellón de tres pisos y arces rojos.
 Suelo donde se camina: sendero de losas de piedra en la ladera frente al templo, recto y plano, en la franja de 76 % a 85 % de la altura.
 Primer plano: ramas de arce rojo en el borde superior, sin tapar la zona de combate del centro.
-Luz: anochecer en hora azul, un haz de luz azul que cruza el cielo y el templo iluminado. Colores propios del lugar: bermellón de la pagoda, madera y arces rojos.
+Luz: anochecer en hora azul, el templo iluminado y un haz de luz azul que sube por el lado derecho. Colores propios del lugar: bermellón de la pagoda, madera y arces rojos.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
 No dibujes carteles con letras. Tampoco dibujes hojas de arce que caen: el juego los agrega aparte.
 ```

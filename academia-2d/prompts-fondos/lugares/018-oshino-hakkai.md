@@ -6,13 +6,13 @@ Guardá las imágenes como `018-escena`, `018-lejano`, `018-medio` y `018-frente
 ## Pedido 1 · Escena completa
 ```
 LUGAR: Oshino Hakkai. Fondo en el estilo fijo de arriba, panorámica 21:9.
-Lejos: el monte Fuji nevado sobre la aldea.
+Lejos: el monte Fuji nevado en el tercio derecho, sobre la aldea.
 Plano medio: casas tradicionales con techo grueso de paja, un molino de agua de madera y, detrás de una barandilla baja, un estanque turquesa tan transparente que se ven las plantas del fondo.
 Suelo donde se camina: sendero de tierra y piedra junto al estanque, recto y plano, en la franja de 76 % a 85 % de la altura.
 Primer plano: juncos en la esquina inferior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, ventanas cálidas y el agua que brilla turquesa. Colores propios del lugar: turquesa del agua de manantial, paja dorada, blanco del Fuji.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes carteles con letras. Tampoco dibujes los peces del estanque y el agua que se mueve: el juego los agrega aparte.
+No dibujes carteles con letras. Tampoco dibujes los peces del estanque: el juego los agrega aparte.
 ```
 
 ## Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)

@@ -19,7 +19,7 @@ Suelo donde se camina: andén de concreto gris azulado con una línea de bloques
 Primer plano: la viga de la marquesina cruzando el borde superior y un poste en la esquina inferior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, luz cálida bajo la marquesina y el resplandor frío de la ciudad. Colores propios del lugar: verde jade apagado de las flores asagao y amarillo de los bloques táctiles.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes logotipos o colores de compañías ferroviarias reales. Tampoco dibujes el tren, la puerta que aparece, las gotas de tinta, Borrón y la foto del álbum: el juego los agrega aparte.
+No dibujes logotipos o colores de compañías ferroviarias reales. Tampoco dibujes el tren, la puerta que aparece, las gotas de tinta, Borrón ni la foto del álbum: el juego los agrega aparte.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -54,7 +54,7 @@ Suelo donde se camina: andén de piedra clara con bloques táctiles amarillos, r
 Primer plano: una columna de acero en el borde izquierdo, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, franjas de luz dorada que entran por la cubierta. Colores propios del lugar: naranja de la línea circular y azul de la señalización.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes logotipos de JR ni nombres de marcas. Tampoco dibujes el tren de la línea circular con franja naranja y las palomas: el juego los agrega aparte.
+No dibujes logotipos de JR ni nombres de marcas. Tampoco dibujes el tren de la línea circular con franja naranja ni las palomas: el juego los agrega aparte.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -182,7 +182,7 @@ Suelo donde se camina: muelle de madera con barandilla baja junto al agua, recto
 Primer plano: un bolardo de amarre en la esquina inferior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, luces de colores de la noria reflejadas en el puerto. Colores propios del lugar: rojo anaranjado, azul y negro del edificio, luces de la noria.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes el nombre del acuario ni logotipos. Tampoco dibujes gaviotas y el barco turístico: el juego los agrega aparte.
+No dibujes el nombre del acuario ni logotipos. Tampoco dibujes gaviotas ni el barco turístico: el juego los agrega aparte.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -214,7 +214,7 @@ LUGAR: Fushimi Inari Taisha. Fondo en el estilo fijo de arriba, panorámica 21:9
 Lejos: monte boscoso de cedros en capas de bruma azul y cielo violeta.
 Plano medio: una galería de torii bermellón muy juntos, vistos de costado, con bases y vigas superiores negras, formando un túnel sobre el sendero; faroles de piedra encendidos y zorros de piedra con babero rojo al pie.
 Suelo donde se camina: sendero de tierra apisonada con piedras planas, recto y plano, en la franja de 76 % a 85 % de la altura.
-Primer plano: los pilares de dos torii cercanos en los bordes izquierdo y derecho, dejando libre el centro, sin tapar la zona de combate del centro.
+Primer plano: los pilares de dos torii cercanos en los bordes izquierdo y derecho, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, luz cálida que se cuela entre los pilares. Colores propios del lugar: bermellón de los torii, negro de sus bases y remates, rojo de los baberos.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
 No dibujes inscripciones en los torii. Tampoco dibujes hojas que caen: el juego los agrega aparte.
@@ -232,7 +232,7 @@ Con la escena completa: dejá solo el plano medio y el suelo, iguales y en el mi
 
 #### Pedido 4 (opcional) · Primer plano, sobre magenta
 ```
-Con la escena completa: dejá solo el primer plano (los pilares de dos torii cercanos en los bordes izquierdo y derecho, dejando libre el centro), igual y en el mismo lugar. Todo lo demás en magenta puro #FF00FF plano. Bordes nítidos.
+Con la escena completa: dejá solo el primer plano (los pilares de dos torii cercanos en los bordes izquierdo y derecho), igual y en el mismo lugar. Todo lo demás en magenta puro #FF00FF plano. Bordes nítidos.
 ```
 
 ### 007 · Arashiyama (嵐山)
@@ -249,7 +249,7 @@ Suelo donde se camina: sendero de tierra apisonada, recto y plano, en la franja 
 Primer plano: dos tallos de bambú cercanos en los bordes, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, faroles de suelo que iluminan los tallos desde abajo. Colores propios del lugar: verdes del bambú y luz ámbar de faroles bajos.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes vallas modernas. Tampoco dibujes hojas de bambú que se mecen y luciérnagas de luz: el juego los agrega aparte.
+No dibujes vallas modernas. Tampoco dibujes hojas de bambú que se mecen ni luciérnagas de luz: el juego los agrega aparte.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -313,7 +313,7 @@ Suelo donde se camina: calle de losas de piedra, recto y plano, en la franja de 
 Primer plano: una rama de sauce colgando en la esquina superior derecha, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, faroles de papel cálidos sobre la madera oscura. Colores propios del lugar: madera oscura, rojo de una casa de té y luz de faroles de papel.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes letras en noren y faroles.
+No dibujes letras en las cortinas ni en los faroles.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -343,7 +343,7 @@ Lejos: la ciudad de Kioto en la bruma, montes lejanos y cielo.
 Plano medio: en la ladera de la derecha, una gran sala con techo curvo de corteza de ciprés sobre un escenario de madera sostenido por una rejilla alta de pilares y travesaños; una pagoda bermellón de tres pisos y arces rojos.
 Suelo donde se camina: sendero de losas de piedra en la ladera frente al templo, recto y plano, en la franja de 76 % a 85 % de la altura.
 Primer plano: ramas de arce rojo en el borde superior, sin tapar la zona de combate del centro.
-Luz: anochecer en hora azul, un haz de luz azul que cruza el cielo y el templo iluminado. Colores propios del lugar: bermellón de la pagoda, madera y arces rojos.
+Luz: anochecer en hora azul, el templo iluminado y un haz de luz azul que sube por el lado derecho. Colores propios del lugar: bermellón de la pagoda, madera y arces rojos.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
 No dibujes carteles con letras. Tampoco dibujes hojas de arce que caen: el juego los agrega aparte.
 ```
@@ -380,7 +380,7 @@ Suelo donde se camina: pradera de césped corto con un sendero de tierra, recto 
 Primer plano: hojas del árbol en la esquina superior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, luz cálida rasante entre los árboles. Colores propios del lugar: verde pradera, ocre y rojo de la pagoda.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes ciervos dibujados en el fondo. Tampoco dibujes los ciervos, que el juego anima por separado: el juego los agrega aparte.
+No dibujes carteles con letras. Tampoco dibujes los ciervos: el juego los agrega aparte.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -476,7 +476,7 @@ Suelo donde se camina: calle estrecha de asfalto viejo con bordes de piedra, rec
 Primer plano: el alero de una casa en la esquina superior derecha, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, faroles cálidos y ventanas encendidas. Colores propios del lugar: madera oscura, rojo intenso de los amuletos.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes carteles con letras. Tampoco dibujes los amuletos que se mecen, si se animan: el juego los agrega aparte.
+No dibujes carteles con letras.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -508,7 +508,7 @@ Suelo donde se camina: la cresta plana de pasto corto, como un sendero, recto y 
 Primer plano: pasto alto en la esquina inferior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, contraluz cálido del atardecer y la ciudad encendida. Colores propios del lugar: verde y ocre del pasto, violeta de los montes.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes fuego en la colina. Tampoco dibujes los ciervos y los fuegos artificiales: el juego los agrega aparte.
+No dibujes fuego en la colina. Tampoco dibujes los ciervos ni los fuegos artificiales: el juego los agrega aparte.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -537,13 +537,13 @@ Guardá las imágenes como `016-escena`, `016-lejano`, `016-medio` y `016-frente
 #### Pedido 1 · Escena completa
 ```
 LUGAR: Lago Kawaguchiko. Fondo en el estilo fijo de arriba, panorámica 21:9.
-Lejos: el monte Fuji nevado y su reflejo en el lago calmo, con montes bajos a los lados.
+Lejos: el monte Fuji nevado en el tercio derecho y su reflejo en el lago calmo, con montes bajos a los lados.
 Plano medio: árboles de la orilla con arces rojos y una franja de flores de lavanda.
 Suelo donde se camina: sendero de la orilla con borde de piedra, recto y plano, en la franja de 76 % a 85 % de la altura.
 Primer plano: ramas de arce rojo en el borde superior, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, la nieve del Fuji teñida de durazno. Colores propios del lugar: blanco nieve, azul lago, rojo de arces y lavanda.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes barcos con letras. Tampoco dibujes hojas que caen y el brillo del agua: el juego los agrega aparte.
+No dibujes barcos con letras. Tampoco dibujes hojas que caen: el juego los agrega aparte.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -569,7 +569,7 @@ Guardá las imágenes como `017-escena`, `017-lejano`, `017-medio` y `017-frente
 #### Pedido 1 · Escena completa
 ```
 LUGAR: Pagoda Chūreitō. Fondo en el estilo fijo de arriba, panorámica 21:9.
-Lejos: el monte Fuji nevado grande al fondo y el pueblo abajo con luces.
+Lejos: el monte Fuji nevado grande en el tercio izquierdo y el pueblo abajo con luces.
 Plano medio: en el tercio derecho, una pagoda bermellón de cinco pisos en la ladera entre cerezos en flor.
 Suelo donde se camina: terraza de mirador de piedra con barandilla baja, recto y plano, en la franja de 76 % a 85 % de la altura.
 Primer plano: ramas de cerezo en el borde superior, sin tapar la zona de combate del centro.
@@ -601,13 +601,13 @@ Guardá las imágenes como `018-escena`, `018-lejano`, `018-medio` y `018-frente
 #### Pedido 1 · Escena completa
 ```
 LUGAR: Oshino Hakkai. Fondo en el estilo fijo de arriba, panorámica 21:9.
-Lejos: el monte Fuji nevado sobre la aldea.
+Lejos: el monte Fuji nevado en el tercio derecho, sobre la aldea.
 Plano medio: casas tradicionales con techo grueso de paja, un molino de agua de madera y, detrás de una barandilla baja, un estanque turquesa tan transparente que se ven las plantas del fondo.
 Suelo donde se camina: sendero de tierra y piedra junto al estanque, recto y plano, en la franja de 76 % a 85 % de la altura.
 Primer plano: juncos en la esquina inferior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, ventanas cálidas y el agua que brilla turquesa. Colores propios del lugar: turquesa del agua de manantial, paja dorada, blanco del Fuji.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes carteles con letras. Tampoco dibujes los peces del estanque y el agua que se mueve: el juego los agrega aparte.
+No dibujes carteles con letras. Tampoco dibujes los peces del estanque: el juego los agrega aparte.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -639,7 +639,7 @@ Suelo donde se camina: muelle de madera en la orilla, recto y plano, en la franj
 Primer plano: ramas de cedro en la esquina superior izquierda, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, el torii iluminado y su reflejo en el agua. Colores propios del lugar: bermellón del torii, verde bosque y azul lago.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes barcos dibujados en el fondo. Tampoco dibujes el barco turístico con forma de galeón: el juego los agrega aparte.
+No dibujes carteles con letras. Tampoco dibujes el barco turístico con forma de galeón: el juego los agrega aparte.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -671,7 +671,7 @@ Suelo donde se camina: sendero de piedra volcánica con barandilla baja, recto y
 Primer plano: una roca volcánica en la esquina inferior derecha, sin tapar la zona de combate del centro.
 Luz: anochecer en hora azul, vapor iluminado de durazno por la última luz. Colores propios del lugar: amarillo azufre, gris volcánico y blanco del vapor.
 Quedan despejados el cielo de arriba al centro y el suelo del centro.
-No dibujes carteles de aviso con letras. Tampoco dibujes las cabinas del teleférico y el vapor animado: el juego los agrega aparte.
+No dibujes carteles de aviso con letras. Tampoco dibujes las cabinas del teleférico: el juego los agrega aparte.
 ```
 
 #### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
@@ -700,7 +700,7 @@ Guardá las imágenes como `021-escena`, `021-lejano`, `021-medio` y `021-frente
 #### Pedido 1 · Escena completa
 ```
 LUGAR: Asakusa y Sensō-ji. Fondo en el estilo fijo de arriba, panorámica 21:9.
-Lejos: una torre de transmisión muy alta y delgada en silueta muy lejos y el cielo de hora azul.
+Lejos: una torre de transmisión muy alta y delgada en silueta, muy lejos en el tercio izquierdo, y el cielo de hora azul.
 Plano medio: a la derecha, una gran puerta de templo roja con techo de tejas y un farol rojo enorme sin letras colgado en el centro; a la izquierda, una calle de puestos de recuerdos con toldos y una pagoda de cinco pisos al fondo.
 Suelo donde se camina: calle de losas de piedra, recto y plano, en la franja de 76 % a 85 % de la altura.
 Primer plano: faroles colgados del borde superior, sin tapar la zona de combate del centro.
