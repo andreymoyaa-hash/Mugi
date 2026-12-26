@@ -11,7 +11,7 @@
 })(typeof self !== 'undefined' ? self : this, function () {
   'use strict';
 
-  const DEF = { alpha: 32, footBand: 0.03, headBand: 0.42, contactTol: 2 };
+  const DEF = { alpha: 32, footBand: 0.03, headBand: 0.42, contactTol: 1 };
 
   function mask(f, thr) {
     const n = f.width * f.height, m = new Uint8Array(n), d = f.data;
@@ -283,9 +283,11 @@
       }
     }
     if (dx.length < 2) return { ok: false, verdict: 'no hay suficientes fotogramas de apoyo' };
-    const perFrame = median(dx), cv = std(dx) / mean(dx);
-    return { perFrame, cv, samples: dx, worldSpeed: perFrame * fps, ok: cv <= 0.35,
-      verdict: cv <= 0.2 ? 'apoyo constante' : cv <= 0.35 ? 'apoyo algo irregular' : 'el pie de apoyo avanza a saltos (patina)' };
+    // Medida robusta: desviación absoluta mediana relativa (el pie que rueda de talón a punta
+    // mueve un poco su centro; eso no es patinaje).
+    const perFrame = median(dx), mad = median(dx.map(v => Math.abs(v - perFrame))), cv = mad / perFrame;
+    return { perFrame, cv, samples: dx.map(v => +v.toFixed(2)), worldSpeed: perFrame * fps, ok: cv <= 0.3,
+      verdict: cv <= 0.15 ? 'apoyo constante' : cv <= 0.3 ? 'apoyo algo irregular' : 'el pie de apoyo avanza a saltos (patina)' };
   }
 
   function bob(ms) {

@@ -27,7 +27,7 @@
    {
     "check": "footSlide",
     "ok": true,
-    "verdict": "apoyo constante"
+    "verdict": "apoyo algo irregular"
    },
    {
     "check": "bob",
@@ -129,7 +129,7 @@
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0056,
   "seamRatio": 1.35,
-  "slideCV": 0.293,
+  "slideCV": 0.197,
   "worldSpeed": 40.6,
   "bob": 2.97
  },
@@ -160,8 +160,8 @@
    },
    {
     "check": "footSlide",
-    "ok": false,
-    "verdict": "el pie de apoyo avanza a saltos (patina)"
+    "ok": true,
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -196,8 +196,8 @@
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0023,
   "seamRatio": 1.56,
-  "slideCV": 0.401,
-  "worldSpeed": 25.4,
+  "slideCV": 0.15,
+  "worldSpeed": 30,
   "bob": 2.72
  },
  "sumi-defecto-misma-pata": {
@@ -229,8 +229,8 @@
    },
    {
     "check": "footSlide",
-    "ok": false,
-    "verdict": "el pie de apoyo avanza a saltos (patina)"
+    "ok": true,
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -265,8 +265,8 @@
   "altVerdict": "la segunda mitad repite la primera: la misma pata adelanta dos veces",
   "headMaxDev": 0.0023,
   "seamRatio": 1.56,
-  "slideCV": 0.401,
-  "worldSpeed": 25.4,
+  "slideCV": 0.15,
+  "worldSpeed": 30,
   "bob": 2.72
  },
  "sumi-defecto-cabeza": {
@@ -298,8 +298,8 @@
    },
    {
     "check": "footSlide",
-    "ok": false,
-    "verdict": "el pie de apoyo avanza a saltos (patina)"
+    "ok": true,
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -334,8 +334,8 @@
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0251,
   "seamRatio": 1.81,
-  "slideCV": 0.401,
-  "worldSpeed": 25.4,
+  "slideCV": 0.15,
+  "worldSpeed": 30,
   "bob": 2.65
  },
  "sumi-defecto-enlace-repetido": {
@@ -367,8 +367,8 @@
    },
    {
     "check": "footSlide",
-    "ok": false,
-    "verdict": "el pie de apoyo avanza a saltos (patina)"
+    "ok": true,
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -403,8 +403,8 @@
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0017,
   "seamRatio": 0,
-  "slideCV": 0.368,
-  "worldSpeed": 29.9,
+  "slideCV": 0.105,
+  "worldSpeed": 32.2,
   "bob": 2.5
  },
  "sumi-defecto-salto-enlace": {
@@ -436,8 +436,8 @@
    },
    {
     "check": "footSlide",
-    "ok": false,
-    "verdict": "el pie de apoyo avanza a saltos (patina)"
+    "ok": true,
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -472,8 +472,8 @@
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0023,
   "seamRatio": 2.7,
-  "slideCV": 0.401,
-  "worldSpeed": 25.4,
+  "slideCV": 0.15,
+  "worldSpeed": 30,
   "bob": 2.72
  },
  "sumi-defecto-alturas": {
@@ -509,8 +509,8 @@
    },
    {
     "check": "footSlide",
-    "ok": false,
-    "verdict": "el pie de apoyo avanza a saltos (patina)"
+    "ok": true,
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -545,8 +545,8 @@
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0023,
   "seamRatio": 1.56,
-  "slideCV": 0.401,
-  "worldSpeed": 25.4,
+  "slideCV": 0.15,
+  "worldSpeed": 30,
   "bob": 3.49
  },
  "sumi-defecto-combinado": {
@@ -583,8 +583,8 @@
    },
    {
     "check": "footSlide",
-    "ok": false,
-    "verdict": "el pie de apoyo avanza a saltos (patina)"
+    "ok": true,
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -619,8 +619,8 @@
   "altVerdict": "la segunda mitad repite la primera: la misma pata adelanta dos veces",
   "headMaxDev": 0.0189,
   "seamRatio": 1.66,
-  "slideCV": 0.401,
-  "worldSpeed": 25.4,
+  "slideCV": 0.15,
+  "worldSpeed": 30,
   "bob": 2.88
  },
  "maniqui-4f": {
@@ -820,8 +820,8 @@
   "altVerdict": "alterna bien",
   "headMaxDev": 0,
   "seamRatio": 1.1,
-  "slideCV": 0.181,
-  "worldSpeed": 85,
+  "slideCV": 0,
+  "worldSpeed": 69.6,
   "bob": 2.62
  },
  "maniqui-16f": {
@@ -852,7 +852,7 @@
    {
     "check": "footSlide",
     "ok": true,
-    "verdict": "apoyo algo irregular"
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -887,8 +887,8 @@
   "altVerdict": "alterna bien",
   "headMaxDev": 0,
   "seamRatio": 1.09,
-  "slideCV": 0.242,
-  "worldSpeed": 41.3,
+  "slideCV": 0.051,
+  "worldSpeed": 40.2,
   "bob": 2.64
  },
  "maniqui-24f": {
@@ -919,7 +919,7 @@
    {
     "check": "footSlide",
     "ok": true,
-    "verdict": "apoyo algo irregular"
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -954,8 +954,8 @@
   "altVerdict": "alterna bien",
   "headMaxDev": 0,
   "seamRatio": 1.11,
-  "slideCV": 0.235,
-  "worldSpeed": 27.2,
+  "slideCV": 0.13,
+  "worldSpeed": 25.6,
   "bob": 2.68
  }
 }

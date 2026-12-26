@@ -1,0 +1,14 @@
+[
+ {"click": "[data-demo='A'][data-defect]"},
+ {"click": "[data-demo='B']"},
+ {"click": "#analyze"}, {"text": "#summary"},
+ {"click": "#analyzeB"}, {"text": "#summary"},
+ {"check": "#onion"}, {"check": "#overlay"}, {"shot": "#stageA", "name": "studio-stageA-onion-overlay"},
+ {"check": "#onion", "value": false}, {"check": "#overlay", "value": false},
+ {"check": "#walk"}, {"click": "#play"}, {"wait": 400}, {"click": "#play"}, {"shot": "#stageB", "name": "studio-stageB-walk"},
+ {"shot": "#chart", "name": "studio-chart"}, {"shot": "#strip", "name": "studio-strip"},
+ {"click": "#paletteBtn"}, {"text": "#paletteOut"},
+ {"click": "#seamBtn"}, {"text": "#paletteOut"},
+ {"click": "#exportJson"}, {"click": "#exportMd"},
+ {"text": "#companionOut"}
+]
