@@ -31,7 +31,11 @@ description: "Parallax multicapa nítido: factores por capa, repetición sin cos
 
 ## Código
 ```js
-layers.forEach(l => { const x = Math.round(-cam.x * l.factor) % l.img.width; ctx.drawImage(l.img, x, 0); ctx.drawImage(l.img, x + l.img.width, 0); });
+layers.forEach(l => {
+  const w = l.img.width;
+  const off = ((Math.round(-cam.x * l.factor) % w) + w) % w;   // siempre en [0, w)
+  for (let x = off - w; x < screenW; x += w) ctx.drawImage(l.img, x, 0); // tantas copias como haga falta
+});
 ```
 
 ## Profundización (investigación del 26 de diciembre)

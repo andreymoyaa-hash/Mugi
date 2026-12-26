@@ -20,7 +20,11 @@
     files = [...files];
     const json = files.find(f => f.name.endsWith('.json'));
     const imgs = files.filter(f => /\.(png|webp|gif)$/i.test(f.name)).sort(natural);
-    let meta = null; if (json) meta = JSON.parse(await json.text());
+    let meta = null;
+    if (json) {
+      try { meta = JSON.parse(await json.text()); }
+      catch (e) { alert(`No pude leer ${json.name}: el JSON no es válido (${e.message}). Revisá el archivo o cargá solo las imágenes.`); return; }
+    }
     const box = document.querySelector(`.track[data-track="${track}"]`);
     const sheetOpen = box.querySelector('details') && box.querySelector('details').open;
     let frames = [];
@@ -58,12 +62,12 @@
     });
   }
 
-  $$('[data-load]').forEach(inp => inp.addEventListener('change', e => loadFiles(inp.dataset.load, e.target.files)));
+  $$('[data-load]').forEach(inp => inp.addEventListener('change', e => loadFiles(inp.dataset.load, e.target.files).catch(err => alert('No pude cargar los archivos: ' + err.message))));
   $$('.drop').forEach(d => {
     const tr = d.querySelector('input').dataset.load;
     d.addEventListener('dragover', e => { e.preventDefault(); d.classList.add('over'); });
     d.addEventListener('dragleave', () => d.classList.remove('over'));
-    d.addEventListener('drop', e => { e.preventDefault(); d.classList.remove('over'); loadFiles(tr, e.dataTransfer.files); });
+    d.addEventListener('drop', e => { e.preventDefault(); d.classList.remove('over'); loadFiles(tr, e.dataTransfer.files).catch(err => alert('No pude cargar los archivos: ' + err.message)); });
   });
   $$('[data-demo]').forEach(b => b.addEventListener('click', () => setTrack(b.dataset.demo, demoFrames(b.dataset.preset, b.dataset.defect), `maqueta ${b.dataset.preset}${b.dataset.defect ? ' (' + b.dataset.defect + ')' : ''}`)));
   $$('[data-clear]').forEach(b => b.addEventListener('click', () => setTrack(b.dataset.clear, [], '')));
@@ -107,8 +111,9 @@
       for (let gx = -w; gx < w * 2; gx += 16) { const x = gx - (((worldX % 16) + 16) % 16); ctx.fillRect(Math.round(x) - ox / z, base, 8, 2); }
     }
     if ($('#onion').checked) {
-      const nn = +$('#onionN').value;
-      for (let d = nn; d >= 1; d--) { ctx.globalAlpha = 0.35 / d; ctx.drawImage(tinted(tr.frames[(i - d + n) % n], '#ff6b6b', 1), 0, 0); ctx.drawImage(tinted(tr.frames[(i + d) % n], '#4dd2ff', 1), 0, 0); }
+      const nn = Math.min(+$('#onionN').value || 0, n - 1); // nunca más capas que fotogramas
+      const wrap = k => ((k % n) + n) % n;
+      for (let d = nn; d >= 1; d--) { ctx.globalAlpha = 0.35 / d; ctx.drawImage(tinted(tr.frames[wrap(i - d)], '#ff6b6b', 1), 0, 0); ctx.drawImage(tinted(tr.frames[wrap(i + d)], '#4dd2ff', 1), 0, 0); }
       ctx.globalAlpha = 1;
     }
     const img = $('#alphaView').checked ? alphaCanvas(f) : $('#silhouette').checked ? tinted(f, '#f2f0f8', 1) : f.canvas;

@@ -256,7 +256,7 @@ No cubre animación esquelética (ver character-rigging).
 - Silueta legible en cada contact
 
 ## Ejemplo práctico
-Maqueta de Sumi a 40 px/s: un ciclo avanza 41 px y uno de Mugi 55 px, así que Sumi necesita 11,7 fps y Mugi 8,8 fps. Con la misma cadencia, el pie de Sumi se aleja ~11 px de su huella (laboratorio v02, modo «misma cadencia»).
+Maqueta de Sumi a 40 px/s: un ciclo avanza unos 41 px y uno de Mugi unos 54,5 px, así que Sumi necesita 11,7 fps y Mugi 8,8 fps (con los valores sin redondear que muestra el laboratorio). Con la misma cadencia, el pie de Sumi se aleja hasta ~12 px de su huella (laboratorio v02, modo «misma cadencia»).
 
 ## Herramientas
 - academia-2d/herramientas/animation-studio/ (onion skin, superposición, avance en el mundo)
@@ -266,7 +266,7 @@ Maqueta de Sumi a 40 px/s: un ciclo avanza 41 px y uno de Mugi 55 px, así que S
 ## Código
 ```js
 // fase por distancia: nunca patina aunque acelere
-phase = (phase + dx / cycleDistance) % 1;           // cycleDistance = px que avanza un ciclo
+phase = (((phase + dx / cycleDistance) % 1) + 1) % 1; // cycleDistance = px que avanza un ciclo; el doble % evita fases negativas al retroceder
 frame = Math.floor(phase * frames.length);
 ```
 
@@ -918,7 +918,11 @@ Sin rig facial real hecho; es procedimiento.
 
 ## Código
 ```js
-layers.forEach(l => { const x = Math.round(-cam.x * l.factor) % l.img.width; ctx.drawImage(l.img, x, 0); ctx.drawImage(l.img, x + l.img.width, 0); });
+layers.forEach(l => {
+  const w = l.img.width;
+  const off = ((Math.round(-cam.x * l.factor) % w) + w) % w;   // siempre en [0, w)
+  for (let x = off - w; x < screenW; x += w) ctx.drawImage(l.img, x, 0); // tantas copias como haga falta
+});
 ```
 
 ## Profundización (investigación del 26 de diciembre)

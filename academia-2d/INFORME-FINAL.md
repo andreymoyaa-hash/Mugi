@@ -13,7 +13,7 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
   pude hacer caminar a la Sumi real: construí todo lo necesario para hacerlo en cuanto estén.
 - Construí un **analizador de ciclos** que detecta los cinco defectos reportados (misma pata dos
   veces, cabeza que cambia, enlace 12→01, alturas a mano, patinaje). Lo probé con un maniquí de
-  laboratorio que tiene esos defectos a propósito: 10 de 10 pruebas pasan.
+  laboratorio que tiene esos defectos a propósito: 11 de 11 pruebas pasan.
 - **Animation Studio**: visor de sprites con onion skin, comparación A/B, superposición, avance en
   el mundo para ver patinaje, paletas, semitransparencias, costuras e informes JSON/Markdown.
 - **Laboratorio v02** (`pruebas/mugi-sumi-laboratorio-v02/`): antes/después, Mugi y Sumi caminando
@@ -36,7 +36,7 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
 | --- | --- |
 | El analizador detecta cada defecto y no da falsos positivos en ciclos correctos | Pruebas automáticas (`test/analisis.test.cjs`) |
 | A 40 px/s Mugi necesita 8,8 fps y Sumi 11,7 fps (maquetas) para no patinar | Cálculo + medición del pie en el laboratorio |
-| Con la misma cadencia, el pie de Sumi se aleja ~11 px de su huella | Medición en el laboratorio (modo «misma cadencia») |
+| Con la misma cadencia, el pie de Sumi se aleja hasta ~12 px de su huella | Medición en el laboratorio (modo «misma cadencia») |
 | El salto es idéntico a 30, 60 y 144 Hz | Prueba automática del experimento de plataformas |
 | La cabeza de Mugi varía ±2,7 % en el idle real | Analizador sobre los PNG del pack |
 | El puntero de `sumi-writing.png` está en la mano izquierda | Lo vi en la imagen |

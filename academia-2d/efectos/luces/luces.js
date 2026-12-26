@@ -63,7 +63,10 @@
       bg.globalCompositeOperation = 'lighter';
       for (const l of luces) {
         if (l.sinBrillo) continue;
-        const x = l.x / 4, y = l.y / 4, r = l.r / 3, [R, G, B] = l.c;
+        // El lienzo del resplandor está a 1/4 de escala; el radio se agranda un tercio a propósito
+        // para que el halo salga un poco más allá de la luz.
+        const ESC = 4, HALO = 4 / 3;
+        const x = l.x / ESC, y = l.y / ESC, r = (l.r / ESC) * HALO, [R, G, B] = l.c;
         const gr = bg.createRadialGradient(x, y, 0, x, y, r);
         gr.addColorStop(0, `rgba(${R},${G},${B},${0.5 * glow})`); gr.addColorStop(1, `rgba(${R},${G},${B},0)`);
         bg.fillStyle = gr; bg.beginPath(); bg.arc(x, y, r, 0, Math.PI * 2); bg.fill();

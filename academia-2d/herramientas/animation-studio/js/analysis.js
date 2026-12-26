@@ -92,7 +92,9 @@
     const ls = px.map(p => p.l).sort((a, b) => a - b), cut = ls[Math.floor(ls.length * 0.2)];
     const body = px.filter(p => p.l > cut); if (body.length < 8) return null;
     let c1 = Math.min(...body.map(p => p.l)), c2 = Math.max(...body.map(p => p.l));
-    if (c2 - c1 < 8) return null;
+    // La pierna lejana va 15–20 % más oscura (≈ 25 de luminancia); un pie solo con sombreado suave
+    // no debe partirse en dos pies falsos.
+    if (c2 - c1 < 15) return null;
     for (let it = 0; it < 8; it++) {
       let s1 = 0, n1 = 0, s2 = 0, n2 = 0;
       for (const p of body) { if (Math.abs(p.l - c1) <= Math.abs(p.l - c2)) { s1 += p.l; n1++; } else { s2 += p.l; n2++; } }
@@ -106,7 +108,8 @@
       return { xMin: Math.min(...xs), xMax: Math.max(...xs), x: xs.reduce((s, v) => s + v, 0) / xs.length, low: Math.max(...g.map(p => p.y)),
         width: Math.max(...xs) - Math.min(...xs) + 1, lum: g.reduce((s, p) => s + p.l, 0) / g.length, rgb, split: true };
     });
-    if (Math.abs(out[0].x - out[1].x) < 3) return null;
+    if (Math.abs(out[0].x - out[1].x) < Math.max(3, 0.2 * (blob.xMax - blob.xMin + 1))) return null;
+    if (Math.abs(out[0].lum - out[1].lum) < 15) return null;
     return out;
   }
 

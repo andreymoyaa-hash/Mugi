@@ -23,3 +23,12 @@ test('compañeros: misma velocidad con zancadas distintas', () => {
   const t = A.companionTiming({ stride: 40, frames: 12, fps: 12 }, { stride: 32, frames: 12, fps: 12 });
   assert.ok(Math.abs(t.speed - 80) < 1e-9); assert.ok(Math.abs(t.fpsForB - 15) < 1e-9); assert.ok(Math.abs(t.framesForBAtSameFps - 9.6) < 1e-9);
 });
+test('un pie solo con sombreado suave no se parte en dos pies falsos', () => {
+  const c = createCanvas(120, 120), x = c.getContext('2d');
+  x.fillStyle = '#7d8fa3'; x.fillRect(50, 20, 20, 80);          // cuerpo
+  x.fillStyle = 'rgb(30,30,30)'; x.fillRect(38, 98, 40, 16);     // contorno oscuro del pie
+  x.fillStyle = 'rgb(130,130,130)'; x.fillRect(40, 100, 18, 12);  // relleno: mitad clara
+  x.fillStyle = 'rgb(119,119,119)'; x.fillRect(58, 100, 18, 12);  // mitad apenas más oscura (sombreado)
+  const m = A.frameMetrics(x.getImageData(0, 0, 120, 120));
+  assert.strictEqual(m.feet.length, 1, 'se partió en ' + m.feet.length);
+});

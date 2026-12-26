@@ -14,11 +14,11 @@ pasos=[
  'Validá con `analizar-carpeta.cjs` y mirá el ciclo a 1× y 0,25× en Animation Studio con «Avanzar en el mundo».'],
 errores=['Misma pata adelante en los dos contactos', 'Fotograma 12 = 01 (tropiezo)', 'Rebote de una sola onda (cojera)', 'Mover al personaje a una velocidad distinta de la del pie (patinaje)', 'Brazos y piernas del mismo lado adelante a la vez', 'Ajustar alturas a ojo por fotograma'],
 criterios=['Alternancia ✓, cabeza ≤ 2 %, enlace entre 0,3 y 2 veces la mediana', 'El pie apoyado no se mueve respecto del suelo a 0,25×', 'Silueta legible en cada contact'],
-ejemplo='Maqueta de Sumi a 40 px/s: un ciclo avanza 41 px y uno de Mugi 55 px, así que Sumi necesita 11,7 fps y Mugi 8,8 fps. Con la misma cadencia, el pie de Sumi se aleja ~11 px de su huella (laboratorio v02, modo «misma cadencia»).',
+ejemplo='Maqueta de Sumi a 40 px/s: un ciclo avanza unos 41 px y uno de Mugi unos 54,5 px, así que Sumi necesita 11,7 fps y Mugi 8,8 fps (con los valores sin redondear que muestra el laboratorio). Con la misma cadencia, el pie de Sumi se aleja hasta ~12 px de su huella (laboratorio v02, modo «misma cadencia»).',
 herr=['academia-2d/herramientas/animation-studio/ (onion skin, superposición, avance en el mundo)', 'academia-2d/herramientas/cli/analizar-carpeta.cjs', 'academia-2d/animacion/guia-sumi-caminata/GUIA.md'],
 fuentes=['academia-2d/investigacion/01-animacion-y-caminata.md', 'Richard Williams, The Animator\'s Survival Kit', 'ACM SIGGRAPH HyperGraph «Learning to Walk»', 'Monmouth University «Movement: Walk Cycle»'],
 codigo='''// fase por distancia: nunca patina aunque acelere
-phase = (phase + dx / cycleDistance) % 1;           // cycleDistance = px que avanza un ciclo
+phase = (((phase + dx / cycleDistance) % 1) + 1) % 1; // cycleDistance = px que avanza un ciclo; el doble % evita fases negativas al retroceder
 frame = Math.floor(phase * frames.length);''',
 valid='`node --test academia-2d/herramientas/test/analisis.test.cjs` (detección de defectos) y revisión visual.',
 limites='El analizador no mide bien el patinaje cuando los pies se superponen en casi todos los fotogramas (piernas muy cortas): ahí la prueba es visual. No reconoce poses de tres cuartos.')
@@ -190,6 +190,10 @@ criterios=['Sin temblor a velocidad lenta', 'Sin costura'],
 ejemplo='`layers/01_cielo.png` … `11_atmosfera.png` en cada propuesta de fondo.',
 herr=['Animation Studio (costuras)'],
 fuentes=['Godot docs ParallaxBackground', 'Phaser TileSprite'],
-codigo='''layers.forEach(l => { const x = Math.round(-cam.x * l.factor) % l.img.width; ctx.drawImage(l.img, x, 0); ctx.drawImage(l.img, x + l.img.width, 0); });''',
+codigo='''layers.forEach(l => {
+  const w = l.img.width;
+  const off = ((Math.round(-cam.x * l.factor) % w) + w) % w;   // siempre en [0, w)
+  for (let x = off - w; x < screenW; x += w) ctx.drawImage(l.img, x, 0); // tantas copias como haga falta
+});''',
 valid='Mover la cámara 1 px por fotograma y mirar.',
 limites='Sin implementación en la app principal (no se modificó).')

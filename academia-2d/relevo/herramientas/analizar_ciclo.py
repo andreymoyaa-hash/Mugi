@@ -16,6 +16,8 @@ def load(folder):
 
 def metrics(im):
     a = im[..., 3] > ALPHA; ys, xs = np.where(a)
+    if ys.size == 0:
+        return None  # fotograma vacío o totalmente transparente
     t, b, l, r = ys.min(), ys.max(), xs.min(), xs.max(); H = b - t + 1
     def longest(row):
         best = cur = 0
@@ -54,7 +56,13 @@ def leg_region_diff(m1, m2):
     return float((d[both].sum() + 255 * (either & ~both).sum()) / either.sum())
 
 def analyze(ims, facing=1):
-    ms = [metrics(im) for im in ims]; N = len(ms); out = {}
+    ms = [metrics(im) for im in ims]
+    vacios = [i + 1 for i, m in enumerate(ms) if m is None]
+    if vacios:
+        raise SystemExit(f'Fotogramas vacíos o totalmente transparentes: {vacios}. Sacalos o revisalos antes de analizar.')
+    if len(ms) < 4:
+        raise SystemExit('Hacen falta al menos 4 fotogramas para analizar un ciclo.')
+    N = len(ms); out = {}
     hw = np.array([m['head'] for m in ms]); dev = np.abs(hw - hw.mean()) / hw.mean()
     out['cabeza'] = (dev.max() <= 0.02, f'desviación máxima {dev.max()*100:.1f} % (fotograma {dev.argmax()+1})')
     bottoms = np.array([m['bottom'] for m in ms]); off = bottoms.max() - bottoms

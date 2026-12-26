@@ -63,7 +63,7 @@
   }
   function stepWorld(dt) {
     const v = +$('#v').value, mode = $('#mode').value;
-    if (mode !== W.mode) { W.mode = mode; chars.forEach(c => { c.slip = 0; c.k0 = c.k1 = null; c.prints = []; }); }
+    if (mode !== W.mode || v !== W.v) { W.mode = mode; W.v = v; chars.forEach(c => { c.slip = 0; c.k0 = c.k1 = null; c.prints = []; }); }
     const fMugi = v * N / chars[1].cycleDist;
     chars.forEach(c => {
       const fpsC = mode === 'sameCadence' ? fMugi : v * N / c.cycleDist;
@@ -95,7 +95,7 @@
         if (f.stance) { if (c[key] == null) { c[key] = f.x; c.prints.push(f.x); if (c.prints.length > 12) c.prints.shift(); } slip = Math.max(slip, Math.abs(f.x - c[key])); }
         else c[key] = null;
       });
-      c.slipNow = slip; c.slip = Math.max(slip, (c.slip || 0) * 0.995); // desvío máximo reciente del pie apoyado, en px
+      c.slipNow = slip; c.slip = Math.max(slip, c.slip || 0); // desvío máximo del pie apoyado desde el último cambio de modo o velocidad, en px
       if ($('#dbg2').checked) {
         ctx.fillStyle = c.name === 'Sumi' ? '#4f8a6acc' : '#b79fdccc';
         c.prints.forEach(x => ctx.fillRect(Math.round(x - W.cam) - 6, GROUND + 4, 12, 4));

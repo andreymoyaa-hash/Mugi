@@ -51,7 +51,7 @@ estén los PNG. No acepto ni rechazo el diagnóstico previo (07–12 sin alterna
 | 5 | Ajustes de altura a mano rompen el apoyo | `groundContact` con desfases | `proposeFixes` (Δy por fotograma, sin redibujar). |
 | 6 | La cabeza cambia de tamaño entre poses | `headScale` > 2 % | Escala uniforme por fotograma si la deriva es ≤ 6 %; si es mayor, redibujar. |
 | 7 | El 12 es una copia del 01 o salta | `loopSeam` < 0,3 (copia) o > 2 (salto) | El 12 debe ser el intermedio antes del contacto 01, nunca su copia. |
-| 8 | El ritmo no corresponde a la distancia | En el modo «Error: misma cadencia» del laboratorio, el pie de Sumi se aleja ~11 px de su huella | Sumi a más fps que Mugi (11,7 frente a 8,8 a 40 px/s en la maqueta), o avanzar la fase por distancia. |
+| 8 | El ritmo no corresponde a la distancia | En el modo «Error: misma cadencia» del laboratorio, el pie de Sumi se aleja hasta ~12 px de su huella | Sumi a más fps que Mugi (11,7 frente a 8,8 a 40 px/s en la maqueta), o avanzar la fase por distancia. |
 
 ## Por qué Mugi probablemente funciona mejor (a confirmar con v14)
 
