@@ -118,6 +118,7 @@ Ajustes > Uso.
 - Las figuras del laboratorio son **maquetas de blocking**, no ilustraciones.
 - Umbrales del analizador calibrados con maquetas; hay que revisarlos con animaciones reales.
 - El patinaje no se puede medir cuando los pies se superponen en casi todos los fotogramas.
+- Cuando los pies se tocan, el analizador los separa por el contraste entre la pierna cercana y la lejana (al menos un 10 % y 12 niveles de luminancia). Con poco contraste o un sombreado fuerte puede equivocarse: por eso la guía pide la pierna lejana 15–20 % más oscura.
 
 ## Recomendaciones para seguir
 
