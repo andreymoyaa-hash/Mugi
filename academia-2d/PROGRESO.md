@@ -22,6 +22,6 @@ Entorno: contenedor en la nube (Linux), clon de `andreymoyaa-hash/mugi`. La comp
 | 08:52 | Diagnóstico Mugi/Sumi y guía de dibujo de 12 poses | hecho |
 | 08:55 | 25 skills en `.claude/skills/` con índice y generador | hecho |
 | 08:58 | Experimentos de plataformas y game feel; investigación 02–06; motores | hecho |
-| 09:00 | CLAUDE.md, índices, informes finales y Pull Request | en curso |
+| 09:02 | CLAUDE.md, índices, informes finales y Pull Request #3 (sin merge) | hecho |
 
 Las horas son del reloj del contenedor (UTC).
