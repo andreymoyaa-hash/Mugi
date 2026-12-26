@@ -124,4 +124,5 @@ Ajustes > Uso.
 3. Integrar en el juego la fase por distancia para Sumi (no se tocó la app).
 4. Seguir con Canvas 2D; considerar PixiJS si los efectos crecen.
 5. Probar la estación Asagao con 3–5 personas antes de seguir aflojando el reconocedor (`investigacion/11-produccion-y-pruebas.md`).
-6. Seguir el orden de `MAPA-DE-ESTUDIO.md`.
+6. Seguir el orden de `MAPA-DE-ESTUDIO.md`. El guion de la primera prueba con jugadores ya está en
+   `evaluaciones/guion-prueba-jugadores.md`.
