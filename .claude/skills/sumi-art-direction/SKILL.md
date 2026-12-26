@@ -34,6 +34,10 @@ Laboratorio v02: a 40 px/s Sumi necesita 11,7 fps frente a 8,8 de Mugi para no p
 - guia-sumi-caminata/ (GUIA.md, hoja, poses-sumi-12.json)
 - pruebas/mugi-sumi-laboratorio-v02/
 
+## Profundización (investigación del 26 de diciembre)
+- Puntero en la mano derecha anatómica: decisión de Andy del 26 de diciembre. `sumi-writing.png` no coincide y no sirve como referencia de manos.
+- Pliegues del haori anclados siempre en el mismo punto; no espejar a Sumi para la segunda mitad (es asimétrica).
+
 ## Validación
 `analizar-carpeta.cjs` sobre las 12 poses + sección 3 del laboratorio.
 
@@ -43,3 +47,4 @@ Las poses reales de Sumi no estaban en el repositorio; la guía usa medidas de u
 ## Fuentes
 - academia-2d/evaluaciones/diagnostico-mugi-sumi.md
 - public/assets/mugi/characters/sumi-writing.png
+- Decisión de Andy (canal mugi, 26 de diciembre)

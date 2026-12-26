@@ -34,6 +34,9 @@ description: "Parallax multicapa nítido: factores por capa, repetición sin cos
 layers.forEach(l => { const x = Math.round(-cam.x * l.factor) % l.img.width; ctx.drawImage(l.img, x, 0); ctx.drawImage(l.img, x + l.img.width, 0); });
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- El desenfoque de profundidad de las capas lejanas se puede prerenderizar en la imagen de la capa; no hace falta calcularlo en cada fotograma.
+
 ## Validación
 Mover la cámara 1 px por fotograma y mirar.
 

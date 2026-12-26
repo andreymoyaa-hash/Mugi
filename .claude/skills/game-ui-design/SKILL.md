@@ -31,6 +31,9 @@ Capturas de la app en 390 px (`capturas/escribir-390.png`).
 ## Herramientas
 - docs/design/tokens.css
 
+## Profundización (investigación del 26 de diciembre)
+- Nivel básico de Game Accessibility Guidelines: alto contraste, tamaño de letra legible por defecto, no transmitir información solo con color ni solo con sonido, controles táctiles grandes y separados, controles reasignables, volúmenes separados, subtítulos claros, texto al ritmo del jugador y ajustes que se recuerden (consultada).
+
 ## Validación
 Capturas a 390 y 1440 px.
 
@@ -40,3 +43,4 @@ No probé en un teléfono real.
 ## Fuentes
 - WCAG 2.2
 - docs/design/DIRECCION_VISUAL.md
+- gameaccessibilityguidelines.com/basic (consultada)

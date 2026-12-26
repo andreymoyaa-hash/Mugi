@@ -39,6 +39,11 @@ En los clips de Mugi, el idle varía ±2,7 % y la calibración previa necesitó 
 const hs = MugiAnalysis.headScale(metrics); if (hs.maxDev > 0.02) warn(`cabeza ±${(hs.maxDev*100).toFixed(1)} %`);
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Las piezas del maniquí de prueba: cabeza, cuello, torso, brazos y piernas bastan; dividir más ralentiza sin mejorar (Slynyrd).
+- Un cambio de 1 px en el lugar correcto (por ejemplo, bajar el pecho en el contacto) cambia mucho la lectura: en personajes de 2 cabezas, cada píxel de la cara cuenta el doble.
+- Cuphead conserva el volumen aunque el squash sea extremo: estirar no es agrandar.
+
 ## Validación
 Informe del analizador + superposición visual.
 
@@ -48,3 +53,5 @@ La comparación de paletas es exacta por color; no agrupa tonos casi iguales.
 ## Fuentes
 - mugi-demo/pruebas/calibrar-sprites.py
 - academia-2d/evaluaciones/diagnostico-mugi-sumi.md
+- Raymond Schlitter, «Pixelblog 50» (consultada)
+- Game Developer, «Animating Cuphead» (consultada)

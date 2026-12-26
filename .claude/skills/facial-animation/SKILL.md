@@ -36,6 +36,10 @@ Para Sumi, la boca abierta de «sorpresa» debe caber dentro del hocico actual.
 const MOUTH = { a:'a', i:'i', u:'u', e:'i', o:'u', n:'closed' }; // por vocal del kana
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- La expresión se anticipa con cejas y ojos 1–2 fotogramas antes que la boca; la boca cierra el gesto.
+- Para diálogos con voz en japonés, cinco bocas por vocal (a, i, u, e, o) más cerrada cubren casi todo; con texto sin voz, alcanza con abrir y cerrar al ritmo de las letras.
+
 ## Validación
 Superponer expresiones a la pose neutral: solo cambia la cara.
 

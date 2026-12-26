@@ -7,11 +7,15 @@ Generadas con `python3 academia-2d/skills/generar_skills.py`; editá `academia-2
 | --- | --- | --- |
 | P0 | [`animation-quality-control`](../.claude/skills/animation-quality-control/SKILL.md) | Antes de aprobar o integrar cualquier animación nueva, al recibir poses generadas por IA, o cuando algo «se ve raro» y no se sabe por qué. |
 | P0 | [`character-consistency`](../.claude/skills/character-consistency/SKILL.md) | Al recibir poses nuevas (sobre todo generadas por IA), al mezclar clips de fuentes distintas o al notar que «no parece el mismo». |
+| P0 | [`quality-bar`](../.claude/skills/quality-bar/SKILL.md) | Antes de dar por terminado cualquier arte, animación, escena o mecánica, o cuando Andy pregunta si algo «está al nivel». |
 | P0 | [`sprite-animation`](../.claude/skills/sprite-animation/SKILL.md) | Al integrar clips (idle, ataques, expresiones) en el juego o al definir cómo se reproducen. |
 | P0 | [`walk-cycle-animation`](../.claude/skills/walk-cycle-animation/SKILL.md) | Al crear o revisar una caminata, carrera o transición idle↔caminata; cuando un personaje patina, cojea, «da dos pasos con la misma pata» o salta en el enlace del ciclo. |
 | P1 | [`companion-ai`](../.claude/skills/companion-ai/SKILL.md) | Al programar que Sumi acompañe a Mugi en exploración o combate. |
+| P1 | [`dialogue-writing`](../.claude/skills/dialogue-writing/SKILL.md) | Al escribir o revisar cualquier línea de diálogo, consigna o texto de escena. |
+| P1 | [`game-narrative`](../.claude/skills/game-narrative/SKILL.md) | Al planear capítulos, personajes, villanos o escenas, o cuando Andy pide ideas de historia. |
 | P1 | [`mugi-art-direction`](../.claude/skills/mugi-art-direction/SKILL.md) | Siempre que se cree, se pida o se revise arte de Mugi. |
 | P1 | [`sumi-art-direction`](../.claude/skills/sumi-art-direction/SKILL.md) | Siempre que se cree, se pida o se revise arte de Sumi, en especial su caminata. |
+| P2 | [`ai-team-handoff`](../.claude/skills/ai-team-handoff/SKILL.md) | Cuando se acaban los tokens de una IA, cuando Andy quiere que otra IA siga una tarea, o al recibir trabajo hecho por otra IA. |
 | P2 | [`game-debugging`](../.claude/skills/game-debugging/SKILL.md) | Cuando algo falla y no es evidente, o para preparar herramientas de revisión. |
 | P2 | [`sprite-sheet-production`](../.claude/skills/sprite-sheet-production/SKILL.md) | Al exportar o importar atlas, o cuando aparecen líneas de píxeles de la celda vecina. |
 | P3 | [`character-design`](../.claude/skills/character-design/SKILL.md) | Al crear personajes nuevos (enemigos, NPC) o al ajustar el diseño de uno existente antes de animarlo. |

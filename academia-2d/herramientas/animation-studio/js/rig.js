@@ -60,7 +60,9 @@
     const H = p.H, ll = legLen(p);
     const bobA = p.bob * H;
     // Más bajo en down (fase ~0,08 y ~0,58), más alto en up (~0,33 y ~0,83): dos ondas por ciclo.
-    const bob = -bobA * Math.cos(2 * TAU * (phase - 0.08));
+    // Onda de rebote: seno (por defecto) o triangular, que Slynyrd recomienda porque el seno exacto se ve robótico.
+    const w = ((2 * (phase - 0.08)) % 1 + 1) % 1;
+    const bob = p.bobShape === 'triangle' ? -bobA * (1 - 4 * Math.abs(w - 0.5)) * -1 : -bobA * Math.cos(2 * TAU * (phase - 0.08));
     const ankleH = p.legT * H * 0.5;
     const hipY = ankleH + ll * (p.hipK || 0.82) + bob + (opts.dy || 0);
     const hip = { x: (opts.dx || 0), y: hipY };

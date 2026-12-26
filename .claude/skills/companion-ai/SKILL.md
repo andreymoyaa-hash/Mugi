@@ -38,6 +38,10 @@ const t = trail[0]; const dx = t.x - sumi.x; sumi.x += Math.sign(dx) * Math.min(
 sumi.phase += Math.abs(sumi.x - sumi.prevX) / sumi.cycleDist;
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- El compañero no debe tapar la acción: en combate, detrás del jugador y fuera de la línea de los proyectiles.
+- Si el compañero también enseña (Sumi), sus animaciones de apoyo deben leerse como ayuda, no como amenaza: colores fríos y movimientos lentos.
+
 ## Validación
 Laboratorio v02 (desvío del pie) y prueba visual.
 

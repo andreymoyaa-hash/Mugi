@@ -36,6 +36,9 @@ description: "Depurar juegos 2D: panel de desarrollo, paso a paso, cámara lenta
 NODE_PATH=<node_modules con jsdom y @napi-rs/canvas> node smoke-ui.cjs pagina.html salida acciones.json
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Para errores de animación, registrá el nombre del clip y el fotograma junto a cada evento; un evento de fin que nunca llega suele ser un bucle infinito (en Phaser, un clip con repeat −1 no emite ANIMATION_COMPLETE).
+
 ## Validación
 La prueba de humo devuelve «Sin errores de script».
 
@@ -44,3 +47,4 @@ jsdom no prueba CSS, tacto ni rendimiento.
 
 ## Fuentes
 - jsdom docs
+- phaser.io/oss/docs/phaser/concepts/animations (consultada)

@@ -33,6 +33,10 @@ Mugi (mapache gris, sudadera lavanda, cola con anillos, pincel) y Sumi (tanuki c
 - Aseprite, Krita, Procreate
 - Rig de maqueta (rig.js) para probar proporciones en movimiento
 
+## Profundización (investigación del 26 de diciembre)
+- Rasgo que comunica estado: un detalle del personaje que cambia de color cuando puede usar su habilidad (como hace Celeste) evita números en pantalla. Para Mugi, el pincel podría cargarse de tinta visible.
+- Separar lo jugable de lo decorativo con contorno y saturación, como Cuphead con personajes entintados sobre fondos pintados.
+
 ## Validación
 Prueba de silueta a 64 px y lectura de pose en movimiento con el rig de maqueta.
 
@@ -42,3 +46,4 @@ No genero ilustraciones: preparo medidas, referencias y pedidos.
 ## Fuentes
 - docs/design/DIRECCION_VISUAL.md
 - mediciones de la noche (PROGRESO.md)
+- investigación 07 (vara de calidad)

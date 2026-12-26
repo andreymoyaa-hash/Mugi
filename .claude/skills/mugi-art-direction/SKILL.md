@@ -33,6 +33,9 @@ Clip `expression_focus` fotograma 1: referencia neutral de pose y escala.
 - Animation Studio
 - mugi-demo/pruebas/calibrar-sprites.py
 
+## Profundización (investigación del 26 de diciembre)
+- Vara de calidad: Mugi debe cumplir los criterios de `academia-2d/investigacion/07-vara-de-calidad.md` (consistencia ±1 %, poses clave legibles sin intermedios, estado de la tinta visible en el pincel).
+
 ## Validación
 Superposición con `expression_focus-01` y analizador.
 

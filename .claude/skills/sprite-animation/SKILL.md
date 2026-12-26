@@ -42,6 +42,11 @@ function update(dtMs) { acc += dtMs; while (acc >= clip.durations[i]) { acc -= c
   if (clip.events[i]) emit(clip.events[i]); if (i >= clip.frames.length) { i = clip.loop ? 0 : clip.frames.length - 1; if (!clip.loop) done(); } } }
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Cuphead corre la animación a 24 fps y el juego a 60: el desplazamiento va a 60 y el dibujo a 24 (consultada). Para Mugi: animaciones a 12 fps sobre un bucle de 60 Hz mantienen el aspecto de pixel art y el control inmediato.
+- Phaser: `anims.create({ key, frames: [{ key, frame, duration }], frameRate, repeat })`; la duración por fotograma solo se respeta a la velocidad nativa; para cambiar la velocidad sin perderla, usar `sprite.anims.timeScale`. Un bucle infinito nunca emite ANIMATION_COMPLETE; `chain()` encola la siguiente (docs de Phaser, consultada).
+- Los ataques de una sola vez deben escucharse con el evento de fin propio del clip (`animationcomplete-<clave>` en Phaser), no con temporizadores sueltos.
+
 ## Validación
 Paso a paso en el Studio y la prueba de humo del juego (contador de proyectiles = 1).
 
@@ -52,3 +57,5 @@ No cubre animación esquelética (ver character-rigging).
 - mugi-demo/assets-originales/ataques-y-expresiones/LEEME_Claude.md
 - docs.phaser.io (Animations)
 - pixijs.com/8.x/guides/components/sprite-sheets
+- phaser.io/oss/docs/phaser/concepts/animations (consultada)
+- Game Developer, «Animating Cuphead» (consultada)

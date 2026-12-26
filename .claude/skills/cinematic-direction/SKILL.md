@@ -31,6 +31,10 @@ Storyboard de 8 viñetas de la demo (artifact del 23 de diciembre).
 ## Herramientas
 - mugi-demo/storyboard/
 
+## Profundización (investigación del 26 de diciembre)
+- Kishōtenketsu para escenas cortas: presentar, desarrollar, girar y cerrar. El giro es el momento de cámara más fuerte.
+- Dejar avanzar el texto al ritmo de cada persona y poder saltar cinemáticas (Game Accessibility Guidelines).
+
 ## Validación
 Revisión con Andy.
 
@@ -39,3 +43,5 @@ No vi juegos en movimiento: análisis por conocimiento y descripciones.
 
 ## Fuentes
 - análisis de referencias (investigación 05)
+- Wikipedia, «Kishōtenketsu» (consultada)
+- Game Accessibility Guidelines (consultada)

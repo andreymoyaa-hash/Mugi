@@ -32,6 +32,10 @@ El laboratorio usa la propuesta A de la estación Asagao (rama dev/background-ar
 - Animation Studio (costuras de tile)
 - art-development/backgrounds/*/metadata.json
 
+## Profundización (investigación del 26 de diciembre)
+- Escenarios a nivel Octopath: personajes de píxel nítidos sobre un entorno con luz ambiental y puntual, partículas de ambiente y desenfoque de profundidad en planos lejanos. En Canvas 2D se aproxima con capas prerenderizadas, gradientes de luz y partículas; con PixiJS, con filtros.
+- Evitá el parpadeo: patrones repetitivos de alto contraste y dithering animado cansan la vista (Game Accessibility Guidelines).
+
 ## Validación
 Captura con personajes (laboratorio, sección 2) y prueba de costuras.
 
@@ -40,3 +44,5 @@ Los fondos de esa rama también son generados por código.
 
 ## Fuentes
 - rama dev/background-art (quality-report.json)
+- Unreal Engine, Octopath (consultada)
+- Game Accessibility Guidelines, nivel básico (consultada)

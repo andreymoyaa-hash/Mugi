@@ -39,6 +39,9 @@ if (buffer > 0 && coyote > 0) { vy = -JUMP; buffer = coyote = 0; }
 if (!jumpHeld && vy < 0) vy *= 0.5;  vy += (vy > 0 ? G_FALL : G_UP) * dt;
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Celeste además corrige esquinas al chocar con la cabeza, «sube» al jugador a un borde si el dash lo roza y da una ventana de 2 px (un cuarto de tile) para el salto en pared (consultada). Son candidatos para la exploración de Mugi.
+
 ## Validación
 `node experimentos/plataformas/prueba.cjs` (altura de salto a 30/60/144 Hz y coyote).
 

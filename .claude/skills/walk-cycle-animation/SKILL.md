@@ -46,6 +46,13 @@ phase = (phase + dx / cycleDistance) % 1;           // cycleDistance = px que av
 frame = Math.floor(phase * frames.length);
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Dos convenciones que no coinciden: Richard Williams pone el punto más bajo en «down» (después del contacto) y el más alto en «up»; Raymond Schlitter (Slynyrd) pone el más bajo en «contact» y el más alto en «pass». Elegí una por personaje y mantenela; lo que importa es que haya dos subidas por ciclo y que el peso caiga después del contacto.
+- El rebote de la cabeza se ve más natural como onda triangular que como seno perfecto (Slynyrd). El seno exacto da sensación de robot.
+- Para pixel art, 8 fotogramas es lo más suave que suele hacer falta; 6 y 4 se logran quitando primero los fotogramas que menos mueven. Al quitar fotogramas, alargá la duración de los que quedan para conservar la energía (8 × 80 ms equivale a 4 × 160 ms).
+- No espejes un sprite asimétrico para sacar la segunda mitad (ropa con abertura, accesorios en una mano): Sumi y Mugi son asimétricos por sus accesorios.
+- Pliegues de ropa mínimos y con el mismo punto de tensión en todos los fotogramas: el haori de Sumi debe tener sus pliegues anclados siempre en el mismo lugar.
+
 ## Validación
 `node --test academia-2d/herramientas/test/analisis.test.cjs` (detección de defectos) y revisión visual.
 
@@ -57,3 +64,5 @@ El analizador no mide bien el patinaje cuando los pies se superponen en casi tod
 - Richard Williams, The Animator's Survival Kit
 - ACM SIGGRAPH HyperGraph «Learning to Walk»
 - Monmouth University «Movement: Walk Cycle»
+- Raymond Schlitter, «Pixelblog 50 – Human Walk Cycle» (consultada)
+- Raymond Schlitter, «Pixelblog 8 – Intro to Animation» (consultada)

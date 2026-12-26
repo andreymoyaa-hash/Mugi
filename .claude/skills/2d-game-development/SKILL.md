@@ -40,6 +40,10 @@ function frame(now) { acc += Math.min(0.25, (now - prev) / 1000); prev = now;
   while (acc >= DT) { update(DT * timeScale); acc -= DT; } render(acc / DT); requestAnimationFrame(frame); }
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Animación a 12–24 fps sobre un bucle de 60 Hz (patrón de Cuphead) separa la estética del control.
+- El sistema no debe estorbar el viaje (director de Octopath): menos menús entre el jugador y la siguiente escena.
+
 ## Validación
 Experimento `experimentos/plataformas/` con física idéntica a distintos fps (prueba en Node).
 
@@ -49,3 +53,5 @@ Comparé motores por documentación, no con prototipos de cada uno.
 ## Fuentes
 - Glenn Fiedler, «Fix Your Timestep!» (gafferongames.com)
 - Godot, Phaser y PixiJS docs
+- Game Developer, «Animating Cuphead» (consultada)
+- Unreal Engine, Octopath (consultada)

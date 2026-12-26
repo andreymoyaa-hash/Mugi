@@ -37,6 +37,10 @@ Al acertar, la letra escrita vuela como proyectil de tinta (ya está en la demo)
 ctx.globalCompositeOperation = 'lighter'; /* brillos */  ctx.globalCompositeOperation = 'source-over'; /* tinta */
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Efecto + luz: un destello de luz que ilumina por un instante el suelo y a los personajes hace que la tinta «pegue» (lección de Octopath, consultada).
+- Sin parpadeos rápidos de pantalla completa: limitá el destello a 1–3 fotogramas y bajo el 60 % de opacidad (Game Accessibility Guidelines).
+
 ## Validación
 Capturas del experimento y conteo de partículas.
 
@@ -46,3 +50,5 @@ Sin shaders WebGL en esta noche; todo en Canvas 2D.
 ## Fuentes
 - Documentación de PixiJS (blend modes)
 - práctica de VFX 2D
+- Unreal Engine, Octopath (consultada)
+- Game Accessibility Guidelines (consultada)

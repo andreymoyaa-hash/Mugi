@@ -41,6 +41,12 @@ function ik2(hip, foot, l1, l2, bend) { const dx = foot.x-hip.x, dy = foot.y-hip
   return { x: hip.x + l1*Math.cos(ang), y: hip.y + l1*Math.sin(ang) }; }
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Spine: planificá cada malla por su propósito y con la menor cantidad de huesos posible; poné vértices donde la malla dobla; empezá dando 100 % a los vértices extremos y suavizá el medio; probá los pesos en movimiento y llevá los huesos más allá del rango que vas a usar (consultada).
+- Enlazá (bind) las mallas en la pose de configuración: si se enlazan con los huesos movidos, los vértices saltan.
+- Las claves de deformación guardan cada vértice: usalas poco, para corregir una pose puntual; los huesos son más baratos en ejecución.
+- Para Sumi, una malla tiene sentido en la cola y el faldón del haori (movimiento secundario), no en la cara.
+
 ## Validación
 Mirar el esqueleto (opción debug de rig.js) y la hoja de referencia.
 
@@ -50,3 +56,5 @@ rig.js es para maquetas; no exporta a Spine ni a Godot.
 ## Fuentes
 - Godot docs: Using AnimationTree
 - investigación 01 §8
+- Esoteric Software, «Mesh weight workflows» (consultada)
+- Unity 2D Animation, «Character skinning and weighting workflow» (resultado de búsqueda)

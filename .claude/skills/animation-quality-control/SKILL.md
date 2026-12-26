@@ -43,6 +43,11 @@ rep.summary.forEach(s => console.log(s.check, s.ok, s.verdict));
 const fixes = MugiAnalysis.proposeFixes(rep); // Δy y escala por fotograma
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Revisá primero las poses clave sin intermedios: si la idea no se entiende con las claves solas, los intermedios no la salvan (Slynyrd).
+- Un píxel huérfano en un bucle se nota en cada repetición: pasá el ojo fotograma a fotograma buscando clusters rotos.
+- Comparar convenciones: si la animación usa el punto bajo en contact (Slynyrd) en vez de down (Williams), no es un error; sí lo es que la convención cambie entre la primera y la segunda mitad.
+
 ## Validación
 Las 10 pruebas de `test/analisis.test.cjs` cubren cada defecto con un maniquí que lo tiene a propósito.
 
@@ -52,3 +57,4 @@ Supone perfil, suelo abajo y lienzo común. Umbrales calibrados con maquetas, no
 ## Fuentes
 - academia-2d/evaluaciones/diagnostico-mugi-sumi.md
 - academia-2d/investigacion/01-animacion-y-caminata.md (tabla de errores)
+- Raymond Schlitter, «Pixelblog 8 – Intro to Animation» (consultada)

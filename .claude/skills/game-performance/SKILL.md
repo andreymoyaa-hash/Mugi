@@ -31,6 +31,9 @@ El laboratorio redibuja la maqueta en un lienzo nuevo cada fotograma: correcto p
 - Chrome DevTools Performance
 - academia-2d/optimizacion/notas.md
 
+## Profundización (investigación del 26 de diciembre)
+- Spine: las claves de deformación guardan cada vértice por clave (40 claves × 100 vértices × 4 huesos = 16.000 posiciones): preferí huesos (consultada).
+
 ## Validación
 Perfil de 60 s en el teléfono.
 
@@ -39,3 +42,4 @@ No medí en un dispositivo real esta noche.
 
 ## Fuentes
 - PixiJS y Phaser docs (batching)
+- Esoteric Software, «Mesh weight workflows» (consultada)

@@ -32,6 +32,10 @@ Propuesta: precisión ≥ 90 % → pincelada cargada con brillo; 60–90 % → p
 ## Herramientas
 - academia-2d/investigacion/06-aprendizaje-japones.md (propuestas)
 
+## Profundización (investigación del 26 de diciembre)
+- Telegrafía legible como en los jefes de Cuphead: cada ataque tiene una anticipación propia y reconocible por silueta antes de que salga.
+- El castigo por error no debe ser perder: en Mugi, Sumi enseña de nuevo. Ofrecer modo de asistencia y dificultad elegible (Game Accessibility Guidelines).
+
 ## Validación
 Prueba con jugadores reales (pendiente).
 
@@ -40,3 +44,4 @@ Propuesta; no se modificó el sistema actual.
 
 ## Fuentes
 - mugi-demo/notas/decisiones-y-bloqueos.md
+- Game Accessibility Guidelines, nivel básico (consultada)

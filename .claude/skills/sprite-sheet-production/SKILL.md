@@ -40,6 +40,10 @@ for (let i = 0; i < meta.frameCount; i++) {
   const sy = meta.margin + Math.floor(i / meta.columns) * (meta.frameHeight + meta.spacing); }
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Aseprite exporta hoja + JSON con etiquetas por animación (tags) y duración por fotograma; ese JSON se puede traducir al formato del pack de Mugi.
+- Si una hoja se muestra con filtrado o mipmaps, dejá 1–2 px de extrusión; con vecino más cercano y escala entera suele bastar espaciado 0, como en el pack de Mugi.
+
 ## Validación
 Comparar el corte con los PNG sueltos (diferencia 0).
 
@@ -49,3 +53,4 @@ No empaqueta hojas: solo corta y valida.
 ## Fuentes
 - codeandweb.com tutoriales de PixiJS
 - pack de Mugi (manifest.json)
+- Game Developer, «Road to the IGF: Celeste» (Aseprite para el pixel art, consultada)

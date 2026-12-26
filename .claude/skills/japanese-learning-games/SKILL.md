@@ -38,6 +38,10 @@ const R = (t, S) => Math.pow(1 + FACTOR * t / S, DECAY); // DECAY = -0.5, FACTOR
 const interval = S / FACTOR * (Math.pow(0.9, 1 / DECAY) - 1); // días hasta R = 0,9
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- La repetición puede vivir dentro de la historia: un lugar pierde su tinta si no se vuelve, y un monstruo pide el kana que más se está olvidando (FSRS).
+- Escribir debe ser la acción que mueve la historia (principio de Celeste: la mecánica es la historia).
+
 ## Validación
 Pruebas del motor actual (`npm test`) sin cambios.
 
@@ -48,3 +52,4 @@ Propuestas sin implementar en la app.
 - Roediger y Karpicke (2006), efecto de la evaluación
 - Cepeda et al. (2006), efecto de espaciado
 - open-spaced-repetition (FSRS)
+- investigación 08 (narrativa)

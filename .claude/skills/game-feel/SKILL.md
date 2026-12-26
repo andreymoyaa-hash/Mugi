@@ -39,6 +39,12 @@ cam.x = MAX * s * noise(t * 20, 1); cam.y = MAX * s * noise(t * 20, 2); trauma =
 if (hitstop > 0) { hitstop -= realDt; worldDt = 0; }
 ```
 
+## Profundización (investigación del 26 de diciembre)
+- Hitstop según Masahiro Sakurai: se congelan atacante y golpeado; crece con el daño hasta un máximo; los proyectiles tienen menos; ambos vibran un poco, en horizontal si están en el suelo y en vertical en el aire (para no hundir los pies), y la vibración se apaga durante la pausa (consultada).
+- Celeste baja el tempo de la música para no estresar y la usa para reflejar el estado interno de la protagonista (consultada): el sonido también es game feel.
+- Temblor de cámara: modelo de trauma (0–1) que decae, con desplazamiento proporcional a trauma² y ruido suave en vez de azar puro (Squirrel Eiserloh, GDC 2016; la reseña de Game Developer no da los detalles: ver la charla).
+- Opción para apagar vibración y temblor (Game Accessibility Guidelines: toggles de vibración, evitar parpadeos).
+
 ## Validación
 Prueba de humo del experimento + capturas del antes/después.
 
@@ -48,3 +54,6 @@ Sin sonido; sin pruebas de mareo con personas.
 ## Fuentes
 - Jan Willem Nijman (Vlambeer), «The Art of Screenshake»
 - Squirrel Eiserloh, «Juicing Your Cameras With Math» (GDC 2016)
+- Source Gaming, «Thoughts on Hitstop», traducción de la columna de Sakurai en Famitsu n.º 490 (consultada)
+- Game Developer, «Video: Sprucing up cameras with math» (consultada)
+- Game Accessibility Guidelines (consultada)
