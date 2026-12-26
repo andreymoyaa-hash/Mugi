@@ -10,7 +10,7 @@ const [page, out, actionsFile] = process.argv.slice(2);
 fs.mkdirSync(out, { recursive: true });
 const html = fs.readFileSync(page, 'utf8'), dir = path.dirname(page);
 const errors = [];
-const dom = new JSDOM(html.replace(/<script src="[^"]+"><\/script>/g, ''), { pretendToBeVisual: true, runScripts: 'outside-only', url: 'file://' + path.resolve(page) });
+const dom = new JSDOM(html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, ''), { pretendToBeVisual: true, runScripts: 'outside-only', url: 'file://' + path.resolve(page) });
 const { window } = dom;
 window.addEventListener('error', e => errors.push(String(e.error || e.message)));
 window.alert = m => console.log('[alert]', m);
@@ -44,9 +44,10 @@ window.Image = class {
   _backing() { return this._im; }
 };
 
-const scripts = [...html.matchAll(/<script src="([^"]+)"><\/script>/g)].map(m => m[1]);
+// Scripts en orden: externos (src local) e internos.
+const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)].map(m => { const src = /src="([^"]+)"/.exec(m[1]); return src ? { name: src[1], code: fs.readFileSync(path.join(dir, src[1]), 'utf8') } : { name: 'inline', code: m[2] }; });
 for (const s of scripts) {
-  try { window.eval(fs.readFileSync(path.join(dir, s), 'utf8')); } catch (e) { errors.push(s + ': ' + e.stack); }
+  try { window.eval(s.code); } catch (e) { errors.push(s.name + ': ' + e.stack); }
 }
 const actions = actionsFile ? JSON.parse(fs.readFileSync(actionsFile, 'utf8')) : [];
 (async () => {
