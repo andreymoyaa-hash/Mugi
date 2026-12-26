@@ -32,5 +32,6 @@ Entorno: contenedor en la nube (Linux), clon de `andreymoyaa-hash/mugi`. La comp
 | 10:05 | Guion de prueba con jugadores, medición en el teléfono, experimento de luces | hecho |
 | 10:20 | Correcciones de la revisión automática del PR: pie sombreado partido en dos, onion skin con más capas que fotogramas, JSON inválido, fase negativa, parallax, desvío que decaía, fotogramas vacíos en Python; 11 pruebas | hecho |
 | 10:35 | Segunda tanda de la revisión: fotograma vacío con aviso en Studio, laboratorio y CLI; ángulo del pie sin saltos; 13 pruebas | hecho |
+| 17:05 | Prompts de fondos para ChatGPT y Gemini: estilo fijo, 26 lugares con capas, guía de cuotas y `preparar-fondo.py` (`prompts-fondos/`) | hecho |
 
 Las horas son del reloj del contenedor (UTC).

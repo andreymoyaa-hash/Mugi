@@ -1,3 +1,5 @@
+> Versión completa para los 26 lugares, con estilo fijo y capas: `academia-2d/prompts-fondos/`.
+
 # 05 · Fondo de estación en capas
 Estación: [nombre] · paleta: [colores] · momento del día: [hora].
 Generá **3 capas separadas** con fondo transparente para paralaje: lejana (cielo y montañas), media (edificios),

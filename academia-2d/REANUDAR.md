@@ -4,7 +4,8 @@
 2. Leer `academia-2d/CLAUDE.md`, luego `PROGRESO.md` y `PENDIENTES.md`.
 3. Primera tarea abierta: analizar los archivos reales en cuanto estén en el repositorio.
 4. Después, seguir `MAPA-DE-ESTUDIO.md` en orden (un tema por sesión) y cuidar la cuota con `USO-DE-CUOTAS.md`.
-5. Si sigue ChatGPT o Gemini: `relevo/README.md` y `relevo/prompts/00-retomar.md`.
+5. Fondos: los prompts para ChatGPT y Gemini están en `prompts-fondos/README.md`; lo que dibujen se prepara con `prompts-fondos/herramientas/preparar-fondo.py`.
+6. Si sigue ChatGPT o Gemini: `relevo/README.md` y `relevo/prompts/00-retomar.md`.
 
 ## Si llegaron las poses de Sumi y la caminata v14
 ```bash
