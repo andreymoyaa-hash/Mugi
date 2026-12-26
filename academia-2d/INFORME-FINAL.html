@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informe final · Academia 2D nocturna · Mugi</title>
+<style>
+  :root { --bg:#17151f; --panel:#221f2d; --line:#3a3550; --text:#ece9f5; --muted:#a49fb8; --accent:#b79fdc; --ok:#6fd3a0; --warn:#ffd27a; --bad:#ff8b7b; }
+  * { box-sizing:border-box; } body { margin:0; background:var(--bg); color:var(--text); font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  nav { position:sticky; top:0; background:#1d1a28ee; backdrop-filter:blur(6px); border-bottom:1px solid var(--line); padding:10px 20px; display:flex; gap:14px; flex-wrap:wrap; z-index:2; font-size:13px; }
+  nav a { color:var(--muted); text-decoration:none; } nav a:hover { color:var(--text); }
+  main { max-width:1100px; margin:0 auto; padding:20px; }
+  h1 { font-size:28px; margin:10px 0 4px; } h2 { font-size:20px; margin:34px 0 10px; border-bottom:1px solid var(--line); padding-bottom:6px; } h3 { font-size:16px; margin:16px 0 6px; }
+  .lead { font-size:17px; background:var(--panel); border-left:4px solid var(--accent); padding:12px 16px; border-radius:8px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:14px; }
+  .card b { display:block; font-size:22px; } .muted { color:var(--muted); } .ok { color:var(--ok); } .warn { color:var(--warn); } .bad { color:var(--bad); }
+  table { width:100%; border-collapse:collapse; font-size:14px; } td, th { text-align:left; border-bottom:1px solid var(--line); padding:6px 8px; vertical-align:top; } th { color:var(--muted); font-weight:500; }
+  img { max-width:100%; border-radius:8px; image-rendering:pixelated; background:#0f0e14; display:block; }
+  figure { margin:10px 0; } figcaption { color:var(--muted); font-size:13px; margin-top:4px; }
+  a.btn { display:inline-block; background:#2f2a40; border:1px solid var(--line); color:var(--text); padding:6px 12px; border-radius:8px; text-decoration:none; margin:3px 6px 3px 0; }
+  a.btn:hover { border-color:var(--accent); }
+  code { background:#0f0e14; padding:1px 5px; border-radius:4px; font-size:13px; }
+  .tag { font-size:11px; padding:1px 6px; border-radius:6px; border:1px solid var(--line); color:var(--muted); margin-left:6px; }
+</style>
+</head>
+<body>
+<nav>
+  <a href="#resumen">Resumen</a><a href="#verificado">Qué verifiqué</a><a href="#errores">Errores y soluciones</a>
+  <a href="#demo">Demo v02</a><a href="#herramientas">Herramientas</a><a href="#skills">Skills</a>
+  <a href="#investigacion">Investigación</a><a href="#arte">Arte que falta</a><a href="#limites">Limitaciones</a><a href="#seguir">Cómo seguir</a>
+</nav>
+<main>
+  <h1>Academia 2D nocturna</h1>
+  <p class="muted">Mugi Aprende Japonés · rama <code>claude/academia-2d-nocturna</code> · 26 de diciembre de 2026 · trabajo hecho en la nube</p>
+  <p class="lead">Buenos días, Andy. Terminé mi entrenamiento nocturno en desarrollo de videojuegos 2D. Estos son los resultados y esto es lo que ahora puedo demostrarte.</p>
+
+  <h2 id="resumen">Resumen</h2>
+  <div class="grid">
+    <div class="card"><b>10 / 10</b>pruebas del analizador: detecta los cinco defectos reportados sin falsos positivos</div>
+    <div class="card"><b>25</b>skills de Claude Code en <code>.claude/skills/</code>, con índice</div>
+    <div class="card"><b>4</b>páginas: Animation Studio, laboratorio v02, plataformas y game feel</div>
+    <div class="card"><b class="warn">Faltan</b>la caminata v14 de Mugi y las poses de Sumi: no están en GitHub</div>
+  </div>
+  <p>Sin las poses reales no pude hacer caminar a la Sumi definitiva. Construí lo necesario para hacerlo en cuanto estén: el analizador que encuentra cada problema, las correcciones que no redibujan, la demo que los muestra lado a lado y la guía para redibujar lo que no tenga arreglo.</p>
+
+  <h2 id="verificado">Qué verifiqué y cómo</h2>
+  <table>
+    <tr><th>Afirmación</th><th>Verificación</th></tr>
+    <tr><td>El analizador detecta misma pata, cabeza +6 %, 12 = 01, salto de enlace y alturas a mano</td><td class="ok">Pruebas automáticas</td></tr>
+    <tr><td>A 40 px/s, Mugi 8,8 fps y Sumi 11,7 fps (maquetas) para no patinar</td><td class="ok">Cálculo y medición del pie</td></tr>
+    <tr><td>Con la misma cadencia, el pie de Sumi se aleja ~11 px de su huella</td><td class="ok">Medición en el laboratorio</td></tr>
+    <tr><td>Mismo salto a 30, 60 y 144 Hz; coyote time y buffer funcionan</td><td class="ok">Prueba automática</td></tr>
+    <tr><td>La cabeza de Mugi varía ±2,7 % en el idle real</td><td class="ok">Analizador sobre los PNG del pack</td></tr>
+    <tr><td>El puntero de <code>sumi-writing.png</code> está en la mano izquierda</td><td>Visto en la imagen</td></tr>
+    <tr><td>Las páginas corren sin errores</td><td class="warn">jsdom + canvas en Node: no es un navegador real (no probé CSS ni tacto)</td></tr>
+    <tr><td>Las capturas se ven como se describe</td><td class="warn">Imágenes estáticas: no vi ninguna animación en tiempo real</td></tr>
+  </table>
+
+  <h2 id="errores">Errores detectados y soluciones</h2>
+  <h3>En el arte que sí está</h3>
+  <ul>
+    <li>Mugi (pack de ataques y expresiones): la cabeza «respira» ±2,7 % entre fotogramas y los pies cambian 1–2 px de fila. Normal en un idle; en una caminata se ve como cabeza que cambia de tamaño.</li>
+    <li>Sumi: la identidad pide el puntero en la mano derecha; la ilustración de la app lo tiene en la izquierda. Hay que elegir la referencia oficial antes de redibujar.</li>
+  </ul>
+  <h3>Sobre la caminata de Sumi (hipótesis con su prueba)</h3>
+  <table>
+    <tr><th>Hipótesis</th><th>¿Se arregla sin redibujar?</th></tr>
+    <tr><td>07–12 repiten la pierna adelantada de 01–06</td><td class="bad">No: redibujar la segunda mitad (espejar cambiaría los accesorios de mano)</td></tr>
+    <tr><td>Las dos piernas tienen el mismo color</td><td class="bad">No: pierna lejana 15–20 % más oscura</td></tr>
+    <tr><td>Alturas ajustadas a mano</td><td class="ok">Sí: Δy por fotograma</td></tr>
+    <tr><td>Cabeza que cambia de tamaño (≤ 6 %)</td><td class="ok">Sí: escala uniforme por fotograma</td></tr>
+    <tr><td>El 12 copia al 01</td><td class="warn">A veces: quitar el duplicado y ajustar tiempos</td></tr>
+    <tr><td>Ritmo distinto de la distancia recorrida</td><td class="ok">Sí: Sumi con más fps o fase por distancia</td></tr>
+  </table>
+  <p>Detalle completo: <a href="evaluaciones/diagnostico-mugi-sumi.md">evaluaciones/diagnostico-mugi-sumi.md</a>.</p>
+
+  <h2 id="demo">Demo v02: Mugi y Sumi caminan juntos</h2>
+  <p class="muted">Las figuras son <b>maquetas de blocking</b> dibujadas por código con las proporciones medidas en el arte de la app. No son arte final.</p>
+  <div class="grid">
+    <figure><img src="../pruebas/mugi-sumi-laboratorio-v02/capturas/lab-antes.webp" alt="Maqueta de Sumi con defectos"><figcaption>Antes: defectos reproducidos a propósito. El analizador marca alternancia, cabeza y suelo.</figcaption></figure>
+    <figure><img src="../pruebas/mugi-sumi-laboratorio-v02/capturas/lab-despues.webp" alt="Maqueta de Sumi corregida"><figcaption>Después: ciclo correcto, todas las comprobaciones en verde.</figcaption></figure>
+  </div>
+  <figure><img src="../pruebas/mugi-sumi-laboratorio-v02/capturas/mundo-distancia.webp" alt="Mugi y Sumi en la estación Asagao"><figcaption>Fase por distancia: los dos a la misma velocidad, Sumi con más pasos por segundo. Fondo: propuesta A de la estación Asagao.</figcaption></figure>
+  <p><a class="btn" href="../pruebas/mugi-sumi-laboratorio-v02/index.html">Abrir el laboratorio v02</a> En la sección 3 se cargan los PNG reales de Mugi v14 y de Sumi.</p>
+
+  <h2 id="herramientas">Herramientas</h2>
+  <div class="grid">
+    <figure><img src="evaluaciones/capturas-studio/studio-stageA-onion-overlay.webp" alt="Onion skin y superposición"><figcaption>Animation Studio: onion skin y superposición A/B.</figcaption></figure>
+    <figure><img src="evaluaciones/capturas-studio/studio-chart.webp" alt="Gráfico de análisis"><figcaption>Curvas por fotograma: cabeza, torso y cambio entre fotogramas.</figcaption></figure>
+  </div>
+  <p>
+    <a class="btn" href="herramientas/animation-studio/index.html">Animation Studio</a>
+    <a class="btn" href="experimentos/plataformas/index.html">Física de plataformas</a>
+    <a class="btn" href="experimentos/game-feel/index.html">Game feel y tinta</a>
+  </p>
+  <table>
+    <tr><td><code>herramientas/cli/analizar-carpeta.cjs</code></td><td>Informe de una carpeta de PNG y copias corregidas sin redibujar</td></tr>
+    <tr><td><code>herramientas/cli/guia-poses.cjs</code></td><td>Hoja de referencia y tabla numérica de 12 poses</td></tr>
+    <tr><td><code>herramientas/cli/smoke-ui.cjs</code></td><td>Prueba de una página HTML sin navegador</td></tr>
+    <tr><td><code>herramientas/test/analisis.test.cjs</code></td><td>Pruebas del analizador</td></tr>
+  </table>
+  <h3>Casos de prueba del maniquí</h3>
+  <figure><img src="evaluaciones/maniqui/sumi-defecto-misma-pata.png" alt="Defecto misma pata"><figcaption>Defecto «misma pata»: 07–12 repiten 01–06. Detectado.</figcaption></figure>
+  <figure><img src="evaluaciones/maniqui/mugi-maqueta-correcto.png" alt="Maqueta de Mugi"><figcaption>Maqueta de Mugi, 12 fotogramas, ciclo correcto.</figcaption></figure>
+
+  <h2 id="guia">Guía de dibujo de Sumi</h2>
+  <figure><img src="animacion/guia-sumi-caminata/hoja-referencia-sumi-12.png" alt="Hoja de referencia de 12 poses"><figcaption>Referencia de posición (no de estilo). Turquesa: pierna cercana. Naranja: lejana.</figcaption></figure>
+  <p><a class="btn" href="animacion/guia-sumi-caminata/GUIA.md">Abrir la guía y la plantilla para ChatGPT o Gemini</a></p>
+
+  <h2 id="skills">Skills creadas</h2>
+  <p>25 skills en <code>.claude/skills/</code>. Índice: <a href="INDICE-SKILLS.md">INDICE-SKILLS.md</a>.</p>
+  <p class="muted">P0: walk-cycle-animation, animation-quality-control, character-consistency, sprite-animation · P1: mugi-art-direction, sumi-art-direction, companion-ai · P2: sprite-sheet-production, game-debugging · P3: pixel-art-production, character-design, character-rigging, facial-animation, environment-art, parallax-backgrounds · P4: 2d-game-development, platformer-physics, combat-design, game-ui-design · P5: game-feel, magical-vfx, cinematic-direction · P6: japanese-learning-games, handwriting-recognition · P7: game-performance</p>
+
+  <h2 id="investigacion">Investigación y fuentes</h2>
+  <table>
+    <tr><td><a href="investigacion/01-animacion-y-caminata.md">01 Animación y caminata</a></td><td>Poses, fotogramas, fórmula zancada-velocidad, errores y cómo detectarlos</td></tr>
+    <tr><td><a href="investigacion/02-pixel-art-y-dibujo.md">02 Pixel art y dibujo</a></td><td>Paletas, clusters, antialias, chibi, arte generado → pixel art</td></tr>
+    <tr><td><a href="investigacion/03-programacion.md">03 Programación</a></td><td>Paso fijo, estados, colisiones, tolerancias de Celeste</td></tr>
+    <tr><td><a href="investigacion/04-game-feel-y-vfx.md">04 Game feel y VFX</a></td><td>Valores de partida y feedback según precisión</td></tr>
+    <tr><td><a href="investigacion/05-juegos-de-referencia.md">05 Juegos de referencia</a></td><td>Qué tomar de cada uno sin copiar</td></tr>
+    <tr><td><a href="investigacion/06-aprendizaje-japones.md">06 Aprender japonés jugando</a></td><td>Recuperación activa, FSRS y siete propuestas para el combate</td></tr>
+    <tr><td><a href="motores/comparacion.md">Motores</a></td><td>Canvas 2D, PixiJS, Phaser, Godot (sin migrar)</td></tr>
+  </table>
+  <p class="muted">Fuentes leídas esta noche: Glenn Fiedler («Fix Your Timestep!»), Maddy Thorson («Celeste & Forgiveness»), Monmouth University y ACM SIGGRAPH sobre caminatas, Wikipedia («Walk cycle»), 80.lv sobre Dead Cells, resumen de FSRS. Las demás son referencias clásicas citadas como tales.</p>
+
+  <h2 id="arte">Arte que necesitamos dibujar o decidir</h2>
+  <ol>
+    <li>Referencia oficial de la mano del puntero de Sumi.</li>
+    <li>Poses 07–12 de Sumi (o las 12) con la otra pierna adelante y la pierna lejana más oscura.</li>
+    <li>Idle de Sumi (4–6 fotogramas) y transición idle → caminata (2–3).</li>
+    <li>Opcional: capas de Sumi (cola, haori, libro, puntero).</li>
+    <li>Subir la caminata v14 de Mugi al repositorio (no hay que dibujarla).</li>
+  </ol>
+
+  <h2 id="limites">Limitaciones</h2>
+  <ul>
+    <li>Sin navegador real (no se pudo descargar Chromium), sin Graphify y sin generador de imágenes gratuito adecuado.</li>
+    <li>Umbrales del analizador calibrados con maquetas; revisarlos con animaciones reales.</li>
+    <li>El patinaje no se puede medir si los pies se superponen en casi todos los fotogramas: ahí la revisión es visual.</li>
+    <li>No se modificó la app principal ni <code>main</code>.</li>
+  </ul>
+
+  <h2 id="seguir">Cómo seguir</h2>
+  <ol>
+    <li>Subir los archivos de Sumi y v14, y correr el analizador (pasos en <a href="REANUDAR.md">REANUDAR.md</a>).</li>
+    <li>Redibujar solo lo que el informe marque, una pose por pedido con la guía.</li>
+    <li>Cuando Sumi esté lista: integrar en el juego la animación por distancia (decisión tuya).</li>
+  </ol>
+</main>
+</body>
+</html>

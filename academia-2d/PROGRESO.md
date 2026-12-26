@@ -15,3 +15,13 @@ Entorno: contenedor en la nube (Linux), clon de `andreymoyaa-hash/mugi`. La comp
   lógica en Node y con imágenes renderizadas, no con un navegador real.
 - **Graphify no está instalado** en este entorno. Uso búsquedas puntuales (`git ls-tree`, `grep`).
 - **Sin generador de imágenes gratuito** adecuado. No uso servicios de pago.
+| 08:40 | Guía de caminata (investigación 01) y analizador de ciclos con maniquí de laboratorio | hecho |
+| 08:44 | Animation Studio y prueba de humo sin navegador (jsdom + canvas) | hecho |
+| 08:46 | Laboratorio v02: antes/después, caminata conjunta, carga de PNG reales | hecho |
+| 08:50 | Analizador probado con el arte real de Mugi; CLI de carpetas; 10 pruebas | hecho |
+| 08:52 | Diagnóstico Mugi/Sumi y guía de dibujo de 12 poses | hecho |
+| 08:55 | 25 skills en `.claude/skills/` con índice y generador | hecho |
+| 08:58 | Experimentos de plataformas y game feel; investigación 02–06; motores | hecho |
+| 09:00 | CLAUDE.md, índices, informes finales y Pull Request | en curso |
+
+Las horas son del reloj del contenedor (UTC).

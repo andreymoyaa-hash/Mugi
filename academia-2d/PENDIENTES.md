@@ -32,5 +32,22 @@ Subir a la rama `claude/academia-2d-nocturna` (o a cualquier rama) estas carpeta
 Después: copiar los PNG a `pruebas/mugi-sumi-laboratorio-v02/entrada/mugi/` y `.../entrada/sumi/`
 y correr `python3 academia-2d/herramientas/analizar_ciclo.py` (ver `REANUDAR.md`).
 
+## Arte que hace falta dibujar o decidir
+
+1. **Decidir la referencia oficial de la mano del puntero.** La identidad pedida dice mano derecha;
+   `sumi-writing.png` lo muestra en la izquierda.
+2. **Poses 07–12 de Sumi** (o las 12) con la otra pierna adelante, siguiendo
+   `animacion/guia-sumi-caminata/GUIA.md`. Pierna lejana 15–20 % más oscura.
+3. **Idle de Sumi** (4–6 fotogramas) y **transición idle → caminata** (2–3 fotogramas).
+4. Opcional: capas separadas de Sumi (cola, haori, libro, puntero) para movimiento secundario.
+5. Mugi v14: no hay que dibujar nada, solo subir la caminata al repositorio.
+
 ## Tareas abiertas
-- (se completa durante la sesión)
+- [ ] Correr `analizar-carpeta.cjs` con la caminata v14 de Mugi y las 12 poses de Sumi y completar el
+      diagnóstico (`evaluaciones/diagnostico-mugi-sumi.md`, sección de hipótesis).
+- [ ] Revisar el Animation Studio y el laboratorio v02 en un navegador real (acá solo se probó con jsdom).
+- [ ] Calibrar los umbrales del analizador con animaciones reales (hoy calibrados con maquetas).
+- [ ] Medir rendimiento en el teléfono Android.
+- [ ] Decidir si se integra la elección de kana por FSRS en el combate (propuesta, sin tocar la app).
+- [ ] Las páginas HTML no se ven renderizadas en GitHub: abrirlas después de `git pull` (doble clic)
+      o con `npx serve` en la raíz del repositorio.

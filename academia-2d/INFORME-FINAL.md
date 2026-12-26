@@ -1,0 +1,87 @@
+# Informe final · Academia 2D nocturna
+
+Rama `claude/academia-2d-nocturna` · 26 de diciembre de 2026 · trabajo hecho en la nube.
+Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (abrirla después de `git pull`).
+
+> Buenos días, Andy. Terminé mi entrenamiento nocturno en desarrollo de videojuegos 2D. Estos son los
+> resultados y esto es lo que ahora puedo demostrarte.
+
+## Resumen
+
+- **No estaban** en GitHub la caminata v14 de Mugi ni las poses de Sumi (`sumi_caminata_12_v01`,
+  `sumi_capas_v04`, etc.). Las busqué en todas las ramas y en la carpeta compartida. Sin ellas no
+  pude hacer caminar a la Sumi real: construí todo lo necesario para hacerlo en cuanto estén.
+- Construí un **analizador de ciclos** que detecta los cinco defectos reportados (misma pata dos
+  veces, cabeza que cambia, enlace 12→01, alturas a mano, patinaje). Lo probé con un maniquí de
+  laboratorio que tiene esos defectos a propósito: 10 de 10 pruebas pasan.
+- **Animation Studio**: visor de sprites con onion skin, comparación A/B, superposición, avance en
+  el mundo para ver patinaje, paletas, semitransparencias, costuras e informes JSON/Markdown.
+- **Laboratorio v02** (`pruebas/mugi-sumi-laboratorio-v02/`): antes/después, Mugi y Sumi caminando
+  juntos en la estación Asagao con cuatro modos de avance, y carga de los PNG reales.
+- **Guía de dibujo** de las 12 poses de Sumi con hoja de referencia y plantilla para ChatGPT o Gemini.
+- **25 skills** de Claude Code en `.claude/skills/` con índice.
+- Investigación con fuentes (animación, pixel art, programación, game feel, referencias, japonés),
+  experimentos de **física de plataformas** y de **game feel**.
+
+## Qué verifiqué y cómo
+
+| Afirmación | Cómo la verifiqué |
+| --- | --- |
+| El analizador detecta cada defecto y no da falsos positivos en ciclos correctos | Pruebas automáticas (`test/analisis.test.cjs`) |
+| A 40 px/s Mugi necesita 8,8 fps y Sumi 11,7 fps (maquetas) para no patinar | Cálculo + medición del pie en el laboratorio |
+| Con la misma cadencia, el pie de Sumi se aleja ~11 px de su huella | Medición en el laboratorio (modo «misma cadencia») |
+| El salto es idéntico a 30, 60 y 144 Hz | Prueba automática del experimento de plataformas |
+| La cabeza de Mugi varía ±2,7 % en el idle real | Analizador sobre los PNG del pack |
+| El puntero de `sumi-writing.png` está en la mano izquierda | Lo vi en la imagen |
+| Las páginas corren sin errores | jsdom + canvas en Node. **No es un navegador real**: no comprobé el diseño CSS ni el tacto |
+| Las hojas de contacto y capturas se ven como se describe | Miré las imágenes renderizadas (estáticas). **No vi ninguna animación en tiempo real** |
+
+## Errores detectados en nuestras animaciones
+
+- En el arte real de Mugi: la cabeza «respira» ±2,7 % entre fotogramas y los pies cambian 1–2 px de
+  fila. En idle pasa; en una caminata se nota.
+- La identidad pedida pone el puntero de Sumi en la mano derecha; la ilustración de la app lo tiene
+  en la izquierda. Hay que elegir la referencia oficial.
+- Sobre las poses de Sumi: ocho hipótesis ordenadas, cada una con la prueba que la confirma
+  (`evaluaciones/diagnostico-mugi-sumi.md`). La de mayor peso coincide con el diagnóstico previo
+  (07–12 sin alternancia), pero no la di por cierta sin ver las poses.
+
+## Soluciones encontradas
+
+- La alternancia **no se arregla** moviendo ni espejando fotogramas (los accesorios cambiarían de
+  mano): hay que redibujar la segunda mitad con la otra pierna adelante.
+- Alturas, deriva de escala ≤ 6 % y enlace duplicado sí se corrigen **sin redibujar**
+  (`analizar-carpeta.cjs --corregir`).
+- Pierna lejana 15–20 % más oscura para que se lea cuál va adelante.
+- Sumi debe tener **más cadencia** que Mugi, o mejor, avanzar la animación por distancia recorrida.
+
+## Herramientas y demos
+
+| Qué | Dónde |
+| --- | --- |
+| Animation Studio | `academia-2d/herramientas/animation-studio/index.html` |
+| Laboratorio v02 | `pruebas/mugi-sumi-laboratorio-v02/index.html` |
+| Física de plataformas | `academia-2d/experimentos/plataformas/index.html` |
+| Game feel y tinta | `academia-2d/experimentos/game-feel/index.html` |
+| CLI de análisis | `academia-2d/herramientas/cli/analizar-carpeta.cjs` |
+| Guía de dibujo de Sumi | `academia-2d/animacion/guia-sumi-caminata/GUIA.md` |
+
+## Recursos que necesitamos dibujar
+
+1. Poses 07–12 de Sumi (o las 12) según la guía. 2. Idle de Sumi y transición a caminata.
+3. Opcional: capas de Sumi para cola, haori, libro y puntero. 4. Subir la caminata v14 de Mugi.
+
+## Limitaciones
+
+- Sin navegador real, sin Graphify, sin generador de imágenes gratuito adecuado.
+- Las figuras del laboratorio son **maquetas de blocking**, no ilustraciones.
+- Umbrales del analizador calibrados con maquetas; hay que revisarlos con animaciones reales.
+- El patinaje no se puede medir cuando los pies se superponen en casi todos los fotogramas.
+
+## Recomendaciones para seguir
+
+1. Subir los archivos de Sumi y v14 y correr el analizador (15 minutos, ver `REANUDAR.md`).
+2. Redibujar solo lo que el informe marque, una pose por pedido con la guía.
+3. Integrar en el juego la fase por distancia para Sumi (no se tocó la app).
+4. Seguir con Canvas 2D; considerar PixiJS si los efectos crecen.
+5. Probar escritura con personas reales antes de seguir aflojando el reconocedor.
