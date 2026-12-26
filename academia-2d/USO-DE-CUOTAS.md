@@ -25,7 +25,7 @@ Fuentes: [Usage limit best practices](https://support.claude.com/en/articles/979
     los últimos turnos no sirvieron (no cuesta).
   - **CLAUDE.md corto**: se carga en cada pedido. Lo específico de una tarea va en **skills**, que se cargan
     solo cuando hacen falta. (Esto ya está aplicado en el repositorio: `academia-2d/CLAUDE.md` es breve y
-    las 32 skills están en `.claude/skills/`.)
+    las 34 skills están en `.claude/skills/`.)
   - Mencionar el archivo con `@` en vez de pedir que lo busque.
   - Salidas de comandos cortas (`tail`, modos silenciosos).
   - Elegir el modelo y el esfuerzo **al empezar**: cambiarlos a mitad de la conversación rompe la caché.

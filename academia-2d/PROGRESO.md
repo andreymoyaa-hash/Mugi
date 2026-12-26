@@ -28,5 +28,6 @@ Entorno: contenedor en la nube (Linux), clon de `andreymoyaa-hash/mugi`. La comp
 | 09:12 | Vara de calidad (Celeste, Cuphead, Octopath), narrativa, 29 skills profundizadas, skills para ChatGPT y Gemini | hecho |
 | 09:25 | Diseño de juego, didáctica, producción y pruebas; 32 skills | hecho |
 | 09:35 | Relevo completo (prompt maestro y 8 prompts), necesidades, guía de cuotas, mapa de estudio | hecho |
+| 09:55 | Prototipo de repaso FSRS, accesibilidad, sonido y registro de licencias; 34 skills | hecho |
 
 Las horas son del reloj del contenedor (UTC).

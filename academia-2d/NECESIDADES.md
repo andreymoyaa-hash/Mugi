@@ -18,10 +18,10 @@ Solo es una lista: no se instaló ni se contrató nada en la cuenta de Andy. Pre
 
 ## Skills (ya en el repositorio)
 
-32 skills en `.claude/skills/` (índice: `INDICE-SKILLS.md`), y la misma información para ChatGPT y
+34 skills en `.claude/skills/` (índice: `INDICE-SKILLS.md`), y la misma información para ChatGPT y
 Gemini en `relevo/skills/`. Las clave: `walk-cycle-animation`, `animation-quality-control`,
 `quality-bar`, `sumi-art-direction`, `mugi-art-direction`, `game-narrative`, `dialogue-writing`,
-`ai-team-handoff`, `game-design-loops`, `learning-design`, `production-playtesting`.
+`ai-team-handoff`, `game-design-loops`, `learning-design`, `production-playtesting`, `game-accessibility`, `game-audio`.
 
 ## Software
 

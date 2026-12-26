@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repaso espaciado de kana (experimento)</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:720px;margin:24px auto;padding:0 16px;color:#222;background:#faf7f0}
+.kana{font-size:96px;text-align:center;margin:12px 0}
+button{font-size:16px;padding:10px 14px;margin:4px;border-radius:8px;border:1px solid #999;background:#fff;cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid #ddd;padding:4px;text-align:left}
+.muted{color:#666;font-size:14px}
+</style></head><body>
+<h1>Repaso espaciado de kana</h1>
+<p class="muted">Experimento: qué kana traería el próximo monstruo. Simulá cómo te fue al escribirlo y avanzá los días.</p>
+<div class="kana" id="kana">あ</div>
+<p id="motivo" class="muted" style="text-align:center"></p>
+<div style="text-align:center">
+  <button data-g="1">No lo escribí</button><button data-g="2">Con pista</button>
+  <button data-g="3">Bien</button><button data-g="4">Rápido y perfecto</button>
+</div>
+<p style="text-align:center"><button id="dia">Pasar un día</button> <span id="hoy" class="muted"></span></p>
+<table><thead><tr><th>Kana</th><th>Recuerdo hoy</th><th>Estabilidad (días)</th><th>Vuelve en</th></tr></thead><tbody id="tabla"></tbody></table>
+<script src="fsrs.js"></script>
+<script>
+const KANA=['あ','い','う','え','お','か','き','く','け','こ'];
+let mazo=KANA.map(kana=>({kana})), ahora=Date.UTC(2026,11,26), dia=0, nuevosHoy=0, actual=null;
+const $=id=>document.getElementById(id), D=MugiRepaso.DIA;
+function siguiente(){
+  actual=MugiRepaso.elegir(mazo,ahora,{nuevosHoy});
+  $('kana').textContent=actual?actual.kana:'—';
+  $('motivo').textContent=actual?({vencido:'Toca repasarlo hoy',nuevo:'Kana nuevo',practica:'Práctica libre: el que más se te está olvidando'})[actual.motivo]:'';
+  $('hoy').textContent='Día '+dia;
+  $('tabla').innerHTML=mazo.filter(k=>k.repasos).map(k=>{
+    const r=MugiRepaso.recuerdo((ahora-k.ultimo)/D,k.S);
+    return `<tr><td>${k.kana}</td><td>${Math.round(r*100)} %</td><td>${k.S.toFixed(1)}</td><td>${Math.max(0,Math.round((k.vence-ahora)/D))} días</td></tr>`}).join('');
+}
+document.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{
+  if(!actual)return; const i=mazo.findIndex(k=>k.kana===actual.kana);
+  if(!mazo[i].repasos)nuevosHoy++;
+  mazo[i]=MugiRepaso.repasar(mazo[i],+b.dataset.g,ahora); siguiente();});
+$('dia').onclick=()=>{ahora+=D;dia++;nuevosHoy=0;siguiente();};
+siguiente();
+</script></body></html>

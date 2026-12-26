@@ -21,8 +21,9 @@ Luego completar la tabla de hipótesis de `evaluaciones/diagnostico-mugi-sumi.md
 ```bash
 node --test test/analisis.test.cjs          # 10 pruebas del analizador
 node ../experimentos/plataformas/prueba.cjs # física a 30/60/144 Hz
+node ../experimentos/repaso-fsrs/prueba.cjs  # repaso espaciado (7 comprobaciones)
 ./regenerar.sh                              # regenera evaluaciones, guía y capturas
-python3 ../skills/generar_skills.py         # desde la raíz: regenera las 32 skills
+python3 ../skills/generar_skills.py         # desde la raíz: regenera las 34 skills
 ```
 
 ## Mapa de estudio (resumen; detalle en MAPA-DE-ESTUDIO.md)

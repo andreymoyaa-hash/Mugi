@@ -77,3 +77,25 @@ ejemplo='Prueba 1 de Asagao: 4 personas; 3 no entendieron que la foto era la pue
 herr=['investigacion/11-produccion-y-pruebas.md', 'Botón «Copiar mis trazos» de la app'],
 fuentes=['Games User Research, Five essential playtests (consultada)'],
 codigo='—', valid='Notas de cada prueba en el repositorio.', limites='Las pruebas con personas las organiza Andy; Claude prepara el guion y analiza las notas.')
+
+S['game-accessibility'] = dict(
+desc='Revisar y diseñar la accesibilidad de Mugi con las pautas básicas de Game Accessibility Guidelines, más lo propio de un juego de escritura (zurdos, motricidad fina, daltonismo, movimiento).',
+cuando='Al crear o cambiar una pantalla, un control, un efecto visual, un sonido con información o un texto.',
+pasos=['Abrí la tabla de `investigacion/12-accesibilidad.md` y marcá cada pauta que toca el cambio.', 'Ninguna información solo por color ni solo por sonido: agregá forma, texto o ícono.', 'Botones táctiles grandes y separados; nada de combinaciones de botones.', 'Texto al ritmo del jugador; sin tiempo límite obligatorio.', 'Respetá `prefers-reduced-motion`: sin temblor ni destellos cuando está activo.', 'Opción para zurdos en la interfaz de escritura.', 'Guardá los ajustes y explicalos en pantalla.'],
+errores=['Feedback del trazo solo en rojo y verde', 'Destellos sin opción para apagarlos', 'Sonido del kana sin versión visible'],
+criterios=['Cada pauta básica tiene estado (visto, a revisar, pendiente)', 'El juego se puede jugar sin sonido y sin distinguir colores'],
+ejemplo='Trazo que falta: borde punteado y número, además del color.',
+herr=['investigacion/12-accesibilidad.md', 'experimentos/game-feel (opción de reducir movimiento)'],
+fuentes=['Game Accessibility Guidelines, pautas básicas (consultada)', 'Xbox Accessibility Guidelines'],
+codigo='—', valid='Revisión con la tabla y prueba con jugadores que usen lector de pantalla, zurdos y daltónicos.', limites='Sin navegador real esta noche: el estado «visto» sale del código, no de una prueba de uso.')
+
+S['game-audio'] = dict(
+desc='Planificar y conseguir sonido y música para Mugi con licencias seguras (CC0, CC BY), feedback sonoro sin castigo y tres canales de volumen.',
+cuando='Al agregar cualquier sonido, música o voz, o al revisar el game feel de una acción.',
+pasos=['Buscá el momento en la tabla de `investigacion/13-sonido.md`.', 'Conseguí el sonido en Kenney (CC0), Freesound (solo CC0 o CC BY si el juego se vende) o generalo con jsfxr.', 'Anotalo en `referencias/LICENCIAS.md` antes de usarlo.', 'Normalizá el volumen, exportá a OGG u Opus y variá un poco el tono de los sonidos repetidos.', 'Sincronizá los pasos con el fotograma de contacto del pie.', 'Comprobá que ninguna información importante quede solo en el sonido.'],
+errores=['Usar sonidos CC BY-NC en un juego que se vende', 'Buzzer de error que castiga', 'Pasos desincronizados con la animación'],
+criterios=['Cada sonido tiene su licencia registrada', 'Efectos, voz y música tienen volumen propio'],
+ejemplo='Kana completo: acorde corto de Kenney (CC0) + voz grabada del kana, registrados en LICENCIAS.md.',
+herr=['investigacion/13-sonido.md', 'referencias/LICENCIAS.md', 'Audacity', 'jsfxr'],
+fuentes=['kenney.nl/support (consultada)', 'freesound.org/help/faq (consultada)'],
+codigo='—', valid='Escucha en el teléfono con y sin auriculares; revisión del registro de licencias.', limites='La voz japonesa necesita una persona nativa o una revisión por alguien que hable japonés.')

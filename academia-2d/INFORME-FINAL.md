@@ -19,11 +19,12 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
 - **Laboratorio v02** (`pruebas/mugi-sumi-laboratorio-v02/`): antes/después, Mugi y Sumi caminando
   juntos en la estación Asagao con cuatro modos de avance, y carga de los PNG reales.
 - **Guía de dibujo** de las 12 poses de Sumi con hoja de referencia y plantilla para ChatGPT o Gemini.
-- **32 skills** de Claude Code en `.claude/skills/` con índice, y las mismas en formato portátil para
+- **34 skills** de Claude Code en `.claude/skills/` con índice, y las mismas en formato portátil para
   ChatGPT y Gemini (`relevo/skills/`).
-- Investigación con fuentes en 11 documentos: animación, pixel art, programación, game feel, referencias,
+- Investigación con fuentes en 13 documentos: animación, pixel art, programación, game feel, referencias,
   japonés, **vara de calidad** (Celeste, Cuphead, Octopath), **narrativa**, **diseño de juego**, **didáctica**
-  y **producción con pruebas de jugadores**. Experimentos de **física de plataformas** y de **game feel**.
+  **producción con pruebas de jugadores**, **accesibilidad** y **sonido con licencias seguras**. Prototipo de
+  **repaso espaciado (FSRS)** que elige el kana del monstruo, con 7 comprobaciones que pasan. Experimentos de **física de plataformas** y de **game feel**.
 - **Narrativa**: canon de lo ya decidido y guía para escribir la historia juntos.
 - **Relevo**: prompt maestro y 8 prompts listos para que ChatGPT y Gemini sigan si Claude se queda sin cuota.
 - **Lo que vamos a necesitar** (plugins, skills, software, conectores y quién hace qué), **cómo rendir las
@@ -79,7 +80,7 @@ Lista completa en [`NECESIDADES.md`](NECESIDADES.md). No instalé ni contraté n
 - **Plugins y conectores**: GitHub y Vercel (ya conectados), Context7 (documentación), Figma (hojas de
   modelo y maquetas), Claude in Chrome (probar demos en un navegador real), Remote Control (analizar la carpeta
   compartida en tu PC), Remotion (tráiler, más adelante). Unity y Meshy no hacen falta.
-- **Skills**: las 32 del repositorio.
+- **Skills**: las 34 del repositorio.
 - **Software gratis**: Krita, Pixelorama, LibreSprite, Piskel, Tiled, DragonBones, Audacity, jsfxr, Node y
   Python. **De pago y opcional**: Aseprite (US$19,99) y Spine Professional (US$379), precios vistos hoy.
 - **Equipo**: Andy decide historia, arte y prioridades, y hace el merge. **Claude hace la mayor parte**: código,
