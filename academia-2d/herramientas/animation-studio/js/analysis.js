@@ -92,9 +92,10 @@
     const ls = px.map(p => p.l).sort((a, b) => a - b), cut = ls[Math.floor(ls.length * 0.2)];
     const body = px.filter(p => p.l > cut); if (body.length < 8) return null;
     let c1 = Math.min(...body.map(p => p.l)), c2 = Math.max(...body.map(p => p.l));
-    // La pierna lejana va 15–20 % más oscura (≈ 25 de luminancia); un pie solo con sombreado suave
-    // no debe partirse en dos pies falsos.
-    if (c2 - c1 < 15) return null;
+    // La guía pide la pierna lejana 15–20 % más oscura. Se exige al menos un 10 % de diferencia relativa:
+    // así un pie solo con sombreado suave no se parte en dos, y dos pies superpuestos con poco contraste sí.
+    const contraste = (a, b) => Math.abs(a - b) / Math.max(1, a, b);
+    if (contraste(c1, c2) < 0.1) return null;
     for (let it = 0; it < 8; it++) {
       let s1 = 0, n1 = 0, s2 = 0, n2 = 0;
       for (const p of body) { if (Math.abs(p.l - c1) <= Math.abs(p.l - c2)) { s1 += p.l; n1++; } else { s2 += p.l; n2++; } }
@@ -109,7 +110,7 @@
         width: Math.max(...xs) - Math.min(...xs) + 1, lum: g.reduce((s, p) => s + p.l, 0) / g.length, rgb, split: true };
     });
     if (Math.abs(out[0].x - out[1].x) < Math.max(3, 0.2 * (blob.xMax - blob.xMin + 1))) return null;
-    if (Math.abs(out[0].lum - out[1].lum) < 15) return null;
+    if (contraste(out[0].lum, out[1].lum) < 0.1) return null;
     return out;
   }
 

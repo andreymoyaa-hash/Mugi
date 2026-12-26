@@ -48,3 +48,12 @@ test('el ángulo del pie no salta al despegar ni al apoyar', () => {
     assert.ok(Math.abs(R.footAt(p, 1 - e).ang - R.footAt(p, e).ang) < 0.01, k + ' contacto');
   }
 });
+test('dos pies superpuestos con la pierna lejana apenas más oscura (14 %) sí se separan', () => {
+  const c = createCanvas(120, 120), x = c.getContext('2d');
+  x.fillStyle = '#7d8fa3'; x.fillRect(50, 20, 20, 80);           // cuerpo
+  x.fillStyle = 'rgb(30,30,30)'; x.fillRect(32, 98, 52, 16);      // contorno
+  x.fillStyle = 'rgb(86,86,86)'; x.fillRect(34, 100, 22, 12);    // pie lejano (14 % más oscuro, poco contraste)
+  x.fillStyle = 'rgb(100,100,100)'; x.fillRect(56, 100, 26, 12);  // pie cercano, pegado al otro
+  const m = A.frameMetrics(x.getImageData(0, 0, 120, 120));
+  assert.strictEqual(m.feet.length, 2, 'encontró ' + m.feet.length);
+});
