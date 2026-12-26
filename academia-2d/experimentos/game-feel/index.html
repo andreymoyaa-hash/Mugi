@@ -1,0 +1,56 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Experimento: game feel y efectos de tinta</title>
+<style>body{margin:0;background:#17151f;color:#ece9f5;font:14px system-ui;padding:14px}canvas{image-rendering:pixelated;width:min(960px,100%);border-radius:8px;background:#0f0e14}
+label{margin-right:10px;white-space:nowrap}button{background:#2f2a40;color:#fff;border:1px solid #3a3550;border-radius:6px;padding:6px 12px;font:inherit}</style></head><body>
+<h1 style="font-size:18px">Game feel: el mismo golpe con y sin cada técnica</h1>
+<p>Activá y desactivá cada técnica y golpeá. La precisión simula qué tan bien se escribió el kana. Con «Reducir movimiento» no hay temblor ni empuje de cámara.</p>
+<div><label><input type="checkbox" id="hitstop" checked> Hitstop</label><label><input type="checkbox" id="shake" checked> Temblor (trauma²)</label>
+<label><input type="checkbox" id="punch" checked> Empuje de cámara</label><label><input type="checkbox" id="squash" checked> Squash del enemigo</label>
+<label><input type="checkbox" id="parts" checked> Salpicadura de tinta</label><label><input type="checkbox" id="flash" checked> Destello</label><label><input type="checkbox" id="ring" checked> Onda expansiva</label>
+<label><input type="checkbox" id="reduce"> Reducir movimiento</label></div>
+<p><label>Precisión del trazo <input type="range" id="acc" min="40" max="100" value="92"> <span id="accOut"></span></label>
+<button id="hit">Golpear (Espacio)</button> <button id="reset">Reiniciar enemigo</button></p>
+<canvas id="c" width="480" height="270"></canvas>
+<p id="log" style="color:#a49fb8"></p>
+<script src="../../herramientas/animation-studio/js/rig.js"></script>
+<script>
+const $=s=>document.querySelector(s),c=$('#c'),x=c.getContext('2d');x.imageSmoothingEnabled=false;
+const mugi=Object.assign({},MugiRig.PRESETS.mugi,{H:70});
+const S={t:0,trauma:0,hitstop:0,punch:0,proj:null,parts:[],rings:[],flash:0,enemy:{hp:3,sq:0,dissolve:0,x:360},hits:0};
+const pool=[];function part(){return pool.pop()||{};}
+function noise(t,s){return Math.sin(t*1.7+s*13)*0.6+Math.sin(t*3.1+s*7)*0.4;}
+function fire(){if(S.proj||S.enemy.hp<=0)return;S.proj={x:150,y:170,vx:420};}
+function impact(){const a=+$('#acc').value/100,q=a>=0.9?1:a>=0.6?0.6:0.3,red=$('#reduce').checked;
+ S.enemy.hp-=1;S.hits++;
+ if($('#hitstop').checked)S.hitstop=0.03+0.07*q;
+ if($('#shake').checked&&!red)S.trauma=Math.min(1,S.trauma+0.35+0.4*q);
+ if($('#punch').checked&&!red)S.punch=6*q;
+ if($('#squash').checked)S.enemy.sq=1;
+ if($('#flash').checked)S.flash=0.12*q+0.04;
+ if($('#ring').checked)S.rings.push({r:6,a:1,q});
+ if($('#parts').checked)for(let i=0;i<Math.round(10+24*q);i++){const p=part(),ang=Math.PI*(0.6+Math.random()*0.8)+Math.PI;Object.assign(p,{x:S.enemy.x-20,y:165,vx:Math.cos(ang)*(-80-200*Math.random()*q),vy:Math.sin(ang)*(60+180*Math.random()),life:0.5+Math.random()*0.4,r:1+Math.random()*2.5*q});S.parts.push(p);}
+ $('#log').textContent=`Golpe ${S.hits}: precisión ${Math.round(a*100)} % → ${q===1?'golpe cargado':q>0.5?'golpe normal':'golpe débil (Sumi mostraría el trazo)'} · hitstop ${(S.hitstop*1000|0)} ms`;}
+function update(dt){S.t+=dt;if(S.hitstop>0){S.hitstop-=dt;return;}
+ if(S.proj){S.proj.x+=S.proj.vx*dt;if(S.proj.x>=S.enemy.x-24){S.proj=null;impact();}}
+ S.trauma=Math.max(0,S.trauma-1.6*dt);S.punch*=Math.pow(0.0005,dt);S.flash=Math.max(0,S.flash-dt);S.enemy.sq=Math.max(0,S.enemy.sq-dt*5);
+ if(S.enemy.hp<=0)S.enemy.dissolve=Math.min(1,S.enemy.dissolve+dt*1.2);
+ for(let i=S.parts.length-1;i>=0;i--){const p=S.parts[i];p.vy+=500*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt;if(p.life<=0||p.y>205){pool.push(S.parts.splice(i,1)[0]);}}
+ S.rings.forEach(r=>{r.r+=160*dt;r.a-=dt*2.5;});S.rings=S.rings.filter(r=>r.a>0);}
+function draw(){const s=S.trauma*S.trauma,ox=Math.round(10*s*noise(S.t*25,1)+S.punch),oy=Math.round(6*s*noise(S.t*25,2));
+ x.setTransform(1,0,0,1,0,0);x.fillStyle='#ece4d3';x.fillRect(0,0,480,270);x.fillStyle='#cfc6b0';x.fillRect(0,206,480,64);
+ x.save();x.translate(ox,oy);
+ MugiRig.draw(x,mugi,MugiRig.pose(mugi,0.33,{}),110,206);
+ const e=S.enemy;if(e.dissolve<1){x.save();x.translate(e.x,206);const k=e.sq;x.scale(1+0.25*k,1-0.2*k);
+  // Borrón: mancha de tinta original; la disolución recorta círculos según un ruido fijo
+  for(let i=0;i<40;i++){const a=i/40*6.283,rr=30+6*Math.sin(i*2.3);const px=Math.cos(a)*rr*0.9,py=-30+Math.sin(a)*rr*0.8;if((Math.sin(i*12.9898)*43758.5453%1+1)%1<e.dissolve)continue;x.fillStyle='#2b2633';x.beginPath();x.arc(px,py,11,0,6.283);x.fill();}
+  if(e.dissolve===0){x.fillStyle='#fff';x.fillRect(-12,-38,6,6);x.fillRect(6,-38,6,6);x.fillStyle='#000';x.fillRect(-10,-36,3,3);x.fillRect(8,-36,3,3);}x.restore();}
+ if(S.proj){x.fillStyle='#3b3646';x.beginPath();x.ellipse(S.proj.x,S.proj.y,14,6,0,0,6.283);x.fill();x.fillStyle='#3b364688';x.fillRect(S.proj.x-40,S.proj.y-3,30,6);}
+ S.parts.forEach(p=>{x.fillStyle='#2b2633';x.fillRect(Math.round(p.x),Math.round(p.y),Math.ceil(p.r),Math.ceil(p.r));});
+ S.rings.forEach(r=>{x.strokeStyle=`rgba(183,159,220,${r.a})`;x.lineWidth=3;x.beginPath();x.arc(e.x-20,170,r.r,0,6.283);x.stroke();});
+ x.restore();
+ if(S.flash>0){x.fillStyle=`rgba(255,255,255,${Math.min(0.6,S.flash*4)})`;x.fillRect(0,0,480,270);}
+ x.fillStyle='#2b2730';x.font='11px system-ui';x.fillText(`Borrón: ${Math.max(0,S.enemy.hp)} golpes · maqueta, no arte final`,8,262);}
+let last=performance.now();function frame(t){update(Math.min(0.05,(t-last)/1000));last=t;draw();$('#accOut').textContent=$('#acc').value+' %';requestAnimationFrame(frame);}
+$('#hit').onclick=fire;$('#reset').onclick=()=>{S.enemy={hp:3,sq:0,dissolve:0,x:360};};addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();fire();}});
+requestAnimationFrame(frame);window.__gf={S,fire,update,draw};
+</script></body></html>

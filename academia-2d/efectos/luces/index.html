@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luces de estación (experimento)</title>
+<style>
+body{margin:0;font-family:system-ui,sans-serif;background:#111;color:#eee}
+main{max-width:1280px;margin:0 auto;padding:12px}
+canvas{width:100%;height:auto;display:block;border-radius:8px;touch-action:none}
+label{margin-right:14px;font-size:14px}.muted{color:#aaa;font-size:13px}
+</style></head><body><main>
+<h1 style="font-size:20px">Luces de estación: oscuridad, luces puntuales y resplandor</h1>
+<p class="muted">Experimento con Canvas 2D sobre el fondo de Asagao. Tocá o arrastrá para mover la luz de Mugi. Idea de profundidad y luz inspirada en el principio del HD-2D, sin copiar ninguna escena.</p>
+<canvas id="c" width="1280" height="540"></canvas>
+<p>
+<label>Noche <input id="noche" type="range" min="0" max="0.9" step="0.05" value="0.6"></label>
+<label>Resplandor <input id="glow" type="range" min="0" max="1" step="0.05" value="0.6"></label>
+<label><input id="parpadeo" type="checkbox" checked> Parpadeo de faroles</label>
+<label><input id="reducir" type="checkbox"> Reducir movimiento</label>
+<label><input id="viñeta" type="checkbox" checked> Viñeta</label>
+</p>
+<p class="muted" id="ms"></p>
+</main>
+<script src="luces.js"></script>
+</body></html>
