@@ -1,0 +1,7 @@
+{
+  "name": "academia-2d-herramientas",
+  "private": true,
+  "type": "commonjs",
+  "description": "Herramientas de inspección de animación (Animation Studio y CLI). No forman parte de la app principal.",
+  "optionalDependencies": { "@napi-rs/canvas": "^0.1.0" }
+}

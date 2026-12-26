@@ -1,0 +1,961 @@
+{
+ "maniqui-correcto": {
+  "preset": "maniqui",
+  "N": 12,
+  "defects": {},
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace suave"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": true,
+    "verdict": "apoyo constante"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 1,
+    "separation": 29.8,
+    "colorDiff": [
+     19.7,
+     17.8,
+     13.8
+    ],
+    "contrast": 29.9,
+    "leg": "A"
+   },
+   {
+    "frame": 7,
+    "separation": 29.8,
+    "colorDiff": [
+     -17,
+     -15.5,
+     -12.3
+    ],
+    "contrast": 26.1,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0,
+  "seamRatio": 1.11,
+  "slideCV": 0.154,
+  "worldSpeed": 52.1,
+  "bob": 2.53
+ },
+ "mugi-maqueta-correcto": {
+  "preset": "mugi",
+  "N": 12,
+  "defects": {},
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace suave"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": true,
+    "verdict": "apoyo algo irregular"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 1,
+    "separation": 22.8,
+    "colorDiff": [
+     12,
+     11.6,
+     13.6
+    ],
+    "contrast": 21.5,
+    "leg": "A"
+   },
+   {
+    "frame": 7,
+    "separation": 22.8,
+    "colorDiff": [
+     -18.4,
+     -18,
+     -19.8
+    ],
+    "contrast": 32.5,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0.0056,
+  "seamRatio": 1.35,
+  "slideCV": 0.293,
+  "worldSpeed": 40.6,
+  "bob": 2.97
+ },
+ "sumi-maqueta-correcto": {
+  "preset": "sumi",
+  "N": 12,
+  "defects": {},
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace aceptable"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": false,
+    "verdict": "el pie de apoyo avanza a saltos (patina)"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 1,
+    "separation": 16.7,
+    "colorDiff": [
+     8.6,
+     5.3,
+     3.8
+    ],
+    "contrast": 10.8,
+    "leg": "A"
+   },
+   {
+    "frame": 7,
+    "separation": 16.7,
+    "colorDiff": [
+     -33.6,
+     -24,
+     -16
+    ],
+    "contrast": 44.3,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0.0023,
+  "seamRatio": 1.56,
+  "slideCV": 0.401,
+  "worldSpeed": 25.4,
+  "bob": 2.72
+ },
+ "sumi-defecto-misma-pata": {
+  "preset": "sumi",
+  "N": 12,
+  "defects": {
+   "sameLegTwice": true
+  },
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": false,
+    "verdict": "la segunda mitad repite la primera: la misma pata adelanta dos veces"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace aceptable"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": false,
+    "verdict": "el pie de apoyo avanza a saltos (patina)"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 1,
+    "separation": 16.7,
+    "colorDiff": [
+     8.6,
+     5.3,
+     3.8
+    ],
+    "contrast": 10.8,
+    "leg": "A"
+   },
+   {
+    "frame": 7,
+    "separation": 16.7,
+    "colorDiff": [
+     8.6,
+     5.3,
+     3.8
+    ],
+    "contrast": 10.8,
+    "leg": "A"
+   }
+  ],
+  "altVerdict": "la segunda mitad repite la primera: la misma pata adelanta dos veces",
+  "headMaxDev": 0.0023,
+  "seamRatio": 1.56,
+  "slideCV": 0.401,
+  "worldSpeed": 25.4,
+  "bob": 2.72
+ },
+ "sumi-defecto-cabeza": {
+  "preset": "sumi",
+  "N": 12,
+  "defects": {
+   "headDrift": 0.06
+  },
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": false,
+    "verdict": "variación leve"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace aceptable"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": false,
+    "verdict": "el pie de apoyo avanza a saltos (patina)"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 1,
+    "separation": 16.7,
+    "colorDiff": [
+     8.6,
+     5.3,
+     3.8
+    ],
+    "contrast": 10.8,
+    "leg": "A"
+   },
+   {
+    "frame": 7,
+    "separation": 16.7,
+    "colorDiff": [
+     -33.6,
+     -24,
+     -16
+    ],
+    "contrast": 44.3,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0.0251,
+  "seamRatio": 1.81,
+  "slideCV": 0.401,
+  "worldSpeed": 25.4,
+  "bob": 2.65
+ },
+ "sumi-defecto-enlace-repetido": {
+  "preset": "sumi",
+  "N": 12,
+  "defects": {
+   "duplicateSeam": true
+  },
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": false,
+    "verdict": "el último fotograma repite al primero (tropiezo al enlazar)"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": false,
+    "verdict": "el pie de apoyo avanza a saltos (patina)"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 1,
+    "separation": 16.9,
+    "colorDiff": [
+     9.7,
+     6.3,
+     4.5
+    ],
+    "contrast": 12.4,
+    "leg": "A"
+   },
+   {
+    "frame": 6,
+    "separation": 16.5,
+    "colorDiff": [
+     -28.1,
+     -20,
+     -13.4
+    ],
+    "contrast": 37,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0.0017,
+  "seamRatio": 0,
+  "slideCV": 0.368,
+  "worldSpeed": 29.9,
+  "bob": 2.5
+ },
+ "sumi-defecto-salto-enlace": {
+  "preset": "sumi",
+  "N": 12,
+  "defects": {
+   "seamShift": 7
+  },
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": false,
+    "verdict": "salto en el enlace último → primero"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": false,
+    "verdict": "el pie de apoyo avanza a saltos (patina)"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 1,
+    "separation": 16.7,
+    "colorDiff": [
+     8.6,
+     5.3,
+     3.8
+    ],
+    "contrast": 10.8,
+    "leg": "A"
+   },
+   {
+    "frame": 7,
+    "separation": 16.7,
+    "colorDiff": [
+     -33.6,
+     -24,
+     -16
+    ],
+    "contrast": 44.3,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0.0023,
+  "seamRatio": 2.7,
+  "slideCV": 0.401,
+  "worldSpeed": 25.4,
+  "bob": 2.72
+ },
+ "sumi-defecto-alturas": {
+  "preset": "sumi",
+  "N": 12,
+  "defects": {
+   "heightAdjust": {
+    "3": 4,
+    "4": 4,
+    "9": -3
+   }
+  },
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace aceptable"
+   },
+   {
+    "check": "groundContact",
+    "ok": false,
+    "verdict": "algún fotograma flota o se hunde"
+   },
+   {
+    "check": "footSlide",
+    "ok": false,
+    "verdict": "el pie de apoyo avanza a saltos (patina)"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 1,
+    "separation": 16.7,
+    "colorDiff": [
+     8.6,
+     5.3,
+     3.8
+    ],
+    "contrast": 10.8,
+    "leg": "A"
+   },
+   {
+    "frame": 7,
+    "separation": 16.7,
+    "colorDiff": [
+     -33.6,
+     -24,
+     -16
+    ],
+    "contrast": 44.3,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0.0023,
+  "seamRatio": 1.56,
+  "slideCV": 0.401,
+  "worldSpeed": 25.4,
+  "bob": 3.49
+ },
+ "sumi-defecto-combinado": {
+  "preset": "sumi",
+  "N": 12,
+  "defects": {
+   "sameLegTwice": true,
+   "headDrift": 0.05,
+   "heightAdjust": {
+    "8": 3,
+    "9": 3
+   }
+  },
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": false,
+    "verdict": "la segunda mitad repite la primera: la misma pata adelanta dos veces"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace aceptable"
+   },
+   {
+    "check": "groundContact",
+    "ok": false,
+    "verdict": "algún fotograma flota o se hunde"
+   },
+   {
+    "check": "footSlide",
+    "ok": false,
+    "verdict": "el pie de apoyo avanza a saltos (patina)"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 1,
+    "separation": 16.7,
+    "colorDiff": [
+     8.6,
+     5.3,
+     3.8
+    ],
+    "contrast": 10.8,
+    "leg": "A"
+   },
+   {
+    "frame": 7,
+    "separation": 16.7,
+    "colorDiff": [
+     8.6,
+     5.3,
+     3.8
+    ],
+    "contrast": 10.8,
+    "leg": "A"
+   }
+  ],
+  "altVerdict": "la segunda mitad repite la primera: la misma pata adelanta dos veces",
+  "headMaxDev": 0.0189,
+  "seamRatio": 1.66,
+  "slideCV": 0.401,
+  "worldSpeed": 25.4,
+  "bob": 2.88
+ },
+ "maniqui-4f": {
+  "preset": "maniqui",
+  "N": 4,
+  "defects": {},
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace suave"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": false,
+    "verdict": "no hay suficientes fotogramas de apoyo"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 0,
+    "separation": 28.4,
+    "colorDiff": [
+     20.3,
+     18.5,
+     14.9
+    ],
+    "contrast": 31.2,
+    "leg": "A"
+   },
+   {
+    "frame": 2,
+    "separation": 28.4,
+    "colorDiff": [
+     -18.6,
+     -17.3,
+     -14.5
+    ],
+    "contrast": 29.2,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0,
+  "seamRatio": 1,
+  "slideCV": null,
+  "worldSpeed": null,
+  "bob": 3.71
+ },
+ "maniqui-6f": {
+  "preset": "maniqui",
+  "N": 6,
+  "defects": {},
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace suave"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": false,
+    "verdict": "no hay suficientes fotogramas de apoyo"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 0,
+    "separation": 28.4,
+    "colorDiff": [
+     20.3,
+     18.5,
+     14.9
+    ],
+    "contrast": 31.2,
+    "leg": "A"
+   },
+   {
+    "frame": 3,
+    "separation": 28.4,
+    "colorDiff": [
+     -18.6,
+     -17.3,
+     -14.5
+    ],
+    "contrast": 29.2,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0,
+  "seamRatio": 1.04,
+  "slideCV": null,
+  "worldSpeed": null,
+  "bob": 2.15
+ },
+ "maniqui-8f": {
+  "preset": "maniqui",
+  "N": 8,
+  "defects": {},
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace suave"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": true,
+    "verdict": "apoyo constante"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 1,
+    "separation": 31,
+    "colorDiff": [
+     24.8,
+     22.3,
+     16.6
+    ],
+    "contrast": 37.3,
+    "leg": "A"
+   },
+   {
+    "frame": 5,
+    "separation": 31,
+    "colorDiff": [
+     -7,
+     -6.5,
+     -5.7
+    ],
+    "contrast": 11.1,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0,
+  "seamRatio": 1.1,
+  "slideCV": 0.181,
+  "worldSpeed": 85,
+  "bob": 2.62
+ },
+ "maniqui-16f": {
+  "preset": "maniqui",
+  "N": 16,
+  "defects": {},
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace suave"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": true,
+    "verdict": "apoyo algo irregular"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 2,
+    "separation": 31,
+    "colorDiff": [
+     24.8,
+     22.3,
+     16.6
+    ],
+    "contrast": 37.3,
+    "leg": "A"
+   },
+   {
+    "frame": 10,
+    "separation": 31,
+    "colorDiff": [
+     -7,
+     -6.5,
+     -5.7
+    ],
+    "contrast": 11.1,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0,
+  "seamRatio": 1.09,
+  "slideCV": 0.242,
+  "worldSpeed": 41.3,
+  "bob": 2.64
+ },
+ "maniqui-24f": {
+  "preset": "maniqui",
+  "N": 24,
+  "defects": {},
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": true,
+    "verdict": "alterna bien"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace suave"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": true,
+    "verdict": "apoyo algo irregular"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ],
+  "steps": [
+   {
+    "frame": 3,
+    "separation": 31,
+    "colorDiff": [
+     24.8,
+     22.3,
+     16.6
+    ],
+    "contrast": 37.3,
+    "leg": "A"
+   },
+   {
+    "frame": 15,
+    "separation": 31,
+    "colorDiff": [
+     -7,
+     -6.5,
+     -5.7
+    ],
+    "contrast": 11.1,
+    "leg": "B"
+   }
+  ],
+  "altVerdict": "alterna bien",
+  "headMaxDev": 0,
+  "seamRatio": 1.11,
+  "slideCV": 0.235,
+  "worldSpeed": 27.2,
+  "bob": 2.68
+ }
+}
