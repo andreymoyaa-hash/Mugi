@@ -183,7 +183,7 @@
     const tr = T[k]; if (!tr.frames.length) return;
     tr.report = A.analyzeCycle(tr.frames.map(f => f.img), { fps: +$('#fps').value, facing: facing() });
     const rep = tr.report;
-    $('#summary').innerHTML = `<h3>Pista ${k} · ${rep.frames} fotogramas</h3><table>${rep.summary.map(s => `<tr><td class="${s.ok ? 'ok' : 'bad'}">${s.ok ? '✓' : '✗'}</td><td>${LABELS[s.check]}</td><td>${s.verdict}<br><span class="hint">${details(rep, s.check)}</span></td></tr>`).join('')}</table>`;
+    $('#summary').innerHTML = `<h3>Pista ${k} · ${rep.frames} fotogramas</h3><table>${rep.summary.map(s => `<tr><td class="${s.ok === null ? 'muted' : s.ok ? 'ok' : 'bad'}">${s.ok === null ? '–' : s.ok ? '✓' : '✗'}</td><td>${LABELS[s.check]}</td><td>${s.verdict}<br><span class="hint">${details(rep, s.check)}</span></td></tr>`).join('')}</table>`;
     if (rep.footSlide.worldSpeed) $('#walkSpeed').value = Math.round(rep.footSlide.worldSpeed);
     chart(rep); render();
   }
@@ -212,7 +212,7 @@
   });
   $('#exportMd').addEventListener('click', () => {
     let md = `# Informe de animación\n\nGenerado con Animation Studio el ${new Date().toISOString()}.\n`;
-    for (const k of ['A', 'B']) { const r = T[k].report; if (!r) continue; md += `\n## Pista ${k}: ${T[k].name}\n\n${r.frames} fotogramas, ${r.width}×${r.height} px.\n\n| Comprobación | Resultado | Detalle |\n| --- | --- | --- |\n`; r.summary.forEach(s => { md += `| ${LABELS[s.check]} | ${s.ok ? '✓' : '✗'} ${s.verdict} | ${details(r, s.check)} |\n`; }); }
+    for (const k of ['A', 'B']) { const r = T[k].report; if (!r) continue; md += `\n## Pista ${k}: ${T[k].name}\n\n${r.frames} fotogramas, ${r.width}×${r.height} px.\n\n| Comprobación | Resultado | Detalle |\n| --- | --- | --- |\n`; r.summary.forEach(s => { md += `| ${LABELS[s.check]} | ${s.ok === null ? '–' : s.ok ? '✓' : '✗'} ${s.verdict} | ${details(r, s.check)} |\n`; }); }
     md += '\nLas mediciones no reemplazan la revisión visual a velocidad real y a 0,25×.\n';
     download('informe-animacion.md', md, 'text/markdown');
   });
@@ -243,7 +243,7 @@
     const s = A.tileSeams(fa.img), c = $('#tileCanvas'), w = fa.img.width, h = fa.img.height, z = Math.max(1, Math.floor(300 / w));
     c.width = w * 3 * z; c.height = h * 3 * z; c.style.display = ''; const x = c.getContext('2d'); x.imageSmoothingEnabled = false;
     for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) x.drawImage(fa.canvas, i * w * z, j * h * z, w * z, h * z);
-    $('#paletteOut').innerHTML = `<p class="${s.ok ? 'ok' : 'bad'}">Costura izquierda-derecha: ${s.leftRight.toFixed(1)} · arriba-abajo: ${s.topBottom.toFixed(1)} (diferencia media de color; menos de 12 suele no notarse).</p>`;
+    $('#paletteOut').innerHTML = `<p class="${s.ok === null ? 'muted' : s.ok ? 'ok' : 'bad'}">Costura izquierda-derecha: ${s.leftRight.toFixed(1)} · arriba-abajo: ${s.topBottom.toFixed(1)} (diferencia media de color; menos de 12 suele no notarse).</p>`;
   });
 
   speeds(); resize(); render();

@@ -24,7 +24,7 @@
   const LBL = { alternation: 'Alternancia de patas', headScale: 'Tamaño de la cabeza', loopSeam: 'Enlace 12 → 01', groundContact: 'Contacto con el suelo', footSlide: 'Pie de apoyo', bob: 'Rebote' };
   function checks(frames, el) {
     const rep = A.analyzeCycle(frames.map(imgData), { fps: 12 });
-    el.innerHTML = rep.summary.map(s => `<li class="${s.ok ? 'ok' : 'bad'}">${s.ok ? '✓' : '✗'} ${LBL[s.check]}: <span style="color:var(--text)">${s.verdict}</span></li>`).join('');
+    el.innerHTML = rep.summary.map(s => `<li class="${s.ok === null ? 'muted' : s.ok ? 'ok' : 'bad'}">${s.ok === null ? '–' : s.ok ? '✓' : '✗'} ${LBL[s.check]}: <span style="color:var(--text)">${s.verdict}</span></li>`).join('');
     return rep;
   }
   const repBefore = checks(before, $('#beforeChecks')), repAfter = checks(after, $('#afterChecks'));
@@ -126,7 +126,7 @@
     real.repM = real.mugi.length ? A.analyzeCycle(real.mugi.map(f => imgData(f.canvas)), opt) : null;
     real.repS = seqS.length ? A.analyzeCycle(seqS.map(f => imgData(f.canvas)), opt) : null;
     real.fixes = real.repS ? A.proposeFixes(real.repS) : null;
-    const row = (rep, label) => rep ? `<h3>${label}</h3><table>${rep.summary.map(s => `<tr><td class="${s.ok ? 'ok' : 'bad'}">${s.ok ? '✓' : '✗'}</td><td>${LBL[s.check]}</td><td>${s.verdict}</td></tr>`).join('')}</table>` : '';
+    const row = (rep, label) => rep ? `<h3>${label}</h3><table>${rep.summary.map(s => `<tr><td class="${s.ok === null ? 'muted' : s.ok ? 'ok' : 'bad'}">${s.ok === null ? '–' : s.ok ? '✓' : '✗'}</td><td>${LBL[s.check]}</td><td>${s.verdict}</td></tr>`).join('')}</table>` : '';
     let html = row(real.repM, `Mugi (${real.mugi.length} fotogramas)`) + row(real.repS, `Sumi (${seqS.length} fotogramas)`);
     if (real.repM && real.repS && real.repM.footSlide.perFrame && real.repS.footSlide.perFrame) {
       const vM = real.repM.footSlide.perFrame * opt.fps, fpsS = vM / real.repS.footSlide.perFrame;

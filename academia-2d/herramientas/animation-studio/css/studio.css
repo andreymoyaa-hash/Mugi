@@ -27,3 +27,4 @@ canvas { image-rendering: pixelated; background: #0f0e14; border-radius: 6px; ma
 .swatches span { width: 16px; height: 16px; border-radius: 2px; border: 1px solid #0006; }
 .info { color: var(--muted); font-size: 12px; }
 @media (max-width: 800px) { .tracks { grid-template-columns: 1fr; } }
+.muted { color: var(--muted); }

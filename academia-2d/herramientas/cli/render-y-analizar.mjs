@@ -57,4 +57,4 @@ for (const [preset, N, defects, name] of cases) {
   sheet(fr, path.join(out, name + '.png'), name);
 }
 fs.writeFileSync(path.join(out, 'resultados.json'), JSON.stringify(results, null, 1));
-for (const [k, v] of Object.entries(results)) console.log(k.padEnd(30), v.summary.map(s => (s.ok ? '✓' : '✗') + s.check).join(' '), '| pasos', (v.steps || []).map(s => s.leg + s.frame).join(","), '| vel', v.worldSpeed);
+for (const [k, v] of Object.entries(results)) console.log(k.padEnd(30), v.summary.map(s => (s.ok === null ? '–' : s.ok ? '✓' : '✗') + s.check).join(' '), '| pasos', (v.steps || []).map(s => s.leg + s.frame).join(","), '| vel', v.worldSpeed);

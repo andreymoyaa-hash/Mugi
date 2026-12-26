@@ -15,11 +15,11 @@
     maniqui: { name: 'Maniquí de laboratorio', H: 120, head: 0.30, body: 0.30, bodyW: 0.26, leg: 0.42, legT: 0.075, arm: 0.30, armT: 0.06, hipK: 0.93,
       stride: 0.30, stance: 0.60, bob: 0.025, armSwing: 0.55, lean: 0.05, tail: 0, ears: 'none', props: 'none',
       col: { skin: '#c9b8a6', skinFar: '#8e8073', body: '#7d8fa3', bodyFar: '#5f6e80', line: '#2b2730', accent: '#d9c9b6', foot: '#5a4c44', footFar: '#33292a' } },
-    mugi: { name: 'Mugi (maqueta)', H: 120, head: 0.52, body: 0.28, bodyW: 0.42, leg: 0.16, legT: 0.09, arm: 0.15, armT: 0.075, hipK: 0.87, footL: 0.085,
-      stride: 0.22, stance: 0.58, bob: 0.03, armSwing: 0.45, lean: 0.05, tail: 0.34, tailRings: true, ears: 'round', mask: true, props: 'brushFar',
+    mugi: { name: 'Mugi (maqueta)', H: 120, head: 0.52, body: 0.28, bodyW: 0.42, leg: 0.16, legT: 0.09, arm: 0.15, armT: 0.075, hipK: 0.80, footL: 0.085,
+      stride: 0.22, stance: 0.58, bob: 0.028, armSwing: 0.45, lean: 0.05, tail: 0.34, tailRings: true, ears: 'round', mask: true, props: 'brushFar',
       col: { skin: '#a9a6b3', skinFar: '#7c7987', body: '#b79fdc', bodyFar: '#8c76b3', line: '#2a2633', accent: '#efe9f2', dark: '#3b3646', prop: '#c9a15a', foot: '#4a4558', footFar: '#2c2836' } },
-    sumi: { name: 'Sumi (maqueta)', H: 112, head: 0.50, body: 0.31, bodyW: 0.50, leg: 0.15, legT: 0.10, arm: 0.14, armT: 0.085, hipK: 0.86, footL: 0.085,
-      stride: 0.19, stance: 0.62, bob: 0.032, armSwing: 0.18, lean: 0.03, tail: 0.26, tailRings: false, ears: 'round', mask: true, props: 'pointerNear_bookFar', haori: true,
+    sumi: { name: 'Sumi (maqueta)', H: 112, head: 0.50, body: 0.31, bodyW: 0.50, leg: 0.15, legT: 0.10, arm: 0.14, armT: 0.085, hipK: 0.78, footL: 0.085,
+      stride: 0.19, stance: 0.62, bob: 0.025, armSwing: 0.18, lean: 0.03, tail: 0.26, tailRings: false, ears: 'round', mask: true, props: 'pointerNear_bookFar', haori: true,
       col: { skin: '#b9875a', skinFar: '#8d6542', body: '#4f8a6a', bodyFar: '#3a6a51', line: '#2d2219', accent: '#f1e6cf', dark: '#5a3b26', prop: '#efe6d2', foot: '#5e3d27', footFar: '#3a2517' } }
   };
 

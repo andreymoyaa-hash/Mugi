@@ -1,0 +1,98 @@
+[
+ {
+  "wait": 1500
+ },
+ {
+  "text": "#beforeChecks"
+ },
+ {
+  "text": "#afterChecks"
+ },
+ {
+  "check": "#dbg1"
+ },
+ {
+  "wait": 300
+ },
+ {
+  "shot": "#before",
+  "name": "lab-antes"
+ },
+ {
+  "shot": "#after",
+  "name": "lab-despues"
+ },
+ {
+  "set": "#mode",
+  "value": "distance"
+ },
+ {
+  "wait": 2500
+ },
+ {
+  "shot": "#world",
+  "name": "mundo-distancia"
+ },
+ {
+  "text": "#timing"
+ },
+ {
+  "set": "#mode",
+  "value": "frameStep"
+ },
+ {
+  "wait": 2500
+ },
+ {
+  "text": "#timing"
+ },
+ {
+  "set": "#mode",
+  "value": "timeSmooth"
+ },
+ {
+  "wait": 2500
+ },
+ {
+  "text": "#timing"
+ },
+ {
+  "set": "#mode",
+  "value": "sameCadence"
+ },
+ {
+  "wait": 2500
+ },
+ {
+  "shot": "#world",
+  "name": "mundo-misma-cadencia"
+ },
+ {
+  "text": "#timing"
+ },
+ {
+  "set": "#mode",
+  "value": "distance"
+ },
+ {
+  "wait": 3000
+ },
+ {
+  "shot": "#world",
+  "name": "mundo-distancia"
+ },
+ {
+  "set": "#mode",
+  "value": "sameCadence"
+ },
+ {
+  "wait": 3000
+ },
+ {
+  "shot": "#world",
+  "name": "mundo-misma-cadencia"
+ },
+ {
+  "text": "#timing"
+ }
+]

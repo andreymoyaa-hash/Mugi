@@ -181,11 +181,19 @@
     const sep = ms.map(m => { const f = m.feet || []; if (f.length < 2) return 0; const s = f.slice().sort((a, b) => a.x - b.x); return s[s.length - 1].x - s[0].x; });
     const maxSep = Math.max(...sep);
     if (maxSep <= 0) return { ok: false, verdict: 'no se separan los pies en ningún fotograma', steps: [], repeats: [], separation: sep };
-    const peaks = [];
+    // Un fotograma con los pies fundidos en una mancha no tiene separación medible: se interpola
+    // entre vecinos medibles si los hay a un fotograma de distancia.
+    const sepI = sep.map((v, i) => { if (v > 0) return v; const a = sep[(i - 1 + N) % N], b = sep[(i + 1) % N]; return a > 0 && b > 0 ? (a + b) / 2 : 0; });
+    let cand = [];
     for (let i = 0; i < N; i++) {
-      const p = sep[(i - 1 + N) % N], n = sep[(i + 1) % N];
-      if (sep[i] >= p && sep[i] > n && sep[i] > 0.55 * maxSep) peaks.push(i);
+      const p = sepI[(i - 1 + N) % N], n = sepI[(i + 1) % N];
+      if (sepI[i] >= p && sepI[i] > n && sepI[i] > 0.55 * maxSep && sep[i] > 0) cand.push(i);
     }
+    // Supresión de no máximos: dos contactos no pueden estar a menos de N/4 fotogramas.
+    cand.sort((x, y) => sepI[y] - sepI[x]);
+    const peaks = [], minGap = Math.max(1, Math.floor(N / 4));
+    for (const i of cand) if (peaks.every(j => Math.min(Math.abs(i - j), N - Math.abs(i - j)) >= minGap)) peaks.push(i);
+    peaks.sort((x, y) => x - y);
     const steps = peaks.map(i => {
       const s = ms[i].feet.slice().sort((a, b) => a.x - b.x);
       const front = facing > 0 ? s[s.length - 1] : s[0], back = facing > 0 ? s[0] : s[s.length - 1];
@@ -271,7 +279,7 @@
   function footSlide(ms, opt) {
     const facing = opt.facing || 1, fps = opt.fps || 12;
     const al = trackFeet(ms, facing);
-    if (!al.ok) return { ok: false, verdict: 'sin datos' };
+    if (!al.ok) return { ok: null, verdict: 'no se puede medir: nunca se ven dos pies separados' };
     const N = al.tracks.length, dx = [];
     for (let i = 0; i < N; i++) {
       const a = al.tracks[i], b = al.tracks[(i + 1) % N];
@@ -282,7 +290,7 @@
         }
       }
     }
-    if (dx.length < 2) return { ok: false, verdict: 'no hay suficientes fotogramas de apoyo' };
+    if (dx.length < 2) return { ok: null, verdict: 'no se puede medir: los pies se superponen en casi todos los fotogramas' };
     // Medida robusta: desviación absoluta mediana relativa (el pie que rueda de talón a punta
     // mueve un poco su centro; eso no es patinaje).
     const perFrame = median(dx), mad = median(dx.map(v => Math.abs(v - perFrame))), cv = mad / perFrame;
@@ -315,8 +323,14 @@
     };
     report.loopSeam.diffs = report.loopSeam.diffs.map(v => +v.toFixed(4));
     
+    // ¿Es una caminata? Si los pies casi no se separan ni se juntan, las comprobaciones de paso
+    // (alternancia, patinaje, rebote) no aplican: por ejemplo, un idle o una expresión.
+    const sepv = alternation.separation || [], bw = mean(ms.map(m => m.bbox.width));
+    const isWalk = sepv.length && (Math.max(...sepv) - Math.min(...sepv)) > 0.06 * bw && (alternation.steps || []).length >= 2;
+    report.isWalk = !!isWalk;
+    if (!isWalk) for (const k of ['alternation', 'footSlide', 'bob']) { report[k].ok = null; report[k].verdict = 'no aplica: no parece un ciclo de caminata'; }
     report.summary = ['alternation', 'headScale', 'loopSeam', 'groundContact', 'footSlide', 'bob']
-      .map(k => ({ check: k, ok: !!report[k].ok, verdict: report[k].verdict }));
+      .map(k => ({ check: k, ok: report[k].ok === null ? null : !!report[k].ok, verdict: report[k].verdict }));
     return report;
   }
 
