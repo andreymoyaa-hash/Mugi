@@ -61,7 +61,7 @@
   ],
   "altVerdict": "alterna bien",
   "headMaxDev": 0,
-  "seamRatio": 1.11,
+  "seamRatio": 1.09,
   "slideCV": 0.154,
   "worldSpeed": 52.1,
   "bob": 2.53
@@ -107,28 +107,28 @@
     "frame": 1,
     "separation": 22.9,
     "colorDiff": [
-     11.5,
-     11.1,
-     13.1
+     6.4,
+     5.9,
+     7.8
     ],
-    "contrast": 20.7,
+    "contrast": 11.7,
     "leg": "A"
    },
    {
     "frame": 7,
     "separation": 22.9,
     "colorDiff": [
-     -19,
-     -18.6,
-     -20.5
+     -26.7,
+     -26.4,
+     -28.1
     ],
-    "contrast": 33.5,
+    "contrast": 46.9,
     "leg": "B"
    }
   ],
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0093,
-  "seamRatio": 1.32,
+  "seamRatio": 1.31,
   "slideCV": 0.014,
   "worldSpeed": 43.8,
   "bob": 2.78
@@ -160,8 +160,8 @@
    },
    {
     "check": "footSlide",
-    "ok": null,
-    "verdict": "no se puede medir: los pies se superponen en casi todos los fotogramas"
+    "ok": true,
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -195,9 +195,9 @@
   ],
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0091,
-  "seamRatio": 1.48,
-  "slideCV": null,
-  "worldSpeed": null,
+  "seamRatio": 1.47,
+  "slideCV": 0,
+  "worldSpeed": 27.9,
   "bob": 2.12
  },
  "sumi-defecto-misma-pata": {
@@ -229,8 +229,8 @@
    },
    {
     "check": "footSlide",
-    "ok": null,
-    "verdict": "no se puede medir: los pies se superponen en casi todos los fotogramas"
+    "ok": true,
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -264,9 +264,9 @@
   ],
   "altVerdict": "la segunda mitad repite la primera: la misma pata adelanta dos veces",
   "headMaxDev": 0.0091,
-  "seamRatio": 1.48,
-  "slideCV": null,
-  "worldSpeed": null,
+  "seamRatio": 1.47,
+  "slideCV": 0,
+  "worldSpeed": 27.9,
   "bob": 2.12
  },
  "sumi-defecto-cabeza": {
@@ -333,7 +333,7 @@
   ],
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0323,
-  "seamRatio": 1.78,
+  "seamRatio": 1.77,
   "slideCV": null,
   "worldSpeed": null,
   "bob": 2.03
@@ -390,13 +390,13 @@
    },
    {
     "frame": 7,
-    "separation": 16.6,
+    "separation": 16.4,
     "colorDiff": [
-     -31.4,
-     -21.7,
-     -14.1
+     -34.9,
+     -24.7,
+     -16.3
     ],
-    "contrast": 40.7,
+    "contrast": 45.8,
     "leg": "B"
    }
   ],
@@ -436,8 +436,8 @@
    },
    {
     "check": "footSlide",
-    "ok": null,
-    "verdict": "no se puede medir: los pies se superponen en casi todos los fotogramas"
+    "ok": false,
+    "verdict": "el pie de apoyo avanza a saltos (patina)"
    },
    {
     "check": "bob",
@@ -471,9 +471,9 @@
   ],
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0091,
-  "seamRatio": 2.94,
-  "slideCV": null,
-  "worldSpeed": null,
+  "seamRatio": 2.95,
+  "slideCV": 0.601,
+  "worldSpeed": 69.9,
   "bob": 2.12
  },
  "sumi-defecto-alturas": {
@@ -509,8 +509,8 @@
    },
    {
     "check": "footSlide",
-    "ok": null,
-    "verdict": "no se puede medir: los pies se superponen en casi todos los fotogramas"
+    "ok": true,
+    "verdict": "apoyo constante"
    },
    {
     "check": "bob",
@@ -544,9 +544,9 @@
   ],
   "altVerdict": "alterna bien",
   "headMaxDev": 0.0091,
-  "seamRatio": 1.48,
-  "slideCV": null,
-  "worldSpeed": null,
+  "seamRatio": 1.47,
+  "slideCV": 0,
+  "worldSpeed": 27.9,
   "bob": 2.88
  },
  "sumi-defecto-combinado": {
@@ -618,7 +618,7 @@
   ],
   "altVerdict": "la segunda mitad repite la primera: la misma pata adelanta dos veces",
   "headMaxDev": 0.029,
-  "seamRatio": 1.66,
+  "seamRatio": 1.64,
   "slideCV": null,
   "worldSpeed": null,
   "bob": 2.31
@@ -775,28 +775,28 @@
     "frame": 1,
     "separation": 31,
     "colorDiff": [
-     24.8,
-     22.3,
-     16.6
+     13.1,
+     10.8,
+     6.6
     ],
-    "contrast": 37.3,
+    "contrast": 18.2,
     "leg": "A"
    },
    {
     "frame": 5,
     "separation": 31,
     "colorDiff": [
-     -7,
-     -6.5,
-     -5.7
+     -19.6,
+     -19.2,
+     -17.8
     ],
-    "contrast": 11.1,
+    "contrast": 32.8,
     "leg": "B"
    }
   ],
   "altVerdict": "alterna bien",
   "headMaxDev": 0,
-  "seamRatio": 1.1,
+  "seamRatio": 1.09,
   "slideCV": 0,
   "worldSpeed": 69.6,
   "bob": 2.62
@@ -842,28 +842,28 @@
     "frame": 2,
     "separation": 31,
     "colorDiff": [
-     24.8,
-     22.3,
-     16.6
+     13.1,
+     10.8,
+     6.6
     ],
-    "contrast": 37.3,
+    "contrast": 18.2,
     "leg": "A"
    },
    {
     "frame": 10,
     "separation": 31,
     "colorDiff": [
-     -7,
-     -6.5,
-     -5.7
+     -19.6,
+     -19.2,
+     -17.8
     ],
-    "contrast": 11.1,
+    "contrast": 32.8,
     "leg": "B"
    }
   ],
   "altVerdict": "alterna bien",
   "headMaxDev": 0,
-  "seamRatio": 1.09,
+  "seamRatio": 1.08,
   "slideCV": 0.051,
   "worldSpeed": 40.2,
   "bob": 2.64
@@ -909,28 +909,28 @@
     "frame": 3,
     "separation": 31,
     "colorDiff": [
-     24.8,
-     22.3,
-     16.6
+     13.1,
+     10.8,
+     6.6
     ],
-    "contrast": 37.3,
+    "contrast": 18.2,
     "leg": "A"
    },
    {
     "frame": 15,
     "separation": 31,
     "colorDiff": [
-     -7,
-     -6.5,
-     -5.7
+     -19.6,
+     -19.2,
+     -17.8
     ],
-    "contrast": 11.1,
+    "contrast": 32.8,
     "leg": "B"
    }
   ],
   "altVerdict": "alterna bien",
   "headMaxDev": 0,
-  "seamRatio": 1.11,
+  "seamRatio": 1.1,
   "slideCV": 0.13,
   "worldSpeed": 25.6,
   "bob": 2.68

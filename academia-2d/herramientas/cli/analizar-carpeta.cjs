@@ -23,6 +23,7 @@ const LBL = { alternation: 'Alternancia de patas', headScale: 'Tamaño de la cab
   const sizes = new Set(imgs.map(i => `${i.data.width}x${i.data.height}`));
   if (sizes.size > 1) console.warn('Atención: lienzos de distinto tamaño:', [...sizes].join(', '));
   const rep = A.analyzeCycle(imgs.map(i => i.data), { fps, facing });
+  if (rep.error) { console.error(rep.error + ' Archivos: ' + rep.emptyFrames.map(n => files[n - 1]).join(', ')); process.exit(1); }
   const fixes = A.proposeFixes(rep);
   let md = `# Informe de ciclo: ${path.basename(dir)}\n\n${files.length} fotogramas (${[...sizes].join(', ')}), ${fps} fps, mirando ${facing > 0 ? 'a la derecha' : 'a la izquierda'}.\n\n| Comprobación | Resultado |\n| --- | --- |\n`;
   rep.summary.forEach(s => { md += `| ${LBL[s.check]} | ${s.ok === null ? '–' : s.ok ? '✓' : '✗'} ${s.verdict} |\n`; });

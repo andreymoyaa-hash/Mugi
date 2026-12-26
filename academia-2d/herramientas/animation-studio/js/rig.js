@@ -41,7 +41,8 @@
     }
     const u = (ph - s) / (1 - s);
     const lift = 0.22 * legLen(p);
-    return { x: -L / 2 + L * smooth(u), y: lift * Math.sin(Math.PI * u), ang: -0.3 * (1 - u) + 0.25 * u, stance: false };
+    // El ángulo arranca donde terminó el apoyo (-0,45, despegue) y llega al del contacto de talón (0,22): sin saltos.
+    return { x: -L / 2 + L * smooth(u), y: lift * Math.sin(Math.PI * u), ang: -0.45 * (1 - u) + 0.22 * u, stance: false };
   }
 
   function ik2(hip, foot, l1, l2, bendDir) {

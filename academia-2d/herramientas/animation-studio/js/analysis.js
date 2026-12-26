@@ -315,7 +315,8 @@
   function analyzeCycle(frames, opt) {
     opt = Object.assign({ facing: 1, fps: 12 }, opt || {});
     const ms = frames.map(f => frameMetrics(f, opt));
-    if (ms.some(m => m.empty)) return { error: 'Hay fotogramas vacíos.' };
+    const vacios = ms.map((m, i) => m.empty ? i + 1 : 0).filter(Boolean);
+    if (vacios.length) return { error: `Hay fotogramas vacíos o totalmente transparentes: ${vacios.join(', ')}. Sacalos o revisalos antes de analizar.`, emptyFrames: vacios, frames: frames.length, summary: [] };
     const alternation = legAlternation(ms, opt.facing);
     const report = {
       frames: frames.length, width: frames[0].width, height: frames[0].height,
@@ -341,6 +342,7 @@
    * No redibuja: solo reubica cada fotograma (y opcionalmente lo escala con vecino más cercano). */
   function proposeFixes(report, opt) {
     opt = Object.assign({ maxScaleFix: 0.06 }, opt || {});
+    if (!report || report.error) return [];
     const hs = report.headScale, base = report.groundContact.baseline;
     return report.perFrame.map((p, i) => {
       let scale = 1;

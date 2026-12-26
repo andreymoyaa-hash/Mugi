@@ -32,3 +32,19 @@ test('un pie solo con sombreado suave no se parte en dos pies falsos', () => {
   const m = A.frameMetrics(x.getImageData(0, 0, 120, 120));
   assert.strictEqual(m.feet.length, 1, 'se partió en ' + m.feet.length);
 });
+test('fotograma vacío: error claro que no rompe a quien usa el informe', () => {
+  const p = R.PRESETS.sumi;
+  const imgs = R.walkFrames(p, 12, {}).map(fr => { const c = createCanvas(160, 160), x = c.getContext('2d'); R.draw(x, p, fr.pose, 80, 148); return x.getImageData(0, 0, 160, 160); });
+  imgs[4] = createCanvas(160, 160).getContext('2d').getImageData(0, 0, 160, 160);
+  const r = A.analyzeCycle(imgs, { fps: 12 });
+  assert.deepStrictEqual(r.emptyFrames, [5]);
+  assert.ok(Array.isArray(r.summary));
+  assert.deepStrictEqual(A.proposeFixes(r), []);
+});
+test('el ángulo del pie no salta al despegar ni al apoyar', () => {
+  for (const k of ['maniqui', 'mugi', 'sumi']) {
+    const p = R.PRESETS[k], e = 1e-6;
+    assert.ok(Math.abs(R.footAt(p, p.stance - e).ang - R.footAt(p, p.stance + e).ang) < 0.01, k + ' despegue');
+    assert.ok(Math.abs(R.footAt(p, 1 - e).ang - R.footAt(p, e).ang) < 0.01, k + ' contacto');
+  }
+});

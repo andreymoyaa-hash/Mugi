@@ -8,7 +8,7 @@ Marca: **[C]** comprobado por cálculo o prueba automática · **[V]** visto en 
 - [C] Con la misma cadencia para ambos, el pie de Sumi se aleja hasta ~12 px de su huella; con fase por
   distancia o avance por fotograma, ~2 px (redondeo de píxel).
 - [C] El analizador detecta los 5 defectos inyectados (misma pata, cabeza +6 %, 12 = 01, salto en
-  el enlace, alturas a mano) sin falsos positivos en maniquí, Mugi y Sumi correctos (11/11 pruebas, con la de un pie sombreado que no debe partirse).
+  el enlace, alturas a mano) sin falsos positivos en maniquí, Mugi y Sumi correctos (13/13 pruebas, con pie sombreado, fotograma vacío y ángulo del pie continuo).
 - [C] Arte real de Mugi: cabeza ±2,7 % en `expression_focus`, pies con 1–2 px de deriva vertical.
 - [V] La maqueta de 12 fotogramas lee contact/down/passing/up en la hoja de referencia.
 - [V] `sumi-writing.png` muestra el puntero en la mano izquierda de Sumi (contradice la identidad pedida).

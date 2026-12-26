@@ -125,10 +125,10 @@
     const seqS = real.order ? real.order.map(i => real.sumi[i]).filter(Boolean) : real.sumi;
     real.repM = real.mugi.length ? A.analyzeCycle(real.mugi.map(f => imgData(f.canvas)), opt) : null;
     real.repS = seqS.length ? A.analyzeCycle(seqS.map(f => imgData(f.canvas)), opt) : null;
-    real.fixes = real.repS ? A.proposeFixes(real.repS) : null;
-    const row = (rep, label) => rep ? `<h3>${label}</h3><table>${rep.summary.map(s => `<tr><td class="${s.ok === null ? 'muted' : s.ok ? 'ok' : 'bad'}">${s.ok === null ? '–' : s.ok ? '✓' : '✗'}</td><td>${LBL[s.check]}</td><td>${s.verdict}</td></tr>`).join('')}</table>` : '';
+    real.fixes = real.repS && !real.repS.error ? A.proposeFixes(real.repS) : null;
+    const row = (rep, label) => !rep ? '' : rep.error ? `<h3>${label}</h3><p class="bad">${rep.error}</p>` : `<h3>${label}</h3><table>${rep.summary.map(s => `<tr><td class="${s.ok === null ? 'muted' : s.ok ? 'ok' : 'bad'}">${s.ok === null ? '–' : s.ok ? '✓' : '✗'}</td><td>${LBL[s.check]}</td><td>${s.verdict}</td></tr>`).join('')}</table>`;
     let html = row(real.repM, `Mugi (${real.mugi.length} fotogramas)`) + row(real.repS, `Sumi (${seqS.length} fotogramas)`);
-    if (real.repM && real.repS && real.repM.footSlide.perFrame && real.repS.footSlide.perFrame) {
+    if (real.repM && real.repS && !real.repM.error && !real.repS.error && real.repM.footSlide.perFrame && real.repS.footSlide.perFrame) {
       const vM = real.repM.footSlide.perFrame * opt.fps, fpsS = vM / real.repS.footSlide.perFrame;
       html += `<p>Para caminar juntos a la velocidad de Mugi (${vM.toFixed(0)} px/s): Sumi a <b>${fpsS.toFixed(1)} fps</b>.</p>`;
     }
@@ -151,7 +151,7 @@
     const seqS = real.order ? real.order.map(i => real.sumi[i]).filter(Boolean) : real.sumi;
     const fps = +$('#fps3').value;
     let fpsS = fps;
-    if (real.repM && real.repS && real.repM.footSlide.perFrame && real.repS.footSlide.perFrame) fpsS = real.repM.footSlide.perFrame * fps / real.repS.footSlide.perFrame;
+    if (real.repM && real.repS && !real.repM.error && !real.repS.error && real.repM.footSlide.perFrame && real.repS.footSlide.perFrame) fpsS = real.repM.footSlide.perFrame * fps / real.repS.footSlide.perFrame;
     real.tM += dt * fps; real.tS += dt * fpsS;
     const put = (seq, t, x, rep, fix) => {
       if (!seq.length) return; const i = Math.floor(t) % seq.length, f = seq[i].canvas;

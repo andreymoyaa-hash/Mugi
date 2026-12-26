@@ -188,6 +188,7 @@
     const tr = T[k]; if (!tr.frames.length) return;
     tr.report = A.analyzeCycle(tr.frames.map(f => f.img), { fps: +$('#fps').value, facing: facing() });
     const rep = tr.report;
+    if (rep.error) { $('#summary').innerHTML = `<h3>Pista ${k}</h3><p class="bad">${rep.error}</p>`; render(); return; }
     $('#summary').innerHTML = `<h3>Pista ${k} · ${rep.frames} fotogramas</h3><table>${rep.summary.map(s => `<tr><td class="${s.ok === null ? 'muted' : s.ok ? 'ok' : 'bad'}">${s.ok === null ? '–' : s.ok ? '✓' : '✗'}</td><td>${LABELS[s.check]}</td><td>${s.verdict}<br><span class="hint">${details(rep, s.check)}</span></td></tr>`).join('')}</table>`;
     if (rep.footSlide.worldSpeed) $('#walkSpeed').value = Math.round(rep.footSlide.worldSpeed);
     chart(rep); render();

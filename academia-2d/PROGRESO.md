@@ -31,5 +31,6 @@ Entorno: contenedor en la nube (Linux), clon de `andreymoyaa-hash/mugi`. La comp
 | 09:55 | Prototipo de repaso FSRS, accesibilidad, sonido y registro de licencias; 34 skills | hecho |
 | 10:05 | Guion de prueba con jugadores, medición en el teléfono, experimento de luces | hecho |
 | 10:20 | Correcciones de la revisión automática del PR: pie sombreado partido en dos, onion skin con más capas que fotogramas, JSON inválido, fase negativa, parallax, desvío que decaía, fotogramas vacíos en Python; 11 pruebas | hecho |
+| 10:35 | Segunda tanda de la revisión: fotograma vacío con aviso en Studio, laboratorio y CLI; ángulo del pie sin saltos; 13 pruebas | hecho |
 
 Las horas son del reloj del contenedor (UTC).
