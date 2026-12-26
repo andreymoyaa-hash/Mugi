@@ -11,7 +11,7 @@ Lo ya estudiado está en `investigacion/01` a `11`.
 | 4 | Repaso espaciado (FSRS) dentro del juego (prototipo hecho: `experimentos/repaso-fsrs/`) | Que el jugador recuerde días después | open-spaced-repetition/FSRS | Claude | Prototipo en `experimentos/` |
 | 5 | Sonido y música original (plan y licencias hechos: `investigacion/13-sonido.md`) | Game feel y ambiente | GDC Vault, charlas de audio de juego; Freesound (revisar licencia de cada sonido) | Claude con Andy | Lista de sonidos y licencias |
 | 6 | Accesibilidad completa (tabla hecha: `investigacion/12-accesibilidad.md`; falta probar) | Que juegue cualquiera, también zurdos | Game Accessibility Guidelines; Xbox Accessibility Guidelines | Claude | Lista de verificación aplicada |
-| 7 | Iluminación y efectos estilo HD-2D (luces puntuales, profundidad) | Vara de Octopath | Charlas de Unreal sobre Octopath; documentación de WebGL/PixiJS | Claude | Experimento en `efectos/` |
+| 7 | Iluminación y efectos estilo HD-2D (primer experimento: `efectos/luces/`) | Vara de Octopath | Charlas de Unreal sobre Octopath; documentación de WebGL/PixiJS | Claude | Experimento en `efectos/` |
 | 8 | Animación facial y lip-sync simple | Escenas de diálogo con vida | *The Illusion of Life* (Thomas y Johnston); hojas de bocas | ChatGPT o Gemini dibujan; Claude arma | Set de expresiones |
 | 9 | Rendimiento en teléfonos (pasos de medición listos: `optimizacion/notas.md`) | El juego se usa en el teléfono | web.dev, rendimiento de renderizado; MDN Canvas | Claude | Medición con el perfilador |
 | 10 | Historia completa por estaciones | El juego necesita su arco | `narrativa/GUIA-HISTORIA.md`; Kishōtenketsu | Andy decide; Claude escribe | Capítulos en `CANON.md` |

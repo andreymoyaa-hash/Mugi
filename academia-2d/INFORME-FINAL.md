@@ -70,6 +70,8 @@ Versión navegable con imágenes: [`INFORME-FINAL.html`](INFORME-FINAL.html) (ab
 | Laboratorio v02 | `pruebas/mugi-sumi-laboratorio-v02/index.html` |
 | Física de plataformas | `academia-2d/experimentos/plataformas/index.html` |
 | Game feel y tinta | `academia-2d/experimentos/game-feel/index.html` |
+| Repaso espaciado de kana | `academia-2d/experimentos/repaso-fsrs/index.html` |
+| Luces de estación | `academia-2d/efectos/luces/index.html` |
 | CLI de análisis | `academia-2d/herramientas/cli/analizar-carpeta.cjs` |
 | Guía de dibujo de Sumi | `academia-2d/animacion/guia-sumi-caminata/GUIA.md` |
 

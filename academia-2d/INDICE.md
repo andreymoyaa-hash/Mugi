@@ -9,6 +9,7 @@
 | `experimentos/` | `plataformas/` (física con paso fijo) · `game-feel/` (hitstop, temblor, tinta) · `repaso-fsrs/` (elige el kana del monstruo) |
 | `evaluaciones/` | Diagnóstico de Mugi y Sumi, casos del maniquí, análisis del arte real de Mugi, capturas del Studio |
 | `skills/` | Fuente y generador de las 34 skills (las skills viven en `/.claude/skills/`) |
+| `efectos/luces/` | Iluminación nocturna de la estación con Canvas 2D |
 | `optimizacion/`, `bitacora/` | Notas de rendimiento y registro de la noche |
 | `narrativa/` | `CANON.md` (lo decidido) · `GUIA-HISTORIA.md` (cómo escribimos la historia) |
 | `relevo/` | Prompt maestro, 8 prompts, skills portátiles y analizador en Python para ChatGPT y Gemini |
