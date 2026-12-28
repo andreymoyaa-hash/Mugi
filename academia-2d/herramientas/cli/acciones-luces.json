@@ -1,0 +1,1 @@
+[{"wait":400},{"shot":"#c","name":"luces-noche"},{"set":"#noche","value":"0.2"},{"wait":200},{"shot":"#c","name":"luces-tarde"},{"text":"#ms"}]

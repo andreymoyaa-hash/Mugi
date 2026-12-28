@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Animation Studio · Mugi</title>
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body>
+<header>
+  <h1>Animation Studio <small>inspección de sprites y ciclos · Mugi Aprende Japonés</small></h1>
+  <p class="hint">Todo corre en tu navegador: no sube archivos a ningún lado. Abrí este archivo directamente o con un servidor estático.</p>
+</header>
+
+<main>
+  <section class="tracks">
+    <div class="track" data-track="A">
+      <h2>Pista A</h2>
+      <label class="drop">Arrastrá PNG/WebP (un fotograma por archivo, en orden de nombre) o elegí archivos
+        <input type="file" multiple accept="image/png,image/webp,image/gif,application/json" data-load="A"></label>
+      <details><summary>Hoja de sprites (atlas)</summary>
+        <div class="row"><label>Columnas <input type="number" min="1" value="4" data-sheet="cols"></label>
+        <label>Filas <input type="number" min="1" value="3" data-sheet="rows"></label>
+        <label>Fotogramas <input type="number" min="1" value="12" data-sheet="count"></label></div>
+        <p class="hint">Cargá la hoja y, si querés, su animation.json: se leen columnas, tamaño y duraciones.</p>
+      </details>
+      <div class="row"><button data-demo="A" data-preset="maniqui">Maniquí de prueba</button><button data-demo="A" data-preset="sumi" data-defect="sameLegTwice">Maqueta con defecto</button></div>
+      <p class="info" data-info="A">Sin fotogramas.</p>
+    </div>
+    <div class="track" data-track="B">
+      <h2>Pista B <small>(para comparar)</small></h2>
+      <label class="drop">Arrastrá o elegí archivos
+        <input type="file" multiple accept="image/png,image/webp,image/gif,application/json" data-load="B"></label>
+      <div class="row"><button data-demo="B" data-preset="sumi">Maqueta corregida</button><button data-clear="B">Vaciar</button></div>
+      <p class="info" data-info="B">Sin fotogramas.</p>
+    </div>
+  </section>
+
+  <section class="stage-wrap">
+    <div class="toolbar">
+      <button id="play">▶ Reproducir</button>
+      <button id="prev" title="Fotograma anterior (←)">◀</button>
+      <button id="next" title="Fotograma siguiente (→)">▶</button>
+      <label>fps <input id="fps" type="number" min="1" max="60" value="12"></label>
+      <label>Velocidad <select id="speed"><option>2</option><option selected>1</option><option>0.5</option><option>0.25</option><option>0.1</option></select>×</label>
+      <label>Zoom <select id="zoom"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>6</option><option>8</option></select>× (entero)</label>
+      <label>Fondo <select id="bg"><option value="check">Tablero</option><option value="dark">Oscuro</option><option value="light">Claro</option><option value="magenta">Magenta</option></select></label>
+      <span id="frameLabel">—</span>
+    </div>
+    <div class="toolbar">
+      <label><input type="checkbox" id="onion"> Onion skin</label>
+      <label>±<input id="onionN" type="number" min="1" max="4" value="1"></label>
+      <label><input type="checkbox" id="overlay"> Superponer A y B</label>
+      <label><input type="checkbox" id="silhouette"> Silueta</label>
+      <label><input type="checkbox" id="guides" checked> Guías (caja, suelo, cabeza, pies)</label>
+      <label><input type="checkbox" id="alphaView"> Píxeles semitransparentes</label>
+      <label><input type="checkbox" id="walk"> Avanzar en el mundo a <input id="walkSpeed" type="number" value="0" step="1" style="width:4em"> px/s</label>
+      <label>Mirando <select id="facing"><option value="1">a la derecha</option><option value="-1">a la izquierda</option></select></label>
+    </div>
+    <div class="stages">
+      <canvas id="stageA" width="400" height="400"></canvas>
+      <canvas id="stageB" width="400" height="400"></canvas>
+    </div>
+    <canvas id="strip" height="90"></canvas>
+  </section>
+
+  <section class="panels">
+    <div class="panel">
+      <h2>Análisis automático</h2>
+      <div class="row"><button id="analyze">Analizar A</button><button id="analyzeB">Analizar B</button><button id="exportJson">Exportar informe JSON</button><button id="exportMd">Exportar informe Markdown</button></div>
+      <div id="summary"></div>
+      <canvas id="chart" width="720" height="220"></canvas>
+      <p class="hint">Las mediciones encuentran problemas; no aprueban una animación. Confirmá siempre mirando el ciclo a velocidad real y a 0,25×.</p>
+    </div>
+    <div class="panel">
+      <h2>Zancada y velocidad</h2>
+      <div class="row"><label>Zancada (px por paso) <input id="stride" type="number" value="40"></label>
+        <label>Fotogramas por ciclo <input id="cycleN" type="number" value="12"></label>
+        <label>fps <input id="cycleF" type="number" value="12"></label></div>
+      <p id="speedOut"></p>
+      <h3>Dos personajes juntos</h3>
+      <div class="row"><label>Zancada B <input id="strideB" type="number" value="32"></label><label>Fotogramas B <input id="cycleNB" type="number" value="12"></label></div>
+      <p id="companionOut"></p>
+    </div>
+    <div class="panel">
+      <h2>Paleta, transparencia y costuras</h2>
+      <div class="row"><button id="paletteBtn">Comparar paletas A/B (fotograma actual)</button><button id="seamBtn">Revisar costuras del fotograma A como tile</button></div>
+      <div id="paletteOut"></div>
+      <canvas id="tileCanvas" width="10" height="10" style="display:none"></canvas>
+    </div>
+  </section>
+</main>
+
+<script src="js/analysis.js"></script>
+<script src="js/rig.js"></script>
+<script src="js/studio.js"></script>
+</body>
+</html>
