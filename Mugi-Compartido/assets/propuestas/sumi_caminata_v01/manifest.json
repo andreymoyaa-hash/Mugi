@@ -1,0 +1,100 @@
+{
+  "character": "Sumi",
+  "pack_version": "sumi_caminata_v01",
+  "direction": "derecha",
+  "delivery_stage": "piloto_4_claves_caminata_derecha",
+  "status": "parcial_2_de_4_bloqueado_por_cuota_429",
+  "blocker_note": "Se completaron 2 de las 4 claves con generacion real de imagenes (contacto_a y paso_a). Al generar las dos claves restantes (contacto_b y paso_b), el servicio de generacion de imagenes (gemini-nano-banana-3) devolvio HTTP 429 RESOURCE_EXHAUSTED (cuota agotada; reinicio estimado en ~4h52m). Por instruccion expresa del brief, no se fabricaron contacto_b ni paso_b de forma programatica ni se reutilizaron borradores cuyas piernas no alternaban el paso.",
+  "references": {
+    "master_pose": "assets/propuestas/sumi_v01/sumi_pose_maestra_v03.png",
+    "base_layers": "assets/propuestas/sumi_capas_v02/",
+    "mouth_reference": "assets/propuestas/sumi_capas_v04/boca_cerrada_amable_sin_conexion.png",
+    "neutral_face_reference": "assets/propuestas/sumi_capas_v04/recomposiciones/recomp_boca_cerrada_amable_sin_conexion.png",
+    "brief": "instrucciones/GEMINI_SUMI_CAMINATA.md"
+  },
+  "canvas": {
+    "width": 1024,
+    "height": 1024,
+    "origin": [0, 0],
+    "pixel_format": "PNG 32bpp RGBA (Format32bppArgb, transparencia alfa real)",
+    "ground_y": 979,
+    "anchor_x": 511,
+    "horizontal_accumulation": false,
+    "auto_recentered": false,
+    "rescaled": false
+  },
+  "cycle_order": [
+    "contacto_a",
+    "paso_a",
+    "contacto_b",
+    "paso_b"
+  ],
+  "reused_vs_redrawn": {
+    "reused_pixel_for_pixel": [
+      "cabeza_base (sumi_capas_v02/cabeza_base.png): orejas, mascara, hocico, nariz y silueta craneal",
+      "ojos_abiertos (sumi_capas_v02/ojos_abiertos.png)",
+      "boca_cerrada_amable_sin_conexion (sumi_capas_v04/boca_cerrada_amable_sin_conexion.png)"
+    ],
+    "redrawn_with_image_generation": [
+      "Brazo derecho anatomico (lado izquierdo del espectador) con puntero de madera bajo y recogido para caminar",
+      "Brazo izquierdo anatomico (lado derecho del espectador) con libro cerrado beige recogido a la cadera",
+      "Caida inferior de la chaqueta verde (haori) y kimono crema",
+      "Piernas y patas alternadas con volumen compacto de tanuki",
+      "Cola corta parda sin anillos (mismo volumen y silueta que v03; separacion en capas prevista tras aprobacion de las 4 claves)"
+    ]
+  },
+  "keyframes": {
+    "contacto_a": {
+      "index": 1,
+      "status": "completado_para_revision",
+      "file": "sumi_caminata_der_01_contacto_a.png",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_pixels": 387547,
+      "opaque_bbox": { "x1": 144, "y1": 99, "x2": 844, "y2": 979, "w": 701, "h": 881 },
+      "head_offset_vs_v03": [0, 3],
+      "head_identity_diff_pixels": 0,
+      "paw_bottom_y": {
+        "near_right_leg_viewer_left": 971,
+        "far_left_leg_viewer_right": 979
+      },
+      "pose_summary": "Zancada abierta A hacia la derecha: pata izquierda anatomica (derecha del espectador) adelantada y apoyada plana en y=979; pata derecha anatomica (izquierda del espectador) atras impulsando en punta (y=971). Puntero bajo/recogido en mano derecha anatomica; libro cerrado bajo en mano izquierda anatomica."
+    },
+    "paso_a": {
+      "index": 2,
+      "status": "completado_para_revision",
+      "file": "sumi_caminata_der_02_paso_a.png",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_pixels": 387072,
+      "opaque_bbox": { "x1": 144, "y1": 87, "x2": 844, "y2": 979, "w": 701, "h": 893 },
+      "head_offset_vs_v03": [0, -9],
+      "head_identity_diff_pixels": 0,
+      "vertical_lift_vs_contacto_a_px": 12,
+      "paw_bottom_y": {
+        "near_right_leg_viewer_left": 948,
+        "far_left_leg_viewer_right": 979
+      },
+      "pose_summary": "Paso A hacia la derecha: pata izquierda anatomica (derecha del espectador) apoyada firme bajo el cuerpo en y=979; pata derecha anatomica (izquierda del espectador) flexionada y elevada limpiamente 31 px del suelo (y=948) avanzando con volumen compacto. Elevacion vertical sutil del torso/cabeza (+12 px respecto a contacto_a)."
+    },
+    "contacto_b": {
+      "index": 3,
+      "status": "pendiente_por_cuota_429",
+      "planned_file": "sumi_caminata_der_03_contacto_b.png",
+      "pose_plan": "Zancada opuesta a contacto_a: pata derecha anatomica (lado izquierdo) adelantada y apoyada en y=979; pata izquierda anatomica atras impulsando; contrabalanceo sutil de brazos manteniendo puntero bajo en mano derecha y libro cerrado en mano izquierda."
+    },
+    "paso_b": {
+      "index": 4,
+      "status": "pendiente_por_cuota_429",
+      "planned_file": "sumi_caminata_der_04_paso_b.png",
+      "pose_plan": "Paso opuesto a paso_a: pata derecha anatomica apoyada firme en y=979; pata izquierda anatomica flexionada y elevada ~30 px avanzando para preparar el retorno a contacto_a."
+    }
+  },
+  "comparison_sheets": {
+    "comparativa_parcial_v03": {
+      "file": "comparativa_v03_parcial_contactoA_pasoA.png",
+      "note": "Comparativa a misma escala de maestro v03, neutral v04 (boca cerrada sin conexion), contacto_a y paso_a con linea de suelo y=979 y eje de anclaje x=511."
+    }
+  },
+  "pilot_disclaimer": "Entrega parcial (2 de 4 claves). No constituye ciclo completo ni fluido; falta completar contacto_b y paso_b cuando se restablezca la cuota de generacion de imagenes y someter las 4 claves a revision antes de crear intermedias, capas separadas o vista izquierda."
+}

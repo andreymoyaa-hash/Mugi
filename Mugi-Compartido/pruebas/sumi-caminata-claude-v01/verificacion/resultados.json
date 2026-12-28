@@ -1,0 +1,17 @@
+{
+ "corrimiento_px_punta_apoyada_derecha": 0,
+ "corrimiento_px_punta_apoyada_izquierda": 0,
+ "cambio_max_cabeza": 1,
+ "cambio_enlace_cabeza": 1,
+ "cambio_max_cola": 0.34,
+ "cambio_enlace_cola": 0.13,
+ "cambio_max_mano": 0.38,
+ "cambio_enlace_mano": 0.14,
+ "cambio_max_libro": 0.19,
+ "cambio_enlace_libro": 0.1,
+ "bloques_que_cambian_por_cuadro_patas": {
+  "min": 33,
+  "max": 160,
+  "enlace_final_inicio": 97
+ }
+}

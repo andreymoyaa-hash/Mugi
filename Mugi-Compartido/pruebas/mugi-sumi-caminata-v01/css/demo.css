@@ -1,0 +1,18 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #161f2b; color: #f4f1e9; font: 15px/1.4 system-ui, sans-serif; }
+main { max-width: 1240px; margin: 0 auto; padding: 12px; }
+nav, .fila, .grupo { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+nav { margin-bottom: 10px; }
+.fila { gap: 8px 14px; padding: 6px 0; }
+canvas { display: block; width: 100%; max-width: calc((100vh - 270px) * 16 / 9); min-width: min(100%, 560px); margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 6px; image-rendering: pixelated; }
+button, select { font: inherit; color: inherit; background: #263445; border: 1px solid #5b6f86; border-radius: 6px; min-height: 36px; padding: 0 12px; cursor: pointer; }
+#cuadros button { min-width: 36px; padding: 0 6px; }
+button[aria-pressed="true"] { background: #8ed9cb; border-color: #8ed9cb; color: #161f2b; }
+:focus-visible { outline: 3px solid #f2c46d; outline-offset: 2px; }
+label { display: inline-flex; gap: 6px; align-items: center; min-height: 36px; }
+input { accent-color: #8ed9cb; }
+#aviso { min-height: 1.4em; margin: 6px 0 0; color: #c9d3de; text-align: center; }
+#lectura { font-variant-numeric: tabular-nums; color: #c9d3de; }
+#avanzar { touch-action: none; user-select: none; }
+[hidden] { display: none !important; }
+@media (pointer: coarse) { button, select, label { min-height: 44px; } #cuadros button { min-width: 44px; } }

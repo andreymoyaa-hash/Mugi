@@ -1,0 +1,31 @@
+{
+  "frames": [
+    "art/sumi_01.webp",
+    "art/sumi_02.webp",
+    "art/sumi_03.webp",
+    "art/sumi_04.webp",
+    "art/sumi_05.webp",
+    "art/sumi_06.webp",
+    "art/sumi_07.webp",
+    "art/sumi_08.webp",
+    "art/sumi_09.webp",
+    "art/sumi_10.webp",
+    "art/sumi_11.webp",
+    "art/sumi_12.webp",
+    "art/sumi_13.webp",
+    "art/sumi_14.webp",
+    "art/sumi_15.webp",
+    "art/sumi_16.webp"
+  ],
+  "canvas": [
+    1024,
+    1024
+  ],
+  "anchor": [
+    511,
+    979
+  ],
+  "fps": 20,
+  "durationMs": 800,
+  "method": "Prueba de recortes rígidos de patas de contacto A; cuerpo fijo. Sin morph ni intermedios generativos. Amplitud horizontal 16px y elevación máxima 16px."
+}

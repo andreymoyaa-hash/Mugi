@@ -1,0 +1,27 @@
+{
+  "status": "borradores_pendientes_revision_y_registro",
+  "note": "No sustituyen las poses de Gemini. Resolucion generada distinta de 1024; no se ha normalizado ni certificado fidelidad pixel a pixel. paso_b_borrador_01 no alterna correctamente el apoyo; se conserva solo como historial. Usar borrador_02 como candidato para revision del paso B.",
+  "files": [
+    {
+      "file": "sumi_contacto_b_borrador_01.png",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "status": "borrador_generativo_no_integrar"
+    },
+    {
+      "file": "sumi_paso_b_borrador_01.png",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "status": "borrador_generativo_no_integrar"
+    },
+    {
+      "file": "sumi_paso_b_borrador_02.png",
+      "width": 1254,
+      "height": 1254,
+      "hasAlpha": true,
+      "status": "borrador_generativo_no_integrar"
+    }
+  ]
+}

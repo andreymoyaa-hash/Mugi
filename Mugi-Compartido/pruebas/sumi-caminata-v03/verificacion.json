@@ -1,0 +1,258 @@
+[
+  {
+    "frame": 1,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": 16,
+        "lift": 0,
+        "bottom": 979
+      },
+      {
+        "dx": -16,
+        "lift": 0,
+        "bottom": 979
+      }
+    ]
+  },
+  {
+    "frame": 2,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": 15,
+        "lift": 6,
+        "bottom": 973
+      },
+      {
+        "dx": -15,
+        "lift": 0,
+        "bottom": 979
+      }
+    ]
+  },
+  {
+    "frame": 3,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": 11,
+        "lift": 11,
+        "bottom": 968
+      },
+      {
+        "dx": -11,
+        "lift": 0,
+        "bottom": 979
+      }
+    ]
+  },
+  {
+    "frame": 4,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": 6,
+        "lift": 15,
+        "bottom": 964
+      },
+      {
+        "dx": -6,
+        "lift": 0,
+        "bottom": 979
+      }
+    ]
+  },
+  {
+    "frame": 5,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": 0,
+        "lift": 16,
+        "bottom": 963
+      },
+      {
+        "dx": 0,
+        "lift": 0,
+        "bottom": 979
+      }
+    ]
+  },
+  {
+    "frame": 6,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": -6,
+        "lift": 15,
+        "bottom": 964
+      },
+      {
+        "dx": 6,
+        "lift": 0,
+        "bottom": 979
+      }
+    ]
+  },
+  {
+    "frame": 7,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": -11,
+        "lift": 11,
+        "bottom": 968
+      },
+      {
+        "dx": 11,
+        "lift": 0,
+        "bottom": 979
+      }
+    ]
+  },
+  {
+    "frame": 8,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": -15,
+        "lift": 6,
+        "bottom": 973
+      },
+      {
+        "dx": 15,
+        "lift": 0,
+        "bottom": 979
+      }
+    ]
+  },
+  {
+    "frame": 9,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": -16,
+        "lift": 0,
+        "bottom": 979
+      },
+      {
+        "dx": 16,
+        "lift": 0,
+        "bottom": 979
+      }
+    ]
+  },
+  {
+    "frame": 10,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": -15,
+        "lift": 0,
+        "bottom": 979
+      },
+      {
+        "dx": 15,
+        "lift": 6,
+        "bottom": 973
+      }
+    ]
+  },
+  {
+    "frame": 11,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": -11,
+        "lift": 0,
+        "bottom": 979
+      },
+      {
+        "dx": 11,
+        "lift": 11,
+        "bottom": 968
+      }
+    ]
+  },
+  {
+    "frame": 12,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": -6,
+        "lift": 0,
+        "bottom": 979
+      },
+      {
+        "dx": 6,
+        "lift": 15,
+        "bottom": 964
+      }
+    ]
+  },
+  {
+    "frame": 13,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": 0,
+        "lift": 0,
+        "bottom": 979
+      },
+      {
+        "dx": 0,
+        "lift": 16,
+        "bottom": 963
+      }
+    ]
+  },
+  {
+    "frame": 14,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": 6,
+        "lift": 0,
+        "bottom": 979
+      },
+      {
+        "dx": -6,
+        "lift": 15,
+        "bottom": 964
+      }
+    ]
+  },
+  {
+    "frame": 15,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": 11,
+        "lift": 0,
+        "bottom": 979
+      },
+      {
+        "dx": -11,
+        "lift": 11,
+        "bottom": 968
+      }
+    ]
+  },
+  {
+    "frame": 16,
+    "bodyExact": true,
+    "feet": [
+      {
+        "dx": 15,
+        "lift": 0,
+        "bottom": 979
+      },
+      {
+        "dx": -15,
+        "lift": 6,
+        "bottom": 973
+      }
+    ]
+  }
+]

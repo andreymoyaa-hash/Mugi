@@ -1,0 +1,1041 @@
+{
+  "fuentes": {
+    "m": "../../../assets/propuestas/asagao_gemini_03/05_retratos/fuente/mugi_ref_idle_sp_f0.png",
+    "s": "../../../assets/propuestas/asagao_gemini_03/05_retratos/fuente/sumi_ref_izq_f11.png",
+    "walk": "../../../pruebas/asagao-jugable-v02/art/v11/ciclo11.png",
+    "day": "../../../pruebas/asagao-jugable-v02/art/v02/dia.jpg",
+    "jet": "../../../pruebas/asagao-jugable-v02/art/v02/avion.png",
+    "bench": "../../../pruebas/asagao-jugable-v02/art/v02/banco.png",
+    "city": "../../../pruebas/asagao-jugable-v02/art/v02/tramo.jpg",
+    "bg": "../../../assets/propuestas/asagao_gemini_03/04_salida_ic/compat/anden_limpio.png",
+    "train": "../../../assets/propuestas/asagao_gemini_03/01_tren_interior/compat/vagon.png",
+    "gate": "../../../assets/propuestas/asagao_gemini_03/04_salida_ic/capas/encuadre_estacion_restaurada.png",
+    "wall": "../../../assets/propuestas/asagao_gemini_03/04_salida_ic/capas/encuadre_estacion_sin_salida.png",
+    "card": "../../../assets/propuestas/asagao_gemini_03/04_salida_ic/capas/tarjeta_ic.png",
+    "book": "../../../assets/propuestas/asagao_gemini_03/03_album/compat/album_abierto.png",
+    "cover": "../../../assets/propuestas/asagao_gemini_03/03_album/compat/album_cerrado.png",
+    "brush": "../../../assets/propuestas/asagao_gemini_03/03_album/compat/pincel.png",
+    "grey": "../../../assets/propuestas/asagao_gemini_03/03_album/capas/foto_estacion_gris_incompleta.png",
+    "drop": "../../../pruebas/asagao-jugable-v02/art/escena/gota.png",
+    "boss": "../../../pruebas/asagao-jugable-v02/art/escena/jefe_asagao.png",
+    "jar": "../../../pruebas/asagao-jugable-v02/art/escena/frasco_tinta.png",
+    "blink": "../../../assets/propuestas/asagao_gemini_03/05_retratos/mugi/combinaciones/parpadeo_cerrado.png",
+    "mugi_neutral": "../../../assets/propuestas/asagao_gemini_03/05_retratos/compat/mugi_neutral.png",
+    "mugi_sorpresa": "../../../assets/propuestas/asagao_gemini_03/05_retratos/compat/mugi_sorpresa.png",
+    "mugi_concentracion": "../../../assets/propuestas/asagao_gemini_03/05_retratos/compat/mugi_concentracion.png",
+    "mugi_alegria": "../../../assets/propuestas/asagao_gemini_03/05_retratos/compat/mugi_alegria.png",
+    "mugi_preocupacion": "../../../assets/propuestas/asagao_gemini_03/05_retratos/compat/mugi_preocupacion.png",
+    "sumi_neutral": "../../../assets/propuestas/asagao_gemini_03/05_retratos/compat/sumi_neutral.png",
+    "sumi_sorpresa": "../../../assets/propuestas/asagao_gemini_03/05_retratos/compat/sumi_sorpresa.png",
+    "sumi_concentracion": "../../../assets/propuestas/asagao_gemini_03/05_retratos/compat/sumi_concentracion.png",
+    "sumi_alegria": "../../../assets/propuestas/asagao_gemini_03/05_retratos/compat/sumi_alegria.png",
+    "sumi_preocupacion": "../../../assets/propuestas/asagao_gemini_03/05_retratos/compat/sumi_preocupacion.png"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "key": "avion",
+      "title": "El asiento de la ventana",
+      "type": "Prólogo",
+      "art": "Cabina de avión al amanecer. Ala, nubes, cristal, libreta y reflejo separados. Sin pincel.",
+      "act": "Desplaza las nubes lentamente. Pasa de la ventanilla al dibujo de Mugi dormido. La última línea cae sobre el dibujo.",
+      "original": "Viñeta pequeña sobre fondo azul noche. El ala del avión asoma entre las nubes. En el reflejo de la ventana se ve a Mugi practicando un saludo. Sobre sus rodillas descansa una libreta llena de correcciones.\n\nMUGI, narración — Durante el vuelo ensayé cómo iba a saludar a Sumi.\n\nMUGI, narración — Tuve catorce horas.\n\nSe ve una página entera de intentos y, al final, una pequeña cara dormida dibujada con el lápiz aún apoyado en el papel.",
+      "panels": [
+        {
+          "name": "Avión sobre las nubes",
+          "dialog": [
+            {
+              "who": "MUGI, narración",
+              "line": "Durante el vuelo ensayé cómo iba a saludar a Sumi.",
+              "face": null,
+              "event": null
+            }
+          ],
+          "shot": "01A"
+        },
+        {
+          "name": "Ventanilla y reflejo de Mugi",
+          "dialog": [],
+          "shot": "01B"
+        },
+        {
+          "name": "Última página de la libreta",
+          "dialog": [
+            {
+              "who": "MUGI, narración",
+              "line": "Tuve catorce horas.",
+              "face": null,
+              "event": null
+            }
+          ],
+          "shot": "01C"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "key": "llegadas",
+      "title": "Llegadas",
+      "type": "Prólogo",
+      "art": "Vestíbulo de llegadas. Pasajeros en dos planos, maleta con asa y cartel vacío. Sumi sostiene el cartel.",
+      "act": "Sumi se estira para ver. Mugi levanta la mano. El asa se engancha y Sumi la suelta antes de preguntar por el discurso.",
+      "original": "Segunda viñeta. Una multitud cruza el cuadro. Las orejas de Sumi sobresalen detrás de un cartel con el nombre de Mugi. Sumi se pone de puntillas. Mugi lo reconoce y levanta el brazo.\n\nMUGI — ¡Sumi!\n\nSUMI — ¡Mugi!\n\nLa mochila de Mugi se engancha en el asa de su maleta. Sumi la libera con un gesto, como si ya lo hubiera hecho cien veces.\n\nMUGI, narración — Al final solo dije su nombre.\n\nSUMI — ¿Y el discurso que me ibas a dar?\n\nMUGI — Se quedó en el avión.",
+      "panels": [
+        {
+          "name": "Cartel entre pasajeros",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "¡Sumi!",
+              "face": "mugi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "02A"
+        },
+        {
+          "name": "Se reconocen",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "¡Mugi!",
+              "face": "sumi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "02B"
+        },
+        {
+          "name": "Maleta enganchada",
+          "dialog": [
+            {
+              "who": "MUGI, narración",
+              "line": "Al final solo dije su nombre.",
+              "face": null,
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "¿Y el discurso que me ibas a dar?",
+              "face": "sumi_concentracion",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "Se quedó en el avión.",
+              "face": "mugi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "02C"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "key": "autofoto",
+      "title": "Una para el recuerdo",
+      "type": "Prólogo",
+      "art": "Repisa con teléfono, cámara frontal y foto de los dos en el vestíbulo. Mugi parpadea, Sumi sonríe.",
+      "act": "Tres pulsos visibles. Captura el parpadeo. Mantén la foto un segundo y corta al reloj. Guarda este encuadre para 17.",
+      "original": "Plano medio en el vestíbulo. Sumi apoya el teléfono en una repisa, activa el temporizador y corre a colocarse junto a Mugi. Tres destellos. Clic. La foto ocupa el centro de la pantalla. Mugi salió con los ojos cerrados.\n\nMUGI — Otra.\n\nSUMI — El tren sale en dos minutos.\n\nMUGI — Solo una. Para que se vea que vine despierto.\n\nSumi guarda el teléfono al ver la hora.\n\nSUMI — En Asagao. Tenemos todo el camino a casa.",
+      "panels": [
+        {
+          "name": "Temporizador",
+          "dialog": [],
+          "shot": "03A"
+        },
+        {
+          "name": "Ojos cerrados",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "Otra.",
+              "face": "mugi_preocupacion",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "El tren sale en dos minutos.",
+              "face": "sumi_concentracion",
+              "event": null
+            }
+          ],
+          "shot": "03B"
+        },
+        {
+          "name": "Promesa en el andén",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "Solo una. Para que se vea que vine despierto.",
+              "face": "mugi_sorpresa",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "En Asagao. Tenemos todo el camino a casa.",
+              "face": "sumi_concentracion",
+              "event": null
+            }
+          ],
+          "shot": "03C"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": "entrada",
+      "title": "El sonido de la entrada",
+      "type": "Prólogo",
+      "art": "Acceso de entrada de la primera estación. Mano, libreta y tarjetas de distinto color. No usar la pared de Asagao.",
+      "act": "Dos pitidos separados. Pausa cuando acerca la libreta. Corte de las aletas abiertas a las puertas que cierran. Sin diálogo.",
+      "original": "Primer plano de dos tarjetas IC. Sumi acerca la suya al lector. Luz verde y un pitido breve. Mugi, distraído, intenta pasar la libreta. Sumi baja la mirada. Mugi cambia de mano y usa la tarjeta. Segundo pitido. Las aletas se abren. Sin diálogo.\n\nCorte por movimiento. Las aletas que se abren dan paso a las hojas del tren que se cierran. Se conservan el perfil del lector y el sonido para la escena 08.",
+      "panels": [
+        {
+          "name": "El lector se enciende",
+          "dialog": [],
+          "shot": "04A"
+        },
+        {
+          "name": "¿Tarjeta o libreta?",
+          "dialog": [],
+          "shot": "04B"
+        },
+        {
+          "name": "Dos luces verdes",
+          "dialog": [],
+          "shot": "04C"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "key": "vagon",
+      "title": "La ventana",
+      "type": "Prólogo",
+      "art": "Mapa de ruta con placa vacía y ventana. Variante del índice de Mugi sobre el vidrio. Añadir el nombre como texto en motor.",
+      "act": "La ciudad corre tras las ventanas. Sostén el dedo en あ durante la pausa. El reflejo traza el signo sin puntuarlo.",
+      "original": "Viñeta horizontal. Luces anaranjadas sobre el vidrio. Mugi sigue con el dedo el mapa del vagón. Sumi abre el libro y deja un dedo entre las páginas.\n\nMUGI — No me digas dónde bajamos. Quiero leerlo.\n\nSUMI — Está bien.\n\nMUGI — A…\n\nPausa. El dedo de Mugi se queda en el primer signo de あさがお.\n\nMUGI — ¿Cuánto falta?\n\nSUMI — A este paso, unas tres estaciones.\n\nMugi le da un pequeño codazo. Sumi señala la primera letra.\n\nSUMI — Esa sí la leíste bien. Es la «a» de Asagao.\n\nSe encienden las luces del vagón. En el reflejo, Mugi vuelve a dibujar la letra con el dedo. No se le pide hacerlo al jugador todavía.",
+      "panels": [
+        {
+          "name": "Mapa del vagón",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "No me digas dónde bajamos. Quiero leerlo.",
+              "face": "mugi_concentracion",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Está bien.",
+              "face": "sumi_neutral",
+              "event": null
+            }
+          ],
+          "shot": "05A"
+        },
+        {
+          "name": "La primera letra",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "A…",
+              "face": "mugi_concentracion",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "¿Cuánto falta?",
+              "face": "mugi_preocupacion",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "A este paso, unas tres estaciones.",
+              "face": "sumi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "05B"
+        },
+        {
+          "name": "Trazo en el cristal",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Esa sí la leíste bien. Es la «a» de Asagao.",
+              "face": "sumi_concentracion",
+              "event": null
+            }
+          ],
+          "shot": "05C"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "key": "banca",
+      "title": "Último asiento",
+      "type": "Prólogo",
+      "art": "Banco de Asagao, teléfono y cinta que cuelga del álbum. Reutilizar el tren y las flores.",
+      "act": "Frena, abre, baja un amigo por vez. Sumi da un paso atrás en profundidad. El teléfono baja y descubre el álbum.",
+      "original": "La ventana se funde con el andén de Asagao. El tren frena, se asienta y abre las puertas. Ambos bajan por turnos. Sumi camina hasta el extremo de la banca. El tren se aleja. Las flores se mueven con la corriente de aire.\n\nSUMI — Aquí. Con las flores de fondo.\n\nMugi se acomoda la sudadera para la foto. Sumi apunta con el teléfono, pero baja los brazos. En la pantalla, detrás de Mugi, se ve un álbum sobre la banca.\n\nSUMI — Espera. ¿Eso venía contigo?\n\nMUGI — Si es otra maleta, no quiero saberlo.\n\nPrimer plano. Bajo la cinta de la cubierta hay un pincel. Nadie más en el andén. El extremo de la cinta todavía se balancea.",
+      "panels": [
+        {
+          "name": "Llegada a Asagao",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Aquí. Con las flores de fondo.",
+              "face": "sumi_neutral",
+              "event": null
+            }
+          ],
+          "shot": "06A"
+        },
+        {
+          "name": "Encuadre del teléfono",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Espera. ¿Eso venía contigo?",
+              "face": "sumi_sorpresa",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "Si es otra maleta, no quiero saberlo.",
+              "face": "mugi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "06B"
+        },
+        {
+          "name": "Algo sobre la banca",
+          "dialog": [],
+          "shot": "06C"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "key": "pincel",
+      "title": "¿De quién es?",
+      "type": "Prólogo",
+      "art": "Detalle de la pata izquierda que atrapa el pincel. Portada gastada, sin nombre. Una sola fuente de luz en las cerdas.",
+      "act": "Mugi llama al tren. Al soltar la cinta, retira el pincel del libro y pásalo a la mano izquierda. Un pulso breve, luego nada.",
+      "original": "Plano medio. Mugi mira hacia el extremo del andén por donde salió el tren.\n\nMUGI — ¡Oiga! ¿Se le olvidó…?\n\nNo hay a quién terminar de preguntarle.\n\nSUMI — Vamos a dejarlo en objetos perdidos. Está pasando la salida.\n\nMUGI — Espera. Tal vez tenga un nombre.\n\nAl aflojar la cinta, el pincel rueda. Mugi lo atrapa con la izquierda. Una línea de luz recorre las cerdas y se apaga. Él mira la lámpara del techo. Sigue encendida.\n\nMUGI — ¿Viste eso?\n\nSUMI — ¿Qué cosa?\n\nMugi inclina el pincel hacia la luz. Nada. Sumi abre la portada buscando un nombre. Hay una esquina de papel gastada y ningún dato del dueño.\n\nSUMI — Aquí hay fotos.",
+      "panels": [
+        {
+          "name": "¿Quién lo dejó?",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "¡Oiga! ¿Se le olvidó…?",
+              "face": "mugi_neutral",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Vamos a dejarlo en objetos perdidos. Está pasando la salida.",
+              "face": "sumi_neutral",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "Espera. Tal vez tenga un nombre.",
+              "face": "mugi_concentracion",
+              "event": null
+            }
+          ],
+          "shot": "07A"
+        },
+        {
+          "name": "El pincel rueda",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "¿Viste eso?",
+              "face": "mugi_sorpresa",
+              "event": null
+            }
+          ],
+          "shot": "07B"
+        },
+        {
+          "name": "Una luz fugaz",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "¿Qué cosa?",
+              "face": "sumi_sorpresa",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Aquí hay fotos.",
+              "face": "sumi_neutral",
+              "event": null
+            }
+          ],
+          "shot": "07C"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "key": "pared",
+      "title": "Encuentra la diferencia",
+      "type": "Prólogo",
+      "art": "Dos fotos de viaje y una tercera del andén con la misma grieta en la maceta que el fondo. Salida gris en papel, ausente en el mundo.",
+      "act": "Corte por coincidencia sobre la grieta. Abre por primera vez a pantalla completa. Dos intentos sin pitido. Deja un segundo antes de la gota.",
+      "original": "Tres planos breves de páginas al girar. Un puente rojo. Un callejón con faroles. El andén donde están. La tercera foto se queda en pantalla. Un torniquete apenas visible en gris entre una maceta y un poste.\n\nMUGI — Mira. Hasta la maceta rota está ahí.\n\nSumi levanta la vista. La cámara pasa de la grieta de la maceta fotografiada a la misma grieta en el andén. Se abre por primera vez a pantalla completa. Entre la maceta y el poste solo hay pared.\n\nSumi saca su tarjeta. La acerca por costumbre a la altura del lector. Silencio. Vuelve a intentarlo. Mugi mira la pared, luego la tarjeta.\n\nMUGI — ¿Siempre sales por aquí?\n\nSUMI — Esta mañana entré por aquí.\n\nDejar un segundo sin música ni texto. Un punto azul resbala por la foto. Mugi cierra el álbum por reflejo. La gota aparece debajo de la cubierta y se aleja en sentido contrario a la pendiente. Sumi la sigue con la mirada.\n\nSUMI — Mugi. Levanta el pie.\n\nUna mancha pasa bajo su suela. Ahora el jugador recibe el control. La cámara permanece donde estaba. No hay corte a otra pantalla.",
+      "panels": [
+        {
+          "name": "La maceta rota",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "Mira. Hasta la maceta rota está ahí.",
+              "face": "mugi_neutral",
+              "event": null
+            }
+          ],
+          "shot": "08A"
+        },
+        {
+          "name": "Donde estaba el lector",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "¿Siempre sales por aquí?",
+              "face": "mugi_preocupacion",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Esta mañana entré por aquí.",
+              "face": "sumi_preocupacion",
+              "event": null
+            }
+          ],
+          "shot": "08B"
+        },
+        {
+          "name": "Debajo del pie",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Mugi. Levanta el pie.",
+              "face": "sumi_sorpresa",
+              "event": null
+            }
+          ],
+          "shot": "08C"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "key": "a",
+      "title": "あ · La primera marca",
+      "type": "Exploración",
+      "art": "Etiqueta gastada, libreta limpia y maceta azul aislada. La letra es texto editable.",
+      "act": "Muestra あ, retira el modelo y espera entrada. El disparo pasa cerca de Sumi. Tras el chiste da medio paso al fondo, sin saltar.",
+      "original": "OBJETIVO — Sigue el rastro azul.\n\nLa gota se mete en el primer frasco junto a la banca. El jugador se acerca y sube al banco. En la etiqueta hay un signo casi borrado. La primera Gota se asoma por detrás del frasco. No ataca durante la demostración.\n\nMUGI — Es la del tren. La «a».\n\nSUMI — Sí. A ver si todavía te sale.\n\nMUGI — La leí. Nunca dije que supiera escribirla.\n\nSUMI — Mira. Primero la línea de arriba.\n\nSumi muestra los tres trazos en su libreta. Mugi intenta restaurar la etiqueta con el pincel. Se retira la libreta. El jugador escribe あ. La tinta se desprende del último trazo y sale disparada contra la Gota. Una salpicadura regresa a la fotografía y da color a la maceta.\n\nMUGI — Yo solo quería terminar la letra.\n\nSUMI — ¿Puedes hacerlo otra vez?\n\nMUGI — ¿Lo de la letra o lo de casi darte en la cara?\n\nSumi se aparta medio paso antes del siguiente intento. En la toma de la foto se ve que la maceta vuelve a ser azul. Ninguno lo comenta todavía.",
+      "panels": [
+        {
+          "name": "La etiqueta borrada",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "Es la del tren. La «a».",
+              "face": "mugi_neutral",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Sí. A ver si todavía te sale.",
+              "face": "sumi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "09A"
+        },
+        {
+          "name": "Primer trazo libre",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "La leí. Nunca dije que supiera escribirla.",
+              "face": "mugi_neutral",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Mira. Primero la línea de arriba.",
+              "face": "sumi_concentracion",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "Yo solo quería terminar la letra.",
+              "face": "mugi_concentracion",
+              "event": null
+            }
+          ],
+          "shot": "09B"
+        },
+        {
+          "name": "La maceta recupera color",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "¿Puedes hacerlo otra vez?",
+              "face": "sumi_sorpresa",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "¿Lo de la letra o lo de casi darte en la cara?",
+              "face": "mugi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "09C"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "key": "i",
+      "title": "い · La prueba",
+      "type": "Exploración",
+      "art": "Máquina expendedora de perfil, manchas móviles y ventanas amarillas con máscara propia.",
+      "act": "Una sombra se mueve sin que cambie la luz. Los dos proyectiles cuentan como un impacto. Sumi sostiene la página al final.",
+      "original": "OBJETIVO — Examina el frasco junto a la máquina.\n\nDos marcas oscuras se deslizan por el costado de la máquina. Sumi frota una con la manga. La mancha cambia de lugar.\n\nSUMI — Creí que era una sombra.\n\nMUGI — Tu sombra acaba de esconderse detrás de la máquina.\n\nEn la etiqueta del segundo frasco se distingue い. Sumi busca la letra en su libreta.\n\nSUMI — Esta se lee «i». ¿Probamos con las dos líneas?\n\nEl jugador escribe. Dos proyectiles alcanzan a la misma Gota. Un solo impacto de daño. Vuelve el amarillo de las ventanas en la foto.\n\nMUGI — Espera. Antes esas luces estaban grises.\n\nSUMI — Y las flores también.\n\nMugi vuelve una página y regresa a Asagao. Los colores permanecen. Sumi decide sostener abierto el álbum mientras caminan.",
+      "panels": [
+        {
+          "name": "Sombra inquieta",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Creí que era una sombra.",
+              "face": "sumi_concentracion",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "Tu sombra acaba de esconderse detrás de la máquina.",
+              "face": "mugi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "10A"
+        },
+        {
+          "name": "Dos líneas",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Esta se lee «i». ¿Probamos con las dos líneas?",
+              "face": "sumi_sorpresa",
+              "event": null
+            }
+          ],
+          "shot": "10B"
+        },
+        {
+          "name": "Luces en la página",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "Espera. Antes esas luces estaban grises.",
+              "face": "mugi_sorpresa",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Y las flores también.",
+              "face": "sumi_sorpresa",
+              "event": null
+            }
+          ],
+          "shot": "10C"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "key": "u",
+      "title": "う · La pausa",
+      "type": "Exploración",
+      "art": "Charco en capas con reflejo verde del lector. Preparar su versión seca en el mismo encuadre.",
+      "act": "Pausa opcional al mirar abajo. La onda despeja el reflejo. Un destello breve responde en la pared antes de que Mugi llegue.",
+      "original": "OBJETIVO — Llega al otro lado del charco.\n\nEl reflejo del andén tiembla. En el charco se ve, por un instante, la luz de un lector que no existe sobre el suelo. Dejar que el jugador se detenga a mirarlo. El tercer frasco está en la plataforma siguiente.\n\nMUGI — ¿Tú también lo ves?\n\nSUMI — Sí.\n\nMUGI — Menos mal.\n\nLa Gota se estira a ras del suelo. Sumi muestra う.\n\nSUMI — Prueba con «u». La curva empieza debajo de la marca pequeña.\n\nLa onda de tinta despeja el charco. En la página reaparece el borde metálico del lector. En el mundo real se escucha medio pitido y una luz verde parpadea en la pared. Por primera vez algo fuera de la foto responde.\n\nSUMI — Ese sonido…\n\nMugi ya tiene la tarjeta en la mano. La luz se apaga antes de que llegue. Esta vez Sumi va con él.",
+      "panels": [
+        {
+          "name": "El lector reflejado",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "¿Tú también lo ves?",
+              "face": "mugi_preocupacion",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Sí.",
+              "face": "sumi_preocupacion",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "Menos mal.",
+              "face": "mugi_neutral",
+              "event": null
+            }
+          ],
+          "shot": "11A"
+        },
+        {
+          "name": "Onda a ras del suelo",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Prueba con «u». La curva empieza debajo de la marca pequeña.",
+              "face": "sumi_concentracion",
+              "event": null
+            }
+          ],
+          "shot": "11B"
+        },
+        {
+          "name": "Medio pitido",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Ese sonido…",
+              "face": "sumi_sorpresa",
+              "event": null
+            }
+          ],
+          "shot": "11C"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "key": "e",
+      "title": "え · Algo tira del otro lado",
+      "type": "Exploración",
+      "art": "Esquina doblada, hilos tensos, flor en negativo y máscara del lector. Mantener la banca en el lugar ya establecido o añadir una segunda.",
+      "act": "Ambos sueltan la hoja y sigue doblándose. El corte libera la esquina. La tinta tapa solo el lector. Conserva flores y luces.",
+      "original": "OBJETIVO — Libera la página atrapada.\n\nHilos negros salen del cuarto frasco y sujetan la esquina de la fotografía. Sumi intenta levantarla. La esquina empieza a doblarse.\n\nMUGI — Espera. Vas a romperla.\n\nSUMI — No estoy tirando de ella.\n\nAmbos sueltan el álbum sobre la banca. La esquina sigue tensándose. La silueta de una flor aparece un instante al otro lado del papel.\n\nSUMI — ¿Ves la «e» en el frasco? Te muestro cómo termina.\n\nEl ataque de え produce un corte de tinta. Los hilos se sueltan. La página cae. Una mancha cubre otra vez el lector recién recuperado, pero no borra la maceta ni las ventanas.\n\nMUGI — Cada vez que llegamos a esa parte…\n\nSUMI — …algo la vuelve a tapar.",
+      "panels": [
+        {
+          "name": "La página se tensa",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "Espera. Vas a romperla.",
+              "face": "mugi_preocupacion",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "No estoy tirando de ella.",
+              "face": "sumi_preocupacion",
+              "event": null
+            }
+          ],
+          "shot": "12A"
+        },
+        {
+          "name": "El corte",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "¿Ves la «e» en el frasco? Te muestro cómo termina.",
+              "face": "sumi_concentracion",
+              "event": null
+            }
+          ],
+          "shot": "12B"
+        },
+        {
+          "name": "La tinta vuelve",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "Cada vez que llegamos a esa parte…",
+              "face": "mugi_preocupacion",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "…algo la vuelve a tapar.",
+              "face": "sumi_preocupacion",
+              "event": null
+            }
+          ],
+          "shot": "12C"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "key": "o",
+      "title": "お · Una palabra",
+      "type": "Exploración",
+      "art": "Reversos de etiqueta, flor plana y volumen del núcleo. El color azul también se señala con una forma de flor.",
+      "act": "Junta あ y お para leer あお. Detén el desplazamiento. La flor coincide con el pecho del jefe antes de revelar su cuerpo.",
+      "original": "OBJETIVO — Encuentra el último frasco entre las flores.\n\nEl quinto frasco lleva お. Sumi se dispone a abrir la libreta. Mugi lo detiene.\n\nMUGI — Espera. Esa se parece a la primera.\n\nSUMI — Mira a la derecha.\n\nMUGI — Ah. Esa rayita va al final.\n\nSe muestra la demostración de お. Una espiral recoge la tinta dispersa. El reverso de la primera y la última etiqueta queda visible. Mugi las pone juntas. Sobre el papel se lee あお.\n\nMUGI — A… o. ¿Azul?\n\nSUMI — Sí. ¿Dónde aprendiste eso?\n\nMUGI — En el avión. Me dio tiempo de estudiar un poco.\n\nAl decir «azul», Mugi coloca la foto junto a las flores azules. La flor de tinta, antes plana, se levanta del papel y se abre sobre el pecho de una criatura que intenta cubrir la salida. Se descubre a Sumimori en plano completo.",
+      "panels": [
+        {
+          "name": "Una marca a la derecha",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "Espera. Esa se parece a la primera.",
+              "face": "mugi_concentracion",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Mira a la derecha.",
+              "face": "sumi_concentracion",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "Ah. Esa rayita va al final.",
+              "face": "mugi_neutral",
+              "event": null
+            }
+          ],
+          "shot": "13A"
+        },
+        {
+          "name": "Dos etiquetas juntas",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "A… o. ¿Azul?",
+              "face": "mugi_alegria",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Sí. ¿Dónde aprendiste eso?",
+              "face": "sumi_sorpresa",
+              "event": null
+            }
+          ],
+          "shot": "13B"
+        },
+        {
+          "name": "La flor se levanta",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "En el avión. Me dio tiempo de estudiar un poco.",
+              "face": "mugi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "13C"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "key": "sellos",
+      "title": "Cinco marcas",
+      "type": "Combate",
+      "art": "Brazos protectores de Sumimori, núcleo y cinco sellos independientes. Silueta recogiendo una gota.",
+      "act": "Evita presentar el nombre. Pausa el peligro mientras hablan. Avanza por eventos de combate, nunca por un temporizador. Conserva el último sello hasta el acierto.",
+      "original": "El jefe se interpone entre ambos y la pared. Los cinco signos de los frascos aparecen alrededor del núcleo. Una gota se aproxima a Mugi. La criatura la recoge con cuidado antes de volverse hacia él.\n\nMUGI — ¿Está… cuidando a las pequeñas?\n\nSUMI — No lo sé. Aléjate un poco.\n\nUna línea de tinta atraviesa el suelo donde estaba Mugi. La flor se abre. Se oye el primer sonido y el mismo sonido aparece escrito en letras latinas. El juego conserva el orden aleatorio. Antes de acertar, ningún personaje conoce el efecto de los sellos.\n\nINTERFAZ — Escribe el sonido que escuchas. Si juegas sin audio, lee la vocal del centro.\n\nSi no hay voz japonesa disponible, mostrar únicamente «Escribe el sonido indicado». No fingir que hubo audio.\n\nTRAS EL PRIMER ACIERTO — Una marca se apaga. La tinta deja de cubrir un borde de la foto.\n\nSUMI — Mira el pecho. Había cinco.\n\nMUGI — Quedan cuatro.\n\nTRAS EL SEGUNDO — La criatura extiende los brazos. Mostrar el aviso de la onda antes de devolver el control. No cubrir el área de salto con un diálogo.\n\nSUMI — ¡Mira el suelo!\n\nTRAS EL TERCERO — Una grieta azul atraviesa la mancha. Por un instante se ve la foto que protege. Sin diálogo.\n\nTRAS EL CUARTO — La criatura retrocede y rodea el último signo con los brazos.\n\nMUGI — Sumi, ¿puedes inclinar el álbum?\n\nSUMI — ¿Así?\n\nLa mancha se refleja en la página inclinada. El último signo queda al descubierto. El jugador escribe la vocal final.\n\nQUINTO ACIERTO — El último signo sale de la tinta. La criatura se deshace en gotas que vuelven al frasco. La flor queda intacta sobre el papel. No hay celebración inmediata. Sumi recoge el frasco con ambas manos.\n\nMUGI — ¿Se fue?\n\nSUMI — Mira la flor.\n\nLa flor se cierra al acercarse el pincel. Sumi mira a Mugi. No ampliar la explicación.",
+      "panels": [
+        {
+          "name": "Protege a la Gota",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "¿Está… cuidando a las pequeñas?",
+              "face": "mugi_preocupacion",
+              "event": "entrada"
+            },
+            {
+              "who": "SUMI",
+              "line": "No lo sé. Aléjate un poco.",
+              "face": "sumi_sorpresa",
+              "event": "entrada"
+            }
+          ],
+          "shot": "14A"
+        },
+        {
+          "name": "Los sellos responden",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Mira el pecho. Había cinco.",
+              "face": "sumi_concentracion",
+              "event": "sello1"
+            },
+            {
+              "who": "MUGI",
+              "line": "Quedan cuatro.",
+              "face": "mugi_sorpresa",
+              "event": "sello1"
+            },
+            {
+              "who": "SUMI",
+              "line": "¡Mira el suelo!",
+              "face": "sumi_concentracion",
+              "event": "sello2"
+            },
+            {
+              "who": "MUGI",
+              "line": "Sumi, ¿puedes inclinar el álbum?",
+              "face": "mugi_concentracion",
+              "event": "sello4"
+            },
+            {
+              "who": "SUMI",
+              "line": "¿Así?",
+              "face": "sumi_neutral",
+              "event": "sello4"
+            }
+          ],
+          "shot": "14B"
+        },
+        {
+          "name": "La flor se cierra",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "¿Se fue?",
+              "face": "mugi_sorpresa",
+              "event": "victoria"
+            },
+            {
+              "who": "SUMI",
+              "line": "Mira la flor.",
+              "face": "sumi_preocupacion",
+              "event": "victoria"
+            }
+          ],
+          "shot": "14C"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "key": "ayuda",
+      "title": "La pista de Sumi",
+      "type": "Rama opcional",
+      "art": "Reutiliza el retrato de Sumi, su libreta y el panel de escritura. Sin fondos nuevos.",
+      "act": "Rama opcional. La derrota y la pista son rutas alternativas. Detén los peligros durante la ayuda y conserva los trazos. Regresa al encuentro de origen.",
+      "original": "Rama disponible en los cinco encuentros y durante el jefe. Usar solo la línea correspondiente. El primer botón dice «Pedir una pista». El segundo, «Ver cómo se escribe». El modelo se oculta al volver al intento. Sin puntuación automática, daño ni pérdida de trazos previos.\n\n- あ · SUMI — Son tres trazos. El último da la vuelta y cruza el segundo.\n- い · SUMI — Dos trazos. El de la izquierda es más largo y termina con un gancho.\n- う · SUMI — Dos trazos. Deja un espacio entre la marca de arriba y la curva.\n- え · SUMI — Son dos. En el segundo, sigue hasta la última curva sin levantar el pincel.\n- お · SUMI — Son tres. Guarda la marca pequeña de la derecha para el final.\n\nTRAZO VACÍO — «Escribe en el recuadro antes de lanzar.»\nOTRA VOCAL RECONOCIDA CON CONFIANZA — «Esa es la “{leída}”. Ahora prueba con la “{pedida}”.»\nFORMA INCIERTA — «Inténtalo otra vez. Puedes pedirle una pista a Sumi.»\nTRAS DOS INTENTOS — SUMI — ¿Quieres que lo hagamos despacio?\nOPCIONES — «Ver el ejemplo» / «Quiero intentarlo».\nDERROTA — Sumi se sienta junto a Mugi. El frasco sigue a salvo.\nSUMI — ¿Nos tomamos un momento?\nOPCIONES — «Volver a intentarlo» / «Repasar vocales» / «Salir».\nREINTENTO — Volver al encuentro actual sin repetir el viaje ni perder los frascos anteriores. No volver a mostrar descubrimientos ya vistos.",
+      "panels": [
+        {
+          "name": "¿Una pista?",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "¿Quieres que lo hagamos despacio?",
+              "face": "sumi_neutral",
+              "event": "dos_fallos"
+            }
+          ],
+          "shot": "15A"
+        },
+        {
+          "name": "Demostración opcional",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Son tres trazos. El último da la vuelta y cruza el segundo.",
+              "face": "sumi_concentracion",
+              "event": "ejemplo_a"
+            }
+          ],
+          "shot": "15B"
+        },
+        {
+          "name": "Volver a intentar",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "¿Nos tomamos un momento?",
+              "face": "sumi_alegria",
+              "event": "derrota"
+            }
+          ],
+          "shot": "15C"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "key": "foto",
+      "title": "Lo que le falta a la foto",
+      "type": "Desenlace",
+      "art": "Dos tarjetas diferenciadas por marca y color. La de Sumi debe quedar sobre el libro antes de que Mugi la tome.",
+      "act": "Esperar toque del lector en la foto. Revelar azul, desprender el recorte y encajarlo. Aletas bloqueadas hasta el final. Mugi devuelve la tarjeta.",
+      "original": "OBJETIVO — Recoge el frasco y abre el álbum.\n\nSe muestra la página en primer plano. El lector sigue blanco. El jugador puede tocarlo, acercar el pincel con el cursor o pulsar acción. No resolverlo con una cuenta atrás.\n\nSUMI — ¿Dónde quieres empezar?\n\nMUGI — Aquí. Donde intentaste pasar la tarjeta.\n\nMugi toma la tarjeta que Sumi dejó sobre el álbum e imita su gesto frente a la pared. Sumi sonríe y sostiene la página. El jugador aplica tinta al lector. El azul se extiende, las luces se encienden. Dentro de la foto, las aletas se abren y vuelven a cerrarse.\n\nSilencio. La tarjeta que Mugi acaba de tomar refleja una luz verde. El recorte de la salida se separa de la página, proyecta una sombra sobre el banco y encaja entre el poste y la maceta. El sonido queda incompleto hasta que termina el movimiento. Nadie describe el efecto.\n\nSUMI — Tú primero.\n\nMUGI — ¿Por qué yo?\n\nSUMI — Porque tienes mi tarjeta.\n\nMugi comprueba que tomó la de Sumi al imitarlo. Se la devuelve. Saca la suya. Esta vez mira qué tiene en la mano.",
+      "panels": [
+        {
+          "name": "La tarjeta prestada",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "¿Dónde quieres empezar?",
+              "face": "sumi_neutral",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "Aquí. Donde intentaste pasar la tarjeta.",
+              "face": "mugi_concentracion",
+              "event": null
+            }
+          ],
+          "shot": "16A"
+        },
+        {
+          "name": "La fotografía toma cuerpo",
+          "dialog": [],
+          "shot": "16B"
+        },
+        {
+          "name": "¿Quién pasa primero?",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Tú primero.",
+              "face": "sumi_alegria",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "¿Por qué yo?",
+              "face": "mugi_sorpresa",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Porque tienes mi tarjeta.",
+              "face": "sumi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "16C"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "key": "salida",
+      "title": "Dos pitidos",
+      "type": "Desenlace",
+      "art": "Umbral al otro lado, mostrador y teléfono. Repetir la composición de la foto de la escena 03. Ambos con ojos abiertos.",
+      "act": "Recupera los dos pitidos. Cruzan uno tras otro. Tres pulsos, un clic. Muestra la foto buena sin adelantar la siguiente.",
+      "original": "OBJETIVO — Acerca tu tarjeta al lector.\n\nPrimer pitido. Las aletas se abren y Mugi cruza. Sumi acerca su tarjeta. Segundo pitido. Cruza caminando. La cámara se queda un instante sobre la flor de tinta que se ha quedado en la página. Al fondo se ve el letrero de objetos perdidos.\n\nMUGI — Oye. ¿Y la foto?\n\nSUMI — ¿Qué le pasó ahora?\n\nMUGI — La nuestra. Me la prometiste.\n\nVolver al encuadre del vestíbulo. Esta vez Sumi apoya el teléfono sobre el mostrador apuntando hacia las flores. Tres destellos. Clic. Ambos tienen los ojos abiertos.\n\nSUMI — Por fin.",
+      "panels": [
+        {
+          "name": "Dos cruces",
+          "dialog": [],
+          "shot": "17A"
+        },
+        {
+          "name": "La promesa",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "Oye. ¿Y la foto?",
+              "face": "mugi_alegria",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "¿Qué le pasó ahora?",
+              "face": "sumi_neutral",
+              "event": null
+            },
+            {
+              "who": "MUGI",
+              "line": "La nuestra. Me la prometiste.",
+              "face": "mugi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "17B"
+        },
+        {
+          "name": "Esta vez sí",
+          "dialog": [
+            {
+              "who": "SUMI",
+              "line": "Por fin.",
+              "face": "sumi_alegria",
+              "event": null
+            }
+          ],
+          "shot": "17C"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "key": "reverso",
+      "title": "La última página",
+      "type": "Desenlace",
+      "art": "Plano inverso original desde las vías. Mostrar las cuatro manos, teléfono sobre la banca y reflejo de flor azul en la máquina. No revelar al fotógrafo.",
+      "act": "La foto ya estaba adherida al reverso. El primer plano revela el ángulo. Sostén dos segundos después de la pregunta y corta a negro.",
+      "original": "Antes de entregar el álbum, Mugi suelta la cinta para guardar el pincel. Una fotografía que estaba pegada al reverso de la página se desliza hasta el mostrador.\n\nPlano de la fotografía. Mugi y Sumi en el andén, inclinados sobre el álbum, en el instante en que Mugi atrapó el pincel. Se ven las cuatro manos. El teléfono de Sumi está sobre la banca. La toma viene del otro lado de las vías.\n\nMUGI — Sumi…\n\nSUMI — Sí. Yo también lo vi.\n\nMUGI — ¿Quién nos tomó esta foto?\n\nSostener la imagen dos segundos. En el cristal de la máquina expendedora, una diminuta flor azul. Corte a negro antes de que alguien conteste.\n\nCIERRE — «Capítulo 1 completado · Asagao». Mostrar progreso y cinco vocales. Ofrecer «Ver la foto», «Repetir el capítulo» y «Volver al menú». No anunciar un capítulo que todavía no esté disponible.",
+      "panels": [
+        {
+          "name": "Un papel se desliza",
+          "dialog": [],
+          "shot": "18A"
+        },
+        {
+          "name": "El otro lado de las vías",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "Sumi…",
+              "face": "mugi_preocupacion",
+              "event": null
+            },
+            {
+              "who": "SUMI",
+              "line": "Sí. Yo también lo vi.",
+              "face": "sumi_preocupacion",
+              "event": null
+            }
+          ],
+          "shot": "18B"
+        },
+        {
+          "name": "La pregunta",
+          "dialog": [
+            {
+              "who": "MUGI",
+              "line": "¿Quién nos tomó esta foto?",
+              "face": "mugi_sorpresa",
+              "event": null
+            }
+          ],
+          "shot": "18C"
+        }
+      ]
+    }
+  ]
+}

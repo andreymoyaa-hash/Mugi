@@ -1,0 +1,17 @@
+[
+ {
+  "prueba": "las 9 capas son copias idénticas de sumi_capas_v02",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "la pose neutral coincide con la v03",
+  "pasa": true,
+  "detalle": "0 píxeles distintos de 1.048.576"
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

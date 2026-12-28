@@ -1,0 +1,514 @@
+{
+  "frames": 12,
+  "width": 384,
+  "height": 384,
+  "perFrame": [
+    {
+      "i": 0,
+      "bbox": {
+        "top": 24,
+        "bottom": 361,
+        "left": 55,
+        "right": 312,
+        "width": 258,
+        "height": 338,
+        "area": 53634,
+        "cx": 198.57944587388596,
+        "cy": 193.1452809784838
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 209.7,
+          "low": 361,
+          "contact": true,
+          "lum": 51
+        }
+      ],
+      "torso": {
+        "x": 188.49308515264852,
+        "y": 243.23680090458382
+      }
+    },
+    {
+      "i": 1,
+      "bbox": {
+        "top": 21,
+        "bottom": 361,
+        "left": 52,
+        "right": 309,
+        "width": 258,
+        "height": 341,
+        "area": 53601,
+        "cx": 195.12494169884891,
+        "cy": 191.07930822186154
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 195.7,
+          "low": 361,
+          "contact": true,
+          "lum": 51
+        }
+      ],
+      "torso": {
+        "x": 188.9334874389393,
+        "y": 242.5406926029309
+      }
+    },
+    {
+      "i": 2,
+      "bbox": {
+        "top": 20,
+        "bottom": 361,
+        "left": 51,
+        "right": 310,
+        "width": 260,
+        "height": 342,
+        "area": 54141,
+        "cx": 193.06235570085516,
+        "cy": 192.09033819101975
+      },
+      "headWidth": 196.8,
+      "feet": [
+        {
+          "x": 181.7,
+          "low": 361,
+          "contact": true,
+          "lum": 51
+        }
+      ],
+      "torso": {
+        "x": 189.69992137677994,
+        "y": 242.22647855333275
+      }
+    },
+    {
+      "i": 3,
+      "bbox": {
+        "top": 20,
+        "bottom": 361,
+        "left": 51,
+        "right": 312,
+        "width": 262,
+        "height": 342,
+        "area": 55925,
+        "cx": 192.78093875726418,
+        "cy": 196.94261957979435
+      },
+      "headWidth": 196.4,
+      "feet": [
+        {
+          "x": 167.7,
+          "low": 361,
+          "contact": true,
+          "lum": 51
+        },
+        {
+          "x": 212.5,
+          "low": 353,
+          "contact": false,
+          "lum": 39.9
+        }
+      ],
+      "torso": {
+        "x": 189.4156642146257,
+        "y": 242.1739073993942
+      }
+    },
+    {
+      "i": 4,
+      "bbox": {
+        "top": 24,
+        "bottom": 361,
+        "left": 52,
+        "right": 313,
+        "width": 262,
+        "height": 338,
+        "area": 56802,
+        "cx": 193.59617619097918,
+        "cy": 201.2131791134115
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 153.7,
+          "low": 361,
+          "contact": true,
+          "lum": 51
+        },
+        {
+          "x": 237.7,
+          "low": 361,
+          "contact": true,
+          "lum": 62.9
+        }
+      ],
+      "torso": {
+        "x": 188.352419875242,
+        "y": 243.06784254678425
+      }
+    },
+    {
+      "i": 5,
+      "bbox": {
+        "top": 27,
+        "bottom": 361,
+        "left": 55,
+        "right": 314,
+        "width": 260,
+        "height": 335,
+        "area": 55287,
+        "cx": 196.4946732504929,
+        "cy": 198.4011250384358
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 216.8,
+          "low": 361,
+          "contact": true,
+          "lum": 58.6
+        }
+      ],
+      "torso": {
+        "x": 188.1539614561028,
+        "y": 244.6385010706638
+      }
+    },
+    {
+      "i": 6,
+      "bbox": {
+        "top": 27,
+        "bottom": 361,
+        "left": 56,
+        "right": 314,
+        "width": 259,
+        "height": 335,
+        "area": 53577,
+        "cx": 199.34845176101686,
+        "cy": 193.34748119528902
+      },
+      "headWidth": 196.4,
+      "feet": [
+        {
+          "x": 209.7,
+          "low": 361,
+          "contact": true,
+          "lum": 62.9
+        }
+      ],
+      "torso": {
+        "x": 188.4138401227203,
+        "y": 244.51614965058803
+      }
+    },
+    {
+      "i": 7,
+      "bbox": {
+        "top": 23,
+        "bottom": 361,
+        "left": 57,
+        "right": 316,
+        "width": 260,
+        "height": 339,
+        "area": 53518,
+        "cx": 200.3175940804963,
+        "cy": 189.99521656265182
+      },
+      "headWidth": 196.8,
+      "feet": [
+        {
+          "x": 195.7,
+          "low": 361,
+          "contact": true,
+          "lum": 62.9
+        }
+      ],
+      "torso": {
+        "x": 188.43266779949022,
+        "y": 242.99039932030587
+      }
+    },
+    {
+      "i": 8,
+      "bbox": {
+        "top": 21,
+        "bottom": 361,
+        "left": 57,
+        "right": 314,
+        "width": 258,
+        "height": 341,
+        "area": 54319,
+        "cx": 199.1161656142418,
+        "cy": 191.88390802481635
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 181.7,
+          "low": 361,
+          "contact": true,
+          "lum": 62.9
+        }
+      ],
+      "torso": {
+        "x": 187.82048462807123,
+        "y": 242.00858459846916
+      }
+    },
+    {
+      "i": 9,
+      "bbox": {
+        "top": 21,
+        "bottom": 361,
+        "left": 57,
+        "right": 313,
+        "width": 257,
+        "height": 341,
+        "area": 55031,
+        "cx": 199.16029147207936,
+        "cy": 194.8468499572968
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 167.7,
+          "low": 361,
+          "contact": true,
+          "lum": 62.9
+        },
+        {
+          "x": 212.5,
+          "low": 353,
+          "contact": false,
+          "lum": 34.9
+        }
+      ],
+      "torso": {
+        "x": 187.48329431794,
+        "y": 241.93522025962972
+      }
+    },
+    {
+      "i": 10,
+      "bbox": {
+        "top": 24,
+        "bottom": 361,
+        "left": 58,
+        "right": 313,
+        "width": 256,
+        "height": 338,
+        "area": 55618,
+        "cx": 199.0642957315977,
+        "cy": 198.80464957387895
+      },
+      "headWidth": 195.4,
+      "feet": [
+        {
+          "x": 153.7,
+          "low": 361,
+          "contact": true,
+          "lum": 62.8
+        },
+        {
+          "x": 237.7,
+          "low": 361,
+          "contact": true,
+          "lum": 51
+        }
+      ],
+      "torso": {
+        "x": 187.93293155402498,
+        "y": 242.49035729659923
+      }
+    },
+    {
+      "i": 11,
+      "bbox": {
+        "top": 26,
+        "bottom": 361,
+        "left": 57,
+        "right": 313,
+        "width": 257,
+        "height": 336,
+        "area": 54646,
+        "cx": 199.43677487830766,
+        "cy": 197.35235881857776
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 216.8,
+          "low": 361,
+          "contact": true,
+          "lum": 49.4
+        }
+      ],
+      "torso": {
+        "x": 188.34582145017717,
+        "y": 243.84132745657246
+      }
+    }
+  ],
+  "alternation": {
+    "ok": true,
+    "verdict": "alterna bien",
+    "steps": [
+      {
+        "frame": 4,
+        "separation": 84,
+        "colorDiff": [
+          23.2,
+          14.9,
+          11.6
+        ],
+        "contrast": 29.9,
+        "leg": "A"
+      },
+      {
+        "frame": 10,
+        "separation": 84,
+        "colorDiff": [
+          -23.7,
+          -19.1,
+          -16.4
+        ],
+        "contrast": 34.6,
+        "leg": "B"
+      }
+    ],
+    "repeats": [],
+    "identicalHalves": 0,
+    "lowContrast": false
+  },
+  "headScale": {
+    "values": [
+      197,
+      197,
+      196.8,
+      196.4,
+      197,
+      197,
+      196.4,
+      196.8,
+      197,
+      197,
+      195.4,
+      197
+    ],
+    "mean": 196.73333333333332,
+    "relStd": 0.002323163199051514,
+    "maxDev": 0.006777363605557342,
+    "worst": 10,
+    "ok": true,
+    "verdict": "estable"
+  },
+  "loopSeam": {
+    "diffs": [
+      0.1071,
+      0.0895,
+      0.0627,
+      0.0824,
+      0.0975,
+      0.0908,
+      0.0832,
+      0.0802,
+      0.0667,
+      0.0652,
+      0.0629,
+      0.0689
+    ],
+    "median": 0.08235234077299947,
+    "seam": 0.06894583846057822,
+    "ratio": 0.8372055707636087,
+    "ok": true,
+    "jumps": [],
+    "verdict": "enlace suave"
+  },
+  "groundContact": {
+    "baseline": 361,
+    "offsets": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ok": true,
+    "verdict": "pies en el suelo"
+  },
+  "footSlide": {
+    "perFrame": 14,
+    "cv": 0,
+    "samples": [
+      14,
+      14
+    ],
+    "worldSpeed": 175,
+    "ok": true,
+    "verdict": "apoyo constante"
+  },
+  "bob": {
+    "values": [
+      243.23680090458382,
+      242.5406926029309,
+      242.22647855333275,
+      242.1739073993942,
+      243.06784254678425,
+      244.6385010706638,
+      244.51614965058803,
+      242.99039932030587,
+      242.00858459846916,
+      241.93522025962972,
+      242.49035729659923,
+      243.84132745657246
+    ],
+    "amplitude": 2.703280811034091,
+    "twoPerCycle": 1.1399278339102312,
+    "onePerCycle": 0.46125188740857975,
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+  },
+  "isWalk": true,
+  "summary": [
+    {
+      "check": "alternation",
+      "ok": true,
+      "verdict": "alterna bien"
+    },
+    {
+      "check": "headScale",
+      "ok": true,
+      "verdict": "estable"
+    },
+    {
+      "check": "loopSeam",
+      "ok": true,
+      "verdict": "enlace suave"
+    },
+    {
+      "check": "groundContact",
+      "ok": true,
+      "verdict": "pies en el suelo"
+    },
+    {
+      "check": "footSlide",
+      "ok": true,
+      "verdict": "apoyo constante"
+    },
+    {
+      "check": "bob",
+      "ok": true,
+      "verdict": "dos subidas por ciclo"
+    }
+  ]
+}

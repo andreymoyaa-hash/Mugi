@@ -1,0 +1,1385 @@
+{
+  "proyecto": "Asagao v05 · Actuación, Poses Integradas y FX por Capas",
+  "version": "asagao_actuacion_05",
+  "carpeta_raiz": "assets/propuestas/asagao_actuacion_05/",
+  "sistema_coordenadas": "origen [0,0] superior izquierda, X derecha, Y abajo, px",
+  "ancla_estandar_384": {
+    "mugi": [
+      192,
+      361
+    ],
+    "sumi": [
+      192,
+      362
+    ],
+    "duo_512": [
+      256,
+      362
+    ]
+  },
+  "lamina_revision_general": "REVISION_V05.png",
+  "generaciones_imagen_utilizadas": 6,
+  "maestros_generados": [
+    "lote_01_mugi_y_planos/fuente/maestro_05C_mugi_cristal_zurdo.png",
+    "lote_01_mugi_y_planos/fuente/maestro_01C_libreta_avion.png",
+    "lote_01_mugi_y_planos/fuente/maestro_mugi_actuacion_sheet.png",
+    "lote_02_sumi_y_duo/fuente/maestro_sumi_actuacion_sheet.png",
+    "lote_02_sumi_y_duo/fuente/maestro_duo_lector_y_foto_sheet.png",
+    "lote_03_fx_y_fases/fuente/maestro_fx_sombra_lazo_puerta_sheet.png"
+  ],
+  "estado_lotes": {
+    "lote_01": "completado_y_validado",
+    "lote_02": "completado_y_validado",
+    "lote_03_fx_y_puerta": "completado_y_validado",
+    "lote_03_reacciones_y_gota": "pendiente_por_cuota_429"
+  },
+  "auditoria": {
+    "archivos_entregados_verificados": 63,
+    "rutas_inexistentes": 0,
+    "fugas_magenta": 0,
+    "validado_en_fondo_contrastante": true,
+    "sin_extremidades_sueltas": true,
+    "sin_texto_horneado": true
+  },
+  "originales_validos_reutilizables_en_v04": {
+    "nota": "Mientras se reanuda el remanente del Lote 3 tras el reinicio de cuota, estos originales aprobados ya existentes en pruebas/asagao-jugable-v04/ cubren puente temporal sin inventar arte:",
+    "mugi_expresiones": [
+      "pruebas/asagao-jugable-v04/art/mugi/expression_surprised/spritesheet.png",
+      "pruebas/asagao-jugable-v04/art/mugi/expression_focus/spritesheet.png",
+      "pruebas/asagao-jugable-v04/art/mugi/expression_happy/spritesheet.png"
+    ],
+    "gota_gestos": [
+      "pruebas/asagao-jugable-v04/art/v04/gota-gestos.png",
+      "pruebas/asagao-jugable-v04/art/escena/gota.png"
+    ]
+  },
+  "pendientes_reales": [
+    {
+      "id": "L3_reacciones_mugi_sumi_sheet",
+      "lote": "lote_03",
+      "descripcion": "Hoja 2x4 de cuerpo completo (384x384, pies anclados) para Mugi y Sumi: extrañeza ante la pared, susto, retroceso, protegerse y alivio (con anticipación/contacto/recuperación).",
+      "motivo": "HTTP 429 RESOURCE_EXHAUSTED en image-generator (ventana de 5h agotada tras 6 maestros exitosos; se detuvo sin reintentar ni inventar reemplazos).",
+      "accion_al_reanudar": "Generar únicamente esta hoja + L3_gota_actuacion_sheet y ejecutar empaquetado en lote_03_reacciones_y_gota/ sin repetir Lote 1, Lote 2 ni lote_03_fx_y_fases."
+    },
+    {
+      "id": "L3_gota_actuacion_sheet",
+      "lote": "lote_03",
+      "descripcion": "Hoja 2x2 de cuerpo completo de Gota: hablando feliz, asustada, atrapada y liberada (con anticipación/contacto/recuperación).",
+      "motivo": "HTTP 429 RESOURCE_EXHAUSTED en image-generator.",
+      "accion_al_reanudar": "Generar únicamente esta hoja junto a L3_reacciones_mugi_sumi_sheet."
+    }
+  ],
+  "entregas": [
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/plano_05C_cristal/05C_base_completa.png",
+      "lote": "lote_01",
+      "tipo": "plano_480x270_hombro_completo",
+      "escenas": [
+        "05C"
+      ],
+      "tamano_real": [
+        480,
+        270
+      ],
+      "ancla": [
+        224,
+        148
+      ],
+      "reemplaza_anterior": "pruebas/asagao-jugable-v04/js/vinetas.js (codigo viejo pata retirado en 05C)",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/plano_05C_cristal/05C_anticipacion.png",
+      "lote": "lote_01",
+      "tipo": "plano_480x270",
+      "escenas": [
+        "05C"
+      ],
+      "tamano_real": [
+        480,
+        270
+      ],
+      "ancla": [
+        224,
+        148
+      ],
+      "reemplaza_anterior": "pruebas/asagao-jugable-v04/js/vinetas.js (05C)",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/plano_05C_cristal/05C_contacto.png",
+      "lote": "lote_01",
+      "tipo": "plano_480x270",
+      "escenas": [
+        "05C"
+      ],
+      "tamano_real": [
+        480,
+        270
+      ],
+      "ancla": [
+        224,
+        148
+      ],
+      "reemplaza_anterior": "pruebas/asagao-jugable-v04/js/vinetas.js (05C)",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/plano_05C_cristal/05C_recuperacion.png",
+      "lote": "lote_01",
+      "tipo": "plano_480x270",
+      "escenas": [
+        "05C"
+      ],
+      "tamano_real": [
+        480,
+        270
+      ],
+      "ancla": [
+        224,
+        148
+      ],
+      "reemplaza_anterior": "pruebas/asagao-jugable-v04/js/vinetas.js (05C)",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/plano_05C_cristal/05C_efecto_condensacion_dedo.png",
+      "lote": "lote_01",
+      "tipo": "efecto_separado",
+      "escenas": [
+        "05C"
+      ],
+      "tamano_real": [
+        480,
+        270
+      ],
+      "ancla": [
+        224,
+        148
+      ],
+      "reemplaza_anterior": "vinetas.js brillo(q.x,q.y) en 05C",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/plano_05C_cristal/05C_iluminacion_cabina.png",
+      "lote": "lote_01",
+      "tipo": "iluminacion_separada",
+      "escenas": [
+        "05C"
+      ],
+      "tamano_real": [
+        480,
+        270
+      ],
+      "ancla": [
+        240,
+        0
+      ],
+      "reemplaza_anterior": "vinetas.js rectangulo luz 05C",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/plano_01C_libreta/01C_libreta_completa.png",
+      "lote": "lote_01",
+      "tipo": "plano_480x270",
+      "escenas": [
+        "01C"
+      ],
+      "tamano_real": [
+        480,
+        270
+      ],
+      "ancla": [
+        240,
+        135
+      ],
+      "reemplaza_anterior": "pruebas/asagao-jugable-v04/art/v03/libreta_abierta_avion.png",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/plano_01C_libreta/01C_lapiz_libre.png",
+      "lote": "lote_01",
+      "tipo": "objeto_libre_480x270",
+      "escenas": [
+        "01C"
+      ],
+      "tamano_real": [
+        480,
+        270
+      ],
+      "ancla": [
+        325,
+        118
+      ],
+      "reemplaza_anterior": "pruebas/asagao-jugable-v04/art/v03/lapiz_libreta.png",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/plano_01C_libreta/01C_luz_amanecer.png",
+      "lote": "lote_01",
+      "tipo": "iluminacion_separada",
+      "escenas": [
+        "01C"
+      ],
+      "tamano_real": [
+        480,
+        270
+      ],
+      "ancla": [
+        360,
+        0
+      ],
+      "reemplaza_anterior": "pruebas/asagao-jugable-v04/art/v03/luz_ventana_libreta.png",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_relajado_sp_anticipacion.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "01B",
+        "02A",
+        "03A",
+        "05A",
+        "06A",
+        "07A"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v02/mugi_idle_sp.png (manos relajadas naturales sin pincel)",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_relajado_sp_contacto.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "01B",
+        "02A",
+        "03A",
+        "05A",
+        "06A",
+        "07A"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v02/mugi_idle_sp.png (manos relajadas naturales sin pincel)",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_relajado_sp_recuperacion.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "01B",
+        "02A",
+        "03A",
+        "05A",
+        "06A",
+        "07A"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v02/mugi_idle_sp.png (manos relajadas naturales sin pincel)",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_maleta_libreta_sp_anticipacion.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "02A",
+        "02B",
+        "02C",
+        "04B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v03/maleta_mugi.png + art/v03/libreta_pequena.png sueltos",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_maleta_libreta_sp_contacto.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "02A",
+        "02B",
+        "02C",
+        "04B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v03/maleta_mugi.png + art/v03/libreta_pequena.png sueltos",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_maleta_libreta_sp_recuperacion.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "02A",
+        "02B",
+        "02C",
+        "04B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v03/maleta_mugi.png + art/v03/libreta_pequena.png sueltos",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_saludo_zurdo_sp_anticipacion.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "02B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v02/mugi_happy_sp.png en 02B",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_saludo_zurdo_sp_contacto.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "02B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v02/mugi_happy_sp.png en 02B",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_saludo_zurdo_sp_recuperacion.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "02B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v02/mugi_happy_sp.png en 02B",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_telefono_sp_anticipacion.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "03A",
+        "06B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "pose estatica sin telefono integrado",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_telefono_sp_contacto.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "03A",
+        "06B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "pose estatica sin telefono integrado",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_telefono_sp_recuperacion.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "03A",
+        "06B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "pose estatica sin telefono integrado",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_recoger_pincel_07B_anticipacion.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "07B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v02/pincel.png rotando suelto en vinetas.js 07B",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_recoger_pincel_07B_contacto.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "07B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v02/pincel.png rotando suelto en vinetas.js 07B",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_01_mugi_y_planos/mugi_384/mugi_recoger_pincel_07B_recuperacion.png",
+      "lote": "lote_01",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "07B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "art/v02/pincel.png rotando suelto en vinetas.js 07B",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_cartel_vacio_anticipacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "02A",
+        "02B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "art/v03/cartel_llegadas_vacio.png pegado encima de Sumi",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_cartel_vacio_contacto.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "02A",
+        "02B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "art/v03/cartel_llegadas_vacio.png pegado encima de Sumi",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_cartel_vacio_recuperacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "02A",
+        "02B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "art/v03/cartel_llegadas_vacio.png pegado encima de Sumi",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_mostrar_ic_anticipacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "04A",
+        "08B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "art/v03/tarjeta_sumi.png flotando separada",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_mostrar_ic_contacto.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "04A",
+        "08B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "art/v03/tarjeta_sumi.png flotando separada",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_mostrar_ic_recuperacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "04A",
+        "08B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "art/v03/tarjeta_sumi.png flotando separada",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_entregar_ic_anticipacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "16C"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "pose estatica sin entrega de tarjeta",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_entregar_ic_contacto.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "16C"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "pose estatica sin entrega de tarjeta",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_entregar_ic_recuperacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "16C"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "pose estatica sin entrega de tarjeta",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_sostener_frasco_anticipacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "14C",
+        "15C"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "art/escena/frasco_tinta.png en el piso",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_sostener_frasco_contacto.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "14C",
+        "15C"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "art/escena/frasco_tinta.png en el piso",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_sostener_frasco_recuperacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "14C",
+        "15C"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "art/escena/frasco_tinta.png en el piso",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_abrir_album_anticipacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "07C",
+        "08A",
+        "10C"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "album flotando sin manos sosteniendolo",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_abrir_album_contacto.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "07C",
+        "08A",
+        "10C"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "album flotando sin manos sosteniendolo",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_abrir_album_recuperacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "07C",
+        "08A",
+        "10C"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "album flotando sin manos sosteniendolo",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_inclinar_album_anticipacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "14B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "album inclinado sin pose de Sumi",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_inclinar_album_contacto.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "14B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "album inclinado sin pose de Sumi",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/sumi_384/sumi_inclinar_album_recuperacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "14B"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "album inclinado sin pose de Sumi",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/mugi_lector_ic_lila_anticipacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "04C",
+        "17A"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "tarjeta_mugi flotando sola sobre lector en 04C/17A",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/mugi_lector_ic_lila_contacto.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "04C",
+        "17A"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "tarjeta_mugi flotando sola sobre lector en 04C/17A",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/mugi_lector_ic_lila_recuperacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "04C",
+        "17A"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        361
+      ],
+      "reemplaza_anterior": "tarjeta_mugi flotando sola sobre lector en 04C/17A",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/sumi_lector_ic_menta_anticipacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "04A",
+        "17A"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "tarjeta_sumi flotando sola sobre lector en 04A/17A",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/sumi_lector_ic_menta_contacto.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "04A",
+        "17A"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "tarjeta_sumi flotando sola sobre lector en 04A/17A",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/sumi_lector_ic_menta_recuperacion.png",
+      "lote": "lote_02",
+      "tipo": "personaje_384x384",
+      "escenas": [
+        "04A",
+        "17A"
+      ],
+      "tamano_real": [
+        384,
+        384
+      ],
+      "ancla": [
+        192,
+        362
+      ],
+      "reemplaza_anterior": "tarjeta_sumi flotando sola sobre lector en 04A/17A",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/duo_tomar_foto_juntos_anticipacion.png",
+      "lote": "lote_02",
+      "tipo": "duo_512x384",
+      "escenas": [
+        "03A",
+        "17C"
+      ],
+      "tamano_real": [
+        512,
+        384
+      ],
+      "ancla": [
+        256,
+        362
+      ],
+      "reemplaza_anterior": "sprites separados en 03A y 17C",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/duo_tomar_foto_juntos_contacto.png",
+      "lote": "lote_02",
+      "tipo": "duo_512x384",
+      "escenas": [
+        "03A",
+        "17C"
+      ],
+      "tamano_real": [
+        512,
+        384
+      ],
+      "ancla": [
+        256,
+        362
+      ],
+      "reemplaza_anterior": "sprites separados en 03A y 17C",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/duo_tomar_foto_juntos_recuperacion.png",
+      "lote": "lote_02",
+      "tipo": "duo_512x384",
+      "escenas": [
+        "03A",
+        "17C"
+      ],
+      "tamano_real": [
+        512,
+        384
+      ],
+      "ancla": [
+        256,
+        362
+      ],
+      "reemplaza_anterior": "sprites separados en 03A y 17C",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/duo_album_cuatro_manos_18B_anticipacion.png",
+      "lote": "lote_02",
+      "tipo": "duo_512x384",
+      "escenas": [
+        "18B",
+        "18C"
+      ],
+      "tamano_real": [
+        512,
+        384
+      ],
+      "ancla": [
+        256,
+        362
+      ],
+      "reemplaza_anterior": "art/v03/mugi_sumi_cuatro_manos.png",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "anticipacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/duo_album_cuatro_manos_18B_contacto.png",
+      "lote": "lote_02",
+      "tipo": "duo_512x384",
+      "escenas": [
+        "18B",
+        "18C"
+      ],
+      "tamano_real": [
+        512,
+        384
+      ],
+      "ancla": [
+        256,
+        362
+      ],
+      "reemplaza_anterior": "art/v03/mugi_sumi_cuatro_manos.png",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "contacto"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/duo_album_cuatro_manos_18B_recuperacion.png",
+      "lote": "lote_02",
+      "tipo": "duo_512x384",
+      "escenas": [
+        "18B",
+        "18C"
+      ],
+      "tamano_real": [
+        512,
+        384
+      ],
+      "ancla": [
+        256,
+        362
+      ],
+      "reemplaza_anterior": "art/v03/mugi_sumi_cuatro_manos.png",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0,
+      "fase": "recuperacion"
+    },
+    {
+      "ruta_relativa": "lote_02_sumi_y_duo/duo_y_lector/plano_18B_cuatro_manos_integrado.png",
+      "lote": "lote_02",
+      "tipo": "plano_480x270_preview",
+      "escenas": [
+        "18B",
+        "18C"
+      ],
+      "tamano_real": [
+        480,
+        270
+      ],
+      "ancla": [
+        240,
+        135
+      ],
+      "reemplaza_anterior": "asagao_storyboard_01/planos/18B.png",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_03_fx_y_fases/fx_y_puerta/sombra_robando_azul.png",
+      "lote": "lote_03_fx",
+      "tipo": "efecto_libre",
+      "escenas": [
+        "08C",
+        "10A",
+        "12C"
+      ],
+      "tamano_real": [
+        587,
+        238
+      ],
+      "ancla": [
+        320,
+        110
+      ],
+      "reemplaza_anterior": "rectangulos de tinta simples en 10A/12C",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_03_fx_y_fases/fx_y_puerta/lazo_tinta.png",
+      "lote": "lote_03_fx",
+      "tipo": "efecto_libre",
+      "escenas": [
+        "12A",
+        "12B",
+        "14A"
+      ],
+      "tamano_real": [
+        518,
+        267
+      ],
+      "ancla": [
+        290,
+        130
+      ],
+      "reemplaza_anterior": "lineas vectoriales de hilos en 12A",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_03_fx_y_fases/fx_y_puerta/marca_sumimori_01_flor.png",
+      "lote": "lote_03_fx",
+      "tipo": "efecto_libre",
+      "escenas": [
+        "13C",
+        "14A",
+        "14B",
+        "14C"
+      ],
+      "tamano_real": [
+        163,
+        159
+      ],
+      "ancla": [
+        96,
+        96
+      ],
+      "reemplaza_anterior": "sello simple en pecho",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_03_fx_y_fases/fx_y_puerta/marca_sumimori_02_anillo.png",
+      "lote": "lote_03_fx",
+      "tipo": "efecto_libre",
+      "escenas": [
+        "14A",
+        "14B"
+      ],
+      "tamano_real": [
+        184,
+        183
+      ],
+      "ancla": [
+        96,
+        96
+      ],
+      "reemplaza_anterior": "nuevo anillo runico de Sumimori (sin texto)",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_03_fx_y_fases/fx_y_puerta/marca_sumimori_03_sello_completo.png",
+      "lote": "lote_03_fx",
+      "tipo": "efecto_libre",
+      "escenas": [
+        "14A",
+        "14B"
+      ],
+      "tamano_real": [
+        226,
+        233
+      ],
+      "ancla": [
+        110,
+        110
+      ],
+      "reemplaza_anterior": "nuevo sello completo de Sumimori (sin texto)",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_03_fx_y_fases/fx_y_puerta/puerta_restaurada_fase1_contorno.png",
+      "lote": "lote_03_fx",
+      "tipo": "fase_puerta_180x120",
+      "escenas": [
+        "08B",
+        "16B"
+      ],
+      "tamano_real": [
+        180,
+        120
+      ],
+      "ancla": [
+        90,
+        112
+      ],
+      "reemplaza_anterior": "contorno punteado en escena.js hueco()",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_03_fx_y_fases/fx_y_puerta/puerta_restaurada_fase2_materializando.png",
+      "lote": "lote_03_fx",
+      "tipo": "fase_puerta_180x120",
+      "escenas": [
+        "16B"
+      ],
+      "tamano_real": [
+        180,
+        120
+      ],
+      "ancla": [
+        90,
+        112
+      ],
+      "reemplaza_anterior": "bloques procedurales en escena.js bloques()",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    },
+    {
+      "ruta_relativa": "lote_03_fx_y_fases/fx_y_puerta/puerta_restaurada_fase3_completa.png",
+      "lote": "lote_03_fx",
+      "tipo": "fase_puerta_180x120",
+      "escenas": [
+        "16C",
+        "17A"
+      ],
+      "tamano_real": [
+        180,
+        120
+      ],
+      "ancla": [
+        90,
+        112
+      ],
+      "reemplaza_anterior": "salida_cerca + brillo estatico en 16C",
+      "estado": "entregado_verificado",
+      "fugas_magenta": 0
+    }
+  ]
+}

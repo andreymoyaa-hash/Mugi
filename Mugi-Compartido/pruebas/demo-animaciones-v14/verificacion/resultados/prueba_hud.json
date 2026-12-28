@@ -1,0 +1,351 @@
+[
+ {
+  "prueba": "escritorio: combate con ayuda",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "hint",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "escritorio: combate con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "hint",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "escritorio: la barra muestra 50%",
+  "pasa": true,
+  "detalle": 0.5
+ },
+ {
+  "prueba": "escritorio: contador de tinta con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "ink",
+    "hint",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "escritorio-chico: combate con ayuda",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "hint",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "escritorio-chico: combate con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "hint",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "escritorio-chico: la barra muestra 50%",
+  "pasa": true,
+  "detalle": 0.5
+ },
+ {
+  "prueba": "escritorio-chico: contador de tinta con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "ink",
+    "hint",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-horizontal: combate con ayuda",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "hint",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-horizontal: combate con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "hint",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-horizontal: la barra muestra 50%",
+  "pasa": true,
+  "detalle": 0.5
+ },
+ {
+  "prueba": "movil-horizontal: contador de tinta con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "ink",
+    "hint",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-horizontal-chico: combate con ayuda",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "hint",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-horizontal-chico: combate con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "hint",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-horizontal-chico: la barra muestra 50%",
+  "pasa": true,
+  "detalle": 0.5
+ },
+ {
+  "prueba": "movil-horizontal-chico: contador de tinta con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "ink",
+    "hint",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-vertical: combate con ayuda",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "hint",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-vertical: combate con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-vertical: la barra muestra 50%",
+  "pasa": true,
+  "detalle": 0.5
+ },
+ {
+  "prueba": "movil-vertical: contador de tinta con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "ink",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-vertical-chico: combate con ayuda",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "hint",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-vertical-chico: combate con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "boss",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "movil-vertical-chico: la barra muestra 50%",
+  "pasa": true,
+  "detalle": 0.5
+ },
+ {
+  "prueba": "movil-vertical-chico: contador de tinta con ayuda y aviso",
+  "pasa": true,
+  "detalle": {
+   "vistos": [
+    "ink",
+    "toast",
+    "dev-toggle",
+    "corazones"
+   ],
+   "choques": [],
+   "fuera": [],
+   "cortado": [],
+   "tapaMugi": []
+  }
+ },
+ {
+  "prueba": "la ulti oculta el HUD y después vuelve",
+  "pasa": true,
+  "detalle": [
+   "hidden",
+   "visible"
+  ]
+ },
+ {
+  "prueba": "el prólogo no arrastra la barra del combate",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "nunca se dibuja el Mugi vectorial de respaldo",
+  "pasa": true,
+  "detalle": []
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

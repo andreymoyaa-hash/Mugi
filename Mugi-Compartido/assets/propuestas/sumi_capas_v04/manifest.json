@@ -1,0 +1,290 @@
+{
+  "character": "Sumi",
+  "pack_version": "sumi_capas_v04",
+  "delivery_stage": "correcciones_puntuales_bocas_dialogo",
+  "scope_note": "Correccion puntual de dos detalles en las bocas de dialogo de Sumi para evitar saltos visuales al alternarlas: (1) nueva variante boca_cerrada_amable_sin_conexion.png sin la linea vertical desde la nariz, conservando intactas la nariz y la sonrisa; (2) nueva variante boca_redondeada_centrada.png desplazada exactamente -8 px en X (0 px en Y) para alinear su centro horizontal con boca_apertura_mediana.png. Todos los archivos previos (v01, v02, v03) se conservan intactos y se reutilizan sin modificar. No se modifica codigo de animacion ni se declara validado el movimiento en motor.",
+  "references": {
+    "master_pose": "assets/propuestas/sumi_v01/sumi_pose_maestra_v03.png",
+    "reused_pack_v02": "assets/propuestas/sumi_capas_v02/",
+    "reused_pack_v03": "assets/propuestas/sumi_capas_v03/"
+  },
+  "cabeza_base_compatibility": {
+    "base_file": "../sumi_capas_v02/cabeza_base.png",
+    "modification_needed": false,
+    "nose_pixels_outside_mouth_layer": {
+      "nose_bbox_in_cabeza_base": { "x1": 520, "y1": 340, "x2": 615, "y2": 377 },
+      "vertical_connector_in_cabeza_base": false,
+      "note": "La nariz en cabeza_base.png termina limpiamente en y=377. El 100% de los pixeles de la linea vertical de conexion (y=378..398, x=575..581) residia exclusivamente dentro de ../sumi_capas_v02/boca_cerrada_amable.png; no se modifico cabeza_base.png ni ninguna otra capa."
+    }
+  },
+  "canvas": {
+    "width": 1024,
+    "height": 1024,
+    "origin": [0, 0],
+    "pixel_format": "PNG 32bpp RGBA (Format32bppArgb, transparencia alfa real)",
+    "recentered": false,
+    "rescaled": false,
+    "foot_support_measured": {
+      "x": 511,
+      "y": 979,
+      "note": "Mismo origen, escala y alineacion que sumi_capas_v02, sumi_capas_v03 y el maestro v03."
+    }
+  },
+  "draw_order_bottom_to_top": [
+    "cola",
+    "cuerpo_base",
+    "cabeza_base",
+    "ojos",
+    "boca"
+  ],
+  "pivots_measured_pending_calibration": {
+    "calibration_disclaimer": "Coordenadas medidas heredadas de sumi_capas_v02; no se inventan pivotes ni se declara validacion de animacion en motor.",
+    "cola": { "x": 345, "y": 810, "status": "medido_por_calibrar" },
+    "cabeza": { "x": 552, "y": 501, "status": "medido_por_calibrar" },
+    "cuerpo_base": { "x": 511, "y": 979, "status": "medido_por_calibrar" }
+  },
+  "horizontal_center_measurements": {
+    "note": "Centros horizontales medidos sobre el lienzo 1024x1024: bbox_cx = (x1 + x2) / 2.0 y center_of_mass_x = promedio de X de los pixeles opacos.",
+    "boca_cerrada_amable_v02_original": {
+      "file": "../sumi_capas_v02/boca_cerrada_amable.png",
+      "opaque_pixels": 908,
+      "bbox": { "x1": 520, "y1": 378, "x2": 613, "y2": 412, "w": 94, "h": 35 },
+      "bbox_cx": 566.5,
+      "center_of_mass_x": 568.19
+    },
+    "boca_cerrada_amable_sin_conexion_v04": {
+      "file": "boca_cerrada_amable_sin_conexion.png",
+      "opaque_pixels": 781,
+      "bbox": { "x1": 520, "y1": 393, "x2": 613, "y2": 412, "w": 94, "h": 20 },
+      "bbox_cx": 566.5,
+      "center_of_mass_x": 566.68
+    },
+    "boca_apertura_pequena_v03": {
+      "file": "../sumi_capas_v03/boca_apertura_pequena.png",
+      "opaque_pixels": 2206,
+      "bbox": { "x1": 532, "y1": 399, "x2": 597, "y2": 438, "w": 66, "h": 40 },
+      "bbox_cx": 564.5,
+      "center_of_mass_x": 564.71
+    },
+    "boca_apertura_mediana_v03": {
+      "file": "../sumi_capas_v03/boca_apertura_mediana.png",
+      "opaque_pixels": 3253,
+      "bbox": { "x1": 525, "y1": 395, "x2": 600, "y2": 450, "w": 76, "h": 56 },
+      "bbox_cx": 562.5,
+      "center_of_mass_x": 562.98
+    },
+    "boca_redondeada_pequena_v03_original": {
+      "file": "../sumi_capas_v03/boca_redondeada_pequena.png",
+      "opaque_pixels": 1502,
+      "bbox": { "x1": 551, "y1": 404, "x2": 590, "y2": 449, "w": 40, "h": 46 },
+      "bbox_cx": 570.5,
+      "center_of_mass_x": 570.99,
+      "delta_x_vs_mediana": 8.0
+    },
+    "boca_redondeada_centrada_v04": {
+      "file": "boca_redondeada_centrada.png",
+      "opaque_pixels": 1502,
+      "bbox": { "x1": 543, "y1": 404, "x2": 582, "y2": 449, "w": 40, "h": 46 },
+      "bbox_cx": 562.5,
+      "center_of_mass_x": 562.99,
+      "applied_shift_px": [-8, 0],
+      "delta_x_vs_mediana": 0.0
+    },
+    "boca_v03_abierta_ref": {
+      "file": "../sumi_capas_v02/boca_v03_abierta.png",
+      "opaque_pixels": 3909,
+      "bbox": { "x1": 523, "y1": 388, "x2": 607, "y2": 456, "w": 85, "h": 69 },
+      "bbox_cx": 565.0,
+      "center_of_mass_x": 562.83
+    }
+  },
+  "layers": {
+    "cola_neutral": {
+      "file": "../sumi_capas_v02/cola_neutral.png",
+      "slot": "cola",
+      "state": "neutral",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "status": "reutilizado_de_sumi_capas_v02"
+    },
+    "cuerpo_base": {
+      "file": "../sumi_capas_v02/cuerpo_base.png",
+      "slot": "cuerpo_base",
+      "state": "base",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "status": "reutilizado_de_sumi_capas_v02"
+    },
+    "cabeza_base": {
+      "file": "../sumi_capas_v02/cabeza_base.png",
+      "slot": "cabeza_base",
+      "state": "base_sin_ojos_ni_boca",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "status": "reutilizado_de_sumi_capas_v02"
+    },
+    "ojos_abiertos": {
+      "file": "../sumi_capas_v02/ojos_abiertos.png",
+      "slot": "ojos",
+      "state": "abiertos",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "status": "reutilizado_de_sumi_capas_v02"
+    },
+    "ojos_apertura_intermedia": {
+      "file": "../sumi_capas_v02/ojos_apertura_intermedia.png",
+      "slot": "ojos",
+      "state": "apertura_intermedia",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "status": "reutilizado_de_sumi_capas_v02"
+    },
+    "ojos_medio_cerrados": {
+      "file": "../sumi_capas_v02/ojos_medio_cerrados.png",
+      "slot": "ojos",
+      "state": "medio_cerrados",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "status": "reutilizado_de_sumi_capas_v02"
+    },
+    "ojos_cerrados": {
+      "file": "../sumi_capas_v02/ojos_cerrados.png",
+      "slot": "ojos",
+      "state": "cerrados",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "status": "reutilizado_de_sumi_capas_v02"
+    },
+    "boca_v03_abierta": {
+      "file": "../sumi_capas_v02/boca_v03_abierta.png",
+      "slot": "boca",
+      "state": "abierta_v03",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_pixels": 3909,
+      "opaque_bbox": { "x1": 523, "y1": 388, "x2": 607, "y2": 456, "w": 85, "h": 69, "center": [565.0, 422.0] },
+      "status": "reutilizado_de_sumi_capas_v02"
+    },
+    "boca_cerrada_amable_sin_conexion": {
+      "file": "boca_cerrada_amable_sin_conexion.png",
+      "slot": "boca",
+      "state": "cerrada_amable_sin_conexion",
+      "use": "reposo_amable_y_pausas_dialogo",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_pixels": 781,
+      "opaque_bbox": { "x1": 520, "y1": 393, "x2": 613, "y2": 412, "w": 94, "h": 20, "center": [566.5, 402.5] },
+      "center_of_mass_x": 566.68,
+      "source": "Derivada directamente de ../sumi_capas_v02/boca_cerrada_amable.png eliminando unicamente el trazo vertical (x=575..581, y=378..398) y suavizando los 6 pixeles de empalme en y=399 (x=575..580) para continuar el borde superior de la sonrisa sin remanentes ni alteraciones en nariz o cabeza base.",
+      "replaces_in_dialogue": "../sumi_capas_v02/boca_cerrada_amable.png",
+      "status": "nuevo_v04"
+    },
+    "boca_apertura_pequena": {
+      "file": "../sumi_capas_v03/boca_apertura_pequena.png",
+      "slot": "boca",
+      "state": "apertura_pequena",
+      "use": "dialogo_tranquilo",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_pixels": 2206,
+      "opaque_bbox": { "x1": 532, "y1": 399, "x2": 597, "y2": 438, "w": 66, "h": 40, "center": [564.5, 418.5] },
+      "center_of_mass_x": 564.71,
+      "status": "reutilizado_de_sumi_capas_v03"
+    },
+    "boca_apertura_mediana": {
+      "file": "../sumi_capas_v03/boca_apertura_mediana.png",
+      "slot": "boca",
+      "state": "apertura_mediana",
+      "use": "explicacion_o_enfasis",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_pixels": 3253,
+      "opaque_bbox": { "x1": 525, "y1": 395, "x2": 600, "y2": 450, "w": 76, "h": 56, "center": [562.5, 422.5] },
+      "center_of_mass_x": 562.98,
+      "status": "reutilizado_de_sumi_capas_v03"
+    },
+    "boca_redondeada_centrada": {
+      "file": "boca_redondeada_centrada.png",
+      "slot": "boca",
+      "state": "redondeada_centrada",
+      "use": "sorpresa_y_variacion_dialogo",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_pixels": 1502,
+      "opaque_bbox": { "x1": 543, "y1": 404, "x2": 582, "y2": 449, "w": 40, "h": 46, "center": [562.5, 426.5] },
+      "center_of_mass_x": 562.99,
+      "source": "Traslacion exacta de -8 px en X (0 px en Y) de todos los pixeles de ../sumi_capas_v03/boca_redondeada_pequena.png (0 pixeles de diferencia tras traslacion inversa), conservando altura, forma, tamano, contorno y colores, recompuesta directamente sobre cabeza_base.png de v02 sin arrastrar piel.",
+      "replaces_in_dialogue": "../sumi_capas_v03/boca_redondeada_pequena.png",
+      "status": "nuevo_v04"
+    }
+  },
+  "valid_combinations_v04": {
+    "maestro_v03_exacto": ["cola_neutral", "cuerpo_base", "cabeza_base", "ojos_abiertos", "boca_v03_abierta"],
+    "reposo_amable_sin_conexion": ["cola_neutral", "cuerpo_base", "cabeza_base", "ojos_abiertos", "boca_cerrada_amable_sin_conexion"],
+    "dialogo_tranquilo": ["cola_neutral", "cuerpo_base", "cabeza_base", "ojos_abiertos", "boca_apertura_pequena"],
+    "dialogo_enfasis": ["cola_neutral", "cuerpo_base", "cabeza_base", "ojos_abiertos", "boca_apertura_mediana"],
+    "dialogo_redondeado_centrado": ["cola_neutral", "cuerpo_base", "cabeza_base", "ojos_abiertos", "boca_redondeada_centrada"],
+    "nota_integracion": "Integracion y validacion de movimiento pendientes de pruebas por Claude."
+  },
+  "recomposiciones_y_validacion": {
+    "authorized_mouth_diff_bbox": { "x1": 520, "y1": 388, "x2": 613, "y2": 456 },
+    "nose_audit_bbox": { "x1": 500, "y1": 330, "x2": 630, "y2": 377 },
+    "recomp_v03_exacta": {
+      "file": "recomposiciones/recomp_v03_exacta.png",
+      "audit_vs_v03": {
+        "total_pixels": 1048576,
+        "rgba_diff_pixels": 0,
+        "alpha_diff_pixels": 0,
+        "max_channel_diff": 0,
+        "nose_diff_pixels": 0
+      }
+    },
+    "recomp_boca_cerrada_amable_sin_conexion": {
+      "file": "recomposiciones/recomp_boca_cerrada_amable_sin_conexion.png",
+      "audit_vs_v03": {
+        "alpha_diff_pixels": 0,
+        "nose_diff_pixels": 0,
+        "outside_authorized_mouth_diff_pixels": 0,
+        "in_mouth_changed_pixels": 4060,
+        "changed_bbox": [520, 388, 613, 456],
+        "vertical_stem_remaining_pixels_in_layer": 0,
+        "opaque_pixels_above_y393_in_layer": 0
+      }
+    },
+    "recomp_boca_apertura_pequena": {
+      "file": "recomposiciones/recomp_boca_apertura_pequena.png",
+      "audit_vs_v03": {
+        "alpha_diff_pixels": 0,
+        "nose_diff_pixels": 0,
+        "outside_authorized_mouth_diff_pixels": 0,
+        "in_mouth_changed_pixels": 3908,
+        "changed_bbox": [523, 388, 607, 456]
+      }
+    },
+    "recomp_boca_apertura_mediana": {
+      "file": "recomposiciones/recomp_boca_apertura_mediana.png",
+      "audit_vs_v03": {
+        "alpha_diff_pixels": 0,
+        "nose_diff_pixels": 0,
+        "outside_authorized_mouth_diff_pixels": 0,
+        "in_mouth_changed_pixels": 3971,
+        "changed_bbox": [523, 388, 607, 456]
+      }
+    },
+    "recomp_boca_redondeada_centrada": {
+      "file": "recomposiciones/recomp_boca_redondeada_centrada.png",
+      "audit_vs_v03": {
+        "alpha_diff_pixels": 0,
+        "nose_diff_pixels": 0,
+        "outside_authorized_mouth_diff_pixels": 0,
+        "in_mouth_changed_pixels": 3909,
+        "changed_bbox": [523, 388, 607, 456],
+        "exact_shift_minus8_0_mismatch_pixels": 0
+      }
+    },
+    "comparativa_transiciones_bocas_v04": {
+      "file": "recomposiciones/comparativa_transiciones_bocas_v04.png",
+      "note": "Comparativa ampliada en 3 filas: (1) rostro completo de cerrada sin conexion v04, pequena v03, mediana v03 y redondeada centrada v04 con mismos ojos y postura; (2) zoom 3x de nariz y boca con marca guia exterior en x=562.5; (3) antes/despues 3x de las dos correcciones."
+    }
+  }
+}

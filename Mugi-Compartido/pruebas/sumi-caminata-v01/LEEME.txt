@@ -1,0 +1,11 @@
+Sumi — caminata de prueba v01
+
+Abrir index.html o abrir-demo.cmd. Funciona sin conexión: imágenes incrustadas en HTML. Los PNG separados están en art/ y su orden, anclaje y tiempo en manifest.json.
+
+8 cuadros de 1024 x 1024: 4 claves conservadas + 4 intermedios. 10 fps por defecto, ciclo de 0,8 s; rango 4–16 fps para revisión. Escala única, suelo y979 y anclaje x511. Render nearest-neighbor, sin volteo horizontal. Cabeza/cuerpo aprobados reutilizados en los intermedios con traslación rígida de -6 px; no se regeneró la cara.
+
+Controles: pausa, avance por cuadro, miniaturas, velocidad, suelo en movimiento. Espacio pausa y flecha derecha avanza.
+
+Demo independiente: no sustituye app ni implementa todavía seguimiento, colisiones, mirada opuesta o transiciones con idle. Mantener las imágenes aprobadas y manos de cada accesorio. La animación es una propuesta para revisión visual; no declarar el ciclo final aprobado sin revisión de Andy.
+
+Corrección v02: retirada la guía horizontal y el borde del suelo; unión de piernas con máscara gradual localizada para evitar el corte horizontal y restos de la cola de la generación.

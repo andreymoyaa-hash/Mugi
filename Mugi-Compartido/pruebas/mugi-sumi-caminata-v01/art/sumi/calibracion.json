@@ -1,0 +1,22 @@
+{
+ "reference": "normalized-384",
+ "refFrameSize": 384,
+ "footX": 192,
+ "footY": 362,
+ "bodyBox": {
+  "left": 140,
+  "right": 250,
+  "top": 60,
+  "bottom": 362
+ },
+ "clips": {
+  "walk": {
+   "scale": 1,
+   "offsetX": 0,
+   "offsetY": 0,
+   "frameWidth": 384,
+   "frameHeight": 384,
+   "loop": true
+  }
+ }
+}

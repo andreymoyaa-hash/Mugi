@@ -1,0 +1,105 @@
+[
+ {
+  "prueba": "Sumi entero y sin desborde en escritorio",
+  "pasa": true,
+  "detalle": [
+   1280,
+   [
+    210,
+    84,
+    1070,
+    696
+   ],
+   [
+    211,
+    85,
+    1069,
+    695
+   ]
+  ]
+ },
+ {
+  "prueba": "botón contento",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "botón descanso",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "botón reposo",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "la animación corre en la página",
+  "pasa": true,
+  "detalle": "9 poses"
+ },
+ {
+  "prueba": "Pausar congela la pose",
+  "pasa": true,
+  "detalle": "Reposo · en pausa"
+ },
+ {
+  "prueba": "Continuar reanuda",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "botón Neutral v03: el lienzo visible coincide con la v03",
+  "pasa": true,
+  "detalle": "0 píxeles distintos"
+ },
+ {
+  "prueba": "Reducir movimiento deja la figura quieta",
+  "pasa": true,
+  "detalle": "Reposo · movimiento reducido"
+ },
+ {
+  "prueba": "se puede cambiar de estado con movimiento reducido",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "respeta la preferencia del sistema",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "Sumi entero y sin desborde en móvil (390 px)",
+  "pasa": true,
+  "detalle": [
+   390,
+   [
+    16,
+    101,
+    374,
+    491
+   ],
+   [
+    17,
+    102,
+    373,
+    490
+   ]
+  ]
+ },
+ {
+  "prueba": "conserva las proporciones",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "abre con doble clic, sin servidor",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

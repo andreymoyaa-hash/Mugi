@@ -1,0 +1,76 @@
+{
+  "id": "sumi_walk_propuesta",
+  "spritesheet": "Sumi_12_poses.png",
+  "frameWidth": 384,
+  "frameHeight": 384,
+  "columns": 4,
+  "rows": 3,
+  "frameCount": 12,
+  "frameDurationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+  ],
+  "durationMs": 960,
+  "loopInGame": true,
+  "direction": "three-quarter-right",
+  "frames": [
+    {
+      "file": "poses/sumi_walk_01.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_02.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_03.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_04.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_05.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_06.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_07.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_08.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_09.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_10.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_11.png",
+      "groundY": 362
+    },
+    {
+      "file": "poses/sumi_walk_12.png",
+      "groundY": 362
+    }
+  ]
+}

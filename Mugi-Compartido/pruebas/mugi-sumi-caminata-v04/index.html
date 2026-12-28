@@ -1,0 +1,58 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Asagao · Mugi y Sumi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#23354c,#0b1421 78%);min-height:100vh;color:#fff5e6;font:16px system-ui}main{width:min(1140px,96vw);margin:auto;padding:4vh 0}header,footer,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:18px}small{color:#8ed9cb;font-weight:700;letter-spacing:2px}h1{font-size:clamp(23px,4vw,36px);letter-spacing:-1px;margin:4px 0}section{border:1px solid #43566b;border-radius:20px;overflow:hidden;background:#152234;box-shadow:0 16px 55px #0005}canvas{display:block;width:100%}button,select{font:inherit;font-weight:600;border:1px solid #485c73;border-radius:10px;background:#23354c;color:inherit;padding:10px 14px;cursor:pointer}button:hover,select:hover{border-color:#8ed9cb}#play{background:#8ed9cb;color:#10202f;min-width:110px}nav{padding:16px}output{margin-left:auto;font:15px monospace;color:#ffd0ab}footer{padding:0 16px 18px}input{flex:1;accent-color:#eea477}p{color:#b2c4d5;font-size:14px}#version{color:#ffbd91}@media(max-width:650px){button,select{font-size:14px;padding:9px}nav{gap:6px}main{padding:14px 0}}
+</style>
+<main><header><div><small>朝顔駅　 /　 ESTACIÓN ASAGAO</small><h1>Mugi y Sumi en camino</h1></div><button id="version">Mugi · Ver original</button></header>
+<section><canvas width="2240" height="1024"></canvas><nav><button id="play">Ⅱ Pausa</button><button id="prev" aria-label="Anterior">◀</button><button id="next" aria-label="Siguiente">▶</button><select aria-label="Velocidad"><option value="1">1× Normal</option><option value=".5">0,5× Lenta</option><option value=".25">0,25× Detalle</option></select><button id="mode">Ver en estudio</button><button id="detail">Pie · 08–09</button><select id="face" aria-label="Expresiones de Sumi"><option value="auto">Sumi · Automático</option><option value="normal">Neutral</option><option value="alegria">Alegría</option><option value="sorpresa">Sorpresa</option><option value="concentracion">Concentración</option></select><output></output></nav><footer><input type="range" min="1" max="12" value="1" aria-label="Cuadro de Sumi"></footer></section>
+<p id="note">Sumi v04 · Miradas y expresiones · 12 poses por ciclo · Espacio para pausar y flechas para avanzar cuadro a cuadro.</p></main>
+<script>
+const $=q=>document.querySelector(q),g=$('canvas').getContext('2d');
+let run=true,old=false,lab=false,t=0,last=0;
+function pause(on){run=!on;$('#play').textContent=run?'Ⅱ Pausa':'▶ Seguir'}
+$('#play').onclick=()=>pause(run);
+function step(n){pause(true);t=(Math.floor(t/80)+n+12*20000)%(12*20000)*80}
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+$('input').oninput=e=>{pause(true);t+=80*(e.target.value-1-Math.floor(t/80)%12)-t%80};
+$('#version').onclick=e=>{old=!old;e.target.textContent=old?'Mugi · Ver ajuste':'Mugi · Ver original'};
+$('#mode').onclick=e=>{lab=!lab;e.target.textContent=lab?'Volver al andén':'Ver en estudio'};
+$('#detail').onclick=()=>{pause(true);t=560;if(!lab)$('#mode').click();$('#note').textContent='Avanzá con → para revisar el cuadro 09. Podés comparar las dos versiones en cada pose.'};
+document.onkeydown=e=>{if(e.target.tagName==='SELECT')return;if(['ArrowRight','ArrowLeft','Space'].includes(e.code)){e.preventDefault();if(e.code==='Space')pause(run);else step(e.code==='ArrowRight'?1:-1)}};
+Promise.all(['asagao.jpg','Mugi.png','Sumi.png','Mugi-original.png','medio.png','cerrado.png','alegria.png','sorpresa.png','concentracion.png'].map(async src=>{let i=new Image;i.src=src;await i.decode();return i})).then(([bg,m,s,a,half,shut,happy,wow,focus])=>{
+const blinks=new Map();
+for(const expression of [happy,wow,focus]){
+ const pair=[half,shut].map(eyes=>{
+ const canvas=document.createElement('canvas');canvas.width=s.width;canvas.height=s.height;
+ const cx=canvas.getContext('2d');cx.drawImage(eyes,0,0);
+ const mouthY=[144,141,140,140,144,147,147,143,141,141,144,146];
+ for(let k=0;k<12;k++){
+ const x=k%4*384+215,y=Math.floor(k/4)*384+mouthY[k];
+ cx.drawImage(expression,x,y,62,38,x,y,62,38);
+ }
+ return canvas;
+ });blinks.set(expression,pair)
+}
+function draw(now){
+if(run&&last)t+=Math.min(80,now-last)*Number($('select').value);last=now;
+const n=Math.floor(t/80),i=n%12,scale=lab?2:1,ground=lab?890:830;
+g.imageSmoothingEnabled=true;
+if(lab){g.fillStyle='#172336';g.fillRect(0,0,2240,1024);g.fillStyle='#273b50';for(let x=0;x<2240;x+=64)g.fillRect(x,0,2,1024);for(let y=ground;y>0;y-=64)g.fillRect(0,y,2240,2);g.fillStyle='#8ed9cb';g.fillRect(0,ground,2240,3)}
+else{
+const offset=Math.round((t/80*14+216)%7584);
+for(let j=0;j<3;j++){g.save();g.translate(j*3792-offset+(j%2?3792:0),0);if(j%2)g.scale(-1,1);g.drawImage(bg,0,0,3792,1024);g.restore()}
+g.fillStyle='#0f1a3022';g.fillRect(0,0,2240,1024)}
+function actor(img,f,x,y){
+if(!lab){g.fillStyle='#0a0e2455';g.beginPath();g.ellipse(x,ground,137,17,0,0,7);g.fill()}
+g.imageSmoothingEnabled=false;g.drawImage(img,f%4*384,Math.floor(f/4)*384,384,384,x-192*scale,ground-y*scale,384*scale,384*scale)}
+const shift=lab?0:Math.round(7-t%80*14/80);
+
+const clock=t%15600;
+const choice=$('#face').value;
+const mood=choice==='auto'?(clock<2500?'normal':clock<4900?'alegria':clock<7900?'normal':clock<10200?'concentracion':clock<11600?'normal':clock<12500?'sorpresa':clock<14500?'alegria':'normal'):choice;
+const delta=Math.min(...[1800,5200,7820,10400,13000,14900].map(x=>Math.abs(clock-x)));
+const base={normal:s,alegria:happy,concentracion:focus,sorpresa:wow}[mood];
+const lids=blinks.get(base)||[half,shut];actor(delta<48?lids[1]:delta<96?lids[0]:base,i,(lab?640:835)+shift,362);
+const f=(i+(lab?0:2))%12;
+actor(old?a:m,f,(lab?1600:1305)+shift,[361,358,358,357,361,360,357,360,360,360,359,360][f]);
+$('output').value='Sumi '+String(i+1).padStart(2,'0')+' / 12';$('input').value=i+1;requestAnimationFrame(draw)}
+requestAnimationFrame(draw)}).catch(e=>$('#note').textContent='Error de carga '+e.message)
+</script></html>

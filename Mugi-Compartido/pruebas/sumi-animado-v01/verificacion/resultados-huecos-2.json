@@ -1,0 +1,17 @@
+[
+ {
+  "prueba": "sin huecos nuevos ni muescas en el rango de movimiento (tercio 3)",
+  "pasa": true,
+  "detalle": {
+   "n": 140,
+   "base": 0,
+   "mal": 0,
+   "ej": []
+  }
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

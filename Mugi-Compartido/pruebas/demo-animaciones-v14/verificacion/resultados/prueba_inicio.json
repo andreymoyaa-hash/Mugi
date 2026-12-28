@@ -1,0 +1,24 @@
+[
+ {
+  "prueba": "recorre prólogo, estación, descubrimiento, lección y combate",
+  "pasa": true,
+  "detalle": [
+   "title",
+   "prologue",
+   "explore",
+   "discover",
+   "lesson",
+   "combat"
+  ]
+ },
+ {
+  "prueba": "nunca se dibuja el Mugi vectorial de respaldo",
+  "pasa": true,
+  "detalle": []
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

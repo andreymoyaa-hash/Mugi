@@ -1,0 +1,43 @@
+{
+ "avance_real_px_por_s": 96.4,
+ "guias_apagadas_al_inicio": true,
+ "en_vivo_1x": {
+  "muestras": 496,
+  "cuadros_salteados": 0,
+  "retrocesos": 0,
+  "vueltas_de_ciclo": 3,
+  "distancias": [
+   140
+  ],
+  "ciclos_sincronizados": true
+ },
+ "en_vivo_0.25x": {
+  "muestras": 826,
+  "cuadros_salteados": 0,
+  "retrocesos": 0,
+  "vueltas_de_ciclo": 2,
+  "distancias": [
+   140
+  ],
+  "ciclos_sincronizados": true
+ },
+ "mugi_igual_al_sistema_original": true,
+ "manual": {
+  "distanciaMin": 141.83333333333331,
+  "distanciaMax": 158.99999999999966,
+  "velMaxSumi": 111.80339887498852,
+  "seg_hasta_detenerse": 0.3,
+  "retrocesos": 0,
+  "movimientos_ya_detenido": 0,
+  "distanciaFinal": 140
+ },
+ "controles": {
+  "cuadro5": "4/4",
+  "sig": "5/5",
+  "ant": "3/3",
+  "desfase": "3/0",
+  "sincronizado": "3/3"
+ },
+ "ancho_celular": 390,
+ "errores": []
+}

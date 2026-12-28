@@ -1,0 +1,103 @@
+[
+ {
+  "prueba": "los 300 diálogos terminan con la boca cerrada",
+  "pasa": true,
+  "detalle": [
+   3.6333333333333253,
+   7.0833333333333135
+  ]
+ },
+ {
+  "prueba": "usa solo las cuatro bocas; la redondeada, una vez por diálogo",
+  "pasa": true,
+  "detalle": {
+   "boca_cerrada_amable": 49308,
+   "boca_apertura_mediana": 20354,
+   "boca_apertura_pequena": 22118,
+   "boca_redondeada_pequena": 2985
+  }
+ },
+ {
+  "prueba": "hay pausas y ninguna boca dura menos de 60 ms",
+  "pasa": true,
+  "detalle": [
+   [
+    2,
+    3
+   ],
+   0.06666666666666667
+  ]
+ },
+ {
+  "prueba": "respiración, cola y parpadeo siguen durante el diálogo",
+  "pasa": true,
+  "detalle": 293
+ },
+ {
+  "prueba": "la cabeza no gira y baja o sube 2 px por cuadro como máximo",
+  "pasa": true,
+  "detalle": [
+   0,
+   2
+  ]
+ },
+ {
+  "prueba": "el botón inicia el diálogo",
+  "pasa": true,
+  "detalle": "Reposo · diálogo de prueba"
+ },
+ {
+  "prueba": "en el lienzo real la nariz no cambia ni un píxel respecto de la cabeza",
+  "pasa": true,
+  "detalle": {
+   "n": 285,
+   "mal": 0,
+   "bocas": [
+    "boca_cerrada_amable",
+    "boca_apertura_pequena",
+    "boca_apertura_mediana",
+    "boca_redondeada_pequena"
+   ],
+   "fin": true,
+   "boca": "boca_cerrada_amable"
+  }
+ },
+ {
+  "prueba": "al terminar vuelve a la boca cerrada y el botón se libera",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "Pausar también congela el diálogo",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "un segundo toque lo detiene con la boca cerrada",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "desde Descanso abre los ojos y pasa a Reposo",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "cambiar de estado corta el diálogo",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "con movimiento reducido solo se mueve la boca",
+  "pasa": true,
+  "detalle": [
+   1,
+   3
+  ]
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

@@ -1,0 +1,131 @@
+{
+  "browser": "Chrome actual Canvas, local file",
+  "checks": [
+    {
+      "name": "three strokes preserved without mirroring",
+      "passed": true
+    },
+    {
+      "name": "schedule covers current writing interval and pen lifts",
+      "passed": true
+    },
+    {
+      "name": "arc sampling preserves endpoints",
+      "passed": true
+    },
+    {
+      "name": "blank before writing and complete at end",
+      "passed": true
+    },
+    {
+      "name": "pen lifts without drawing joining lines",
+      "passed": true
+    },
+    {
+      "name": "cinematic active before end",
+      "passed": true
+    },
+    {
+      "name": "skip completes callback exactly once",
+      "passed": true
+    },
+    {
+      "name": "reset cancels callback",
+      "passed": true
+    },
+    {
+      "name": "reduced motion completes in 0.8 seconds",
+      "passed": true
+    },
+    {
+      "name": "left shoulder is on viewers right",
+      "passed": true
+    },
+    {
+      "name": "front-open transparent 627px layer",
+      "passed": true
+    },
+    {
+      "name": "front-closed transparent 627px layer",
+      "passed": true
+    },
+    {
+      "name": "front-focus transparent 627px layer",
+      "passed": true
+    },
+    {
+      "name": "left-arm-brush transparent 627px layer",
+      "passed": true
+    },
+    {
+      "name": "world and hostile ink freeze during cinematic",
+      "passed": true
+    },
+    {
+      "name": "returns to stage and releases exactly once",
+      "passed": true
+    },
+    {
+      "name": "90 never starts cinematic",
+      "passed": true
+    },
+    {
+      "name": "91 starts frontal cinematic",
+      "passed": true
+    },
+    {
+      "name": "Escape skips into cast, no duplicate projectile",
+      "passed": true
+    },
+    {
+      "name": "restart safely cancels cinematic at 0.1",
+      "passed": true
+    },
+    {
+      "name": "restart safely cancels cinematic at 1.2",
+      "passed": true
+    },
+    {
+      "name": "restart safely cancels cinematic at 2.6",
+      "passed": true
+    },
+    {
+      "name": "pause freezes cutscene clock",
+      "passed": true
+    },
+    {
+      "name": "floating ink follows traced glyph during drawing",
+      "passed": true
+    },
+    {
+      "name": "missing cinematic art falls back without locking game",
+      "passed": true
+    },
+    {
+      "name": "visible button opens frontal view",
+      "passed": true
+    },
+    {
+      "name": "cinematic page fits mobile",
+      "passed": true
+    },
+    {
+      "name": "no browser errors",
+      "passed": true
+    }
+  ],
+  "frozen": {
+    "active": true,
+    "t": 2.000000000000001,
+    "shots": 0,
+    "unchanged": true,
+    "duplicate": false
+  },
+  "resume": {
+    "active": false,
+    "hp": 50,
+    "shots": 1,
+    "action": false
+  },
+  "errors": []
+}

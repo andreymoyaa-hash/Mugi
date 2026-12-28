@@ -1,0 +1,122 @@
+{
+  "browser": "Chrome headless, actual Canvas rendering",
+  "checks": [
+    {
+      "name": "11 original atlases plus 3 derived clips loaded",
+      "passed": true
+    },
+    {
+      "name": "uniform cell size",
+      "passed": true
+    },
+    {
+      "name": "idle advances instead of pinning frame 0",
+      "passed": true
+    },
+    {
+      "name": "left walking uses its own clip and advances",
+      "passed": true
+    },
+    {
+      "name": "right walking uses actual cycle and advances",
+      "passed": true
+    },
+    {
+      "name": "idle selection resumes playback",
+      "passed": true
+    },
+    {
+      "name": "idle advances without resetting each tick",
+      "passed": true
+    },
+    {
+      "name": "expression_happy selection resumes playback",
+      "passed": true
+    },
+    {
+      "name": "expression_happy advances without resetting each tick",
+      "passed": true
+    },
+    {
+      "name": "expression_focus selection resumes playback",
+      "passed": true
+    },
+    {
+      "name": "expression_focus advances without resetting each tick",
+      "passed": true
+    },
+    {
+      "name": "walk selection resumes playback",
+      "passed": true
+    },
+    {
+      "name": "walk advances without resetting each tick",
+      "passed": true
+    },
+    {
+      "name": "walk_left selection resumes playback",
+      "passed": true
+    },
+    {
+      "name": "walk_left advances without resetting each tick",
+      "passed": true
+    },
+    {
+      "name": "attack_brush selection resumes playback",
+      "passed": true
+    },
+    {
+      "name": "attack_brush advances without resetting each tick",
+      "passed": true
+    },
+    {
+      "name": "attack_charge selection resumes playback",
+      "passed": true
+    },
+    {
+      "name": "attack_charge advances without resetting each tick",
+      "passed": true
+    },
+    {
+      "name": "attack_ultimate selection resumes playback",
+      "passed": true
+    },
+    {
+      "name": "attack_ultimate advances without resetting each tick",
+      "passed": true
+    },
+    {
+      "name": "attack_brush creates one projectile and damage on impact",
+      "passed": true
+    },
+    {
+      "name": "attack_charge creates one projectile and damage on impact",
+      "passed": true
+    },
+    {
+      "name": "attack_ultimate creates one projectile and damage on impact",
+      "passed": true
+    },
+    {
+      "name": "paused attack waits then releases exactly once",
+      "passed": true
+    },
+    {
+      "name": "restart cancels pending release",
+      "passed": true
+    },
+    {
+      "name": "writing keeps focus animation and slowdown target",
+      "passed": true
+    },
+    {
+      "name": "mobile layout fits viewport",
+      "passed": true
+    },
+    {
+      "name": "no browser script errors",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

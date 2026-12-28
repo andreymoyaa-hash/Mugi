@@ -1,0 +1,131 @@
+{
+  "id": "expression_focus",
+  "label": "Concentración",
+  "gif": "expression_focus.gif",
+  "spritesheet": "spritesheet.png",
+  "frameWidth": 352,
+  "frameHeight": 352,
+  "frameCount": 12,
+  "columns": 4,
+  "rows": 3,
+  "spacing": 0,
+  "margin": 0,
+  "frameDurationsMs": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "durationMs": 1200,
+  "loopInGame": true,
+  "transparent": true,
+  "uniqueFrames": 12,
+  "direction": "three-quarter-right",
+  "frames": [
+    {
+      "index": 0,
+      "file": "frames/expression_focus-01.png",
+      "x": 0,
+      "y": 0,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 1,
+      "file": "frames/expression_focus-02.png",
+      "x": 352,
+      "y": 0,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 2,
+      "file": "frames/expression_focus-03.png",
+      "x": 704,
+      "y": 0,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 3,
+      "file": "frames/expression_focus-04.png",
+      "x": 1056,
+      "y": 0,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 4,
+      "file": "frames/expression_focus-05.png",
+      "x": 0,
+      "y": 352,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 5,
+      "file": "frames/expression_focus-06.png",
+      "x": 352,
+      "y": 352,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 6,
+      "file": "frames/expression_focus-07.png",
+      "x": 704,
+      "y": 352,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 7,
+      "file": "frames/expression_focus-08.png",
+      "x": 1056,
+      "y": 352,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 8,
+      "file": "frames/expression_focus-09.png",
+      "x": 0,
+      "y": 704,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 9,
+      "file": "frames/expression_focus-10.png",
+      "x": 352,
+      "y": 704,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 10,
+      "file": "frames/expression_focus-11.png",
+      "x": 704,
+      "y": 704,
+      "width": 352,
+      "height": 352
+    },
+    {
+      "index": 11,
+      "file": "frames/expression_focus-12.png",
+      "x": 1056,
+      "y": 704,
+      "width": 352,
+      "height": 352
+    }
+  ],
+  "note": "Rendered whole-character frames, not separated body layers. GIF loops for preview; use loopInGame for game behavior."
+}

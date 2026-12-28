@@ -1,0 +1,13 @@
+body{display:block;overflow:auto;background:#101925;color:#F4F1E9}
+#attack-bar{max-width:1140px;margin:auto;padding:18px 24px 12px;box-sizing:border-box}
+#attack-bar h1{font-size:24px;margin:0}#attack-bar p{margin:5px 0 10px;color:#BFCAD5}
+.attack-controls{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:10px 0}
+.attack-controls label{font-size:13px}.attack-controls output{color:#EAA078;font-weight:800;margin-left:6px}
+#attack-score{accent-color:#8ED9CB;width:140px}#attack-special{border-color:#F2C46D;color:#F2C46D}
+#attack-play{background:#8ED9CB;color:#101925;font-weight:800}
+#attack-bar button:disabled{opacity:.4;cursor:wait}
+#attack-state{min-height:24px;color:#8ED9CB!important;font-size:14px;font-weight:700}
+#attack-bar small{display:block;color:#ABB9C9;font-size:12px;line-height:1.5}
+#app{height:auto;min-height:0;width:100%;max-width:1200px;margin:auto;padding:0 24px 20px;box-sizing:border-box}
+#stage{width:100%;max-height:none}#game{width:100%;height:auto;display:block}#hint{display:none}
+@media(max-width:640px){#attack-bar{padding:14px}#app{padding:0 0 12px}#attack-bar h1{font-size:20px}.attack-controls button{font-size:12px;padding:8px}.attack-controls{gap:6px}}

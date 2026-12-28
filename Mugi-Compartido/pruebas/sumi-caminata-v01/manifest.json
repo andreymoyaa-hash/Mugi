@@ -1,0 +1,53 @@
+{
+  "canvas": [
+    1024,
+    1024
+  ],
+  "groundY": 979,
+  "anchorX": 511,
+  "frameMs": 100,
+  "loop": true,
+  "method": "4 claves conservadas y 4 intermedios; parte superior exacta reutilizada, piernas de generación nueva alineadas. Sin espejado ni deformación facial.",
+  "frames": [
+    {
+      "file": "art/sumi_caminar_01.png",
+      "phase": "contacto A",
+      "key": true
+    },
+    {
+      "file": "art/sumi_caminar_02.png",
+      "phase": "intermedio A",
+      "key": false
+    },
+    {
+      "file": "art/sumi_caminar_03.png",
+      "phase": "paso A",
+      "key": true
+    },
+    {
+      "file": "art/sumi_caminar_04.png",
+      "phase": "intermedio AB",
+      "key": false
+    },
+    {
+      "file": "art/sumi_caminar_05.png",
+      "phase": "contacto B",
+      "key": true
+    },
+    {
+      "file": "art/sumi_caminar_06.png",
+      "phase": "intermedio B",
+      "key": false
+    },
+    {
+      "file": "art/sumi_caminar_07.png",
+      "phase": "paso B",
+      "key": true
+    },
+    {
+      "file": "art/sumi_caminar_08.png",
+      "phase": "intermedio BA",
+      "key": false
+    }
+  ]
+}

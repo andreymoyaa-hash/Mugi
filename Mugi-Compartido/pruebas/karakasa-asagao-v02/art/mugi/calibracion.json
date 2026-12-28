@@ -1,0 +1,117 @@
+{
+  "reference": "normalized-384",
+  "refFrameSize": 384,
+  "footX": 192,
+  "footY": 360,
+  "bodyBox": {
+    "left": 146,
+    "right": 238,
+    "top": 72,
+    "bottom": 360
+  },
+  "clips": {
+    "walk": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": true
+    },
+    "idle": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": true
+    },
+    "expression_happy": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": false
+    },
+    "attack_brush": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": false,
+      "releaseFrame": 7,
+      "releasePoint": [
+        313,
+        237
+      ]
+    },
+    "attack_ultimate": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": false,
+      "releaseFrame": 6,
+      "releasePoint": [
+        306,
+        226
+      ]
+    },
+    "attack_charge": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": false,
+      "releaseFrame": 6,
+      "releasePoint": [
+        325,
+        209
+      ]
+    },
+    "expression_surprised": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": false
+    },
+    "expression_focus": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": true
+    },
+    "expression_victory": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": false
+    },
+    "idle_left": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": true
+    },
+    "walk_left": {
+      "scale": 1,
+      "offsetX": 0,
+      "offsetY": 0,
+      "frameWidth": 384,
+      "frameHeight": 384,
+      "loop": true
+    }
+  }
+}

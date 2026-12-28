@@ -1,0 +1,119 @@
+[
+ {
+  "prueba": "mientras carga: aviso y nada para tocar",
+  "pasa": true,
+  "detalle": {
+   "cargando": true,
+   "texto": "Cargando a Mugi…",
+   "boton": false,
+   "empezo": false,
+   "titulo": true
+  }
+ },
+ {
+  "prueba": "a los 6,5 s sigue esperando, sin empezar",
+  "pasa": true,
+  "detalle": {
+   "cargando": true,
+   "texto": "Cargando a Mugi…",
+   "boton": false,
+   "empezo": false,
+   "titulo": true
+  }
+ },
+ {
+  "prueba": "a los 8 s ofrece reintentar",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "al llegar los dibujos empieza sola",
+  "pasa": true,
+  "detalle": 10.7
+ },
+ {
+  "prueba": "el título queda habilitado",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "carga lenta: sin errores",
+  "pasa": true,
+  "detalle": []
+ },
+ {
+  "prueba": "si falla un spritesheet: avisa y ofrece reintentar",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "si falla un spritesheet: no empieza",
+  "pasa": true,
+  "detalle": {
+   "cargando": true,
+   "texto": "No se pudieron cargar los dibujos de Mugi. Revisá la conexión o que el servidor siga encendido.",
+   "boton": true,
+   "empezo": false,
+   "titulo": true
+  }
+ },
+ {
+  "prueba": "si vuelve a fallar: sigue avisando",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "al reintentar con el archivo disponible: empieza",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "si falla la imagen de la ulti: avisa y ofrece reintentar",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "si falla la imagen de la ulti: no empieza",
+  "pasa": true,
+  "detalle": {
+   "cargando": true,
+   "texto": "No se pudieron cargar los dibujos de Mugi. Revisá la conexión o que el servidor siga encendido.",
+   "boton": true,
+   "empezo": false,
+   "titulo": true
+  }
+ },
+ {
+  "prueba": "si vuelve a fallar: sigue avisando",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "al reintentar con el archivo disponible: empieza",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "después de reintentar, la ulti funciona",
+  "pasa": true,
+  "detalle": {
+   "shots": 1,
+   "hits": 1,
+   "dmg": 50,
+   "impact": 3.0035000000014898,
+   "flight": 0.2121999999999998,
+   "maxP": 1,
+   "cin": 2.62,
+   "clips": [
+    "idle",
+    "attack_perfect",
+    null
+   ]
+  }
+ },
+ {
+  "prueba": "nunca se dibuja el Mugi vectorial de respaldo",
+  "pasa": true,
+  "detalle": []
+ }
+]

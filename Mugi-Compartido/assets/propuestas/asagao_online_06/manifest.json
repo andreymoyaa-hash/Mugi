@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "accidente/01_invitacion",
+    "path": "accidente/01_invitacion.png",
+    "source": "Gemini_Generated_Image_d0d2531d7780f632.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      144,
+      102,
+      755,
+      857
+    ]
+  },
+  {
+    "id": "accidente/02_choque",
+    "path": "accidente/02_choque.png",
+    "source": "Gemini_Generated_Image_d0d2531d7780f632.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      38,
+      164,
+      937,
+      758
+    ]
+  },
+  {
+    "id": "accidente/03_desesperacion",
+    "path": "accidente/03_desesperacion.png",
+    "source": "Gemini_Generated_Image_d0d2531d7780f632.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      128,
+      138,
+      772,
+      667
+    ]
+  },
+  {
+    "id": "accidente/04_rescate",
+    "path": "accidente/04_rescate.png",
+    "source": "Gemini_Generated_Image_d0d2531d7780f632.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      97,
+      74,
+      793,
+      898
+    ]
+  },
+  {
+    "id": "fondos/01_mundo_tinta",
+    "path": "fondos/01_mundo_tinta.jpeg",
+    "source": "Gemini_Generated_Image_5de95300b8a2a513.jpeg",
+    "rect": [
+      0,
+      0,
+      2688,
+      1512
+    ]
+  },
+  {
+    "id": "fondos/02_mundo_humano",
+    "path": "fondos/02_mundo_humano.jpeg",
+    "source": "Gemini_Generated_Image_65bb7559a622367f.jpeg",
+    "rect": [
+      0,
+      0,
+      2688,
+      1512
+    ]
+  },
+  {
+    "id": "fondos/03_album_banca",
+    "path": "fondos/03_album_banca.jpeg",
+    "source": "Gemini_Generated_Image_fc08373a31626d90.jpeg",
+    "rect": [
+      0,
+      0,
+      2688,
+      1512
+    ]
+  },
+  {
+    "id": "karakasa/01_paraguas_rojo",
+    "path": "karakasa/01_paraguas_rojo.png",
+    "source": "Gemini_Generated_Image_dd00ba38e2f7f311.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      188,
+      196,
+      652,
+      699
+    ]
+  },
+  {
+    "id": "karakasa/02_tinta",
+    "path": "karakasa/02_tinta.png",
+    "source": "Gemini_Generated_Image_dd00ba38e2f7f311.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      138,
+      61,
+      782,
+      927
+    ],
+    "anchor": [
+      498,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/03_absorcion",
+    "path": "karakasa/03_absorcion.png",
+    "source": "Gemini_Generated_Image_dd00ba38e2f7f311.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      138,
+      61,
+      781,
+      927
+    ],
+    "anchor": [
+      502,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/04_jefe_rojo",
+    "path": "karakasa/04_jefe_rojo.png",
+    "source": "Gemini_Generated_Image_dd00ba38e2f7f311.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      138,
+      61,
+      782,
+      927
+    ],
+    "anchor": [
+      502,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/05_reposo",
+    "path": "karakasa/05_reposo.png",
+    "source": "Gemini_Generated_Image_2db4485cd3ea3b07.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      137,
+      61,
+      783,
+      927
+    ],
+    "anchor": [
+      503,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/06_impulso",
+    "path": "karakasa/06_impulso.png",
+    "source": "Gemini_Generated_Image_2db4485cd3ea3b07.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      105,
+      139,
+      772,
+      849
+    ],
+    "anchor": [
+      499,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/07_aire",
+    "path": "karakasa/07_aire.png",
+    "source": "Gemini_Generated_Image_2db4485cd3ea3b07.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      90,
+      34,
+      835,
+      872
+    ],
+    "anchor": [
+      440,
+      906
+    ]
+  },
+  {
+    "id": "karakasa/08_aterrizaje",
+    "path": "karakasa/08_aterrizaje.png",
+    "source": "Gemini_Generated_Image_2db4485cd3ea3b07.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      79,
+      100,
+      862,
+      888
+    ],
+    "anchor": [
+      503,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/09_apunta",
+    "path": "karakasa/09_apunta.png",
+    "source": "Gemini_Generated_Image_136e13c0f4589225.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      137,
+      61,
+      783,
+      927
+    ],
+    "anchor": [
+      499,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/10_prepara_lengua",
+    "path": "karakasa/10_prepara_lengua.png",
+    "source": "Gemini_Generated_Image_136e13c0f4589225.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      104,
+      139,
+      774,
+      849
+    ],
+    "anchor": [
+      499,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/11_lanzamiento",
+    "path": "karakasa/11_lanzamiento.png",
+    "source": "Gemini_Generated_Image_136e13c0f4589225.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      135,
+      112,
+      830,
+      878
+    ],
+    "anchor": [
+      710,
+      990
+    ]
+  },
+  {
+    "id": "karakasa/12_recupera",
+    "path": "karakasa/12_recupera.png",
+    "source": "Gemini_Generated_Image_136e13c0f4589225.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      79,
+      99,
+      862,
+      889
+    ],
+    "anchor": [
+      502,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/13_prepara_giro",
+    "path": "karakasa/13_prepara_giro.png",
+    "source": "Gemini_Generated_Image_4cac0486703df298.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      181,
+      62,
+      661,
+      926
+    ],
+    "anchor": [
+      500,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/14_abre",
+    "path": "karakasa/14_abre.png",
+    "source": "Gemini_Generated_Image_4cac0486703df298.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      31,
+      139,
+      933,
+      849
+    ],
+    "anchor": [
+      499,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/15_giro",
+    "path": "karakasa/15_giro.png",
+    "source": "Gemini_Generated_Image_4cac0486703df298.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      38,
+      109,
+      941,
+      879
+    ],
+    "anchor": [
+      503,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/16_mareo",
+    "path": "karakasa/16_mareo.png",
+    "source": "Gemini_Generated_Image_4cac0486703df298.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      176,
+      99,
+      663,
+      889
+    ],
+    "anchor": [
+      502,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/17_carga_lluvia",
+    "path": "karakasa/17_carga_lluvia.png",
+    "source": "Gemini_Generated_Image_fb426bfc7ad13574.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      99,
+      62,
+      822,
+      926
+    ],
+    "anchor": [
+      499,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/18_eleva",
+    "path": "karakasa/18_eleva.png",
+    "source": "Gemini_Generated_Image_fb426bfc7ad13574.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      37,
+      84,
+      943,
+      871
+    ],
+    "anchor": [
+      502,
+      955
+    ]
+  },
+  {
+    "id": "karakasa/19_lluvia",
+    "path": "karakasa/19_lluvia.png",
+    "source": "Gemini_Generated_Image_fb426bfc7ad13574.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      38,
+      108,
+      943,
+      857
+    ],
+    "anchor": [
+      501,
+      965
+    ]
+  },
+  {
+    "id": "karakasa/20_descenso",
+    "path": "karakasa/20_descenso.png",
+    "source": "Gemini_Generated_Image_fb426bfc7ad13574.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      30,
+      99,
+      934,
+      889
+    ],
+    "anchor": [
+      502,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/21_normal",
+    "path": "karakasa/21_normal.png",
+    "source": "Gemini_Generated_Image_14d0de211b0c848a.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      51,
+      62,
+      921,
+      926
+    ],
+    "anchor": [
+      504,
+      988
+    ]
+  },
+  {
+    "id": "karakasa/22_perfecto",
+    "path": "karakasa/22_perfecto.png",
+    "source": "Gemini_Generated_Image_14d0de211b0c848a.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      49,
+      72,
+      931,
+      907
+    ],
+    "anchor": [
+      444,
+      979
+    ]
+  },
+  {
+    "id": "karakasa/23_agotado",
+    "path": "karakasa/23_agotado.png",
+    "source": "Gemini_Generated_Image_14d0de211b0c848a.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      37,
+      108,
+      944,
+      857
+    ],
+    "anchor": [
+      501,
+      965
+    ]
+  },
+  {
+    "id": "karakasa/24_purificacion",
+    "path": "karakasa/24_purificacion.png",
+    "source": "Gemini_Generated_Image_14d0de211b0c848a.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      193,
+      102,
+      631,
+      853
+    ],
+    "anchor": [
+      563,
+      955
+    ]
+  },
+  {
+    "id": "pinceles/01_ancestral",
+    "path": "pinceles/01_ancestral.png",
+    "source": "Gemini_Generated_Image_8ea2303c91f86aaf (1).jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      77,
+      79,
+      869,
+      866
+    ]
+  },
+  {
+    "id": "pinceles/02_corrompido",
+    "path": "pinceles/02_corrompido.png",
+    "source": "Gemini_Generated_Image_8ea2303c91f86aaf (1).jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      77,
+      79,
+      868,
+      866
+    ]
+  },
+  {
+    "id": "pinceles/03_ceremonial",
+    "path": "pinceles/03_ceremonial.png",
+    "source": "Gemini_Generated_Image_8ea2303c91f86aaf (1).jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      77,
+      79,
+      861,
+      867
+    ]
+  },
+  {
+    "id": "pinceles/04_restaurado",
+    "path": "pinceles/04_restaurado.png",
+    "source": "Gemini_Generated_Image_8ea2303c91f86aaf (1).jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      77,
+      79,
+      868,
+      867
+    ]
+  },
+  {
+    "id": "portal/01_trazo",
+    "path": "portal/01_trazo.png",
+    "source": "Gemini_Generated_Image_50fd882a84d3e5ce.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      83,
+      71,
+      860,
+      885
+    ]
+  },
+  {
+    "id": "portal/02_grieta",
+    "path": "portal/02_grieta.png",
+    "source": "Gemini_Generated_Image_50fd882a84d3e5ce.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      83,
+      72,
+      860,
+      885
+    ]
+  },
+  {
+    "id": "portal/03_parcial",
+    "path": "portal/03_parcial.png",
+    "source": "Gemini_Generated_Image_50fd882a84d3e5ce.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      83,
+      72,
+      860,
+      885
+    ]
+  },
+  {
+    "id": "portal/04_abierto",
+    "path": "portal/04_abierto.png",
+    "source": "Gemini_Generated_Image_50fd882a84d3e5ce.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      86,
+      39,
+      849,
+      949
+    ]
+  },
+  {
+    "id": "suzuri/01_dormido",
+    "path": "suzuri/01_dormido.png",
+    "source": "Gemini_Generated_Image_1c7ca625858e8313.png",
+    "rect": [
+      0,
+      0,
+      2048,
+      2048
+    ],
+    "bounds": [
+      176,
+      559,
+      1645,
+      1216
+    ]
+  },
+  {
+    "id": "suzuri/02_despertar",
+    "path": "suzuri/02_despertar.png",
+    "source": "Gemini_Generated_Image_14bd7dce911afd5a.jpeg",
+    "rect": [
+      0,
+      0,
+      2048,
+      2048
+    ],
+    "bounds": [
+      176,
+      356,
+      1644,
+      1418
+    ]
+  },
+  {
+    "id": "suzuri/03_asombro",
+    "path": "suzuri/03_asombro.png",
+    "source": "Gemini_Generated_Image_1c5c36b10e265722.jpeg",
+    "rect": [
+      0,
+      0,
+      1536,
+      1536
+    ],
+    "bounds": [
+      133,
+      259,
+      1231,
+      1072
+    ]
+  },
+  {
+    "id": "suzuri/04_fascinacion",
+    "path": "suzuri/04_fascinacion.png",
+    "source": "Gemini_Generated_Image_f8099a5298d647d5.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      52,
+      180,
+      920,
+      792
+    ]
+  },
+  {
+    "id": "suzuri/05_obsesion",
+    "path": "suzuri/05_obsesion.png",
+    "source": "Gemini_Generated_Image_f8099a5298d647d5.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      52,
+      180,
+      920,
+      792
+    ]
+  },
+  {
+    "id": "suzuri/06_descubre",
+    "path": "suzuri/06_descubre.png",
+    "source": "Gemini_Generated_Image_05cb0b0996b1b05d.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      52,
+      180,
+      921,
+      792
+    ]
+  },
+  {
+    "id": "suzuri/07_tentacion",
+    "path": "suzuri/07_tentacion.png",
+    "source": "Gemini_Generated_Image_05cb0b0996b1b05d.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      51,
+      117,
+      921,
+      855
+    ]
+  },
+  {
+    "id": "suzuri/08_corrupcion",
+    "path": "suzuri/08_corrupcion.png",
+    "source": "Gemini_Generated_Image_05cb0b0996b1b05d.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      51,
+      150,
+      921,
+      823
+    ]
+  },
+  {
+    "id": "suzuri/09_poder",
+    "path": "suzuri/09_poder.png",
+    "source": "Gemini_Generated_Image_05cb0b0996b1b05d.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      51,
+      100,
+      922,
+      873
+    ]
+  },
+  {
+    "id": "suzuri/10_trazo",
+    "path": "suzuri/10_trazo.png",
+    "source": "Gemini_Generated_Image_568e44651a130b5c.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      51,
+      155,
+      922,
+      817
+    ]
+  },
+  {
+    "id": "suzuri/11_sorpresa",
+    "path": "suzuri/11_sorpresa.png",
+    "source": "Gemini_Generated_Image_568e44651a130b5c.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      51,
+      112,
+      922,
+      860
+    ]
+  },
+  {
+    "id": "suzuri/12_liberacion",
+    "path": "suzuri/12_liberacion.png",
+    "source": "Gemini_Generated_Image_568e44651a130b5c.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      144,
+      46,
+      738,
+      931
+    ]
+  },
+  {
+    "id": "suzuri/13_libre",
+    "path": "suzuri/13_libre.png",
+    "source": "Gemini_Generated_Image_568e44651a130b5c.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      146,
+      100,
+      738,
+      810
+    ]
+  },
+  {
+    "id": "yokai/01_karakasa_tinta",
+    "path": "yokai/01_karakasa_tinta.png",
+    "source": "Gemini_Generated_Image_66f7c0a7b1030556.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      138,
+      61,
+      781,
+      928
+    ]
+  },
+  {
+    "id": "yokai/02_chochin",
+    "path": "yokai/02_chochin.png",
+    "source": "Gemini_Generated_Image_66f7c0a7b1030556.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      156,
+      53,
+      671,
+      911
+    ]
+  },
+  {
+    "id": "yokai/03_bakezori",
+    "path": "yokai/03_bakezori.png",
+    "source": "Gemini_Generated_Image_66f7c0a7b1030556.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      144,
+      96,
+      733,
+      842
+    ]
+  },
+  {
+    "id": "yokai/04_vasija",
+    "path": "yokai/04_vasija.png",
+    "source": "Gemini_Generated_Image_66f7c0a7b1030556.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      111,
+      100,
+      785,
+      849
+    ]
+  }
+]

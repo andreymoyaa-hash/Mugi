@@ -1,0 +1,63 @@
+{
+  "status": "redimensionados_y_registrados_piloto_pendiente_revision",
+  "groundY": 979,
+  "anchorX": 511,
+  "method": "Reduccion uniforme por vecino mas cercano; traslacion rigida vertical; sin deformacion, enfoque ni regeneracion. Los originales permanecen intactos.",
+  "referenceHeadTop": {
+    "contacto_a": 99,
+    "paso_a": 87
+  },
+  "resultHeadTop": {
+    "contacto_b": 101,
+    "paso_b": 91
+  },
+  "residualHeadVerticalDifference": {
+    "contacto_b": 2,
+    "paso_b": 4
+  },
+  "warning": "La conversion no garantiza identidad de los pixeles regenerados ni alternancia anatomica correcta. No es un ciclo fluido ni aprobado. Solo hay cuatro poses clave; faltan intermedias y verificacion visual de la zancada.",
+  "files": [
+    {
+      "file": "sumi_contacto_b_1024.png",
+      "source": "sumi_contacto_b_borrador_01.png",
+      "phase": "contacto_b",
+      "width": 1024,
+      "height": 1024,
+      "uniformScale": 0.8165869218500797,
+      "translation": [
+        0,
+        1
+      ],
+      "bbox": [
+        145,
+        101,
+        844,
+        979
+      ],
+      "partialAlphaPixels": 390951,
+      "sha256": "61307599eb4d4505d93652abfd44f130f4abfe597ee354e520054faed2b92609",
+      "status": "piloto_no_aprobado_para_integracion"
+    },
+    {
+      "file": "sumi_paso_b_1024.png",
+      "source": "sumi_paso_b_borrador_02.png",
+      "phase": "paso_b",
+      "width": 1024,
+      "height": 1024,
+      "uniformScale": 0.8165869218500797,
+      "translation": [
+        0,
+        4
+      ],
+      "bbox": [
+        142,
+        91,
+        844,
+        979
+      ],
+      "partialAlphaPixels": 391379,
+      "sha256": "12ac56ffc19dfaac638dae83e84259950c7b59ba5def01b97b31606548139379",
+      "status": "piloto_no_aprobado_para_integracion"
+    }
+  ]
+}

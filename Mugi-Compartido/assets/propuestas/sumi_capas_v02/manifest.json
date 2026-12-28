@@ -1,0 +1,251 @@
+{
+  "character": "Sumi",
+  "pack_version": "sumi_capas_v02",
+  "previous_version_preserved": "assets/propuestas/sumi_capas_v01/",
+  "delivery_stage": "etapa_1_revision_v02",
+  "changes_from_v01": [
+    "Restaurados bit a bit los colores y textura originales de v03 en todas las zonas visibles alrededor de ojos y boca en cabeza_base.png (sin aplanar ni limpiar su textura).",
+    "Recomposicion con ojos y boca originales verificada con 0 pixeles de diferencia sobre 1,048,576 pixeles en los 4 canales RGBA frente a sumi_pose_maestra_v03.png.",
+    "Eliminadas las marcas/pliegues flotantes adicionales sobre los parpados en ojos_apertura_intermedia.png y ojos_medio_cerrados.png para que el parpadeo no anada cejas ni altere la expresion.",
+    "Ajustada la curva de transicion mascara-hocico bajo el ojo izquierdo en cabeza_base.png para que ojos_cerrados.png quede completamente limpio sobre la mascara cafe.",
+    "Conservadas las reconstrucciones ocultas de raiz de cola (cola_neutral.png) y cuello/hombros (cuerpo_base.png), 100% ocultas en reposo visible."
+  ],
+  "references": {
+    "master_pose": "assets/propuestas/sumi_v01/sumi_pose_maestra_v03.png",
+    "expression_references": [
+      "assets/propuestas/sumi_expresiones_v01/sumi_alegria_v02.png",
+      "assets/propuestas/sumi_expresiones_v01/sumi_concentracion_v02.png",
+      "assets/propuestas/sumi_expresiones_v01/sumi_sorpresa_v02.png"
+    ]
+  },
+  "canvas": {
+    "width": 1024,
+    "height": 1024,
+    "origin": [0, 0],
+    "pixel_format": "PNG 32bpp RGBA (Format32bppArgb, transparencia alfa real)",
+    "recentered": false,
+    "rescaled": false,
+    "foot_support_measured": {
+      "x": 511,
+      "y": 979,
+      "note": "Coordenadas medidas directamente del maestro v03 sin desplazar ni recentrar; Claude debe calibrar el anclaje final en el motor."
+    }
+  },
+  "draw_order_bottom_to_top": [
+    "cola",
+    "cuerpo_base",
+    "cabeza_base",
+    "ojos",
+    "boca"
+  ],
+  "reserved_draw_order_stage_2": [
+    "cola",
+    "cuerpo_base",
+    "cabeza_base",
+    "ojos",
+    "cejas",
+    "boca"
+  ],
+  "pivots_measured_pending_calibration": {
+    "calibration_disclaimer": "Coordenadas medidas geometricamente sobre el lienzo 1024x1024 del maestro v03. NO son pivotes certificados en tiempo de ejecucion; Claude debe calibrarlos y validarlos en la demo.",
+    "cola": {
+      "x": 345,
+      "y": 810,
+      "status": "medido_por_calibrar",
+      "overlap_tested_visual": "Rotacion rigida probada visualmente a -12 deg sin huecos gracias a la raiz oculta detras de cuerpo_base."
+    },
+    "cabeza": {
+      "x": 552,
+      "y": 501,
+      "status": "medido_por_calibrar",
+      "overlap_tested_visual": "Inclinacion probada visualmente a +5 deg sin huecos gracias al solape oculto de cuello/hombros en cuerpo_base."
+    },
+    "cuerpo_base": {
+      "x": 511,
+      "y": 979,
+      "status": "medido_por_calibrar"
+    }
+  },
+  "layers": {
+    "cola_neutral": {
+      "file": "cola_neutral.png",
+      "slot": "cola",
+      "state": "neutral",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_bbox": { "x1": 144, "y1": 688, "x2": 401, "y2": 879, "w": 258, "h": 192 },
+      "source": "Pixeles visibles exactos de v03 + raiz oculta reconstruida estrictamente detras de cuerpo_base.",
+      "reconstructed_zones": [
+        {
+          "area": "raiz_oculta_cola",
+          "region": "x=316..401, y=752..864 (estrictamente detras de pixeles opacos de cuerpo_base)",
+          "visible_at_neutral": false
+        }
+      ],
+      "status": "entregado_etapa_1_v02"
+    },
+    "cuerpo_base": {
+      "file": "cuerpo_base.png",
+      "slot": "cuerpo_base",
+      "state": "base",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_bbox": { "x1": 184, "y1": 369, "x2": 879, "y2": 979, "w": 696, "h": 611 },
+      "source": "Pixeles visibles exactos de v03 sin cabeza ni cola + solape oculto de cuello y hombros estrictamente detras de cabeza_base.",
+      "reconstructed_zones": [
+        {
+          "area": "solape_oculto_cuello_y_hombros",
+          "region": "x=375..668, y=470..504 (estrictamente detras de pixeles opacos de cabeza_base)",
+          "visible_at_neutral": false
+        }
+      ],
+      "status": "entregado_etapa_1_v02"
+    },
+    "cabeza_base": {
+      "file": "cabeza_base.png",
+      "slot": "cabeza_base",
+      "state": "base_sin_ojos_ni_boca",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_bbox": { "x1": 256, "y1": 96, "x2": 783, "y2": 502, "w": 528, "h": 407 },
+      "source": "Pixeles visibles 100% bit a bit originales de v03 en toda la cabeza (orejas, pelaje, mascara, textura alrededor de ojos y boca, mejillas, hocico y nariz intacta); reconstruccion limitada estrictamente a la silueta cubierta por los ojos y la boca originales.",
+      "reconstructed_zones": [
+        {
+          "area": "bajo_silueta_ojos_originales",
+          "region": "estrictamente bajo los 10,127 pixeles de ojos_abiertos.png (mascara #794A36 y borde crema #FDDBB5)",
+          "visible_at_neutral": false
+        },
+        {
+          "area": "bajo_silueta_boca_original",
+          "region": "estrictamente bajo los 3,909 pixeles de boca_v03_abierta.png (crema de hocico #FDDBB5)",
+          "visible_at_neutral": false
+        }
+      ],
+      "status": "entregado_etapa_1_v02"
+    },
+    "ojos_abiertos": {
+      "file": "ojos_abiertos.png",
+      "slot": "ojos",
+      "state": "abiertos",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_bbox": { "x1": 425, "y1": 283, "x2": 672, "y2": 387, "w": 248, "h": 105 },
+      "source": "Pixeles exactos bit a bit de los ojos de v03.",
+      "status": "entregado_etapa_1_v02"
+    },
+    "ojos_apertura_intermedia": {
+      "file": "ojos_apertura_intermedia.png",
+      "slot": "ojos",
+      "state": "apertura_intermedia",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_bbox": { "x1": 423, "y1": 302, "x2": 671, "y2": 380, "w": 249, "h": 79 },
+      "source": "Edicion localizada sobre v03 (~75% abiertos), limpia de marcas/cejas flotantes sobre los parpados.",
+      "status": "entregado_etapa_1_v02"
+    },
+    "ojos_medio_cerrados": {
+      "file": "ojos_medio_cerrados.png",
+      "slot": "ojos",
+      "state": "medio_cerrados",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_bbox": { "x1": 425, "y1": 311, "x2": 671, "y2": 380, "w": 247, "h": 70 },
+      "source": "Edicion localizada sobre v03 (~50% cerrados), limpia de marcas/cejas flotantes sobre los parpados.",
+      "status": "entregado_etapa_1_v02"
+    },
+    "ojos_cerrados": {
+      "file": "ojos_cerrados.png",
+      "slot": "ojos",
+      "state": "cerrados",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_bbox": { "x1": 424, "y1": 325, "x2": 670, "y2": 364, "w": 247, "h": 40 },
+      "source": "Edicion localizada sobre v03 (parpados cerrados limpios, cero residuos blancos).",
+      "status": "entregado_etapa_1_v02"
+    },
+    "boca_cerrada_amable": {
+      "file": "boca_cerrada_amable.png",
+      "slot": "boca",
+      "state": "cerrada_amable",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_bbox": { "x1": 520, "y1": 378, "x2": 613, "y2": 412, "w": 94, "h": 35 },
+      "source": "Edicion localizada sobre v03 (sonrisa cerrada amable), limpia y alineada bajo la nariz intacta.",
+      "status": "entregado_etapa_1_v02"
+    },
+    "boca_v03_abierta": {
+      "file": "boca_v03_abierta.png",
+      "slot": "boca",
+      "state": "abierta_v03_referencia",
+      "dimensions": [1024, 1024],
+      "has_alpha": true,
+      "opaque_bbox": { "x1": 523, "y1": 388, "x2": 607, "y2": 456, "w": 85, "h": 69 },
+      "source": "Pixeles exactos bit a bit de la boca abierta de v03.",
+      "status": "entregado_etapa_1_v02"
+    }
+  },
+  "pending_stage_2_after_review": [
+    "boca_apertura_pequena.png",
+    "boca_apertura_mediana.png",
+    "boca_redondeada_pequena.png",
+    "boca_sonrisa_alegria.png",
+    "ojos/cejas de alegria, concentracion y sorpresa",
+    "poses adicionales de cola solo si la rotacion rigida de cola_neutral no basta"
+  ],
+  "recomposiciones": {
+    "recomp_v03_exacta": {
+      "file": "recomposiciones/recomp_v03_exacta.png",
+      "stack": ["cola_neutral", "cuerpo_base", "cabeza_base", "ojos_abiertos", "boca_v03_abierta"],
+      "audit_vs_v03": {
+        "total_pixels": 1048576,
+        "rgba_diff_pixels": 0,
+        "alpha_diff_pixels": 0,
+        "rgb_diff_pixels": 0,
+        "max_channel_diff": 0,
+        "verified": "Coincidencia exacta pixel por pixel en los 4 canales RGBA (0 diferencias sobre 1,048,576 pixeles)."
+      }
+    },
+    "recomp_reposo_boca_cerrada": {
+      "file": "recomposiciones/recomp_reposo_boca_cerrada.png",
+      "stack": ["cola_neutral", "cuerpo_base", "cabeza_base", "ojos_abiertos", "boca_cerrada_amable"]
+    },
+    "recomp_ojos_cerrados_boca_abierta": {
+      "file": "recomposiciones/recomp_ojos_cerrados_boca_abierta.png",
+      "stack": ["cola_neutral", "cuerpo_base", "cabeza_base", "ojos_cerrados", "boca_v03_abierta"]
+    },
+    "recomp_ojos_medio_cerrados": {
+      "file": "recomposiciones/recomp_ojos_medio_cerrados.png",
+      "stack": ["cola_neutral", "cuerpo_base", "cabeza_base", "ojos_medio_cerrados", "boca_cerrada_amable"]
+    },
+    "recomp_ojos_apertura_intermedia": {
+      "file": "recomposiciones/recomp_ojos_apertura_intermedia.png",
+      "stack": ["cola_neutral", "cuerpo_base", "cabeza_base", "ojos_apertura_intermedia", "boca_cerrada_amable"]
+    },
+    "comparacion_recomp_vs_v03": {
+      "file": "recomposiciones/comparacion_recomp_vs_v03.png"
+    },
+    "comparacion_parpadeo_zoom": {
+      "file": "recomposiciones/comparacion_parpadeo_zoom.png"
+    }
+  },
+  "animation_proposals_for_claude_to_calibrate": {
+    "disclaimer": "Propuestas iniciales de ritmo y coordinacion; NO son tiempos validados en motor. Claude calibrara en la demo.",
+    "blink": {
+      "sequence": ["ojos_abiertos", "ojos_medio_cerrados", "ojos_cerrados", "ojos_apertura_intermedia", "ojos_abiertos"],
+      "total_duration_ms_proposal": "120-180 ms",
+      "interval_proposal": "Espaciado e irregular (~2.8 a 5.5 s con variacion aleatoria; no ciclo continuo).",
+      "rendering_rule": "Cambio duro de frame sin fundidos ni desenfoques para evitar ojos dobles."
+    },
+    "dialogue_mouth": {
+      "note": "Animacion aproximada de dialogo, no sincronizacion fonetica resuelta.",
+      "behavior_proposal": "Alternar aperturas pequenas con pausas durante el dialogo y volver a boca_cerrada_amable al terminar."
+    },
+    "tail": {
+      "first_test": "Probar primero cola_neutral como pieza rigida en pivote (345, 810).",
+      "motion_proposal": "Oscilacion discreta con pausas; reaccion ligeramente mas rapida en alegria o sorpresa."
+    },
+    "breathing_and_head": {
+      "motion_proposal": "Respiracion suave conservando volumen y micro-inclinacion ocasional de cabeza en pivote (552, 501), desfasada respecto a parpadeo y cola."
+    }
+  }
+}

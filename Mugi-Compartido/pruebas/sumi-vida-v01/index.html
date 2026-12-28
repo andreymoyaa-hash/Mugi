@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sumi · movimiento suave</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#161f2b;color:#f4f1e9}*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:grid;place-items:center;padding:24px}main{width:min(940px,100%)}h1{font-size:28px;margin:0 0 8px}p{line-height:1.5;color:#c6d1d9}.scene{height:clamp(320px,62vh,610px);position:relative;display:grid;place-items:center;border:1px solid #41586a;border-radius:20px;background:radial-gradient(ellipse at 50% 80%,#34505a 0,#223143 48%,#182532 100%);overflow:hidden}.shadow{position:absolute;bottom:6%;width:180px;height:19px;background:#09121c80;border-radius:50%}.figure{position:absolute;height:94%;width:100%;bottom:2%;display:grid;place-items:center;animation:breath 3.4s steps(4,end) infinite}.figure img{position:absolute;width:100%;height:100%;object-fit:contain;image-rendering:pixelated}.figure img[hidden]{display:none}#status{position:absolute;left:16px;top:14px;background:#161f2bcc;padding:7px 12px;border-radius:10px}nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}button{font:inherit;background:#223143;color:#f4f1e9;border:1px solid #607787;padding:10px 14px;border-radius:10px;cursor:pointer}button[aria-pressed=true]{background:#8ed9cb;color:#10252e}button:focus-visible{outline:3px solid #eaa078;outline-offset:3px}.note{font-size:14px}.paused .figure,.reduced .figure{animation:none}@keyframes breath{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}@media(prefers-reduced-motion:reduce){.figure{animation:none}}
+</style>
+<main><h1>Sumi · primera prueba de vida</h1><p>Respiración discreta y expresiones. Diseño original, sin deformar el cuerpo.</p>
+<section class="scene" id="scene" aria-label="Vista previa animada de Sumi"><div class="shadow"></div><div class="figure" id="figure"></div><span id="status" role="status">Cargando imágenes…</span></section>
+<nav aria-label="Expresión"><button data-pose="neutral" aria-pressed="true">Reposo</button><button data-pose="focus" aria-pressed="false">Concentración</button><button data-pose="surprise" aria-pressed="false">Sorpresa</button><button data-pose="happy" aria-pressed="false">Alegría</button></nav>
+<nav aria-label="Reproducción"><button id="sequence" aria-pressed="false">Ver secuencia</button><button id="pause" aria-pressed="false">Pausar</button><button id="reduce" aria-pressed="false">Movimiento reducido</button></nav>
+<p class="note">La secuencia cambia de expresión sin fundidos para evitar ojos dobles. El parpadeo, hablar y el movimiento independiente de cola y brazos necesitan sus capas; todavía no están animados. Concentración conserva el acabado pendiente de limpieza.</p>
+</main>
+<script>
+'use strict';
+const root='../../assets/propuestas/';
+const poses={neutral:{label:'Reposo',src:'sumi_v01/sumi_pose_maestra_v03.png'},focus:{label:'Concentración',src:'sumi_expresiones_v01/sumi_concentracion_v02.png'},surprise:{label:'Sorpresa',src:'sumi_expresiones_v01/sumi_sorpresa_v02.png'},happy:{label:'Alegría',src:'sumi_expresiones_v01/sumi_alegria_v02.png'}};
+const scene=document.querySelector('#scene'),figure=document.querySelector('#figure'),status=document.querySelector('#status'),sequence=document.querySelector('#sequence'),pause=document.querySelector('#pause'),reduce=document.querySelector('#reduce');
+let current='neutral',playing=false,paused=false,reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,index=0,last=0,elapsed=0,loaded=false;
+const steps=[['neutral',2600],['focus',2200],['surprise',1100],['happy',2400],['neutral',2800]];
+function show(id){current=id;for(const [key,p]of Object.entries(poses))p.image.hidden=key!==id;status.textContent=poses[id].label;document.querySelectorAll('[data-pose]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.pose===id)));}
+function sync(){scene.classList.toggle('paused',paused);scene.classList.toggle('reduced',reduced);sequence.setAttribute('aria-pressed',String(playing));pause.setAttribute('aria-pressed',String(paused));pause.textContent=paused?'Continuar':'Pausar';reduce.setAttribute('aria-pressed',String(reduced));}
+Promise.all(Object.entries(poses).map(([id,p])=>new Promise((resolve,reject)=>{const im=new Image();p.image=im;im.alt=id==='neutral'?'Sumi, tanuki con chaqueta verde, libro y puntero':`Sumi: ${p.label}`;im.hidden=true;im.onload=resolve;im.onerror=()=>reject(new Error(p.src));im.src=root+p.src;figure.append(im);}))).then(()=>{loaded=true;show(current);sync();}).catch(e=>{status.textContent='No se pudo cargar una imagen';console.error(e);});
+document.querySelectorAll('[data-pose]').forEach(b=>b.onclick=()=>{if(!loaded)return;playing=false;show(b.dataset.pose);sync();});
+sequence.onclick=()=>{if(!loaded)return;playing=!playing;paused=false;index=0;elapsed=0;if(playing)show(steps[0][0]);sync();};
+pause.onclick=()=>{paused=!paused;sync();};reduce.onclick=()=>{reduced=!reduced;sync();};
+document.addEventListener('visibilitychange',()=>{last=0;});
+function tick(t){const dt=last?Math.min(100,t-last):0;last=t;if(loaded&&playing&&!paused&&!document.hidden){elapsed+=dt;if(elapsed>=steps[index][1]){elapsed=0;index=(index+1)%steps.length;show(steps[index][0]);}}requestAnimationFrame(tick);}sync();requestAnimationFrame(tick);
+</script>
+</html>

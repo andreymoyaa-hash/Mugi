@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mugi y Sumi: caminata conjunta v01</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+<main>
+  <nav id="modos" aria-label="Modo">
+    <button data-modo="conjunta">Caminata conjunta</button>
+    <button data-modo="manual">Control manual</button>
+    <button data-modo="comparacion">Comparación</button>
+    <button data-modo="inspeccion">Inspección</button>
+  </nav>
+  <canvas id="game" aria-label="Mugi y Sumi caminando"></canvas>
+  <p id="aviso" role="status"></p>
+  <section class="panel" aria-label="Panel de pruebas">
+    <div class="fila">
+      <button id="pausa">Pausar</button>
+      <button id="menos" aria-label="Cuadro anterior">◀</button>
+      <button id="mas" aria-label="Cuadro siguiente">▶</button>
+      <span class="grupo" id="velocidad" role="group" aria-label="Velocidad">
+        <button data-v="0.25">0.25×</button><button data-v="0.5">0.5×</button><button data-v="1">1×</button><button data-v="1.5">1.5×</button>
+      </span>
+      <button id="avanzar" hidden>Mantener para avanzar →</button>
+    </div>
+    <div class="fila"><span class="rotulo">Cuadro</span><span class="grupo" id="cuadros" role="group" aria-label="Elegir cuadro"></span><span id="lectura"></span></div>
+    <div class="fila">
+      <button id="sincronizar">Sincronizar ciclos</button>
+      <button id="desfase" aria-pressed="false">Desfase</button>
+      <label>Cuadros de desfase <select id="cuantos"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></label>
+      <label id="l-distancia">Distancia <input id="distancia" type="range" min="125" max="260" step="5"> <output id="v-distancia"></output></label>
+      <label id="l-paso">Avance <select id="paso"><option value="110">Paseo (110)</option><option value="270">Como en el juego (270)</option></select></label>
+      <label id="l-zona">Zona <select id="zona"><option value="cuerpo">Cuerpo</option><option value="cabeza">Cabeza</option><option value="patas">Patas</option></select></label>
+    </div>
+    <div class="fila">
+      <label><input type="checkbox" id="fondo" checked> Fondo</label>
+      <label><input type="checkbox" id="anclas"> Puntos de anclaje</label>
+      <label><input type="checkbox" id="suelo"> Línea de suelo</label>
+      <label><input type="checkbox" id="ajustes" checked> Ajustes de altura de Sumi</label>
+    </div>
+  </section>
+</main>
+<script src="art/mugi/brush-tracks.js"></script>
+<script src="js/fondos.js"></script>
+<script src="js/mugi-life.js"></script>
+<script src="js/sprites.js"></script>
+<script src="js/seguidor.js"></script>
+<script src="js/demo.js"></script>
+</body>
+</html>

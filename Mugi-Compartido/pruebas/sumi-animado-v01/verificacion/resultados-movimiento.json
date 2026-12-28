@@ -1,0 +1,56 @@
+[
+ {
+  "prueba": "respiración entre 0 y el tope, con pasos de 1 px (cabeza, hasta 2)",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "la cabeza nunca se levanta respecto del torso",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "cola dentro del tope y con pausas",
+  "pasa": true,
+  "detalle": {
+   "reposo": 0.54,
+   "contento": 0.52,
+   "descanso": 0.61,
+   "neutral": 1
+  }
+ },
+ {
+  "prueba": "cabeza dentro del tope",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "parpadeo irregular (2,8 a 5,5 s, con algunos dobles)",
+  "pasa": true,
+  "detalle": {
+   "reposo": [
+    160,
+    22
+   ],
+   "contento": [
+    155,
+    18
+   ]
+  }
+ },
+ {
+  "prueba": "descanso mantiene los ojos cerrados",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "neutral queda inmóvil y sin parpadeo",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

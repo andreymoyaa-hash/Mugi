@@ -1,0 +1,153 @@
+[
+ {
+  "prueba": "usa la imagen de 3792 x 1024",
+  "pasa": true,
+  "detalle": [
+   "asagao-prueba-2x.jpg",
+   3792,
+   1024
+  ]
+ },
+ {
+  "prueba": "mismo tamaño y lugar en el mundo que el anterior",
+  "pasa": true,
+  "detalle": [
+   0,
+   -103.24894514767936,
+   2500,
+   675.1054852320675
+  ]
+ },
+ {
+  "prueba": "puerta, monstruo, cámara, rampa y colisiones sin cambios",
+  "pasa": true,
+  "detalle": {
+   "d": [
+    "asagao-prueba-2x.jpg",
+    3792,
+    1024,
+    0,
+    -103.24894514767936,
+    2500,
+    675.1054852320675
+   ],
+   "gate": [
+    2352,
+    289.6835443037975
+   ],
+   "monstruo": 2320,
+   "cam": 1528,
+   "rampa": {
+    "x0": 2035,
+    "x1": 2205
+   },
+   "solidos": [
+    [
+     670,
+     137,
+     45
+    ],
+    [
+     1190,
+     74,
+     84
+    ]
+   ]
+  }
+ },
+ {
+  "prueba": "banca: en su lugar (corrimiento en px del mundo)",
+  "pasa": true,
+  "detalle": {
+   "parecido": 0.86,
+   "dx": 0,
+   "dy": 0
+  }
+ },
+ {
+  "prueba": "columna central: en su lugar (corrimiento en px del mundo)",
+  "pasa": true,
+  "detalle": {
+   "parecido": 0.9,
+   "dx": 0,
+   "dy": 0
+  }
+ },
+ {
+  "prueba": "flores y macetero: en su lugar (corrimiento en px del mundo)",
+  "pasa": true,
+  "detalle": {
+   "parecido": 0.72,
+   "dx": 0,
+   "dy": 0
+  }
+ },
+ {
+  "prueba": "columna derecha: en su lugar (corrimiento en px del mundo)",
+  "pasa": true,
+  "detalle": {
+   "parecido": 0.9,
+   "dx": 0,
+   "dy": 0
+  }
+ },
+ {
+  "prueba": "pie de la escalera: en su lugar (corrimiento en px del mundo)",
+  "pasa": true,
+  "detalle": {
+   "parecido": 0.91,
+   "dx": 0,
+   "dy": 0
+  }
+ },
+ {
+  "prueba": "escalones: en su lugar (corrimiento en px del mundo)",
+  "pasa": true,
+  "detalle": {
+   "parecido": 0.94,
+   "dx": 0,
+   "dy": 0
+  }
+ },
+ {
+  "prueba": "borde del descanso: en su lugar (corrimiento en px del mundo)",
+  "pasa": true,
+  "detalle": {
+   "parecido": 0.93,
+   "dx": 0,
+   "dy": 0
+  }
+ },
+ {
+  "prueba": "torniquetes: en su lugar (corrimiento en px del mundo)",
+  "pasa": true,
+  "detalle": {
+   "parecido": 0.88,
+   "dx": 0,
+   "dy": 0
+  }
+ },
+ {
+  "prueba": "borde del andén: en su lugar (corrimiento en px del mundo)",
+  "pasa": true,
+  "detalle": {
+   "parecido": 0.9,
+   "dx": 0,
+   "dy": 0
+  }
+ },
+ {
+  "prueba": "cartel de salida: en su lugar (corrimiento en px del mundo)",
+  "pasa": true,
+  "detalle": {
+   "parecido": 0.96,
+   "dx": 0,
+   "dy": 0
+  }
+ },
+ {
+  "prueba": "sin errores",
+  "pasa": true,
+  "detalle": []
+ }
+]

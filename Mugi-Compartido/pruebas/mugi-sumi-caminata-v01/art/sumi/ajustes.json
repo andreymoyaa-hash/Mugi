@@ -1,0 +1,65 @@
+{
+ "nota": "Correcciones de posicion por cuadro, en px de la celda de 384. dy negativo sube el dibujo. Los PNG no cambian.",
+ "walk": [
+  {
+   "cuadro": 1,
+   "dx": 0,
+   "dy": 0
+  },
+  {
+   "cuadro": 2,
+   "dx": 0,
+   "dy": 1
+  },
+  {
+   "cuadro": 3,
+   "dx": 0,
+   "dy": 0
+  },
+  {
+   "cuadro": 4,
+   "dx": 0,
+   "dy": -3
+  },
+  {
+   "cuadro": 5,
+   "dx": 0,
+   "dy": 1
+  },
+  {
+   "cuadro": 6,
+   "dx": 0,
+   "dy": 0
+  },
+  {
+   "cuadro": 7,
+   "dx": 0,
+   "dy": 0
+  },
+  {
+   "cuadro": 8,
+   "dx": 0,
+   "dy": 1
+  },
+  {
+   "cuadro": 9,
+   "dx": 0,
+   "dy": -2
+  },
+  {
+   "cuadro": 10,
+   "dx": 0,
+   "dy": 0
+  },
+  {
+   "cuadro": 11,
+   "dx": 0,
+   "dy": 0
+  },
+  {
+   "cuadro": 12,
+   "dx": 0,
+   "dy": 0
+  }
+ ]
+}

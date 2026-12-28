@@ -1,0 +1,240 @@
+[
+  {
+    "id": "archivo/arcoiris/01_cerrado",
+    "path": "archivo/arcoiris/01_cerrado.png",
+    "source": "Gemini_Generated_Image_9a3ce2c3641e5516.jpeg",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      188,
+      196,
+      652,
+      700
+    ]
+  },
+  {
+    "id": "archivo/arcoiris/02_tinta",
+    "path": "archivo/arcoiris/02_tinta.png",
+    "source": "Gemini_Generated_Image_9a3ce2c3641e5516.jpeg",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      138,
+      61,
+      781,
+      927
+    ]
+  },
+  {
+    "id": "archivo/arcoiris/03_parcial",
+    "path": "archivo/arcoiris/03_parcial.png",
+    "source": "Gemini_Generated_Image_9a3ce2c3641e5516.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      138,
+      61,
+      781,
+      928
+    ]
+  },
+  {
+    "id": "archivo/arcoiris/04_completo",
+    "path": "archivo/arcoiris/04_completo.png",
+    "source": "Gemini_Generated_Image_9a3ce2c3641e5516.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      138,
+      61,
+      781,
+      927
+    ]
+  },
+  {
+    "id": "archivo/estampas/01_tinta",
+    "path": "archivo/estampas/01_tinta.png",
+    "source": "Gemini_Generated_Image_b986c815379688e0.jpeg",
+    "rect": [
+      0,
+      0,
+      1344,
+      756
+    ],
+    "bounds": [
+      0,
+      0,
+      1344,
+      756
+    ]
+  },
+  {
+    "id": "archivo/estampas/02_ventana",
+    "path": "archivo/estampas/02_ventana.png",
+    "source": "Gemini_Generated_Image_b986c815379688e0.jpeg",
+    "rect": [
+      1344,
+      0,
+      1344,
+      756
+    ],
+    "bounds": [
+      0,
+      0,
+      1344,
+      756
+    ]
+  },
+  {
+    "id": "archivo/estampas/03_portal",
+    "path": "archivo/estampas/03_portal.png",
+    "source": "Gemini_Generated_Image_b986c815379688e0.jpeg",
+    "rect": [
+      0,
+      756,
+      1344,
+      756
+    ],
+    "bounds": [
+      0,
+      0,
+      1344,
+      756
+    ]
+  },
+  {
+    "id": "archivo/estampas/04_estacion",
+    "path": "archivo/estampas/04_estacion.png",
+    "source": "Gemini_Generated_Image_b986c815379688e0.jpeg",
+    "rect": [
+      1344,
+      756,
+      1344,
+      756
+    ],
+    "bounds": [
+      0,
+      0,
+      1344,
+      756
+    ]
+  },
+  {
+    "id": "archivo/conceptos/01_dormido",
+    "path": "archivo/conceptos/01_dormido.png",
+    "source": "Gemini_Generated_Image_b986c815379688e0.png",
+    "rect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      76,
+      254,
+      872,
+      685
+    ]
+  },
+  {
+    "id": "archivo/conceptos/02_luz",
+    "path": "archivo/conceptos/02_luz.png",
+    "source": "Gemini_Generated_Image_b986c815379688e0.png",
+    "rect": [
+      1024,
+      0,
+      1024,
+      1024
+    ],
+    "bounds": [
+      76,
+      89,
+      871,
+      886
+    ]
+  },
+  {
+    "id": "archivo/conceptos/03_portal",
+    "path": "archivo/conceptos/03_portal.png",
+    "source": "Gemini_Generated_Image_b986c815379688e0.png",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      72,
+      64,
+      937,
+      881
+    ]
+  },
+  {
+    "id": "archivo/conceptos/04_salida",
+    "path": "archivo/conceptos/04_salida.png",
+    "source": "Gemini_Generated_Image_b986c815379688e0.png",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      63,
+      53,
+      895,
+      925
+    ]
+  },
+  {
+    "id": "archivo/pincel_antiguo/06_anterior_a",
+    "path": "archivo/pincel_antiguo/06_anterior_a.png",
+    "source": "Gemini_Generated_Image_f8099a5298d647d5.jpeg",
+    "rect": [
+      0,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      52,
+      150,
+      920,
+      823
+    ]
+  },
+  {
+    "id": "archivo/pincel_antiguo/07_anterior_b",
+    "path": "archivo/pincel_antiguo/07_anterior_b.png",
+    "source": "Gemini_Generated_Image_f8099a5298d647d5.jpeg",
+    "rect": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "bounds": [
+      51,
+      105,
+      921,
+      868
+    ]
+  }
+]

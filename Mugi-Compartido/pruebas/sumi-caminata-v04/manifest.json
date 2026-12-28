@@ -1,0 +1,38 @@
+{
+  "canvas": [
+    1024,
+    1024
+  ],
+  "groundY": 979,
+  "anchorX": 511,
+  "cycleMs": 880,
+  "torso": {
+    "pivot": [
+      520,
+      880
+    ],
+    "rotationDegrees": 0.65,
+    "translationX": 3,
+    "translationY": 0
+  },
+  "tail": {
+    "pivot": [
+      340,
+      827
+    ],
+    "rotationDegrees": 5.5,
+    "phaseLag": 0.7
+  },
+  "feet": {
+    "horizontal": 20,
+    "lift": 12
+  },
+  "files": [
+    "art/torso.png",
+    "art/cola.png",
+    "art/pata_izquierda_visual.png",
+    "art/pata_derecha_visual.png",
+    "art/solape_cadera.png"
+  ],
+  "note": "Rig técnico de recortes exactos de contacto A. No hay redibujo ni escala variable. Solape en la cadera para ocultar las raíces de las patas."
+}

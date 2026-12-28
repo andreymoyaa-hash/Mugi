@@ -1,0 +1,20 @@
+Usa Nano Banana para DIBUJAR ahora los recursos de Asagao, capítulo 1 de Mugi Aprende Japonés, un RPG educativo 2D original. Entrega imágenes reales, sin explicaciones largas. Usa las referencias adjuntas como modelo de personajes, escala relativa, iluminación del andén, Gota, Sumimori y álbum. El dúo fija las proporciones. Mantén la identidad incluso al cambiar el gesto.
+
+Mugi es el mapache gris de sudadera lavanda, cola anillada, ojos café, ZURDO. Sumi es el tanuki marrón de haori verde, orejas pequeñas y cola corta sin anillos. Pixel art nítido, bordes escalonados, sombras agrupadas, sin desenfoque, sin cejas dibujadas sobre las manchas. Manos pequeñas unidas a mangas completas y pies separados en el suelo. Sin estirar brazos, solapar rostros, cortar colas, duplicar dedos ni invertir personajes. Nada de tipografía, letras, diálogos, interfaz ni marcas. Los textos se añadirán en el juego.
+
+Genera los siguientes lotes en orden como imágenes SEPARADAS, una lámina por lote. No juntes lotes en un collage. Para poses usa cuadrícula 2×2 de cuatro celdas cuadradas iguales, sin divisiones visibles, figuras completas con margen de 10%, escala fija y pies alineados. Para fondos y planos usa 16:9. Máxima resolución disponible. Sprites sobre transparencia real si está disponible, de lo contrario magenta puro uniforme #FF00FF, nunca tablero de cuadros. Cada personaje completo con su objeto en mano forma una sola pieza. Objetos libres y efectos van separados. Prioriza poses fijas expresivas. 
+
+01 SUZURI. Cuatro poses del mismo antagonista original Suzuri no Tamashii, espíritu de una piedra de tinta japonesa tallada, piedra índigo desgastada, un pequeño mar de tinta en la cavidad, ojos marfil y reflejo azul robado. Silueta inquietante, legible en pequeño, distinta de Sumimori. Dormido, descubre el reflejo del cielo, abre una grieta con un pincel, ordena avanzar a la procesión.
+02 ÁLBUM. Cuatro ilustraciones panorámicas en retícula 2×2 de proporción global 16:9, sin marco. Mundo de tinta monocromo con un reflejo azul, Suzuri abriendo el papel, procesión de yōkai atravesándolo, última foto del andén de referencia sin color y sin salida. Mantén el diseño de 01.
+03 MUGI. Recién llegado con maleta, ensayando nervioso el saludo, avergonzado tras equivocarse, sorprendido mirando la banca. Sin pincel ni puño de agarre vacío.
+04 SUMI. Recibe a Mugi con cartel horizontal vacío sostenido a la altura del pecho sin tapar la cara, ríe con cariño, señala la estación, acerca su tarjeta al lector. Sin libros ni lápices adicionales.
+05 HALLAZGO. Mugi se inclina hacia el álbum sin tocarlo, recoge el pincel con su izquierda, se asusta al abrirse el álbum, protege a Sumi con el pincel en su izquierda. Solo Mugi. No espejar.
+06 SUMI EN EL ANDÉN. Sostiene el álbum con las dos manos, señala la salida ausente, retrocede asustado, sonríe al recuperar el color.
+07 GOTA. Admira el azul, habla feliz, se asusta mirando arriba, queda libre y aliviada. Conserva la silueta de referencia.
+08 PELIGROS. Cuatro efectos independientes legibles sobre el andén. Proyectil curvo, ola baja, pareja de gotas y ráfaga de tres. Núcleo oscuro con borde luminoso turquesa. Sin personajes ni paisaje.
+09 AVIÓN. Una ilustración 16:9 desde la ventanilla al amanecer. Ala ancha unida al fuselaje fuera de cuadro abajo a la derecha, punta roja elevada arriba a la izquierda, flaps coherentes. Sin personajes.
+10 OBJETOS. Teléfono en soporte estable con cámara hacia los dos amigos, maleta cerrada, álbum olvidado cerrado, pincel japonés suelto. Cuatro objetos separados.
+11 FOTOS. Cuatro postales sin marco en cuadrícula 2×2 panorámica. Kioto, Osaka, Tokio y Asagao en color, sin letras. El juego aplicará la pérdida de color.
+
+Si solo puedes producir una lámina por respuesta, genera 01 ahora. Al decir «siguiente», continúa con la primera pendiente. Identifica el número fuera de la imagen y no repitas lotes terminados.
+

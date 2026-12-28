@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Mugi · Combate contra Karakasa en Asagao</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app">
+  <div id="stage">
+    <button id="cine-skip" hidden>Saltar cinemática · Esc</button>
+    <canvas id="game" width="960" height="540" aria-label="Escena del juego"></canvas>
+    <div id="hud-top">
+      <div id="placa" hidden><span id="placa-title">Vocales</span><div id="placa-cells"></div></div>
+      <div id="hint" hidden></div>
+      <div id="toast" hidden role="status"></div>
+    </div>
+    <button id="btn-pause" hidden aria-label="Pausa">Ⅱ</button>
+
+    <div id="dialog" hidden role="button" tabindex="0" aria-live="polite">
+      <canvas id="retrato" width="210" height="210" aria-hidden="true"></canvas>
+      <div class="dlg-body">
+        <div id="who"></div>
+        <div id="line"><span id="line-on"></span><span id="line-off" aria-hidden="true"></span></div>
+      </div>
+      <button id="dialog-skip">Saltar</button>
+      <span id="next" aria-hidden="true">▼</span>
+    </div>
+
+    <div id="title" class="cover">
+      <p class="station">朝顔駅（あさがおえき）</p>
+      <h1>Karakasa en Asagao</h1>
+      <p>Combate por turnos · あ い う え お</p>
+      <button id="start" class="primary">Empezar</button>
+      <button id="directo" hidden>Ir directo al combate</button>
+      <button id="t-repaso">Repasar vocales</button>
+    </div>
+
+    <div id="pause" class="cover" hidden>
+      <h1>Pausa</h1>
+      <button id="p-go" class="primary">Seguir</button>
+      <button id="p-retry" hidden>Reiniciar el combate</button>
+      <button id="p-restart">Empezar desde el principio</button>
+      <button id="p-salir">Volver al menú</button>
+      <div class="level" role="radiogroup" aria-label="Exigencia de la escritura">
+        <span>Exigencia al escribir</span>
+        <button data-level="suave" role="radio">Suave</button>
+        <button data-level="normal" role="radio">Normal</button>
+        <button data-level="estricta" role="radio">Estricta</button>
+      </div>
+    </div>
+
+    <div id="defeat" class="cover bajo" hidden>
+      <p class="voz"><b>Sumi</b> ¿Nos tomamos un momento?</p>
+      <div class="row">
+        <button id="retry" class="primary">Volver a intentarlo</button>
+        <button id="d-repaso">Repasar vocales</button>
+        <button id="d-salir">Salir</button>
+      </div>
+    </div>
+
+    <div id="end" class="cover" hidden>
+      <h1>¡Volvieron los colores!</h1>
+      <p id="end-text"></p>
+      <div id="end-vocales" aria-label="Vocales y precisión de este combate"></div>
+      <div class="row">
+        <button id="again" class="primary">Combatir otra vez</button>
+        <button id="menu">Volver al menú</button>
+      </div>
+    </div>
+
+    <div id="loading" class="cover">
+      <p id="loading-text" role="status">Cargando la estación…</p>
+      <button id="loading-retry" class="primary" hidden>Reintentar</button>
+    </div>
+  </div>
+
+  <div id="controls" aria-label="Controles">
+    <div class="pad-l">
+      <button class="ctl" data-key="left" aria-label="Izquierda">◀</button>
+      <button class="ctl" data-key="right" aria-label="Derecha">▶</button>
+    </div>
+    <div class="pad-r">
+      <button class="ctl act" id="btn-act" data-key="act" hidden>Escribir</button>
+      <button class="ctl" data-key="jump" aria-label="Saltar">Saltar</button>
+    </div>
+  </div>
+  <p id="keys">E · Escribir　 Más del 50 % da un turno extra por ronda　 90 % o más sin ayuda · Golpe perfecto</p>
+</main>
+
+<!-- Sumi muestra la escritura antes del intento -->
+<div id="lesson" class="sheet" hidden>
+  <div class="card">
+    <h2>Sumi te enseña <span class="kana" id="lesson-kana"></span></h2>
+    <div id="lesson-vocales" class="row"></div>
+    <p class="sub" id="lesson-sub"></p>
+    <div class="lesson-body">
+      <svg id="lesson-svg" viewBox="0 0 109 109" aria-label="Orden de los trazos"></svg>
+      <p id="lesson-tip"></p>
+    </div>
+    <div class="row">
+      <button id="lesson-again">Ver otra vez</button>
+      <button id="lesson-go" class="primary">Ahora, de memoria</button>
+    </div>
+    <p class="credit">Trazos: <a href="https://kanjivg.tagaini.net" target="_blank" rel="noopener">KanjiVG</a> © Ulrich Apel, CC BY-SA 3.0</p>
+  </div>
+</div>
+
+<!-- Lienzo propio. La demostración de Sumi usa el mismo cuadro y desaparece al volver al intento -->
+<div id="write" class="sheet" hidden>
+  <div class="card write-card">
+    <div class="write-head">
+      <h2 id="write-title"></h2>
+      <span id="w-prog"></span>
+    </div>
+    <div class="pad-wrap"><span id="w-tag">Tu intento</span><canvas id="pad" aria-label="Lienzo para escribir"></canvas></div>
+    <div class="write-side">
+      <p id="w-count"></p>
+      <p id="feedback" aria-live="polite"></p>
+
+      <div class="row dos ayudas"><button id="w-help">Mostrar guía</button><button id="w-ver">Ver ejemplo</button></div>
+      <button id="w-voz" class="tenue" hidden>Escuchar</button>
+      <div class="row dos"><button id="w-undo">Deshacer</button><button id="w-clear">Borrar</button></div>
+      <button id="w-cast" class="primary">¡Lanzar!</button>
+      <button id="w-cancel" class="tenue">Volver a la escena</button>
+    </div>
+  </div>
+</div>
+<script src="js/kana-data.js?v=escolar1"></script>
+<script src="js/recognizer.js?v=orden2"></script>
+<script src="js/mugi-attacks.js"></script>
+<script src="art/mugi/mugi-sprites-data.js"></script>
+<script src="art/mugi/eye-overlay.js"></script>
+<script src="js/sprites.js"></script>
+<script src="art/mugi/brush-tracks.js"></script>
+<script src="js/mugi-life.js"></script>
+<script src="js/mugi-jump.js"></script>
+<script src="js/mugi-writing.js"></script>
+<script src="js/mugi-cine-light.js"></script>
+<script src="js/mugi-portrait-life.js"></script>
+<script src="js/mugi-ink-ribbon.js"></script>
+<script src="js/mugi-living-ink.js"></script>
+<script src="js/mugi-spell-impact.js"></script>
+<script src="js/actores.js"></script>
+<script src="js/vowel-fx.js"></script>
+<script src="js/karakasa-datos.js"></script>
+<script src="js/karakasa.js?v=izq1"></script>
+<script src="js/combate.js?v=tinta5"></script>
+</body>
+</html>
+
+

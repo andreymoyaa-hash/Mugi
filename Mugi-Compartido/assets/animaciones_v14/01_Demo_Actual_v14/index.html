@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Mugi Aprende Japonés</title>
+<meta name="claude:search" content="Prototipo jugable de un juego de plataformas y aprendizaje de japonés. Un mapache y un tanuki recorren una estación de tren de Tokio al anochecer; el jugador escribe el hiragana あ con el dedo o el mouse para lanzar ataques de tinta contra un monstruo y devolverle el color a una fotografía mágica. Arte provisional, controles táctiles y de teclado.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="app">
+  <div id="stage">
+    <button id="cine-skip" hidden>Saltar cinemática · Esc</button>
+    <canvas id="game" width="960" height="540" aria-label="Escena del juego"></canvas>
+    <div id="hint" hidden></div>
+    <div id="toast" hidden></div>
+    <button id="dev-toggle" title="Panel de desarrollo (tecla F2)" aria-expanded="false">Dev</button>
+
+    <div id="dialog" hidden role="button" tabindex="0" aria-live="polite">
+      <div id="who"></div>
+      <div id="line"></div>
+      <div id="next">Tocá para seguir ▸</div>
+    </div>
+
+    <div id="title" class="cover">
+      <h1>Mugi Aprende Japonés</h1>
+      <p>Demo de una estación · letra あ</p>
+      <button id="start" class="primary">Empezar</button>
+      <a href="ataques.html" style="color:#8ED9CB">Probar ataques estándar y especial</a>
+      <details id="jumps">
+        <summary>Atajos para revisar</summary>
+        <div>
+          <button data-jump="prologue">Prólogo</button>
+          <button data-jump="explore">Estación</button>
+          <button data-jump="lesson">Lección de あ</button>
+          <button data-jump="combat">Combate</button>
+          <button data-jump="restore">Recuperar la foto</button>
+          <button data-jump="gate">Puerta e IC Card</button>
+        </div>
+      </details>
+    </div>
+
+    <div id="end" class="cover" hidden>
+      <h1>Continuará…</h1>
+      <p>Mugi y Sumi cruzan la salida de la estación Asagao.</p>
+      <button id="again" class="primary">Volver a jugar</button>
+    </div>
+  </div>
+
+  <div id="controls" aria-label="Controles">
+    <div class="pad-l">
+      <button class="ctl" data-key="left" aria-label="Izquierda">◀</button>
+      <button class="ctl" data-key="right" aria-label="Derecha">▶</button>
+    </div>
+    <div class="pad-r">
+      <button class="ctl act" id="btn-write" data-key="write" hidden>Escribir</button>
+      <button class="ctl act" id="btn-card" data-key="card" hidden>Pasar IC Card</button>
+      <button class="ctl" data-key="jump" aria-label="Saltar">Saltar</button>
+    </div>
+  </div>
+  <p id="keys">Teclado: ← → o A D para moverse · ↑, W o Espacio para saltar · E para escribir o pasar la tarjeta · Enter para avanzar el diálogo</p>
+</main>
+
+<!-- Sumi enseña la letra antes del combate -->
+<div id="lesson" class="sheet" hidden>
+  <div class="card">
+    <h2>Sumi te enseña <span class="kana">あ</span></h2>
+    <p class="sub">Se lee «a». Tiene 3 trazos, en este orden.</p>
+    <div class="lesson-body">
+      <svg id="lesson-svg" viewBox="0 0 109 109" aria-label="Orden de trazos de あ"></svg>
+      <p id="lesson-tip"></p>
+    </div>
+    <div class="row">
+      <button id="lesson-again">Ver otra vez</button>
+      <button id="lesson-go" class="primary">¡A combatir!</button>
+    </div>
+    <p class="credit">Trazos: <a href="https://kanjivg.tagaini.net" target="_blank" rel="noopener">KanjiVG</a> © Ulrich Apel, CC BY-SA 3.0</p>
+  </div>
+</div>
+
+<!-- Modo escritura: lienzo vacío, sin guías -->
+<div id="write" class="sheet" hidden>
+  <div class="card write-card">
+    <div class="write-head">
+      <h2>Escribí el sonido «a»</h2>
+      <p class="sub">El tiempo va lento. Escribí con calma.</p>
+    </div>
+    <canvas id="pad" aria-label="Lienzo para escribir"></canvas>
+    <div class="write-side">
+      <p id="feedback" aria-live="polite"></p>
+      <div class="row">
+        <button id="w-undo">Deshacer trazo</button>
+        <button id="w-clear">Borrar</button>
+      </div>
+      <div class="row">
+        <button id="w-cancel">Volver</button>
+        <button id="w-cast" class="primary">¡Lanzar!</button>
+      </div>
+      <div class="level" role="radiogroup" aria-label="Exigencia de la escritura">
+        <span>Exigencia</span>
+        <button data-level="suave" role="radio">Suave</button>
+        <button data-level="normal" role="radio">Normal</button>
+        <button data-level="estricta" role="radio">Estricta</button>
+      </div>
+      <button id="w-sim" class="debug">Simular acierto · depuración, no valida la escritura</button>
+      <button id="w-copy" class="debug">Copiar mis trazos · para ajustar el reconocimiento</button>
+      <textarea id="w-dump" readonly hidden aria-label="Trazos en texto para copiar"></textarea>
+    </div>
+  </div>
+</div>
+
+<!-- Panel de desarrollo, oculto por defecto -->
+<aside id="devpanel" hidden aria-label="Panel de desarrollo">
+  <div class="dev-head"><b>Panel de desarrollo</b><button id="dev-close" aria-label="Cerrar panel">✕</button></div>
+  <pre id="dev-state"></pre>
+  <div class="dev-sec">Ver un clip (se repite, sin disparar)</div>
+  <div class="dev-row" id="dev-clips"></div>
+  <div class="dev-row">
+    <button id="dev-pause">Pausar</button>
+    <button id="dev-prev" aria-label="Fotograma anterior">◀ fotograma</button>
+    <button id="dev-next" aria-label="Fotograma siguiente">fotograma ▶</button>
+    <label>Velocidad <select id="dev-speed"><option value="1">1×</option><option value="0.5">0,5×</option><option value="0.25">0,25×</option></select></label>
+  </div>
+  <label class="dev-check"><input type="checkbox" id="dev-box"> Ver caja de colisión y punto de apoyo</label>
+  <div class="dev-sec">Ejecutar un ataque completo (animación + proyectil)</div>
+  <div class="dev-row">
+    <button data-dev-attack="attack_standard_a">Empujón · simulado</button>
+    <button data-dev-attack="attack_standard_b">Lateral · simulado</button>
+    <button data-dev-attack="attack_perfect">Especial · 95% simulado</button>
+    <button data-dev-attack="attack_brush">Pincelada</button>
+    <button data-dev-attack="attack_charge">Disparo cargado</button>
+    <button data-dev-attack="attack_ultimate">Gran pincelada</button>
+  </div>
+  <div class="dev-row">
+    <button id="dev-auto">Volver a estados automáticos</button>
+    <button id="dev-reset">Reiniciar combate</button>
+  </div>
+  <pre id="dev-log"></pre>
+</aside>
+
+<script src="js/kana-data.js"></script>
+<script src="js/recognizer.js"></script>
+<script src="js/mugi-attacks.js"></script>
+<script src="art/art.js"></script>
+<script src="art/mugi/mugi-sprites-data.js"></script>
+<script src="art/mugi/eye-overlay.js"></script>
+<script src="js/sprites.js"></script>
+<script src="art/mugi/brush-tracks.js"></script>
+<script src="js/mugi-life.js"></script>
+<script src="js/mugi-jump.js"></script>
+<script src="js/mugi-writing.js"></script>
+<script src="js/mugi-cine-light.js"></script>
+<script src="js/mugi-portrait-life.js"></script>
+<script src="js/mugi-ink-ribbon.js"></script>
+<script src="js/mugi-living-ink.js"></script>
+<script src="js/mugi-spell-impact.js"></script>
+<script src="js/game.js"></script>
+<script src="js/devpanel.js"></script>
+</body>
+</html>

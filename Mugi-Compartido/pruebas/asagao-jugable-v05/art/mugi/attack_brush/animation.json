@@ -1,0 +1,182 @@
+{
+  "id": "attack_brush",
+  "label": "Pincelada",
+  "gif": "reference.gif",
+  "spritesheet": "spritesheet.png",
+  "frameWidth": 384,
+  "frameHeight": 384,
+  "frameCount": 16,
+  "columns": 4,
+  "rows": 4,
+  "spacing": 0,
+  "margin": 0,
+  "frameDurationsMs": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60
+  ],
+  "durationMs": 960,
+  "loopInGame": false,
+  "transparent": true,
+  "uniqueFrames": 16,
+  "direction": "three-quarter-right",
+  "frames": [
+    {
+      "index": 0,
+      "file": "frames/attack_brush-01.png",
+      "x": 0,
+      "y": 0,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 1,
+      "file": "frames/attack_brush-02.png",
+      "x": 384,
+      "y": 0,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 2,
+      "file": "frames/attack_brush-03.png",
+      "x": 768,
+      "y": 0,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 3,
+      "file": "frames/attack_brush-04.png",
+      "x": 1152,
+      "y": 0,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 4,
+      "file": "frames/attack_brush-05.png",
+      "x": 0,
+      "y": 384,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 5,
+      "file": "frames/attack_brush-06.png",
+      "x": 384,
+      "y": 384,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 6,
+      "file": "frames/attack_brush-07.png",
+      "x": 768,
+      "y": 384,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 7,
+      "file": "frames/attack_brush-08.png",
+      "x": 1152,
+      "y": 384,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 8,
+      "file": "frames/attack_brush-09.png",
+      "x": 0,
+      "y": 768,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 9,
+      "file": "frames/attack_brush-10.png",
+      "x": 384,
+      "y": 768,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 10,
+      "file": "frames/attack_brush-11.png",
+      "x": 768,
+      "y": 768,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 11,
+      "file": "frames/attack_brush-12.png",
+      "x": 1152,
+      "y": 768,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 12,
+      "file": "frames/attack_brush-13.png",
+      "x": 0,
+      "y": 1152,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 13,
+      "file": "frames/attack_brush-14.png",
+      "x": 384,
+      "y": 1152,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 14,
+      "file": "frames/attack_brush-15.png",
+      "x": 768,
+      "y": 1152,
+      "width": 384,
+      "height": 384
+    },
+    {
+      "index": 15,
+      "file": "frames/attack_brush-16.png",
+      "x": 1152,
+      "y": 1152,
+      "width": 384,
+      "height": 384
+    }
+  ],
+  "note": "Rendered whole-character frames, not separated body layers. GIF loops for preview; use loopInGame for game behavior.",
+  "releaseEvent": {
+    "frame": 7,
+    "note": "Visually reviewed source-frame index; one projectile per execution."
+  },
+  "basePath": "normalized/attack_brush/",
+  "sourceTransform": {
+    "scale": 1.1808118081180812,
+    "offsetX": 6,
+    "offsetY": 13
+  },
+  "registration": {
+    "footX": 192,
+    "footY": 360,
+    "neutralHeight": 320
+  }
+}

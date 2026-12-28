@@ -1,0 +1,96 @@
+{
+  "version": 10,
+  "cell": [
+    627,
+    627
+  ],
+  "generatedAtlas": "front-atlas.png",
+  "layers": [
+    "front-open.png",
+    "front-closed.png",
+    "left-arm-brush.png",
+    "front-focus.png",
+    "upper-sleeve.png"
+  ],
+  "dominantHand": "left",
+  "viewerSide": "right",
+  "tip": [
+    281,
+    82
+  ],
+  "cuff": [
+    423,
+    475
+  ],
+  "grip": [
+    295,
+    359
+  ],
+  "bodyCenter": [
+    313,
+    320
+  ],
+  "shoulder": [
+    421,
+    435
+  ],
+  "bounds": {
+    "front-open": {
+      "left": 117,
+      "top": 50,
+      "right": 510,
+      "bottom": 587
+    },
+    "front-closed": {
+      "left": 117,
+      "top": 50,
+      "right": 510,
+      "bottom": 587
+    },
+    "left-arm-brush": {
+      "left": 215,
+      "top": 80,
+      "right": 469,
+      "bottom": 527
+    },
+    "front-focus": {
+      "left": 117,
+      "top": 50,
+      "right": 510,
+      "bottom": 587
+    }
+  },
+  "upperSleeve": {
+    "file": "upper-sleeve.png",
+    "cell": [
+      1254,
+      1254
+    ],
+    "shoulder": [
+      616,
+      390
+    ],
+    "elbow": [
+      616,
+      894
+    ],
+    "bounds": {
+      "left": 365,
+      "top": 292,
+      "right": 867,
+      "bottom": 992
+    }
+  },
+  "armCalibration": {
+    "forearmScale": 0.6,
+    "upperLength": 110,
+    "upperVisualLength": 90,
+    "rootInset": 20,
+    "forearmLength": 100,
+    "forearmVisualLength": 90
+  },
+  "wrist": [
+    342,
+    418
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "reference": "expression_focus",
+  "refFrameSize": 352,
+  "footX": 184.6,
+  "footY": 337,
+  "clips": {
+    "attack_brush": {
+      "scale": 1.0,
+      "offsetX": 1,
+      "offsetY": 3.0,
+      "iou": 0.935,
+      "frameWidth": 352,
+      "frameHeight": 352,
+      "loop": false,
+      "releaseFrame": 5,
+      "releasePoint": [
+        328,
+        198.5
+      ]
+    },
+    "attack_charge": {
+      "scale": 1.105,
+      "offsetX": 1,
+      "offsetY": -0.02,
+      "iou": 0.922,
+      "frameWidth": 312,
+      "frameHeight": 312,
+      "loop": false,
+      "releaseFrame": 8,
+      "releasePoint": [
+        310,
+        202.5
+      ]
+    },
+    "attack_ultimate": {
+      "scale": 1.155,
+      "offsetX": -4,
+      "offsetY": -9.5,
+      "iou": 0.925,
+      "frameWidth": 312,
+      "frameHeight": 312,
+      "loop": false,
+      "releaseFrame": 9,
+      "releasePoint": [
+        279,
+        211.5
+      ]
+    },
+    "expression_focus": {
+      "scale": 1.0,
+      "offsetX": 0,
+      "offsetY": 0.0,
+      "iou": 1.0,
+      "frameWidth": 352,
+      "frameHeight": 352,
+      "loop": true
+    },
+    "expression_happy": {
+      "scale": 1.015,
+      "offsetX": -2,
+      "offsetY": -1.0,
+      "iou": 0.942,
+      "frameWidth": 352,
+      "frameHeight": 352,
+      "loop": true
+    },
+    "expression_surprised": {
+      "scale": 1.0,
+      "offsetX": 0,
+      "offsetY": -1.0,
+      "iou": 0.933,
+      "frameWidth": 352,
+      "frameHeight": 352,
+      "loop": false
+    },
+    "expression_victory": {
+      "scale": 1.14,
+      "offsetX": 2,
+      "offsetY": -0.44,
+      "iou": 0.939,
+      "frameWidth": 312,
+      "frameHeight": 312,
+      "loop": false
+    }
+  },
+  "bodyBox": {
+    "left": 130,
+    "right": 236,
+    "top": 44,
+    "bottom": 337
+  }
+}

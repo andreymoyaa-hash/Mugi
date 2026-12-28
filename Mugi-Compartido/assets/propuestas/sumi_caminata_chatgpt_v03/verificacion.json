@@ -1,0 +1,18 @@
+[
+  {
+    "file": "sumi_contacto_b_1024_v03.png",
+    "width": 1024,
+    "height": 1024,
+    "headDifferentPixels": 0,
+    "groundY": 979,
+    "raisedPawBottom": null
+  },
+  {
+    "file": "sumi_paso_b_1024_v03.png",
+    "width": 1024,
+    "height": 1024,
+    "headDifferentPixels": 0,
+    "groundY": 979,
+    "raisedPawBottom": 948
+  }
+]

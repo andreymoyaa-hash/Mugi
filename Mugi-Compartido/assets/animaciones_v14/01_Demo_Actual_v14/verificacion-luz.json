@@ -1,0 +1,15 @@
+{
+  "browser": "Chrome HTTP Canvas pixel readback",
+  "passed": true,
+  "lighting": {
+    "changedPixels": 233831,
+    "averageLuminanceIncrease": 1.4908760395235352,
+    "whiteFraction": 0.00006162122770919067,
+    "normal": {
+      "motes": 3,
+      "reflection": 0.1349738925715282,
+      "bloom": 0.4799335447275263
+    },
+    "reducedMotes": 0
+  }
+}

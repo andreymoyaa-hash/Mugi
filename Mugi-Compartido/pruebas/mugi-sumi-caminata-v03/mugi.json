@@ -1,0 +1,528 @@
+{
+  "frames": 12,
+  "width": 384,
+  "height": 384,
+  "perFrame": [
+    {
+      "i": 0,
+      "bbox": {
+        "top": 41,
+        "bottom": 360,
+        "left": 47,
+        "right": 342,
+        "width": 296,
+        "height": 320,
+        "area": 54366,
+        "cx": 187.69856160100062,
+        "cy": 203.92767538535114
+      },
+      "headWidth": 173.8,
+      "feet": [
+        {
+          "x": 158.5,
+          "low": 360,
+          "contact": true,
+          "lum": 41.6
+        },
+        {
+          "x": 230.7,
+          "low": 358,
+          "contact": false,
+          "lum": 37.4
+        }
+      ],
+      "torso": {
+        "x": 172.52891702072316,
+        "y": 243.3963409347091
+      }
+    },
+    {
+      "i": 1,
+      "bbox": {
+        "top": 39,
+        "bottom": 357,
+        "left": 48,
+        "right": 342,
+        "width": 295,
+        "height": 319,
+        "area": 52306,
+        "cx": 187.99889114059573,
+        "cy": 198.08744694681297
+      },
+      "headWidth": 175.2,
+      "feet": [
+        {
+          "x": 174.7,
+          "low": 353,
+          "contact": false,
+          "lum": 28.3
+        },
+        {
+          "x": 219.5,
+          "low": 357,
+          "contact": true,
+          "lum": 39.2
+        }
+      ],
+      "torso": {
+        "x": 172.79620915607546,
+        "y": 240.67733849333743
+      }
+    },
+    {
+      "i": 2,
+      "bbox": {
+        "top": 37,
+        "bottom": 357,
+        "left": 48,
+        "right": 342,
+        "width": 295,
+        "height": 321,
+        "area": 49908,
+        "cx": 188.76112046164943,
+        "cy": 190.5770617937004
+      },
+      "headWidth": 180,
+      "feet": [
+        {
+          "x": 201.9,
+          "low": 357,
+          "contact": true,
+          "lum": 37.8
+        }
+      ],
+      "torso": {
+        "x": 173.06680020902283,
+        "y": 239.31584218777218
+      }
+    },
+    {
+      "i": 3,
+      "bbox": {
+        "top": 35,
+        "bottom": 356,
+        "left": 47,
+        "right": 342,
+        "width": 296,
+        "height": 322,
+        "area": 50378,
+        "cx": 189.70977410774543,
+        "cy": 191.50281869069832
+      },
+      "headWidth": 186.4,
+      "feet": [
+        {
+          "x": 186.9,
+          "low": 356,
+          "contact": true,
+          "lum": 36.4
+        }
+      ],
+      "torso": {
+        "x": 172.43566336289342,
+        "y": 238.09780907668232
+      }
+    },
+    {
+      "i": 4,
+      "bbox": {
+        "top": 36,
+        "bottom": 360,
+        "left": 47,
+        "right": 342,
+        "width": 296,
+        "height": 325,
+        "area": 51772,
+        "cx": 189.8570076489222,
+        "cy": 195.14457621880553
+      },
+      "headWidth": 185.2,
+      "feet": [
+        {
+          "x": 226.1,
+          "low": 360,
+          "contact": true,
+          "lum": 41.3
+        }
+      ],
+      "torso": {
+        "x": 172.33398930481283,
+        "y": 240.33818181818182
+      }
+    },
+    {
+      "i": 5,
+      "bbox": {
+        "top": 40,
+        "bottom": 359,
+        "left": 47,
+        "right": 342,
+        "width": 296,
+        "height": 320,
+        "area": 51994,
+        "cx": 188.54369734969418,
+        "cy": 197.48165172904567
+      },
+      "headWidth": 174.6,
+      "feet": [
+        {
+          "x": 188.4,
+          "low": 359,
+          "contact": true,
+          "lum": 41.5
+        }
+      ],
+      "torso": {
+        "x": 172.43154902889626,
+        "y": 241.61121398733906
+      }
+    },
+    {
+      "i": 6,
+      "bbox": {
+        "top": 43,
+        "bottom": 356,
+        "left": 47,
+        "right": 342,
+        "width": 296,
+        "height": 314,
+        "area": 51867,
+        "cx": 187.51446970135154,
+        "cy": 198.8257080610022
+      },
+      "headWidth": 171.8,
+      "feet": [
+        {
+          "x": 166.9,
+          "low": 356,
+          "contact": true,
+          "lum": 37.5
+        }
+      ],
+      "torso": {
+        "x": 173.33118488433692,
+        "y": 241.34517923362176
+      }
+    },
+    {
+      "i": 7,
+      "bbox": {
+        "top": 48,
+        "bottom": 359,
+        "left": 45,
+        "right": 342,
+        "width": 298,
+        "height": 312,
+        "area": 52463,
+        "cx": 188.0879095743667,
+        "cy": 204.08352553227988
+      },
+      "headWidth": 174.8,
+      "feet": [
+        {
+          "x": 154.6,
+          "low": 359,
+          "contact": true,
+          "lum": 37.9
+        }
+      ],
+      "torso": {
+        "x": 171.59145562651398,
+        "y": 245.35243338471702
+      }
+    },
+    {
+      "i": 8,
+      "bbox": {
+        "top": 48,
+        "bottom": 359,
+        "left": 44,
+        "right": 342,
+        "width": 299,
+        "height": 312,
+        "area": 53666,
+        "cx": 188.48151529832668,
+        "cy": 206.73787873141282
+      },
+      "headWidth": 174.4,
+      "feet": [
+        {
+          "x": 149.1,
+          "low": 359,
+          "contact": true,
+          "lum": 35.3
+        },
+        {
+          "x": 235.2,
+          "low": 359,
+          "contact": true,
+          "lum": 33.1
+        }
+      ],
+      "torso": {
+        "x": 172.51849405548217,
+        "y": 245.77001321003962
+      }
+    },
+    {
+      "i": 9,
+      "bbox": {
+        "top": 47,
+        "bottom": 359,
+        "left": 45,
+        "right": 342,
+        "width": 298,
+        "height": 313,
+        "area": 53244,
+        "cx": 188.3184584178499,
+        "cy": 206.35042446097214
+      },
+      "headWidth": 172,
+      "feet": [
+        {
+          "x": 165,
+          "low": 354,
+          "contact": false,
+          "lum": 27.4
+        },
+        {
+          "x": 231.5,
+          "low": 359,
+          "contact": true,
+          "lum": 41.3
+        }
+      ],
+      "torso": {
+        "x": 172.98099199427523,
+        "y": 245.13242989400243
+      }
+    },
+    {
+      "i": 10,
+      "bbox": {
+        "top": 47,
+        "bottom": 358,
+        "left": 45,
+        "right": 342,
+        "width": 298,
+        "height": 312,
+        "area": 53378,
+        "cx": 188.65159803664432,
+        "cy": 206.46788939263368
+      },
+      "headWidth": 172.6,
+      "feet": [
+        {
+          "x": 172.2,
+          "low": 358,
+          "contact": true,
+          "lum": 39.2
+        },
+        {
+          "x": 229,
+          "low": 358,
+          "contact": true,
+          "lum": 42.4
+        }
+      ],
+      "torso": {
+        "x": 173.34807658216627,
+        "y": 244.85392660875732
+      }
+    },
+    {
+      "i": 11,
+      "bbox": {
+        "top": 42,
+        "bottom": 359,
+        "left": 45,
+        "right": 342,
+        "width": 298,
+        "height": 318,
+        "area": 54102,
+        "cx": 188.38959742708218,
+        "cy": 204.1771653543307
+      },
+      "headWidth": 173.6,
+      "feet": [
+        {
+          "x": 167.4,
+          "low": 359,
+          "contact": true,
+          "lum": 39.8
+        },
+        {
+          "x": 230.1,
+          "low": 359,
+          "contact": true,
+          "lum": 42.5
+        }
+      ],
+      "torso": {
+        "x": 173.43458170135986,
+        "y": 243.2963077058487
+      }
+    }
+  ],
+  "alternation": {
+    "ok": false,
+    "verdict": "las dos piernas tienen el mismo color: no se puede saber cuál va adelante",
+    "steps": [
+      {
+        "frame": 0,
+        "separation": 72.2,
+        "colorDiff": [
+          -6.2,
+          -5,
+          -5.2
+        ],
+        "contrast": 9.5,
+        "leg": "A"
+      },
+      {
+        "frame": 8,
+        "separation": 86.1,
+        "colorDiff": [
+          1.4,
+          0.8,
+          0.4
+        ],
+        "contrast": 1.6,
+        "leg": "B"
+      }
+    ],
+    "repeats": [],
+    "identicalHalves": 0,
+    "lowContrast": true
+  },
+  "headScale": {
+    "values": [
+      173.8,
+      175.2,
+      180,
+      186.4,
+      185.2,
+      174.6,
+      171.8,
+      174.8,
+      174.4,
+      172,
+      172.6,
+      173.6
+    ],
+    "mean": 176.19999999999996,
+    "relStd": 0.026956508710642264,
+    "maxDev": 0.05788876276958029,
+    "worst": 3,
+    "ok": false,
+    "verdict": "la cabeza cambia de tamaño"
+  },
+  "loopSeam": {
+    "diffs": [
+      0.0895,
+      0.0853,
+      0.0739,
+      0.0828,
+      0.0915,
+      0.0637,
+      0.0887,
+      0.0576,
+      0.0494,
+      0.0264,
+      0.0486,
+      0.035
+    ],
+    "median": 0.07386778319824838,
+    "seam": 0.034964401529013256,
+    "ratio": 0.47333763130774936,
+    "ok": true,
+    "jumps": [],
+    "verdict": "enlace suave"
+  },
+  "groundContact": {
+    "baseline": 360,
+    "offsets": [
+      0,
+      3,
+      3,
+      4,
+      0,
+      1,
+      4,
+      1,
+      1,
+      1,
+      2,
+      1
+    ],
+    "ok": false,
+    "verdict": "algún fotograma flota o se hunde"
+  },
+  "footSlide": {
+    "perFrame": 4.189282161286556,
+    "cv": 0.26149948425863034,
+    "samples": [
+      3.65,
+      2.54,
+      4.73,
+      8.95
+    ],
+    "worldSpeed": 52.36602701608195,
+    "ok": true,
+    "verdict": "apoyo algo irregular"
+  },
+  "bob": {
+    "values": [
+      243.3963409347091,
+      240.67733849333743,
+      239.31584218777218,
+      238.09780907668232,
+      240.33818181818182,
+      241.61121398733906,
+      241.34517923362176,
+      245.35243338471702,
+      245.77001321003962,
+      245.13242989400243,
+      244.85392660875732,
+      243.2963077058487
+    ],
+    "amplitude": 7.6722041333572975,
+    "twoPerCycle": 0.3400682162483706,
+    "onePerCycle": 3.2954149771434946,
+    "ok": false,
+    "verdict": "el rebote sube una sola vez por ciclo (cojea)"
+  },
+  "isWalk": true,
+  "summary": [
+    {
+      "check": "alternation",
+      "ok": false,
+      "verdict": "las dos piernas tienen el mismo color: no se puede saber cuál va adelante"
+    },
+    {
+      "check": "headScale",
+      "ok": false,
+      "verdict": "la cabeza cambia de tamaño"
+    },
+    {
+      "check": "loopSeam",
+      "ok": true,
+      "verdict": "enlace suave"
+    },
+    {
+      "check": "groundContact",
+      "ok": false,
+      "verdict": "algún fotograma flota o se hunde"
+    },
+    {
+      "check": "footSlide",
+      "ok": true,
+      "verdict": "apoyo algo irregular"
+    },
+    {
+      "check": "bob",
+      "ok": false,
+      "verdict": "el rebote sube una sola vez por ciclo (cojea)"
+    }
+  ]
+}

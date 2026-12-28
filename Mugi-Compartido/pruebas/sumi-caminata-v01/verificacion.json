@@ -1,0 +1,58 @@
+[
+  {
+    "frame": 1,
+    "width": 1024,
+    "height": 1024,
+    "groundY": 979,
+    "upperChangedPixels": "clave conservada"
+  },
+  {
+    "frame": 2,
+    "width": 1024,
+    "height": 1024,
+    "groundY": 979,
+    "upperChangedPixels": 0
+  },
+  {
+    "frame": 3,
+    "width": 1024,
+    "height": 1024,
+    "groundY": 979,
+    "upperChangedPixels": "clave conservada"
+  },
+  {
+    "frame": 4,
+    "width": 1024,
+    "height": 1024,
+    "groundY": 979,
+    "upperChangedPixels": 0
+  },
+  {
+    "frame": 5,
+    "width": 1024,
+    "height": 1024,
+    "groundY": 979,
+    "upperChangedPixels": "clave conservada"
+  },
+  {
+    "frame": 6,
+    "width": 1024,
+    "height": 1024,
+    "groundY": 979,
+    "upperChangedPixels": 0
+  },
+  {
+    "frame": 7,
+    "width": 1024,
+    "height": 1024,
+    "groundY": 979,
+    "upperChangedPixels": "clave conservada"
+  },
+  {
+    "frame": 8,
+    "width": 1024,
+    "height": 1024,
+    "groundY": 979,
+    "upperChangedPixels": 0
+  }
+]

@@ -1,0 +1,24 @@
+Mugi Aprende Japonés · demo de una estación
+
+Personajes, arte provisional, interfaz y código: originales de este prototipo.
+
+Trazos del hiragana あ: KanjiVG (archivo kanji/03042.svg)
+  Copyright (C) 2009-2026 Ulrich Apel
+  https://kanjivg.tagaini.net
+  Licencia Creative Commons Attribution-Share Alike 3.0
+  https://creativecommons.org/licenses/by-sa/3.0/
+  Los trazados se usan sin cambios en js/kana-data.js, que se distribuye bajo la misma licencia.
+
+Tipografía: M PLUS Rounded 1c (Google Fonts, SIL Open Font License).
+
+
+V7: nuevas capas frontales de Mugi generadas mediante ChatGPT Image Generation usando el sprite aprobado como referencia. Atlas y exportación por capas incluidos. Cinemática original de trazos y tinta, sin assets de otros juegos.
+
+V9: capa adicional de manga con volumen generada con ChatGPT Image Generation, usando la sudadera aprobada de Mugi como referencia. Las imágenes anteriores no se modifican.
+
+Asagao jugable v01: los trazos de い う え お también son de KanjiVG (kanji/03044.svg, 03046.svg, 03048.svg y 0304a.svg), sin cambios y con la misma licencia.
+Fondos, Gota, Sumimori y frasco: entregas asagao_gemini_01 y asagao_gemini_02 del proyecto.
+
+Asagao jugable v02: tren, vagón, salida con lector IC, álbum, fotos, corazones, valijas y andén de llegada dibujados por código para el proyecto (arte-fuente/). Andén en capas, Mugi sin pincel y Sumi hacia la izquierda derivados de las piezas aprobadas, que no se modificaron.
+
+Asagao jugable v03: fondos, objetos, retratos y capas del storyboard de la entrega asagao_storyboard_01 (Gemini) del proyecto, montados y animados por código. Los originales no se modificaron.

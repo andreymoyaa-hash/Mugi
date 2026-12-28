@@ -1,0 +1,528 @@
+{
+  "frames": 12,
+  "width": 384,
+  "height": 384,
+  "perFrame": [
+    {
+      "i": 0,
+      "bbox": {
+        "top": 24,
+        "bottom": 361,
+        "left": 55,
+        "right": 311,
+        "width": 257,
+        "height": 338,
+        "area": 54437,
+        "cx": 196.48406414754672,
+        "cy": 194.82574352003232
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 204.1,
+          "low": 361,
+          "contact": true,
+          "lum": 51.1
+        }
+      ],
+      "torso": {
+        "x": 188.77364528824114,
+        "y": 243.27003416511698
+      }
+    },
+    {
+      "i": 1,
+      "bbox": {
+        "top": 22,
+        "bottom": 361,
+        "left": 57,
+        "right": 310,
+        "width": 254,
+        "height": 340,
+        "area": 52763,
+        "cx": 197.7103841707257,
+        "cy": 189.00100449178402
+      },
+      "headWidth": 196,
+      "feet": [
+        {
+          "x": 190.1,
+          "low": 361,
+          "contact": true,
+          "lum": 51.1
+        }
+      ],
+      "torso": {
+        "x": 187.69809140705237,
+        "y": 241.31919719274222
+      }
+    },
+    {
+      "i": 2,
+      "bbox": {
+        "top": 20,
+        "bottom": 361,
+        "left": 59,
+        "right": 312,
+        "width": 254,
+        "height": 342,
+        "area": 53122,
+        "cx": 198.7269304619555,
+        "cy": 188.14368811415233
+      },
+      "headWidth": 196,
+      "feet": [
+        {
+          "x": 176.1,
+          "low": 361,
+          "contact": true,
+          "lum": 51.1
+        }
+      ],
+      "torso": {
+        "x": 189.80476452418227,
+        "y": 239.67532687343967
+      }
+    },
+    {
+      "i": 3,
+      "bbox": {
+        "top": 21,
+        "bottom": 361,
+        "left": 61,
+        "right": 312,
+        "width": 252,
+        "height": 341,
+        "area": 54434,
+        "cx": 198.4974831906529,
+        "cy": 192.85202263291325
+      },
+      "headWidth": 196.6,
+      "feet": [
+        {
+          "x": 162.1,
+          "low": 361,
+          "contact": true,
+          "lum": 51.1
+        },
+        {
+          "x": 210.5,
+          "low": 353,
+          "contact": false,
+          "lum": 38.8
+        }
+      ],
+      "torso": {
+        "x": 189.6375999657871,
+        "y": 239.13565410768507
+      }
+    },
+    {
+      "i": 4,
+      "bbox": {
+        "top": 24,
+        "bottom": 361,
+        "left": 59,
+        "right": 315,
+        "width": 257,
+        "height": 338,
+        "area": 55743,
+        "cx": 198.47272303248837,
+        "cy": 197.25262364781227
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 148.1,
+          "low": 361,
+          "contact": true,
+          "lum": 51.1
+        },
+        {
+          "x": 232.1,
+          "low": 361,
+          "contact": true,
+          "lum": 63
+        }
+      ],
+      "torso": {
+        "x": 191.29379577768202,
+        "y": 240.99112451529513
+      }
+    },
+    {
+      "i": 5,
+      "bbox": {
+        "top": 27,
+        "bottom": 361,
+        "left": 61,
+        "right": 316,
+        "width": 256,
+        "height": 335,
+        "area": 54433,
+        "cx": 198.24933404368673,
+        "cy": 197.09518123197324
+      },
+      "headWidth": 196,
+      "feet": [
+        {
+          "x": 162.5,
+          "low": 357,
+          "contact": false,
+          "lum": 35.1
+        },
+        {
+          "x": 218.1,
+          "low": 361,
+          "contact": true,
+          "lum": 63
+        }
+      ],
+      "torso": {
+        "x": 191.65071190548318,
+        "y": 242.48106634353226
+      }
+    },
+    {
+      "i": 6,
+      "bbox": {
+        "top": 25,
+        "bottom": 361,
+        "left": 59,
+        "right": 313,
+        "width": 255,
+        "height": 337,
+        "area": 53221,
+        "cx": 197.56205257323236,
+        "cy": 191.63454275567915
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 204.1,
+          "low": 361,
+          "contact": true,
+          "lum": 63
+        }
+      ],
+      "torso": {
+        "x": 189.03562904875554,
+        "y": 240.87470167064438
+      }
+    },
+    {
+      "i": 7,
+      "bbox": {
+        "top": 21,
+        "bottom": 361,
+        "left": 59,
+        "right": 315,
+        "width": 257,
+        "height": 341,
+        "area": 51911,
+        "cx": 198.4191019244476,
+        "cy": 185.45863111864537
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 190.1,
+          "low": 361,
+          "contact": true,
+          "lum": 63
+        }
+      ],
+      "torso": {
+        "x": 189.04008050357555,
+        "y": 238.36016785851925
+      }
+    },
+    {
+      "i": 8,
+      "bbox": {
+        "top": 20,
+        "bottom": 361,
+        "left": 56,
+        "right": 312,
+        "width": 257,
+        "height": 342,
+        "area": 53740,
+        "cx": 197.72750279121698,
+        "cy": 188.76702642352066
+      },
+      "headWidth": 198,
+      "feet": [
+        {
+          "x": 176.1,
+          "low": 361,
+          "contact": true,
+          "lum": 63
+        }
+      ],
+      "torso": {
+        "x": 188.1122917984398,
+        "y": 239.38802445709467
+      }
+    },
+    {
+      "i": 9,
+      "bbox": {
+        "top": 21,
+        "bottom": 361,
+        "left": 56,
+        "right": 310,
+        "width": 255,
+        "height": 341,
+        "area": 54877,
+        "cx": 197.3902910144505,
+        "cy": 193.61216903256374
+      },
+      "headWidth": 196,
+      "feet": [
+        {
+          "x": 162.1,
+          "low": 361,
+          "contact": true,
+          "lum": 63
+        },
+        {
+          "x": 210.5,
+          "low": 353,
+          "contact": false,
+          "lum": 34.2
+        }
+      ],
+      "torso": {
+        "x": 187.16686613096255,
+        "y": 239.77547444007521
+      }
+    },
+    {
+      "i": 10,
+      "bbox": {
+        "top": 24,
+        "bottom": 361,
+        "left": 55,
+        "right": 311,
+        "width": 257,
+        "height": 338,
+        "area": 55865,
+        "cx": 196.33439541752438,
+        "cy": 199.06538977893135
+      },
+      "headWidth": 197,
+      "feet": [
+        {
+          "x": 148.1,
+          "low": 361,
+          "contact": true,
+          "lum": 63
+        },
+        {
+          "x": 232.1,
+          "low": 361,
+          "contact": true,
+          "lum": 51.1
+        }
+      ],
+      "torso": {
+        "x": 187.43570719924082,
+        "y": 242.149937454169
+      }
+    },
+    {
+      "i": 11,
+      "bbox": {
+        "top": 27,
+        "bottom": 361,
+        "left": 55,
+        "right": 311,
+        "width": 257,
+        "height": 335,
+        "area": 55248,
+        "cx": 195.66988850275123,
+        "cy": 199.91822328410078
+      },
+      "headWidth": 196.6,
+      "feet": [
+        {
+          "x": 162.5,
+          "low": 357,
+          "contact": false,
+          "lum": 40.6
+        },
+        {
+          "x": 218.1,
+          "low": 361,
+          "contact": true,
+          "lum": 51.1
+        }
+      ],
+      "torso": {
+        "x": 187.65835866261398,
+        "y": 244.561137646548
+      }
+    }
+  ],
+  "alternation": {
+    "ok": true,
+    "verdict": "alterna bien",
+    "steps": [
+      {
+        "frame": 4,
+        "separation": 84,
+        "colorDiff": [
+          22.8,
+          14.6,
+          11.3
+        ],
+        "contrast": 29.4,
+        "leg": "A"
+      },
+      {
+        "frame": 10,
+        "separation": 84,
+        "colorDiff": [
+          -26,
+          -16.5,
+          -12.5
+        ],
+        "contrast": 33.2,
+        "leg": "B"
+      }
+    ],
+    "repeats": [],
+    "identicalHalves": 0,
+    "lowContrast": false
+  },
+  "headScale": {
+    "values": [
+      197,
+      196,
+      196,
+      196.6,
+      197,
+      196,
+      197,
+      197,
+      198,
+      196,
+      197,
+      196.6
+    ],
+    "mean": 196.6833333333333,
+    "relStd": 0.002977931258504463,
+    "maxDev": 0.006694347936615667,
+    "worst": 8,
+    "ok": true,
+    "verdict": "estable"
+  },
+  "loopSeam": {
+    "diffs": [
+      0.0851,
+      0.0678,
+      0.0726,
+      0.0695,
+      0.0702,
+      0.0731,
+      0.0825,
+      0.0677,
+      0.0656,
+      0.0928,
+      0.0814,
+      0.0663
+    ],
+    "median": 0.07261128234535164,
+    "seam": 0.06633876313377052,
+    "ratio": 0.9136150883309297,
+    "ok": true,
+    "jumps": [],
+    "verdict": "enlace suave"
+  },
+  "groundContact": {
+    "baseline": 361,
+    "offsets": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "ok": true,
+    "verdict": "pies en el suelo"
+  },
+  "footSlide": {
+    "perFrame": 14,
+    "cv": 0,
+    "samples": [
+      14,
+      14,
+      14,
+      14
+    ],
+    "worldSpeed": 175,
+    "ok": true,
+    "verdict": "apoyo constante"
+  },
+  "bob": {
+    "values": [
+      243.27003416511698,
+      241.31919719274222,
+      239.67532687343967,
+      239.13565410768507,
+      240.99112451529513,
+      242.48106634353226,
+      240.87470167064438,
+      238.36016785851925,
+      239.38802445709467,
+      239.77547444007521,
+      242.149937454169,
+      244.561137646548
+    ],
+    "amplitude": 6.200969788028743,
+    "twoPerCycle": 2.070275541460656,
+    "onePerCycle": 1.2571815969246123,
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+  },
+  "isWalk": true,
+  "summary": [
+    {
+      "check": "alternation",
+      "ok": true,
+      "verdict": "alterna bien"
+    },
+    {
+      "check": "headScale",
+      "ok": true,
+      "verdict": "estable"
+    },
+    {
+      "check": "loopSeam",
+      "ok": true,
+      "verdict": "enlace suave"
+    },
+    {
+      "check": "groundContact",
+      "ok": true,
+      "verdict": "pies en el suelo"
+    },
+    {
+      "check": "footSlide",
+      "ok": true,
+      "verdict": "apoyo constante"
+    },
+    {
+      "check": "bob",
+      "ok": true,
+      "verdict": "dos subidas por ciclo"
+    }
+  ]
+}

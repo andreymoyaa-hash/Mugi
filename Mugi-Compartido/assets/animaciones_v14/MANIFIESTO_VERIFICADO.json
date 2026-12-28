@@ -1,0 +1,4323 @@
+{
+  "archivos_recursos_verificados": 863,
+  "bytes_recursos": 57365868,
+  "pruebas": "C:\\workspace\\Mugi-Compartido\\pruebas\\demo-animaciones-v14",
+  "respaldo": "C:\\workspace\\Mugi-Compartido\\respaldos\\app-antes-animaciones-20261224-101220.zip",
+  "archivos": [
+    {
+      "archivo": "01_Demo_Actual_v14\\ataques.html",
+      "sha256": "ed4e99389cb714fefc200f85c50e24dd9ff60537d8b1d47937088530935f7dcf",
+      "bytes": 8896
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\CREDITOS.txt",
+      "sha256": "6feb7ca2d7254aa5650893159dd538404a8707e69e672f064d1fff1e1247af01",
+      "bytes": 939
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\GUIA_Claude.md",
+      "sha256": "63521d5226cf9ecc56bf231b81fa33016f0e55b25799e1ff093e9f0a7649471a",
+      "bytes": 217
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\GUIA_Claude_v14.md",
+      "sha256": "cb67ca86163b6650bb6c77fb792fe68079857260271e9f67e2de114787d4cc00",
+      "bytes": 5741
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\index.html",
+      "sha256": "b475e890e17d4460235e7aac632ea23e0e2c0d6e836e84c22f3853eaf845416f",
+      "bytes": 7594
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\laboratorio.html",
+      "sha256": "f4727a52c0798096010c90fd0bc8efd1c194313e38950a7b7398ef4fc8b1586c",
+      "bytes": 7696
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\LEEME_Claude.md",
+      "sha256": "37ee485388652a23e6d92d734cdc8dd3c4017ec723174f6e4203e446deaa2518",
+      "bytes": 492
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\precision-baja.html",
+      "sha256": "e0c82b3c2d5c29a6c5067ea1f896b8516a2edbe80140c5436cfa3e6a2b31dd1a",
+      "bytes": 219
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\REFERENCIAS.md",
+      "sha256": "626facf94c1f64bee57b19e2de574d61aab193482c8caf2b809792eaa523a014",
+      "bytes": 1584
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\verificacion-cinematica.json",
+      "sha256": "d97e617d6ec728828a9ffc453a362f09be33553b11bbedfe436665e7e1b470c5",
+      "bytes": 2774
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\verificacion-imagenes.json",
+      "sha256": "c07dda37d1648a5430957c320edf028de9b1b66c5494a2d52b340461f5724ecf",
+      "bytes": 33002
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\verificacion-impacto.json",
+      "sha256": "1c6c64467c742891377f9c4662e8303a95746c642d47b4aa7fe0f6fc855cda22",
+      "bytes": 33597
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\verificacion-luz.json",
+      "sha256": "59d1dca86dd05c6819e2387841877b5d867f1757c6a81d90c3c5e91965ad518f",
+      "bytes": 354
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\verificacion-regresion.json",
+      "sha256": "4d6c54fe79d4e6dc5bee8f136afdbc8c82b45fef53c81f7acdb93593c708274a",
+      "bytes": 2831
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\art.js",
+      "sha256": "601ecc33c096f3fe5ccd6a7954ac1e9dd04843b8bc4c609b01ccf4722bc8272d",
+      "bytes": 26299
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\css\\attack-preview.css",
+      "sha256": "91c66cf07a99a0874144efd0390ac21368808a33e07d35f08dcddd3011f2277a",
+      "bytes": 1203
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\css\\style.css",
+      "sha256": "fa80eb25abe4eb679ce97efa6c26481a953006444b8c3945f890757d13bf639c",
+      "bytes": 7628
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\attack-preview.js",
+      "sha256": "018d6ae2bc6ebc2dd66407986759f8886f7c77eadfe11347755acad37daf66df",
+      "bytes": 2592
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\devpanel.js",
+      "sha256": "6227c76bbd50f90ae1535be47ef644c1efc4b652f29011b955dcc1401958d14c",
+      "bytes": 4668
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\game.js",
+      "sha256": "626f09816e83797148b4429dae7d46f33aafff40363d9c0f6ab51f2a99bbe966",
+      "bytes": 57297
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\kana-data.js",
+      "sha256": "4adbfd634e32eb1ba693f92ca5a372fe5228140ade5c882daa9762df499d0db1",
+      "bytes": 1555
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-attacks.js",
+      "sha256": "e410edc28f071c9aa907042b96c1c2adf326d3426da5c09d773095fe283d964d",
+      "bytes": 3792
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-cine-light.js",
+      "sha256": "f01de0b3adc3de0673ae6830ec78fbe3d5c26faf23a33f5aba81f1e75807908b",
+      "bytes": 3750
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-cinematic.js",
+      "sha256": "bf4bcebcba99b5396fe5da234dbb7e580401c7da11305c8d476ba287747fd6cb",
+      "bytes": 7399
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-ink-ribbon.js",
+      "sha256": "375c03b4cfcaad58eed2d73a63e8f8a34504061103a7d67a40fd48c4d61c1e13",
+      "bytes": 4366
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-joints.js",
+      "sha256": "95a9e04c5a7bb738470a1f825c31d28dad512276b241e17fce51fcef1ad02f22",
+      "bytes": 4700
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-jump.js",
+      "sha256": "b287982dfa7dd76d36ede93a3e9884d4587f9d83b12c40aafa2dfe49249408cd",
+      "bytes": 1497
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-life.js",
+      "sha256": "9f11368dc02a2a61280f2dc13ad6031c0d8292d699e417d1c81aaa482b389c21",
+      "bytes": 5860
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-living-ink.js",
+      "sha256": "81335c4de3d9290177bc6ddbf6b2559ddc83f7c6fb0e927546e4e7f018ebcaf7",
+      "bytes": 9409
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-portrait-life.js",
+      "sha256": "a12186a8ccc867ac96b3dbfb2d258bae32641e02cb729bb084b5342eca3521ec",
+      "bytes": 1968
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-spell-impact.js",
+      "sha256": "688f01bc5121d90d0a8b78e221987df9dabd20aa9257cf1582c41bc99a99b003",
+      "bytes": 3698
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\mugi-writing.js",
+      "sha256": "42e532731452316fe2c33c44ac7d94a76602b51e6d74d3b92df07996e7022a0d",
+      "bytes": 6780
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\recognizer.js",
+      "sha256": "c511bad6e115ab6135a88a1d2bf36f1cf416789cf57e4edacd01ec6a809194fd",
+      "bytes": 12129
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\js\\sprites.js",
+      "sha256": "423d8ba45f92061ec900daa7c494de4d47aebd2bd29e95493b42b7052b542dc9",
+      "bytes": 8418
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\pruebas\\trazo-bajo-sintetico.json",
+      "sha256": "75fefbd3e5aaf0a8968c3ca2f241b3e1a5d5d455f1d74566245c3304d157739e",
+      "bytes": 16666
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\manifest.json",
+      "sha256": "aded66a71bf99c057687a1e2e7101d5c2a9312caea9739c9fdd96411f7d44cc1",
+      "bytes": 41027
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\ataques-v10\\animation-contract.json",
+      "sha256": "c22510d416a5b871ce31c623b7b87e20982aceb2185f30b7a0ebbf143ec98547",
+      "bytes": 7073
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\animation.json",
+      "sha256": "e78b87dca6f16b5411d42c53e3f71c569f11e1926bb8859de947d0de5aff2d57",
+      "bytes": 3364
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\reference.gif",
+      "sha256": "df8e2eca15a7dde898ff82c0a34d509e6d485e5a86646167957b673f4de65299",
+      "bytes": 392492
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\spritesheet.png",
+      "sha256": "bc8c77bcdff1e9647cb5b8319274fd7a152e792c4aa59820b81374c59d538217",
+      "bytes": 516282
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\animation.json",
+      "sha256": "997f6cd02e9abda34149b3c8838557568ba4b9e4ff2300c98a6622a02dd30dc5",
+      "bytes": 3390
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\reference.gif",
+      "sha256": "ef3271d03f84e03f55a218090ce817f62d2651a2d8ff5b64c18a507002e2ef40",
+      "bytes": 393806
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\spritesheet.png",
+      "sha256": "5794c2d2d2b56d2dc2eea530213aae49542140be3a344f02fbe6f5164229eec6",
+      "bytes": 500238
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\animation.json",
+      "sha256": "9b3343b9e2d80f80516af64eb4254d081b11ede8b894c971b95c370fc4371ced",
+      "bytes": 3425
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\reference.gif",
+      "sha256": "48d1ef1229f4ca26fa8630d1e7f598bee3b93d463c36c96774fde136d951bc41",
+      "bytes": 363045
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\spritesheet.png",
+      "sha256": "a8fb135fa14fe208d0c094ddd07d51d498853978cf5b505d29b05608285a3f90",
+      "bytes": 456532
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\animation.json",
+      "sha256": "00d10152c381e6727e02130765408a18938c27af3b314bf7ae03109f3798ad93",
+      "bytes": 2688
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\reference.gif",
+      "sha256": "db865f9135485052b3737a068886fb4bab30169419ceea9790965ba4891af00b",
+      "bytes": 386702
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\spritesheet.png",
+      "sha256": "e657427beccdb3d12c12840ac7ec7a16f67c5c2379653776735b339d9ef0a32b",
+      "bytes": 453646
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\animation.json",
+      "sha256": "2d40013c0672d353d1e4cc061628ff6695f62d3fe76bb94716498dc011239bdc",
+      "bytes": 3314
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\reference.gif",
+      "sha256": "fdf3a795537182d95760f4d319ad37c4a5327500497db3a6a6c3953fab928404",
+      "bytes": 413928
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\spritesheet.png",
+      "sha256": "e369e30d242269aa9366e97083fa773b8688b4ee070d4aedc9ba9c9f16a4caed",
+      "bytes": 543706
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\animation.json",
+      "sha256": "3865b19abd46b184b35118cf367dff481df98cb6fc3a288e1bc88f31c610aeb4",
+      "bytes": 2727
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\reference.gif",
+      "sha256": "aa71faeb4434bee0b414c2963909f0b1b813e812f79cb328ab0c3a9062e183c9",
+      "bytes": 378083
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\spritesheet.png",
+      "sha256": "06fb9fc66d74c71781b2c770290275e5e75e55f02cb654c2dc5b4d244268acc2",
+      "bytes": 447847
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\animation.json",
+      "sha256": "6328678834ae25dd18144030330a751f54ea02d5545dc3c69ea37e3b0bd9f0e5",
+      "bytes": 3349
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\reference.gif",
+      "sha256": "a11085993d585914696a8b639a6cc573c69ba9baf0e8cce96191c3bbc4e2ad80",
+      "bytes": 441314
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\spritesheet.png",
+      "sha256": "e54326e020d64759ea23a78acd44917322fbb77838c26f13913552c7ae3290c8",
+      "bytes": 576976
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\animation.json",
+      "sha256": "6880f632a570f12b317547bd161c884e179f1bfcfaa9941c2d73aed001dbd185",
+      "bytes": 3110
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\reference.gif",
+      "sha256": "7a973c15e93e5a7a59990a2abaf45830aa318aa1fba4b63a9cd5222d29e00327",
+      "bytes": 450455
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\spritesheet.png",
+      "sha256": "7634de0acc624ef42cba91c76985f46ffac67a91879552e61922c69486f43373",
+      "bytes": 577653
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\animation.json",
+      "sha256": "654c1f3f9d5604ba50bcd763849e5d1c7803fb86ebe1c252b557ceea6a30510b",
+      "bytes": 3219
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\reference.gif",
+      "sha256": "9162995bb30e0482d17a89b75886d289da709cb6aaba808ef05f7a14532e2504",
+      "bytes": 407393
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\spritesheet.png",
+      "sha256": "e119938da3b3e819367c5d18043087f314aa0af3bb9ec726bf76e34124cb1f5f",
+      "bytes": 530767
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\animation.json",
+      "sha256": "b530a43c7b827d6358e659578b25931d648e3143bf546b023ec105e2573f007a",
+      "bytes": 2501
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\reference.gif",
+      "sha256": "80bccdc13c42a782268eeab61081ff6faa39dcf15ac3cb9844ef921fff2239a2",
+      "bytes": 364919
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\spritesheet.png",
+      "sha256": "c824b3a93901e2a5a9d489744b759d8ae48244b5994067c7a7cf1fcf99f8002a",
+      "bytes": 425725
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\animation.json",
+      "sha256": "8497b1c3134a8c61763cd1e69dd49f8f7a84c1279c89b63da2193a3ccce179b1",
+      "bytes": 2589
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\reference.gif",
+      "sha256": "596d3b9248347433f68ecbae2849e35bb33d413bca74f29e2208cf63bcf52d0f",
+      "bytes": 368844
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\spritesheet.png",
+      "sha256": "9eef8bd76b04709c540f925d9c9fe6f306cd62cfea1c4252ee0a09fd4d73d83b",
+      "bytes": 427437
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-01.png",
+      "sha256": "555c421769bfc6008482ab74d11cfe8cb0440192f8f6d958974104d1b02fcf23",
+      "bytes": 38143
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-02.png",
+      "sha256": "66d241d446dca62ee1dffc33d2e1d43d13921a08cd64cbf8e30b3cc623550f35",
+      "bytes": 37158
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-03.png",
+      "sha256": "2f9dc15029f189b4ff3620f6cbe3a85b5d1958f937d35901fce8d0b504dde6ad",
+      "bytes": 37107
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-04.png",
+      "sha256": "03f7ba08841e01d6f2deb5337e32612494c63fc7fdc90a98c2aeccbe8d256d5a",
+      "bytes": 37187
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-05.png",
+      "sha256": "a72b96a890a04b2f1365da0430a065f21aa34bc0e1a96557d22435b080894454",
+      "bytes": 38017
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-06.png",
+      "sha256": "a0c2cdb1588424b5c9999661a732a5cee39f865b6241a5fcb6647a53fc0f1383",
+      "bytes": 36597
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-07.png",
+      "sha256": "a2e176f643f9f07f97951e7ce7a508c62a9f3b5e9092620608f0968bd5d3ffaf",
+      "bytes": 36488
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-08.png",
+      "sha256": "e68a9ab50a4ca90c0c8d01be452fd10a87ce4d379c4f4835a71614a96cc8ddd7",
+      "bytes": 36244
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-09.png",
+      "sha256": "d81f0454a744884bb5499d6d010162b1f01e7bd679ee1568f3e532eea13223b3",
+      "bytes": 36255
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-10.png",
+      "sha256": "87be51ddb5c1257fb486b51e46bc33c24f864d2ee1c5668f940bd3c376129c38",
+      "bytes": 36954
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-11.png",
+      "sha256": "f5f50bf12936b887171a44fe2e8ea6a6551c56cb52aade697206b9bf01e7fbf3",
+      "bytes": 36303
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk_left\\frames\\walk_left-12.png",
+      "sha256": "082669575f48b891cc2e0729e76ba0e44ba6e92fb719ff83a402b9424956284b",
+      "bytes": 36508
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-01.png",
+      "sha256": "6e9c4b2d1d1d82f22a7e61d3124678b51b1a2a2a8411390bff97f35a4763e7a9",
+      "bytes": 38198
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-02.png",
+      "sha256": "b8f3bc00c39e33189eba2233f9e4c32bc8f0eb6d5f4fb13baa828a0cf6161471",
+      "bytes": 36686
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-03.png",
+      "sha256": "a05e41053f4ef673d2cb8cf21fe8852a286f9e72c801626d38e9df136baa96f1",
+      "bytes": 35674
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-04.png",
+      "sha256": "987bc157d8e9d7b18916200c56c1c305092ae4d625c30a0b48b11dc7e7de5118",
+      "bytes": 35766
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-05.png",
+      "sha256": "d2bfd77959e6cf5cd83bd23912a5272a8310967ea12c78faff831a25f9fef016",
+      "bytes": 36262
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-06.png",
+      "sha256": "048c639933061de427f7f7b36b4e0da063df50aaced76d5744601db42db04a5c",
+      "bytes": 36470
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-07.png",
+      "sha256": "0b659440b63e193ca3acf6b7b7f18a081b59528353c07c30d5009151929815ee",
+      "bytes": 36220
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-08.png",
+      "sha256": "b44131229caffea7c5e29a8bbbb062450817017351625e69452e308365ce8b32",
+      "bytes": 36775
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-09.png",
+      "sha256": "30295e210a0b354a71206b8ee7a3790edaba3c1b24a7f3d53aed3fcb34f04642",
+      "bytes": 36909
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-10.png",
+      "sha256": "7b2895c67038735a27a1b91925bf1708775e4e99cea018cbdf697e6dcb2f448f",
+      "bytes": 37089
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-11.png",
+      "sha256": "3d9c593a09a0bb9c5b68728fb7dc1f5620729addb690001e0d5355319813de08",
+      "bytes": 36964
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\walk\\frames\\walk-12.png",
+      "sha256": "766b3165fd11995cb6af84e482acd1a4072feeaccada1d9333c6c2058aa979a2",
+      "bytes": 37392
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-01.png",
+      "sha256": "c85b6936b166168a1c693238b196f9872a3f8ad20916525a5d8aa40e29cef3d3",
+      "bytes": 34985
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-02.png",
+      "sha256": "fd328047e03b48e5365057fbbd9496948c4420a8967db6a435d46153d638cca0",
+      "bytes": 34910
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-03.png",
+      "sha256": "f32b2d88af17ab4667873a094ab87cd077e4518ca0466eaef9ea1babfee8c08d",
+      "bytes": 35225
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-04.png",
+      "sha256": "38eb1ae33986a46d5c722f0a324a90cb71ac19bba57bbfd8ac54c50fe20ed532",
+      "bytes": 35154
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-05.png",
+      "sha256": "04879043133e0677b5633a129ff15100f7c89cf7ce227024e8c76124da9e914c",
+      "bytes": 35270
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-06.png",
+      "sha256": "3709d131f932550b1ad181e64c0669b8afdae0da0ab9879963aff36d6dca5606",
+      "bytes": 35054
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-07.png",
+      "sha256": "f2d8cc3fec6da2369c5dc77e564f4cd1deb5794422ddb2988f9239aacf43e171",
+      "bytes": 35244
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-08.png",
+      "sha256": "edf79b3aa2214ed46e74a44db8f2128a4234aab3538ba8bf78ce94a4628f4d54",
+      "bytes": 34708
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-09.png",
+      "sha256": "f2b09d7a99303045ff95238e21dc90e545c4dca2b9fbe5516c9961e09a63af7d",
+      "bytes": 34807
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-10.png",
+      "sha256": "d05e3b15817eaa9b3544c762c06e02a7e579120a67a71010277bc9a1bd98713b",
+      "bytes": 34738
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-11.png",
+      "sha256": "dcb4868add3fea8ada85f0af656d510f251d04b51778ac9c4c0953602f3d43ee",
+      "bytes": 33639
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-12.png",
+      "sha256": "0aed59f5a361554fbdd97ab9c3e096042192b376beaed56f7953f2716d44126a",
+      "bytes": 32825
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-13.png",
+      "sha256": "b004f232b592882e17cc2a9a81e8b262c24381207469d28d1d9ee2bac5819de0",
+      "bytes": 33508
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-14.png",
+      "sha256": "2433ca338fb5bd90acc4e68b9a4d3124d72448642c27a8fa324524267e272556",
+      "bytes": 33854
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-15.png",
+      "sha256": "6db9b9b7de7c015346a4d3934070fceca00d409ebe17a9c9bc8d48ff1382aa71",
+      "bytes": 34240
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle_left\\frames\\idle_left-16.png",
+      "sha256": "294433de77576daa38daf13985bbf2e2963d05652f43e9ef011304ddd817553b",
+      "bytes": 34231
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-01.png",
+      "sha256": "7d5759b8612c2065c040c6c0ef8034dd946f798d065244b81621a36b8e824f56",
+      "bytes": 37761
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-02.png",
+      "sha256": "1c231f3096bed694da2dc9a158f5b1125afd372ca4008d16dcda1740a369aa65",
+      "bytes": 37354
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-03.png",
+      "sha256": "79dbaf99004525507cc28f34399008317611aebfaa59e070a8c951a3c81da862",
+      "bytes": 37870
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-04.png",
+      "sha256": "5912c3393909daa7b26beb114858ee5ab9c24030678e158d503c04226f92b89b",
+      "bytes": 37668
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-05.png",
+      "sha256": "3659eaa40d778bc0eecee2955ddc67f90c5853ede4d3d81b2816d5ffe1f47408",
+      "bytes": 37925
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-06.png",
+      "sha256": "57282a896d288c6ea12ce2dc69b55ab347ee82ab6f59ed480ecc947da2409953",
+      "bytes": 37817
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-07.png",
+      "sha256": "75a44dd18904e2728c04d9f640d36a813343da1624033adc7497ed67b521f261",
+      "bytes": 36947
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-08.png",
+      "sha256": "ee34284a2299a8e0256519db8d729ecd4979c0e639ccc8e2a009204f638cc49c",
+      "bytes": 36373
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-09.png",
+      "sha256": "48aea4f6b188d968e7f0d7240b96d60f393e31983b9aa50973f63c8d9a90bd82",
+      "bytes": 36784
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-10.png",
+      "sha256": "e36b4bc58e523ffdc81bcbd145a14198d43ed55426438413d97bdd72a10b7cc1",
+      "bytes": 37819
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-11.png",
+      "sha256": "4b41313eda48329b5f836845539e095affa702a5372c4706cdde3b6b11fbb984",
+      "bytes": 37934
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-12.png",
+      "sha256": "238e8af22b3d5537fdaec4d03b3200b69a4e9635d034766813e042dfd2a67662",
+      "bytes": 37446
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-13.png",
+      "sha256": "61c5576c0535b2a25bf215952b86527123e4ba9048535a3e1cbf221b2e294913",
+      "bytes": 37296
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-14.png",
+      "sha256": "746b264f3018cc896b197182d2acc6e6731698861be5ac356cb09d54164d10be",
+      "bytes": 37193
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-15.png",
+      "sha256": "95e0ed8e848d6ee39deba313a5837f2f8d463338d9d39491cede16816db406b3",
+      "bytes": 37296
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\idle\\frames\\idle-16.png",
+      "sha256": "24035a76953913723aadf5aeb5ab00eb7f40a9b2f2b49b3c2f205c63ef7aeda0",
+      "bytes": 36991
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-01.png",
+      "sha256": "1cd7be9e7e863a0a101132eea2ba064a8fc07fc6999c15d472dfef7ddffbecd5",
+      "bytes": 37376
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-02.png",
+      "sha256": "cb1e78d55cbe307e79d1732d0c0cee161b637bdefdf801d524f88bc897f6cf05",
+      "bytes": 36837
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-03.png",
+      "sha256": "b259e6f55aaf8139c8d2471c65f965af75b9947910f1d64b7f065aa92128da57",
+      "bytes": 37370
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-04.png",
+      "sha256": "bebf5b86421af09f6a008d90c8224ba91af45aa320a69910ca3c6b00ce6003f7",
+      "bytes": 37232
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-05.png",
+      "sha256": "f00efdb80143e96ff0771fab625f8fb621de5f78c246cf8fff745ee21a5cd686",
+      "bytes": 37505
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-06.png",
+      "sha256": "dfc08699eb9d9859558a6ee2b27d7cf7bcefdbb52dcb358525ca95d2239ad11b",
+      "bytes": 36561
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-07.png",
+      "sha256": "6dc439f752f09a29ddbc232d5e2d2b9315d762090ee5831618ebd3d66c8c7779",
+      "bytes": 35510
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-08.png",
+      "sha256": "3358d1c466ad213f819f587a6a81b4fe829bbc53e714aa6501d6f2432a84a233",
+      "bytes": 36091
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-09.png",
+      "sha256": "1fd15b9d1536f41c3b2970bf72a8fd779ca886e1fbe40f4fad74a578b0afa881",
+      "bytes": 37468
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-10.png",
+      "sha256": "fa3240a8254f72407234a8b33e4ccdbdc3397d8e3a38051fcdc8b7d5066d6952",
+      "bytes": 36271
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-11.png",
+      "sha256": "9fba96be595c6794b1ef81fe337bcd2d6254962b78ce8d8ed57d34fa8ae6f9fa",
+      "bytes": 36120
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-12.png",
+      "sha256": "fd8a72b97e16edf2716d50fcab676320c72f9cb6a59648ebe04ee3f0101d7d1e",
+      "bytes": 36427
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-13.png",
+      "sha256": "351243edc5c14ad89150ebaf68c9ef6126c63b7eebd713acb4254f4e441e1726",
+      "bytes": 37427
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-14.png",
+      "sha256": "1fe8928ecde7f5f93f9d443ecb176ec6ff916f27b1c7bf503e4586aecca2123f",
+      "bytes": 37081
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-15.png",
+      "sha256": "90937dadf4edceedb3c00999fef9c9364144dec3ff433de0dcfd0aeca3c517c2",
+      "bytes": 37132
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_victory\\frames\\expression_victory-16.png",
+      "sha256": "d6dfcd6b9d024de38d277949fae4992969e297fdeb9a3a38906df9d6e878fb85",
+      "bytes": 37124
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-01.png",
+      "sha256": "02a3f28e58627f356c28a1e960d64af5aff8bb12460c2f7aa14bcd4b1a02cb18",
+      "bytes": 38762
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-02.png",
+      "sha256": "01ff0e324e1c55f7b3b25a1150ba0fc8189641f917b31007e6b8e72e2ddf7eac",
+      "bytes": 38744
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-03.png",
+      "sha256": "6af3c48e759cc7623a2435d68178514cc7fdd2a325aa7a0f8334a87fa329b61e",
+      "bytes": 39059
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-04.png",
+      "sha256": "03be6f48aee4dbd3fe6c98e3a3beca60c451eaf0cd221113bd7ed7467a1167f4",
+      "bytes": 38549
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-05.png",
+      "sha256": "278f8cd9f6d126da7a629be0b6d53a6e101dd8ef9ddd628396a8c594921c2a94",
+      "bytes": 38530
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-06.png",
+      "sha256": "a8703dc12bf8dc8886fd1bced1fc5ffb49eb0f62023461deac58d4889adfa434",
+      "bytes": 38143
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-07.png",
+      "sha256": "579a2eb1b446196c6abf5a25ff40c72be91245a10a80cc5fcbc312e2f0305dc2",
+      "bytes": 37740
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-08.png",
+      "sha256": "7edaa9979c99bddf7308471de8c861cb6d7a3435e0d56640f9868a285b23d433",
+      "bytes": 37233
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-09.png",
+      "sha256": "7efc7952b554cfebeccbf4337327bc6cd4efff022ebacf9a90b3637e28f52dfe",
+      "bytes": 38063
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-10.png",
+      "sha256": "a189d4b2ffb0d5fc42f1de110f1a5469152d3b7143c3293be3390b89c5911b56",
+      "bytes": 38641
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-11.png",
+      "sha256": "05617682dc2be3a8645d9af3879bc8c285a6d690c7efd44b93a3017664a6080e",
+      "bytes": 38853
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_surprised\\frames\\expression_surprised-12.png",
+      "sha256": "3c071a2532f477fd729c238e38d7d393e40c6ee1bd93eeae29c2013ef5cc7861",
+      "bytes": 39122
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-01.png",
+      "sha256": "ad672566d229c700c4d4b84b4af50b8303e3b3276766af4b91590252e25d786f",
+      "bytes": 35561
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-02.png",
+      "sha256": "4b403118f624006235dd056a6c8e865f7a5ed62db1d5f43e82db6b79feef1959",
+      "bytes": 35180
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-03.png",
+      "sha256": "61abc5d5b92e57c576ae58e46c26d2eb5add47d3d4a0d1234e79b0228f4564e4",
+      "bytes": 34759
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-04.png",
+      "sha256": "68d6d64c26110d19ae6459edc80ebe601e850e2dea82521395b8cbf07673a624",
+      "bytes": 33297
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-05.png",
+      "sha256": "ed9c6a2af2e4131447b7b1a404ede539d2cd2cde2fdcd6dda7f196ead310e47e",
+      "bytes": 33377
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-06.png",
+      "sha256": "836112435948ea17fdac04256e9790db2435daddedfdd8766161337fb1366272",
+      "bytes": 34229
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-07.png",
+      "sha256": "dc576054898853ec2eaa70d5abc4354ff2747c06e17c07a2b05b651eedaaa9ae",
+      "bytes": 33867
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-08.png",
+      "sha256": "5a90cbc385589f44ed1f1125dfda57018ce0495878115b2363ddbfd7d708c0bb",
+      "bytes": 34027
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-09.png",
+      "sha256": "2596635418aaf04dfdb327cd153bbe520191a324360907082c51dd171da4ea87",
+      "bytes": 33858
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-10.png",
+      "sha256": "53ac5c7e045daecdc5f2db1315f72da4a643a1927815c3da7654e0a0337a5a7e",
+      "bytes": 34489
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-11.png",
+      "sha256": "cbc4ffcebca39bc206390a3542d6dcf67bd7c293f909f15efe454a9b522e5cdb",
+      "bytes": 34693
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-12.png",
+      "sha256": "d32cc47be702a1338c1c1ad9192ecd667512f59fbdd866fa8bca4c0d0e5174ce",
+      "bytes": 34773
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-13.png",
+      "sha256": "3e04e096e47bf941d2b5c02e842f78d0aeab2384101a4372b11c1b4c5da08ee7",
+      "bytes": 34439
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-14.png",
+      "sha256": "81dad7b2a43396cad11f1a512489d94437fe84104dd843736fe7756646dab081",
+      "bytes": 35473
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-15.png",
+      "sha256": "7dd3b6304b909adf524660c90e6b705daca81e88845b205b5b33137318d26a47",
+      "bytes": 35259
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_happy\\frames\\expression_happy-16.png",
+      "sha256": "14c72721066c58e243038f3e23a243f3af60317aa770e5f99e179c33d015c809",
+      "bytes": 35342
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-01.png",
+      "sha256": "8f42e6b1218113bbeec9ffa664ecd64c1c5a69f930a18bbf95c36aa5382fc1f1",
+      "bytes": 40034
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-02.png",
+      "sha256": "bae2c8955a728ba1f70910e72ebeea4b321c1611ffa1edde877c50c829a2e7a1",
+      "bytes": 40313
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-03.png",
+      "sha256": "bbab7da7b8e9c9401ff9ec88624fa50b380253e0f79db5c3560dbecff4ee14a8",
+      "bytes": 38939
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-04.png",
+      "sha256": "3db28cbe5bb2ec6e6e1e98454622f826994527a1505504b10e8d8db179f5809b",
+      "bytes": 37859
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-05.png",
+      "sha256": "72a9d804bc31d858ac31a8244748929436fcb657c20b6769ad964a9cb4d55469",
+      "bytes": 36805
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-06.png",
+      "sha256": "11a6c201d4f59eff5021bd2238101dc2f00c211d88d391787a553ab16cc7922c",
+      "bytes": 36296
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-07.png",
+      "sha256": "b0322f839e0b481eafd0d6dcdfe7522895d737aba8435ed47732662a6fa28e70",
+      "bytes": 37929
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-08.png",
+      "sha256": "dfa80ca46dc80d6ba0c8f630c6f5e264e22aff4a4fea514499cdc141c2635e98",
+      "bytes": 38920
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-09.png",
+      "sha256": "a6757ec36503e9dc340c5a0902958ff8cdcfa7a35348eac5b36dfb984caf3eeb",
+      "bytes": 39232
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-10.png",
+      "sha256": "c07a4444c5441fbc8ca7b064f9dee076d0b8adecc3c5ededf90df4038c8ff55c",
+      "bytes": 39899
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-11.png",
+      "sha256": "e520bb49704a9acc301c0fefa288e2ca84686635418a54cc834783abc001a7c6",
+      "bytes": 40310
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\expression_focus\\frames\\expression_focus-12.png",
+      "sha256": "854b05d3d0cc1d02a03b21ca46b63237bbb5b905e9c1d495147a37e716693220",
+      "bytes": 40646
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-01.png",
+      "sha256": "30442a94229fe163b89c952540ef405dba58293914e587581a817dcaaa7dae12",
+      "bytes": 31663
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-02.png",
+      "sha256": "0e9f7c8f24d945c014e91bf46c0f6123aa13b2d66a307b73ae857a4e3a0f1589",
+      "bytes": 30867
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-03.png",
+      "sha256": "bde53f85873d80bec6bf53f1833fca58ef07f4f49f9c3bc3ec19c33e8307032b",
+      "bytes": 30491
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-04.png",
+      "sha256": "1090051778e6d0826dff4768670a5edecdd667b1c174509bdae3db56b2b28321",
+      "bytes": 28590
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-05.png",
+      "sha256": "fd4df422f082979a0dd94bfbaef9e1f22310f84c5a00052ecea0fd6ee872f4f6",
+      "bytes": 28626
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-06.png",
+      "sha256": "d6dfc0009baebb2ec7bbab5e877e0260ec29c56f8b17f352ac913ea30e0f707f",
+      "bytes": 27988
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-07.png",
+      "sha256": "2f7694d1da504095264d97a28386d8d9a935672972735ca35ab9daad9204fc98",
+      "bytes": 29058
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-08.png",
+      "sha256": "2b177fd06027c329be1d4de895843701b164e6095bb9538b4dbfc08b948cf1f8",
+      "bytes": 28345
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-09.png",
+      "sha256": "c34a8af310e9a398e10d1b81d3f6e68843a8fd29478b05e03d362ee363ad0ec9",
+      "bytes": 27805
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-10.png",
+      "sha256": "82df0b725168fcdc08d0459d1cc0cb782b6bb4ed233103820a576a4c3083b5e0",
+      "bytes": 27718
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-11.png",
+      "sha256": "5344af90b5869213244f1b328913f0bb38566c5e97f41215b45e1f906f815ed0",
+      "bytes": 28230
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-12.png",
+      "sha256": "15f6d25c64d6e14bda4deb6685a2bf362daa8b5a04142cf5c60a1e6a6b8e4e5e",
+      "bytes": 28652
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-13.png",
+      "sha256": "ffe62ccfdaac599a8fe6cf386bc3d269398919231befe95c96bceeffff654f3b",
+      "bytes": 29208
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-14.png",
+      "sha256": "eaebac5baac02795d15eee74b4aa552271568c84aa2642142e3efff06f9380d4",
+      "bytes": 30039
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-15.png",
+      "sha256": "7beec41b506383ff30400ee384871b03be4c2a033ed2cd18c211fcb5cb4ede33",
+      "bytes": 30317
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_ultimate\\frames\\attack_ultimate-16.png",
+      "sha256": "4cf1d556810d2a4cc2063a03ac260b84f6224642a85da95e65beb150eed4b287",
+      "bytes": 30905
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-01.png",
+      "sha256": "3ce11f99e224d42d3ca3919bde44b094642d1cc03b6a417aae3184f0f2928678",
+      "bytes": 33725
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-02.png",
+      "sha256": "d08519522f057205a5e5dae57629d5ed97b558ed0f2ddb2ff047c27de663da85",
+      "bytes": 33133
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-03.png",
+      "sha256": "8e9ffd210381ec4dc80ed71d99329979a24800ecc53e950510ed798f62f7a2c2",
+      "bytes": 33364
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-04.png",
+      "sha256": "992ff3b10cfcc5a79ef2afc32f4b37769ad982359ba69ffac2f769b0ef80fa48",
+      "bytes": 32751
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-05.png",
+      "sha256": "6454920a67dcd1343db697e681f26c1035d73a7b5b58d79fbee1bc4de8e6c81b",
+      "bytes": 32360
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-06.png",
+      "sha256": "e5319a2da8dc933277913988a9cadb84c64346eb7d484b7142aea6055cca9d0e",
+      "bytes": 32427
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-07.png",
+      "sha256": "91567b06be9ca8cf85429529e9f639a2d1528225746937d4773bf22a8affcd87",
+      "bytes": 33039
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-08.png",
+      "sha256": "0bef88e5e361bbfc4c20220d8dbf39282c91b3240c79f4e6e0128831fa540ec9",
+      "bytes": 31471
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-09.png",
+      "sha256": "82c2ce5f8c862d64f274033e88efe6c482c5b48af2e3d08226bcf70ad9d25f5c",
+      "bytes": 31496
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-10.png",
+      "sha256": "e082cd5df65437487d2b72fe366045758402e9ce105b1410c9dabdba77b86e57",
+      "bytes": 32524
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-11.png",
+      "sha256": "1344a85351ecc70c3d2f598a567f0d7676935a5e304226f22d840f490d154525",
+      "bytes": 32928
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-12.png",
+      "sha256": "b19ec48537f5edaa6294699dc89c977c415b28b5280930dd5661082f723b31e4",
+      "bytes": 33057
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-13.png",
+      "sha256": "9c751ce1bbb162efaf1e1d59672712960858ab9bf59c14d3562782c0950c0f7a",
+      "bytes": 32673
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-14.png",
+      "sha256": "d7b63d1d1e286be72073ce3bf1b15665dc45eb8ac7331641c8ebef8f3a76ce54",
+      "bytes": 33220
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-15.png",
+      "sha256": "834c19f9a1c74c0403cd5dae5c598958a87eb594caeced3aca2f8756f504c996",
+      "bytes": 33224
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_charge\\frames\\attack_charge-16.png",
+      "sha256": "f1bcfa6e421235317288d8b64e12064913068719c67cc503219eb644cdeeca07",
+      "bytes": 33276
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-01.png",
+      "sha256": "1c77fd4ea9b306e77b214830c7674c5159cbf71a9bf98a2f566e58d4c9b82200",
+      "bytes": 34848
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-02.png",
+      "sha256": "371013328d0a13d3e2bd4d8b245428e4680f587ab3fd50db50abedded3f40813",
+      "bytes": 33431
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-03.png",
+      "sha256": "0164171e0bf029ba253cb3f321920b6a8a4af24cae4606289668dba998fa092a",
+      "bytes": 33051
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-04.png",
+      "sha256": "b7475acd5f222827827d4d695204a42924012f861167dd96be25f7804ff288c1",
+      "bytes": 32467
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-05.png",
+      "sha256": "9a094cb696f328ff6c92d9b9199ffc2a09daac48b139cdcc7f6ebe16352e2dc2",
+      "bytes": 32331
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-06.png",
+      "sha256": "fed212ea123794f2c94ab267200b2f2bfb4ba180887d645a11af060eaecdac60",
+      "bytes": 32133
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-07.png",
+      "sha256": "a759b1858534b9c26e156fd16efe7414dbf5f36dfd8444bae9348187d8dc84af",
+      "bytes": 32656
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-08.png",
+      "sha256": "1de1cca069560346bb4f93b05190e539a379d448098be2aac57b6066547895e4",
+      "bytes": 32661
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-09.png",
+      "sha256": "f58f2a8d3f4d0820253da4f501b20fe52b3c6ea2f18cc56e287e26a0aa6522ec",
+      "bytes": 32715
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-10.png",
+      "sha256": "273f1f87df47ecb79e9c6a1c7289f4ba635d43e495812bf27f6f0a0b5581e85f",
+      "bytes": 32365
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-11.png",
+      "sha256": "6a2bdb88b78ea577baad336d0739a0f792f82d8ad1ec889c37c3758eca2f71ed",
+      "bytes": 32728
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-12.png",
+      "sha256": "e9944aa51df19c2d95c4107c7ba21bad4ef61acad87f3c5e3ffbf574c146414e",
+      "bytes": 32718
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-13.png",
+      "sha256": "bc9f31e4adec3c7858d8a2f10841d6348d3f80b28125313969d62462d88e8f20",
+      "bytes": 33175
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-14.png",
+      "sha256": "7ea8d6b251f347e3f738693f864689d33876002ad577c6faf9fa8c4ca379dbf2",
+      "bytes": 33543
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-15.png",
+      "sha256": "b9e204887462e577f0dc249428a52a83470a7695416e85d5e19e86c14fdfdd0e",
+      "bytes": 34337
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\recursos\\attack_brush\\frames\\attack_brush-16.png",
+      "sha256": "a59dd1f5f4d6303f31c97ca2b5d7abf02329d7e46b32b3df0e3539a828383460",
+      "bytes": 34276
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\brush-tracks.js",
+      "sha256": "c8be6a33f45fd3d6281f041de1b23444a160cc91cce454bf3f436284b78165a2",
+      "bytes": 4315
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\brush-tracks.json",
+      "sha256": "d5a13cb3d7a756607048dd815cffc967aa3fa861af5464e67c69bdfb23f1968c",
+      "bytes": 9380
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\calibracion.json",
+      "sha256": "93dfcd3bb2ef6e6903aae9b0e43f10522d2df0ff4fd90b5418daa08c85751b80",
+      "bytes": 2181
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\eye-overlay.js",
+      "sha256": "9a363c9f44c59d035c5820c0a3e4db3eef5082568688ececa8bcb4316ba891ef",
+      "bytes": 668
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\eye-overlay.json",
+      "sha256": "d5d0cf999e51209d080c93038548570affff92969726f80661672e83d521ca96",
+      "bytes": 1739
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\mugi-sprites-data.js",
+      "sha256": "d68ef85a040a35d556ef36c2afcb362a65236bccb95b2ad35c26b7cb9e17cb27",
+      "bytes": 23777
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\attack_brush\\animation.json",
+      "sha256": "e78b87dca6f16b5411d42c53e3f71c569f11e1926bb8859de947d0de5aff2d57",
+      "bytes": 3364
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\attack_brush\\spritesheet.png",
+      "sha256": "bc8c77bcdff1e9647cb5b8319274fd7a152e792c4aa59820b81374c59d538217",
+      "bytes": 516282
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\attack_charge\\animation.json",
+      "sha256": "997f6cd02e9abda34149b3c8838557568ba4b9e4ff2300c98a6622a02dd30dc5",
+      "bytes": 3390
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\attack_charge\\spritesheet.png",
+      "sha256": "5794c2d2d2b56d2dc2eea530213aae49542140be3a344f02fbe6f5164229eec6",
+      "bytes": 500238
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\attack_ultimate\\animation.json",
+      "sha256": "9b3343b9e2d80f80516af64eb4254d081b11ede8b894c971b95c370fc4371ced",
+      "bytes": 3425
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\attack_ultimate\\spritesheet.png",
+      "sha256": "a8fb135fa14fe208d0c094ddd07d51d498853978cf5b505d29b05608285a3f90",
+      "bytes": 456532
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\cinematic\\front-atlas.png",
+      "sha256": "a67364ac2f4c8ac8f52c8ce520c2d83112838d572b72a78e79de222877b8569e",
+      "bytes": 890730
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\cinematic\\front-closed.png",
+      "sha256": "690d53a2edd64a30550cdf0e10de3823cbe8f1617029b3e2b439439c10add7f4",
+      "bytes": 235320
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\cinematic\\front-focus.png",
+      "sha256": "52e03761ace0370c4fc7c3fdfb088ca92383612e503616f1942bdb5470502cf7",
+      "bytes": 244634
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\cinematic\\front-open.png",
+      "sha256": "b0896356ccd155cbd2f7b92524bb6f2b2baadbd845501aaa49db62aad344c8fa",
+      "bytes": 240517
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\cinematic\\left-arm-brush.png",
+      "sha256": "a5e7348c3e857ebc2559ca92e267433e88592df3a472cc8d21e6558722035540",
+      "bytes": 101858
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\cinematic\\left-brush-stable.png",
+      "sha256": "88edaf8abb82a6edf3feb4af548cef9d26913864a06259a4b3027d19a3f75f09",
+      "bytes": 788012
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\cinematic\\rig.js",
+      "sha256": "26506d18ff1a4e816b178e5ac797eaf9a5fe57dc606de40f4b1767aa4ad5d8fe",
+      "bytes": 905
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\cinematic\\rig.json",
+      "sha256": "c3e979d6d2a44219f05139c4a3654701789757edca19b61af173332eca555fef",
+      "bytes": 1400
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\cinematic\\upper-sleeve.png",
+      "sha256": "49937f9235cca68dae5681515e6204323b3023924e5cb8c0b0e9b68d33c28c7e",
+      "bytes": 380342
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\expression_focus\\animation.json",
+      "sha256": "00d10152c381e6727e02130765408a18938c27af3b314bf7ae03109f3798ad93",
+      "bytes": 2688
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\expression_focus\\spritesheet.png",
+      "sha256": "e657427beccdb3d12c12840ac7ec7a16f67c5c2379653776735b339d9ef0a32b",
+      "bytes": 453646
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\expression_happy\\animation.json",
+      "sha256": "2d40013c0672d353d1e4cc061628ff6695f62d3fe76bb94716498dc011239bdc",
+      "bytes": 3314
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\expression_happy\\spritesheet.png",
+      "sha256": "e369e30d242269aa9366e97083fa773b8688b4ee070d4aedc9ba9c9f16a4caed",
+      "bytes": 543706
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\expression_surprised\\animation.json",
+      "sha256": "3865b19abd46b184b35118cf367dff481df98cb6fc3a288e1bc88f31c610aeb4",
+      "bytes": 2727
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\expression_surprised\\spritesheet.png",
+      "sha256": "06fb9fc66d74c71781b2c770290275e5e75e55f02cb654c2dc5b4d244268acc2",
+      "bytes": 447847
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\expression_victory\\animation.json",
+      "sha256": "6328678834ae25dd18144030330a751f54ea02d5545dc3c69ea37e3b0bd9f0e5",
+      "bytes": 3349
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\expression_victory\\spritesheet.png",
+      "sha256": "e54326e020d64759ea23a78acd44917322fbb77838c26f13913552c7ae3290c8",
+      "bytes": 576976
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\idle\\animation.json",
+      "sha256": "6880f632a570f12b317547bd161c884e179f1bfcfaa9941c2d73aed001dbd185",
+      "bytes": 3110
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\idle\\spritesheet.png",
+      "sha256": "7634de0acc624ef42cba91c76985f46ffac67a91879552e61922c69486f43373",
+      "bytes": 577653
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\idle_left\\animation.json",
+      "sha256": "654c1f3f9d5604ba50bcd763849e5d1c7803fb86ebe1c252b557ceea6a30510b",
+      "bytes": 3219
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\idle_left\\spritesheet.png",
+      "sha256": "e119938da3b3e819367c5d18043087f314aa0af3bb9ec726bf76e34124cb1f5f",
+      "bytes": 530767
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\walk\\animation.json",
+      "sha256": "b530a43c7b827d6358e659578b25931d648e3143bf546b023ec105e2573f007a",
+      "bytes": 2501
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\walk\\spritesheet.png",
+      "sha256": "c824b3a93901e2a5a9d489744b759d8ae48244b5994067c7a7cf1fcf99f8002a",
+      "bytes": 425725
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\walk_left\\animation.json",
+      "sha256": "8497b1c3134a8c61763cd1e69dd49f8f7a84c1279c89b63da2193a3ccce179b1",
+      "bytes": 2589
+    },
+    {
+      "archivo": "01_Demo_Actual_v14\\art\\mugi\\walk_left\\spritesheet.png",
+      "sha256": "9eef8bd76b04709c540f925d9c9fe6f306cd62cfea1c4252ee0a09fd4d73d83b",
+      "bytes": 427437
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\INSTRUCCION_Claude.md",
+      "sha256": "91353fb13257b33babff469d98c6cd853615ed06058b9721b5c1ec99aacd72ce",
+      "bytes": 4650
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\manifest.js",
+      "sha256": "bbbf7d9c3816f058b3760224ad1fc8f954dfe662228f6f80b5999a1565cb7c7e",
+      "bytes": 46382
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\manifest.json",
+      "sha256": "6c5a7fcb74398e2c64bce5f7021a8192bdc5a97aa27ed2d586bb8ab4977e635e",
+      "bytes": 73355
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\movimiento.html",
+      "sha256": "f00672fdfb1fa0dabbe43260abd6c9d309fe6fd1aa417dae29b951b765fa833e",
+      "bytes": 5917
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\preview-assets.js",
+      "sha256": "c5d3ea5ba19474c692c9bd7ec27626ebe482f51264f1e274cafc31becbc241ff",
+      "bytes": 10451926
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\preview.html",
+      "sha256": "bc2ed8bf3f27eae9802f4b77f828f3f8ff7c347f262ac8dba4b8b5a89be268fa",
+      "bytes": 7319
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\verificacion-navegador.json",
+      "sha256": "f8f5cfe41bdd941ab085b0a49ed97e47a5beac41a482cc87b1e8a8688dccf11a",
+      "bytes": 7386
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\verificacion.json",
+      "sha256": "6cfed00d83b0241296fe21e970baa32f564c21f8b2384141572898d8c5dd8f2e",
+      "bytes": 35998
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\runtime\\mugi-layers.js",
+      "sha256": "cc075ab0c397f38bf2adc50dc394ddb2e1b3412f2008d210bf4f6b73e4314915",
+      "bytes": 1782
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\animation.json",
+      "sha256": "e78b87dca6f16b5411d42c53e3f71c569f11e1926bb8859de947d0de5aff2d57",
+      "bytes": 3364
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\spritesheet.png",
+      "sha256": "bc8c77bcdff1e9647cb5b8319274fd7a152e792c4aa59820b81374c59d538217",
+      "bytes": 516282
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\animation.json",
+      "sha256": "6880f632a570f12b317547bd161c884e179f1bfcfaa9941c2d73aed001dbd185",
+      "bytes": 3110
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\spritesheet.png",
+      "sha256": "7634de0acc624ef42cba91c76985f46ffac67a91879552e61922c69486f43373",
+      "bytes": 577653
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\animation.json",
+      "sha256": "654c1f3f9d5604ba50bcd763849e5d1c7803fb86ebe1c252b557ceea6a30510b",
+      "bytes": 3219
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\spritesheet.png",
+      "sha256": "e119938da3b3e819367c5d18043087f314aa0af3bb9ec726bf76e34124cb1f5f",
+      "bytes": 530767
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\animation.json",
+      "sha256": "b530a43c7b827d6358e659578b25931d648e3143bf546b023ec105e2573f007a",
+      "bytes": 2501
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\spritesheet.png",
+      "sha256": "c824b3a93901e2a5a9d489744b759d8ae48244b5994067c7a7cf1fcf99f8002a",
+      "bytes": 425725
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\animation.json",
+      "sha256": "8497b1c3134a8c61763cd1e69dd49f8f7a84c1279c89b63da2193a3ccce179b1",
+      "bytes": 2589
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\spritesheet.png",
+      "sha256": "9eef8bd76b04709c540f925d9c9fe6f306cd62cfea1c4252ee0a09fd4d73d83b",
+      "bytes": 427437
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-01.png",
+      "sha256": "555c421769bfc6008482ab74d11cfe8cb0440192f8f6d958974104d1b02fcf23",
+      "bytes": 38143
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-02.png",
+      "sha256": "66d241d446dca62ee1dffc33d2e1d43d13921a08cd64cbf8e30b3cc623550f35",
+      "bytes": 37158
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-03.png",
+      "sha256": "2f9dc15029f189b4ff3620f6cbe3a85b5d1958f937d35901fce8d0b504dde6ad",
+      "bytes": 37107
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-04.png",
+      "sha256": "03f7ba08841e01d6f2deb5337e32612494c63fc7fdc90a98c2aeccbe8d256d5a",
+      "bytes": 37187
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-05.png",
+      "sha256": "a72b96a890a04b2f1365da0430a065f21aa34bc0e1a96557d22435b080894454",
+      "bytes": 38017
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-06.png",
+      "sha256": "a0c2cdb1588424b5c9999661a732a5cee39f865b6241a5fcb6647a53fc0f1383",
+      "bytes": 36597
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-07.png",
+      "sha256": "a2e176f643f9f07f97951e7ce7a508c62a9f3b5e9092620608f0968bd5d3ffaf",
+      "bytes": 36488
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-08.png",
+      "sha256": "e68a9ab50a4ca90c0c8d01be452fd10a87ce4d379c4f4835a71614a96cc8ddd7",
+      "bytes": 36244
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-09.png",
+      "sha256": "d81f0454a744884bb5499d6d010162b1f01e7bd679ee1568f3e532eea13223b3",
+      "bytes": 36255
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-10.png",
+      "sha256": "87be51ddb5c1257fb486b51e46bc33c24f864d2ee1c5668f940bd3c376129c38",
+      "bytes": 36954
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-11.png",
+      "sha256": "f5f50bf12936b887171a44fe2e8ea6a6551c56cb52aade697206b9bf01e7fbf3",
+      "bytes": 36303
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk_left\\frames\\walk_left-12.png",
+      "sha256": "082669575f48b891cc2e0729e76ba0e44ba6e92fb719ff83a402b9424956284b",
+      "bytes": 36508
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-01.png",
+      "sha256": "6e9c4b2d1d1d82f22a7e61d3124678b51b1a2a2a8411390bff97f35a4763e7a9",
+      "bytes": 38198
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-02.png",
+      "sha256": "b8f3bc00c39e33189eba2233f9e4c32bc8f0eb6d5f4fb13baa828a0cf6161471",
+      "bytes": 36686
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-03.png",
+      "sha256": "a05e41053f4ef673d2cb8cf21fe8852a286f9e72c801626d38e9df136baa96f1",
+      "bytes": 35674
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-04.png",
+      "sha256": "987bc157d8e9d7b18916200c56c1c305092ae4d625c30a0b48b11dc7e7de5118",
+      "bytes": 35766
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-05.png",
+      "sha256": "d2bfd77959e6cf5cd83bd23912a5272a8310967ea12c78faff831a25f9fef016",
+      "bytes": 36262
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-06.png",
+      "sha256": "048c639933061de427f7f7b36b4e0da063df50aaced76d5744601db42db04a5c",
+      "bytes": 36470
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-07.png",
+      "sha256": "0b659440b63e193ca3acf6b7b7f18a081b59528353c07c30d5009151929815ee",
+      "bytes": 36220
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-08.png",
+      "sha256": "b44131229caffea7c5e29a8bbbb062450817017351625e69452e308365ce8b32",
+      "bytes": 36775
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-09.png",
+      "sha256": "30295e210a0b354a71206b8ee7a3790edaba3c1b24a7f3d53aed3fcb34f04642",
+      "bytes": 36909
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-10.png",
+      "sha256": "7b2895c67038735a27a1b91925bf1708775e4e99cea018cbdf697e6dcb2f448f",
+      "bytes": 37089
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-11.png",
+      "sha256": "3d9c593a09a0bb9c5b68728fb7dc1f5620729addb690001e0d5355319813de08",
+      "bytes": 36964
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\walk\\frames\\walk-12.png",
+      "sha256": "766b3165fd11995cb6af84e482acd1a4072feeaccada1d9333c6c2058aa979a2",
+      "bytes": 37392
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-01.png",
+      "sha256": "c85b6936b166168a1c693238b196f9872a3f8ad20916525a5d8aa40e29cef3d3",
+      "bytes": 34985
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-02.png",
+      "sha256": "fd328047e03b48e5365057fbbd9496948c4420a8967db6a435d46153d638cca0",
+      "bytes": 34910
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-03.png",
+      "sha256": "f32b2d88af17ab4667873a094ab87cd077e4518ca0466eaef9ea1babfee8c08d",
+      "bytes": 35225
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-04.png",
+      "sha256": "38eb1ae33986a46d5c722f0a324a90cb71ac19bba57bbfd8ac54c50fe20ed532",
+      "bytes": 35154
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-05.png",
+      "sha256": "04879043133e0677b5633a129ff15100f7c89cf7ce227024e8c76124da9e914c",
+      "bytes": 35270
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-06.png",
+      "sha256": "3709d131f932550b1ad181e64c0669b8afdae0da0ab9879963aff36d6dca5606",
+      "bytes": 35054
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-07.png",
+      "sha256": "f2d8cc3fec6da2369c5dc77e564f4cd1deb5794422ddb2988f9239aacf43e171",
+      "bytes": 35244
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-08.png",
+      "sha256": "edf79b3aa2214ed46e74a44db8f2128a4234aab3538ba8bf78ce94a4628f4d54",
+      "bytes": 34708
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-09.png",
+      "sha256": "f2b09d7a99303045ff95238e21dc90e545c4dca2b9fbe5516c9961e09a63af7d",
+      "bytes": 34807
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-10.png",
+      "sha256": "d05e3b15817eaa9b3544c762c06e02a7e579120a67a71010277bc9a1bd98713b",
+      "bytes": 34738
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-11.png",
+      "sha256": "dcb4868add3fea8ada85f0af656d510f251d04b51778ac9c4c0953602f3d43ee",
+      "bytes": 33639
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-12.png",
+      "sha256": "0aed59f5a361554fbdd97ab9c3e096042192b376beaed56f7953f2716d44126a",
+      "bytes": 32825
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-13.png",
+      "sha256": "b004f232b592882e17cc2a9a81e8b262c24381207469d28d1d9ee2bac5819de0",
+      "bytes": 33508
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-14.png",
+      "sha256": "2433ca338fb5bd90acc4e68b9a4d3124d72448642c27a8fa324524267e272556",
+      "bytes": 33854
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-15.png",
+      "sha256": "6db9b9b7de7c015346a4d3934070fceca00d409ebe17a9c9bc8d48ff1382aa71",
+      "bytes": 34240
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle_left\\frames\\idle_left-16.png",
+      "sha256": "294433de77576daa38daf13985bbf2e2963d05652f43e9ef011304ddd817553b",
+      "bytes": 34231
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-01.png",
+      "sha256": "7d5759b8612c2065c040c6c0ef8034dd946f798d065244b81621a36b8e824f56",
+      "bytes": 37761
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-02.png",
+      "sha256": "1c231f3096bed694da2dc9a158f5b1125afd372ca4008d16dcda1740a369aa65",
+      "bytes": 37354
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-03.png",
+      "sha256": "79dbaf99004525507cc28f34399008317611aebfaa59e070a8c951a3c81da862",
+      "bytes": 37870
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-04.png",
+      "sha256": "5912c3393909daa7b26beb114858ee5ab9c24030678e158d503c04226f92b89b",
+      "bytes": 37668
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-05.png",
+      "sha256": "3659eaa40d778bc0eecee2955ddc67f90c5853ede4d3d81b2816d5ffe1f47408",
+      "bytes": 37925
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-06.png",
+      "sha256": "57282a896d288c6ea12ce2dc69b55ab347ee82ab6f59ed480ecc947da2409953",
+      "bytes": 37817
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-07.png",
+      "sha256": "75a44dd18904e2728c04d9f640d36a813343da1624033adc7497ed67b521f261",
+      "bytes": 36947
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-08.png",
+      "sha256": "ee34284a2299a8e0256519db8d729ecd4979c0e639ccc8e2a009204f638cc49c",
+      "bytes": 36373
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-09.png",
+      "sha256": "48aea4f6b188d968e7f0d7240b96d60f393e31983b9aa50973f63c8d9a90bd82",
+      "bytes": 36784
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-10.png",
+      "sha256": "e36b4bc58e523ffdc81bcbd145a14198d43ed55426438413d97bdd72a10b7cc1",
+      "bytes": 37819
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-11.png",
+      "sha256": "4b41313eda48329b5f836845539e095affa702a5372c4706cdde3b6b11fbb984",
+      "bytes": 37934
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-12.png",
+      "sha256": "238e8af22b3d5537fdaec4d03b3200b69a4e9635d034766813e042dfd2a67662",
+      "bytes": 37446
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-13.png",
+      "sha256": "61c5576c0535b2a25bf215952b86527123e4ba9048535a3e1cbf221b2e294913",
+      "bytes": 37296
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-14.png",
+      "sha256": "746b264f3018cc896b197182d2acc6e6731698861be5ac356cb09d54164d10be",
+      "bytes": 37193
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-15.png",
+      "sha256": "95e0ed8e848d6ee39deba313a5837f2f8d463338d9d39491cede16816db406b3",
+      "bytes": 37296
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\idle\\frames\\idle-16.png",
+      "sha256": "24035a76953913723aadf5aeb5ab00eb7f40a9b2f2b49b3c2f205c63ef7aeda0",
+      "bytes": 36991
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-01.png",
+      "sha256": "1c77fd4ea9b306e77b214830c7674c5159cbf71a9bf98a2f566e58d4c9b82200",
+      "bytes": 34848
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-02.png",
+      "sha256": "371013328d0a13d3e2bd4d8b245428e4680f587ab3fd50db50abedded3f40813",
+      "bytes": 33431
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-03.png",
+      "sha256": "0164171e0bf029ba253cb3f321920b6a8a4af24cae4606289668dba998fa092a",
+      "bytes": 33051
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-04.png",
+      "sha256": "b7475acd5f222827827d4d695204a42924012f861167dd96be25f7804ff288c1",
+      "bytes": 32467
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-05.png",
+      "sha256": "9a094cb696f328ff6c92d9b9199ffc2a09daac48b139cdcc7f6ebe16352e2dc2",
+      "bytes": 32331
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-06.png",
+      "sha256": "fed212ea123794f2c94ab267200b2f2bfb4ba180887d645a11af060eaecdac60",
+      "bytes": 32133
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-07.png",
+      "sha256": "a759b1858534b9c26e156fd16efe7414dbf5f36dfd8444bae9348187d8dc84af",
+      "bytes": 32656
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-08.png",
+      "sha256": "1de1cca069560346bb4f93b05190e539a379d448098be2aac57b6066547895e4",
+      "bytes": 32661
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-09.png",
+      "sha256": "f58f2a8d3f4d0820253da4f501b20fe52b3c6ea2f18cc56e287e26a0aa6522ec",
+      "bytes": 32715
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-10.png",
+      "sha256": "273f1f87df47ecb79e9c6a1c7289f4ba635d43e495812bf27f6f0a0b5581e85f",
+      "bytes": 32365
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-11.png",
+      "sha256": "6a2bdb88b78ea577baad336d0739a0f792f82d8ad1ec889c37c3758eca2f71ed",
+      "bytes": 32728
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-12.png",
+      "sha256": "e9944aa51df19c2d95c4107c7ba21bad4ef61acad87f3c5e3ffbf574c146414e",
+      "bytes": 32718
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-13.png",
+      "sha256": "bc9f31e4adec3c7858d8a2f10841d6348d3f80b28125313969d62462d88e8f20",
+      "bytes": 33175
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-14.png",
+      "sha256": "7ea8d6b251f347e3f738693f864689d33876002ad577c6faf9fa8c4ca379dbf2",
+      "bytes": 33543
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-15.png",
+      "sha256": "b9e204887462e577f0dc249428a52a83470a7695416e85d5e19e86c14fdfdd0e",
+      "bytes": 34337
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\originales\\attack_brush\\frames\\attack_brush-16.png",
+      "sha256": "a59dd1f5f4d6303f31c97ca2b5d7abf02329d7e46b32b3df0e3539a828383460",
+      "bytes": 34276
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-01\\brazo_izquierdo_visible.png",
+      "sha256": "26fd68a2e01c32c0141fbebed242aea5746f3a4d813533a9b90cbb4c6e248e5c",
+      "bytes": 4284
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-01\\cuerpo.png",
+      "sha256": "3934aaa0509b3f4db636e2ffe947e8dc2ac0d511091f5a629b0e1b7f68dab011",
+      "bytes": 69555
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-01\\mano_izquierda_visible.png",
+      "sha256": "869a5c84c3c55aec5d194751b0749042a5370cc1209044ce2fcdf11426f3e3ca",
+      "bytes": 2808
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-01\\pincel_visible.png",
+      "sha256": "2f2a8a79bada3226f0b64d471d121c41bf2aa9fd8f1c27bd9fb8d054355b3f09",
+      "bytes": 6270
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-01\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-02\\brazo_izquierdo_visible.png",
+      "sha256": "9356e41c6d72cfe23e5d8a92c2545ca1fa8cd1cc5a492e1a4eeb002b88cd77ae",
+      "bytes": 4503
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-02\\cuerpo.png",
+      "sha256": "a75c165c38bfb4a8721471c2fbf5fefb1343bcad9ec753149db760c301a3bce7",
+      "bytes": 67566
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-02\\mano_izquierda_visible.png",
+      "sha256": "bd977207fa74861409dc1bcb5bf4767eb7324e99cd6639096279db2908b71c56",
+      "bytes": 2795
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-02\\pincel_visible.png",
+      "sha256": "0130575c6c40208d385c6bbeb4b27274955abdb811ffd746bb8434a02ff7b843",
+      "bytes": 6333
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-02\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-03\\brazo_izquierdo_visible.png",
+      "sha256": "97e7b753aa43137730a9265e43d8acd5bdd0a3da0aeb77ac8f03494fb60fa4df",
+      "bytes": 4333
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-03\\cuerpo.png",
+      "sha256": "a7096e40233adf931b98789f3da7be4926de39206cedc0b4b8bcfa62a6779302",
+      "bytes": 68202
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-03\\mano_izquierda_visible.png",
+      "sha256": "bf6187e69a63c0d4de2dafc487bde9a53a633eb189d94ba913999600b9cdfbb4",
+      "bytes": 2702
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-03\\pincel_visible.png",
+      "sha256": "a6b1819121ccc6ecfe50c114501e066c8e722cdfe502ac4a9428140fd9512daf",
+      "bytes": 6557
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-03\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-04\\brazo_izquierdo_visible.png",
+      "sha256": "73c82887de5eb774ffded67d252093e05ad3712d69fbceccdc3e763dfb7cfbd3",
+      "bytes": 4758
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-04\\cuerpo.png",
+      "sha256": "98c72419ca7e7e0fe7868399b0c6aae8ca75ddbb4073c8e83f3da84289859c91",
+      "bytes": 68559
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-04\\mano_izquierda_visible.png",
+      "sha256": "93e5281a69fffdf87ee5388056db9bdf3e90d08ce5586d0f4497a22474a7d0be",
+      "bytes": 2876
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-04\\pincel_visible.png",
+      "sha256": "72c3914d5adff4a4b8a85e47e3f5aaf21fd874944d0ff7a19cec6119a3b1de2e",
+      "bytes": 6470
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-04\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-05\\brazo_izquierdo_visible.png",
+      "sha256": "fbe295018cd99978c250e6ba03660e3c218a65b1ef30218e2c2bf3fef3fc5a09",
+      "bytes": 4739
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-05\\cuerpo.png",
+      "sha256": "a5241616096489275670241ed23bea9e2185c090ab5e8891ef0f8825f9189bb4",
+      "bytes": 70297
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-05\\mano_izquierda_visible.png",
+      "sha256": "b722750625dbf7b0416b4099778c6e1d458471eda67d63aa3af16c3229eb1fe4",
+      "bytes": 2791
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-05\\pincel_visible.png",
+      "sha256": "b89f2d8da9c885058552a6b08272450b6b39f14599d69c93a0de0b9fa9bba954",
+      "bytes": 6506
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-05\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-06\\brazo_izquierdo_visible.png",
+      "sha256": "fcba6b2ad4d881762e68d4b207713611ae320ee1e279438739544d1c94373bc3",
+      "bytes": 4446
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-06\\cuerpo.png",
+      "sha256": "1a8ec397972453d7d026ef4ce99629b253bdf18afbb806bb533766f1c60e8428",
+      "bytes": 66395
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-06\\mano_izquierda_visible.png",
+      "sha256": "a203a1a8fb986620def655b98102d90bd3eae8ab800caf92edc2d203a190867a",
+      "bytes": 2792
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-06\\pincel_visible.png",
+      "sha256": "2966f0671de0ce5c74e9daacc7a09a02c0877bc5496f715dc338c85cc5aabe75",
+      "bytes": 6345
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-06\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-07\\brazo_izquierdo_visible.png",
+      "sha256": "414d499d651e84cc07cca41f045f3db6ccf334d2c8fcaa3428f20ebf54f826a4",
+      "bytes": 4607
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-07\\cuerpo.png",
+      "sha256": "9a7dfa3bf158195635daf57ad3a7dad851cacb4fce46ec1d69b7f9e8ef381303",
+      "bytes": 66466
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-07\\mano_izquierda_visible.png",
+      "sha256": "8415b740e7c5ad68f6376bafb398d85acb0b30e6b9169bc13ac10f2af907bb1f",
+      "bytes": 2752
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-07\\pincel_visible.png",
+      "sha256": "66d44198037c7dccf5ae7d8d2591dfb067f8af0d90fe1d231e69439216d329b5",
+      "bytes": 6287
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-07\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-08\\brazo_izquierdo_visible.png",
+      "sha256": "4b5aad28fcb3bd01e5156f43b80a925b614601f9d4fc7349348fb13a8f6dc0f1",
+      "bytes": 4343
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-08\\cuerpo.png",
+      "sha256": "658e255e340ab0ed26bb659e16d9c2c260d607d957f941cfd085999f4052a386",
+      "bytes": 65339
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-08\\mano_izquierda_visible.png",
+      "sha256": "1f0e5450e6ce4d394fe59d3dba3e13cad2fb11f327350d7ace95274ce170198b",
+      "bytes": 2739
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-08\\pincel_visible.png",
+      "sha256": "bf7b2ecdaed0099518889f236d5455c46343d22ac3593e89fe769340a53e60ab",
+      "bytes": 6161
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-08\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-09\\brazo_izquierdo_visible.png",
+      "sha256": "d92d9c17af4b743ba292fdb337e71c7093526385ee4d45e2f96dc57caa928cce",
+      "bytes": 4098
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-09\\cuerpo.png",
+      "sha256": "702eda2d5a2bda8312ed1f4244c906c3350bd3871fdca1f8cbfeddc94c1f28a9",
+      "bytes": 66644
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-09\\mano_izquierda_visible.png",
+      "sha256": "ddab359fee612d4ae722174cca921e39dcce0e8816132ad6a264cd5fd6acfdb5",
+      "bytes": 2765
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-09\\pincel_visible.png",
+      "sha256": "a7cad23680ea3e21acab503fd2a12c4033d5d29569075796f223cf564d3eb581",
+      "bytes": 6171
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-09\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-10\\brazo_izquierdo_visible.png",
+      "sha256": "f82178c65ceccc23db2defc19cabed642e9a9dd58766eb37f68a0cf03470ddba",
+      "bytes": 4132
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-10\\cuerpo.png",
+      "sha256": "7cf0072d2ab0a0ccf04774441f52538381815106f1c8204a56fdb56b69078f48",
+      "bytes": 67787
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-10\\mano_izquierda_visible.png",
+      "sha256": "620712d3ce489d24732dfd3d80fe37f98b8b2c9c5968f244afa6d27171880adc",
+      "bytes": 2750
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-10\\pincel_visible.png",
+      "sha256": "c80ed29f8605f6dde8b6972e77cbe547466eece1264aaeb6b9b8e2a8e46a74ea",
+      "bytes": 6189
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-10\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-11\\brazo_izquierdo_visible.png",
+      "sha256": "e49b90df75d6ae604e5b19cfc29b1b241ef8bf3e1b6208542cb00f8df7bd0e28",
+      "bytes": 4071
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-11\\cuerpo.png",
+      "sha256": "4e7cf957445880dc5eaeb8f704bf4f9bfc02297a1a7782662ba9d6c77133fe81",
+      "bytes": 66169
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-11\\mano_izquierda_visible.png",
+      "sha256": "bf5317472f42b05f11a38e74a8931c54d6f53b74b25e8836b5e37ec4b6a593b3",
+      "bytes": 2717
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-11\\pincel_visible.png",
+      "sha256": "72300b3fd467a2b82cd705b5d69a4c947a3d6c32885d19bf96bab38e2f921ff1",
+      "bytes": 6222
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-11\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-12\\brazo_izquierdo_visible.png",
+      "sha256": "200d5012f607ef0030c43560831053fa1bf6cd6488d29d32d4015cd64f7cf918",
+      "bytes": 3855
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-12\\cuerpo.png",
+      "sha256": "a7b8b3acde07e36b1ddc35b877141a18c99abc9abbb6818546ace90cc985c7df",
+      "bytes": 66783
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-12\\mano_izquierda_visible.png",
+      "sha256": "afe7fa1939829f0995eeece262d9a338a25c6f8c65626da6b39bf2765634f0b3",
+      "bytes": 2758
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-12\\pincel_visible.png",
+      "sha256": "f520e09a5f22a2f57b6b11a9a1f3d793e403e3819a08f8dad5d2bfb73d3835f1",
+      "bytes": 6231
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk_left\\frame-12\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-01\\brazo_izquierdo_visible.png",
+      "sha256": "ad14c2d28d6a5140a4866d4090cf2c60f7743a6f0d6853e531c1a9c9a5bf6973",
+      "bytes": 3483
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-01\\cuerpo.png",
+      "sha256": "36b4f8879758a5b330fb70d33c5cb481a1a260631752c367da49088644547a63",
+      "bytes": 61373
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-01\\mano_izquierda_visible.png",
+      "sha256": "49be57fe02c62909326b3c5fb7ad55d9ec12c0e28b1fec336b5529027b853d6c",
+      "bytes": 2806
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-01\\pincel_visible.png",
+      "sha256": "e69be6d647fc8fe39d22edf960f9b922d8186b53d1111fbcae4902af2c9593ca",
+      "bytes": 6594
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-01\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-02\\brazo_izquierdo_visible.png",
+      "sha256": "099690b8dfdec7f08ae8ad9c6ed44dbb50d03c764e16a7baad4709e5d8a33807",
+      "bytes": 3495
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-02\\cuerpo.png",
+      "sha256": "fa91ca8d2b32a693e399c4b08cccca46e9a30cacc568febfdf3a79a00b564217",
+      "bytes": 59062
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-02\\mano_izquierda_visible.png",
+      "sha256": "1988a9bcdd1c4fdeb88cf6cfc1d90676f6e558195776193e91bf2056dc3073b0",
+      "bytes": 2765
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-02\\pincel_visible.png",
+      "sha256": "e3bb2dbe1f9326ffe86b7429b8edf098b6f0d626ac90382882133ad3a5cc1e7e",
+      "bytes": 6585
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-02\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-03\\brazo_izquierdo_visible.png",
+      "sha256": "e1e8dbc527447faac62d466b1cda884fce765e7e6222dd7b162446fbdfaddb75",
+      "bytes": 3492
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-03\\cuerpo.png",
+      "sha256": "53b08f84d789030e499a1b5ae925eb3b984fd3b0a3b611594f1c0977a54311f3",
+      "bytes": 57978
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-03\\mano_izquierda_visible.png",
+      "sha256": "fd95ea42c7cf8a1c8837e9ef9828157632c63a4feab19d1d8c2337aba17a991d",
+      "bytes": 2794
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-03\\pincel_visible.png",
+      "sha256": "1f1a141519c7355dc363267c21a73bb71398c90366d171b1d91ac68d311e0332",
+      "bytes": 6535
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-03\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-04\\brazo_izquierdo_visible.png",
+      "sha256": "8d79736bca79f7528823940dd936f7a7b5f072e02c3ad4703c0411816d37135e",
+      "bytes": 3760
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-04\\cuerpo.png",
+      "sha256": "d0f268a0abc33c9dedfaba3bf49bb84b1adca75a9537d880d349789a7396293d",
+      "bytes": 58480
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-04\\mano_izquierda_visible.png",
+      "sha256": "1fc314b28bd3029fd37d5b11d6b530e1fce01f35e782a54c8476172808c8a189",
+      "bytes": 2764
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-04\\pincel_visible.png",
+      "sha256": "f84d3d3a5b548760653ce78dddde23fb00a23fc44d1b445eb3f2b7ac89b8bbd3",
+      "bytes": 6399
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-04\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-05\\brazo_izquierdo_visible.png",
+      "sha256": "b11358923250528195edef953af017ed248b98b1fec5143bfe6c2ef4138fc52f",
+      "bytes": 3429
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-05\\cuerpo.png",
+      "sha256": "1f0627159d3667e1328b2e8bb4fcc055e283cee4bf021e27d5e812c32e23f532",
+      "bytes": 58665
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-05\\mano_izquierda_visible.png",
+      "sha256": "0d9d7726ef4ea05589f53f7c3c84951501fec61ab5b0e6548bebe3418d57df3f",
+      "bytes": 2816
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-05\\pincel_visible.png",
+      "sha256": "01d18ccf04483f7b712df6e49d4b02aba0eb9115f92b96c5e5b38638802eaee4",
+      "bytes": 6619
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-05\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-06\\brazo_izquierdo_visible.png",
+      "sha256": "bc15c32b4693c44be6c8b8d2893bbbcbceb90fa5461acd62889fbcd1acab3758",
+      "bytes": 3557
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-06\\cuerpo.png",
+      "sha256": "5ccd8210ee4deba5fe5ad3aeca8b0355ab4a2d40fe3cd8ba807bd083bfe847a1",
+      "bytes": 58219
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-06\\mano_izquierda_visible.png",
+      "sha256": "459bc5d9074ae62af4e405c548bb0045eaf4cacee9ba251bcf7e0b7b0e0abe52",
+      "bytes": 2728
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-06\\pincel_visible.png",
+      "sha256": "7afbbe3e0c38915569f125288d65cd08b87b794e3901a2cbe9979d708d96560d",
+      "bytes": 6616
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-06\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-07\\brazo_izquierdo_visible.png",
+      "sha256": "4a4ed9bf27061a06ee1f27028cb6e2b6023df6bd0d55eec12fdf1cb3edde5071",
+      "bytes": 3508
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-07\\cuerpo.png",
+      "sha256": "c351afcce6baff5a37b6d942e67dbcfb9478b2e1911df027856a0a6cdd7c162d",
+      "bytes": 58729
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-07\\mano_izquierda_visible.png",
+      "sha256": "52470b74df9b182f2ddfcf525b07fd3bbc1d9858346512b1cefa368f396b167a",
+      "bytes": 2770
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-07\\pincel_visible.png",
+      "sha256": "9830ac1374f33ec315406459088eb9a712586b7f0d813894f29077faa204ca2d",
+      "bytes": 6541
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-07\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-08\\brazo_izquierdo_visible.png",
+      "sha256": "773956df504ff63f45158200ea1ec904211ca2049dd80713d5a2f2a8fc4a58fc",
+      "bytes": 3674
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-08\\cuerpo.png",
+      "sha256": "2cfa6fc02414de6b06ced114af756d4c1b09f5ffd4a4c93a71a8f3cd7079841e",
+      "bytes": 59312
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-08\\mano_izquierda_visible.png",
+      "sha256": "4d278659987be0773f8886bb4d2eea99ac1a34db2d3d9737c3c5e1e4da39ad84",
+      "bytes": 2709
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-08\\pincel_visible.png",
+      "sha256": "5026e269ce175e6dbf705f6b3443ec37e6892dbe4e2410992d68a4c3113f2fce",
+      "bytes": 6542
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-08\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-09\\brazo_izquierdo_visible.png",
+      "sha256": "80e96a1217b3a7e93aa66d2403301f91c4338a9ff56ae973068a194c489b0eb9",
+      "bytes": 3705
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-09\\cuerpo.png",
+      "sha256": "5a4f6ad9037bc90a84dd9bc0f5bce491cd5a34f2390a4dc97ad893c9855fcd75",
+      "bytes": 59282
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-09\\mano_izquierda_visible.png",
+      "sha256": "0c660697325bd434c8c638e19115b8643ec366a0cbbf6caaa9b213e31dad0bbe",
+      "bytes": 2750
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-09\\pincel_visible.png",
+      "sha256": "ee88f14f000448a6c0715deff57ccde6beef8dcd2344f7e2fb3ba792dbd00ba8",
+      "bytes": 6707
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-09\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-10\\brazo_izquierdo_visible.png",
+      "sha256": "34a7dc5af3048016207202ae8d11bb802b2537a5a2adea0faa0f2b33ce3ed3db",
+      "bytes": 3463
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-10\\cuerpo.png",
+      "sha256": "8f7010c0ffe2653c3e57b22bed3d34c535bf725f25c2275ddbb0f76b71be9f80",
+      "bytes": 59680
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-10\\mano_izquierda_visible.png",
+      "sha256": "d3ac2ff3493dc42f8e2c40d8cc2f5c07adac81e0f1f2e7435e682eade53853c9",
+      "bytes": 2726
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-10\\pincel_visible.png",
+      "sha256": "3568f0e23fbe02d3783d7b0e13c9d5e50134d2c284b278f3b24d86fdcb98b136",
+      "bytes": 6668
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-10\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-11\\brazo_izquierdo_visible.png",
+      "sha256": "db5b7f1307f56ede0446aa515a22a2391375d230aad2333bbe268318113cbb08",
+      "bytes": 3661
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-11\\cuerpo.png",
+      "sha256": "3a2ed7b09ede4a56ecaf09214b41638d6f177784b0074799ac55986b5d474157",
+      "bytes": 58769
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-11\\mano_izquierda_visible.png",
+      "sha256": "b69b2dad4bb8c238fe9c64b5a44eee14316ea6f09f0a6070d80654f537541426",
+      "bytes": 2709
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-11\\pincel_visible.png",
+      "sha256": "ba4155d03ca9ba3806def5f73a47e229335175c8054ef08cdb7911310cb6b096",
+      "bytes": 6585
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-11\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-12\\brazo_izquierdo_visible.png",
+      "sha256": "e75f11b0def6479d1f3e52cd810c533ee9edc5b7ac89bd2b3acbda994f35ef2f",
+      "bytes": 3614
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-12\\cuerpo.png",
+      "sha256": "0f3270d31a94ec46b88bdb64fae675e6b6770ac2903319ff8a6f781424c4bb20",
+      "bytes": 59539
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-12\\mano_izquierda_visible.png",
+      "sha256": "510ac3aec277a9d4d82943f8be8ae0051f132bf2150067c3044a502c4ab7d489",
+      "bytes": 2685
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-12\\pincel_visible.png",
+      "sha256": "e9d227d80f96b6b8a59cebee973cad96578528fef15fb7c64f7ac25beb0689be",
+      "bytes": 6532
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\walk\\frame-12\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-01\\brazo_izquierdo_visible.png",
+      "sha256": "38ace99bc6e7f3bb081d0d49c9f07b0161b6c447e73b3e027dceefcbfe8d7cc9",
+      "bytes": 3218
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-01\\cuerpo.png",
+      "sha256": "8210f3864e1bab94cbf2022a09a6e52370303bd8ea75456f318fe1032d5e09dd",
+      "bytes": 56092
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-01\\mano_izquierda_visible.png",
+      "sha256": "9235c6e8b3ecc5fb0e8ffafe1b6744f5dcc5557b0720789ae7c3d5e46f8c4a54",
+      "bytes": 2583
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-01\\pincel_visible.png",
+      "sha256": "d9da5b3ed790666a2b3ee89a06a679904ad1e6440101cde7f71cc1be8b2e76a5",
+      "bytes": 6875
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-01\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-02\\brazo_izquierdo_visible.png",
+      "sha256": "fbd259b9f0c487bb2080da5143907a7728ae7dd9b3e8ee52afa7f1cbae45f309",
+      "bytes": 3139
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-02\\cuerpo.png",
+      "sha256": "b4f9cc30617a4365037c0a00449f6ddb57fd10b9553a4283e0fd4ef11554af44",
+      "bytes": 56705
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-02\\mano_izquierda_visible.png",
+      "sha256": "2b3637eced190b69d1831c7dd8034ba802eba6a0f252db0956eb212806387c81",
+      "bytes": 2628
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-02\\pincel_visible.png",
+      "sha256": "f314f732fa9ae6aa2c455aade827eef45716f0eeb7e90f4dda7cff75b48ee3b6",
+      "bytes": 7138
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-02\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-03\\brazo_izquierdo_visible.png",
+      "sha256": "94c4089b27d76330d741ee2d75609ee5af386dab504872e71f9e980125f672a9",
+      "bytes": 3073
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-03\\cuerpo.png",
+      "sha256": "719512a987da0bc6d1507121fe4c842d03ce3aa7fd64d6ff4b2fc3904ed4cb06",
+      "bytes": 56985
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-03\\mano_izquierda_visible.png",
+      "sha256": "b06ec8776dbc52c03cc864765231bf0c1e422bdcfaf33847f406c8e391899df5",
+      "bytes": 2671
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-03\\pincel_visible.png",
+      "sha256": "0567e4659a43cc72b8e139c84fd30efc780eb34ec9b65104a6bd5e9a97b89749",
+      "bytes": 6962
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-03\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-04\\brazo_izquierdo_visible.png",
+      "sha256": "629ac33887789a9f28b28df6bca0fbc10ce43b5f8e484b7f57d8daa59788e396",
+      "bytes": 3144
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-04\\cuerpo.png",
+      "sha256": "d99dbc81455f5817f6cd3b7d87afbcd0afca701ad2cc88ef355c0fa9d620fbe5",
+      "bytes": 57377
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-04\\mano_izquierda_visible.png",
+      "sha256": "2005eccd179563f1f6a88800a5048f102a2c40c744735fd0a6ea468682fb41f0",
+      "bytes": 2702
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-04\\pincel_visible.png",
+      "sha256": "8ce604ce79a9263338d8d1ce5ebb795f16436e4bbdc70f22c22c8f00ba3c21bd",
+      "bytes": 6980
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-04\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-05\\brazo_izquierdo_visible.png",
+      "sha256": "0ce2b5b819e249343766e03587cb5754ac31b5c3b34e674e3d61bd6e3c43e9a5",
+      "bytes": 3029
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-05\\cuerpo.png",
+      "sha256": "1ff3a5ed18d02f09749dbda2b17d0ab0ea25d3585406f719ad752628d84d5af2",
+      "bytes": 57557
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-05\\mano_izquierda_visible.png",
+      "sha256": "684c575cdb56bd18c36015b4657c3b24ede6c5e84ccdbf39e8bb1dbf3892a896",
+      "bytes": 2655
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-05\\pincel_visible.png",
+      "sha256": "0b8d7989fcbeaf167697295027dd748bd7444c61ac97ac4efe79b32a2f247804",
+      "bytes": 7035
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-05\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-06\\brazo_izquierdo_visible.png",
+      "sha256": "e965d6ec8017c00b9bff33f89c290f8bcc214c7993cec35708a933ecce6a7b4e",
+      "bytes": 3109
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-06\\cuerpo.png",
+      "sha256": "2da18329af62af1362e4d759f36473da9dac82c8de731f5349014ba2e066c0a3",
+      "bytes": 56831
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-06\\mano_izquierda_visible.png",
+      "sha256": "6e47c365ecaaa8a0facc653886bd56b429b5ae0b632c8eaa527b3534e20eaf2d",
+      "bytes": 2611
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-06\\pincel_visible.png",
+      "sha256": "599f41df3f3a66a8290235b5ba7038eb0e74643a0fb68326dbdda97317d82275",
+      "bytes": 7077
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-06\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-07\\brazo_izquierdo_visible.png",
+      "sha256": "bb9b32df6ac81aa7edc6c7d133b2e39458ae8761bb695b8b20b09538ee1fc8c5",
+      "bytes": 3374
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-07\\cuerpo.png",
+      "sha256": "f9a447c7bbe0b4a003a9e0bc0825800880c2c8892a0550159d1b562167c66971",
+      "bytes": 56854
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-07\\mano_izquierda_visible.png",
+      "sha256": "177a93ada9a75b3082dc24d674527b3540a6f5fbfd3e811d5ca63fc5393fa6ac",
+      "bytes": 2754
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-07\\pincel_visible.png",
+      "sha256": "04ab95d68c63fb02e9b49363392dfc537e8ec86c01e59dcf49d632901f20c16c",
+      "bytes": 6996
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-07\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-08\\brazo_izquierdo_visible.png",
+      "sha256": "ade3e2c6f278c0fe4b317ffbfe4138a91c8f987943c27335b72d5f4c216c40b0",
+      "bytes": 3344
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-08\\cuerpo.png",
+      "sha256": "e2b29986f80c17640fed785dc82d9e4476d239006d5fb6c6b8ae71c07530cff6",
+      "bytes": 55585
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-08\\mano_izquierda_visible.png",
+      "sha256": "2ef71156545585c2ee392db75b43c00b4223d47cf74d26e79190b3bdf6ee5e99",
+      "bytes": 2638
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-08\\pincel_visible.png",
+      "sha256": "e1a77dbda9e821819cfcb899d6ca1311ad7155a8839f35a0bbf446fc0a379999",
+      "bytes": 6914
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-08\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-09\\brazo_izquierdo_visible.png",
+      "sha256": "1b601b62f03bb1e904e8995aa282e9bec25b1ac4f07745cef6d206b85db85a4a",
+      "bytes": 3261
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-09\\cuerpo.png",
+      "sha256": "462d6aa1f4b9b766ef3a2ded237bb02d1fcca2581c5b0b17dfe4f60b1908bf8a",
+      "bytes": 55890
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-09\\mano_izquierda_visible.png",
+      "sha256": "fe8f8dc8537dedb11e61b4ef63507417c0576d87f0b8c91b38ccf1fa9c62e806",
+      "bytes": 2735
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-09\\pincel_visible.png",
+      "sha256": "b53e75afb3567af0e110040dbaf14f5bad57693475dbf9bfd449d7ee707fb182",
+      "bytes": 7111
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-09\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-10\\brazo_izquierdo_visible.png",
+      "sha256": "89b3ef7bd651546929b7fda7104755b08f5b522e9d134608d4d8ebd1cffe5178",
+      "bytes": 3191
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-10\\cuerpo.png",
+      "sha256": "ec78e408eb1bc738988bc133eb9b6f822699fa5fdd24781549f4467646a0bd90",
+      "bytes": 56586
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-10\\mano_izquierda_visible.png",
+      "sha256": "acd1c3800b33d86583a5148bed51de3cb28a8f7b672d430640cb280379f4b99d",
+      "bytes": 2658
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-10\\pincel_visible.png",
+      "sha256": "d9af6d5767b7d116eb6d6ffe68f3959782bfa0e786847d109c62081f928393a8",
+      "bytes": 6873
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-10\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-11\\brazo_izquierdo_visible.png",
+      "sha256": "9b55c7a3e2563311e8b61416eb87883821cefa5bbe2685f48f3ad0fe0319c1e2",
+      "bytes": 3599
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-11\\cuerpo.png",
+      "sha256": "72a801f1122b1641947bcb3dfc7705f54ec13b3ae491e4846d4fbfd15f4e166a",
+      "bytes": 54750
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-11\\mano_izquierda_visible.png",
+      "sha256": "93e66b9142e29691948e80071e21cf60293b817d0930c3537677105e6cb030b2",
+      "bytes": 2653
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-11\\pincel_visible.png",
+      "sha256": "f3aade6d27255be2472c7b600e80e28c62d9292c6ddc2f1da104ae012ee42582",
+      "bytes": 7035
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-11\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-12\\brazo_izquierdo_visible.png",
+      "sha256": "6a3482269b932fb41fabd884a6a72f4941402339eb5119c5a34fd0b70498cfe0",
+      "bytes": 3590
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-12\\cuerpo.png",
+      "sha256": "a5808f760f56f813ae9272b094c12967be57ff489e718dd5d50c4e228325390a",
+      "bytes": 53092
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-12\\mano_izquierda_visible.png",
+      "sha256": "a39b5d7f44381bb9ab184d3e34b6206cec14e666b227526afb0551f6f659df79",
+      "bytes": 2530
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-12\\pincel_visible.png",
+      "sha256": "c288af644a1a5af32c696c7325bb62d15b4ca5185820fd74e1881dbaaf58972e",
+      "bytes": 6985
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-12\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-13\\brazo_izquierdo_visible.png",
+      "sha256": "85f3b0b73292201a3489e77d2f2b9163ad9a0398fdd4f1afbd50e156ccd4d16f",
+      "bytes": 3468
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-13\\cuerpo.png",
+      "sha256": "248417123558d9c42ea80f37d0431262567f06a10a6c531671095e98c675ae02",
+      "bytes": 52749
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-13\\mano_izquierda_visible.png",
+      "sha256": "fa27ab6abb62534d9914afaa15c0e05ae28835bc537e6727845aa713674a4a8c",
+      "bytes": 2703
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-13\\pincel_visible.png",
+      "sha256": "f838ffe1d697681217d9bb9dd10c17e4b6f827112bc79cf40803949010a9a64d",
+      "bytes": 7107
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-13\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-14\\brazo_izquierdo_visible.png",
+      "sha256": "dd840af874769c7c0c54e2a104a863a096562c0e9a5f270e52d06177bdae1fa7",
+      "bytes": 3550
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-14\\cuerpo.png",
+      "sha256": "6a74c86a937e78ce8ad7c04ef5752c84689a6dce73ed093677b28813d45c827c",
+      "bytes": 54280
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-14\\mano_izquierda_visible.png",
+      "sha256": "9e73c3d03c82addebdbe298071bb99a5d9edf41ef0bcd89223b18fa656da52c2",
+      "bytes": 2667
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-14\\pincel_visible.png",
+      "sha256": "6a863b76d83b8faeccfb197444dc516d67d163e8fe08c87213ae099c43fcc914",
+      "bytes": 7013
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-14\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-15\\brazo_izquierdo_visible.png",
+      "sha256": "edb4ca4dc3b35df69eaf89d6f0e3f4f57c79a8f3163e69896a0357607006e862",
+      "bytes": 3573
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-15\\cuerpo.png",
+      "sha256": "7e19008b364c0e7cbf7aad1a2db7e5d883e5bd3dd3e75c5982f5ef21116aca0e",
+      "bytes": 54477
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-15\\mano_izquierda_visible.png",
+      "sha256": "1b67584d8d9ea2820526c7b3186b4f3eeecee02207df8d22d064fc43430ec4ee",
+      "bytes": 2571
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-15\\pincel_visible.png",
+      "sha256": "82f67a65ec0f108a12797ddf08ec3567e11a5886ffd6381eb3564b1d6243eaf4",
+      "bytes": 6935
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-15\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-16\\brazo_izquierdo_visible.png",
+      "sha256": "ea10dc80a7238dcd909967549389e4dc88e335708078151235a1de9a21ea063d",
+      "bytes": 3516
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-16\\cuerpo.png",
+      "sha256": "1dfa5acc26bb3e91089ccdb447f27b92cd4ae1a459d96efd5121beb6a9c82966",
+      "bytes": 54388
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-16\\mano_izquierda_visible.png",
+      "sha256": "408b37d6ab3faa9bb2abc11107fb5dc821aa27d46b6abb0e32ab855bfc6c3bdc",
+      "bytes": 2616
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-16\\pincel_visible.png",
+      "sha256": "6302275e0f4294af049ebb8fadc314d7dc7b54df02cb48f8fb49ecbebac24b67",
+      "bytes": 6833
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle_left\\frame-16\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-01\\brazo_izquierdo_visible.png",
+      "sha256": "328765bd4bd9ec8fdf7c03a32f8fac23f8f561a39ea8674734d3bd7eb2fbbcaf",
+      "bytes": 2423
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-01\\cuerpo.png",
+      "sha256": "f9ab7d23851e62149cf2ad25c65ab8899f33302a5abfd9bf54046144625fb95f",
+      "bytes": 63407
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-01\\mano_izquierda_visible.png",
+      "sha256": "fcf7e5e689bddfb545d56fcbf2ea6bbd21cc2915c82d1e5894051c2022187904",
+      "bytes": 2723
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-01\\pincel_visible.png",
+      "sha256": "8b37c3f0d3cc806954de1d43c7666ce94d8559bbcff3a67b98200860406c84a3",
+      "bytes": 6288
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-01\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-02\\brazo_izquierdo_visible.png",
+      "sha256": "ccf8c11214c5e3f660d82d86c1fbcf72e7917be50cae05c4a80c784ab798910b",
+      "bytes": 2427
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-02\\cuerpo.png",
+      "sha256": "d38ded3af3fdd5d92dad548aea1a1a8daaaa30354262d00583048531f3366665",
+      "bytes": 61802
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-02\\mano_izquierda_visible.png",
+      "sha256": "df7843046b47c563689c34f3cde404f5514c7cce8da2bc9dc42a9ba7731983ed",
+      "bytes": 2728
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-02\\pincel_visible.png",
+      "sha256": "0a36bc1dba7bf6bc4c6844032d3b522bd3e897217d3a23ee33d6f233ec5c7c12",
+      "bytes": 6320
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-02\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-03\\brazo_izquierdo_visible.png",
+      "sha256": "449b12d4903bb245605dfce7369fed24adbe1d36681a5b61b7d8a63fb63abee1",
+      "bytes": 2451
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-03\\cuerpo.png",
+      "sha256": "122987a0812ecc05c0246e39b6b7402a345290d674fe8a120af825079f1d0c90",
+      "bytes": 63521
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-03\\mano_izquierda_visible.png",
+      "sha256": "b5322238a857fdc6a1aba6082a3035547e39e9c475944154c2249176f0543c52",
+      "bytes": 2845
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-03\\pincel_visible.png",
+      "sha256": "68525525ba0b5d72f4c420c00ad18cecde344723ad9bd65563876b8e3289d47f",
+      "bytes": 6318
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-03\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-04\\brazo_izquierdo_visible.png",
+      "sha256": "1f52d4968bf5ff08d79b05703dcfda043266a56b1c9b8a6fbebe003fda14e732",
+      "bytes": 2556
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-04\\cuerpo.png",
+      "sha256": "5a07b0b19a5158c81f7a7155b6cce6d6756002a39fb93c96b3c9e87bc123e18d",
+      "bytes": 63251
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-04\\mano_izquierda_visible.png",
+      "sha256": "1fec4ebd4722cec5d6019e940064e1ab5fbbba9f29b3d5d775c4405fa0bde042",
+      "bytes": 2759
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-04\\pincel_visible.png",
+      "sha256": "b0c9ec259fa5aecd96dd8c5352a71bb22ffec63aaf5c5d0c98818edb8ff04b47",
+      "bytes": 6217
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-04\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-05\\brazo_izquierdo_visible.png",
+      "sha256": "0144113c8fd2efc5fc694828707f291d9c94e06c8d48bba0882322050af1c0d8",
+      "bytes": 2470
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-05\\cuerpo.png",
+      "sha256": "72193bd37a452a39659e8b2ed7512129caee03f5f262ecba7995c4a9d9016d03",
+      "bytes": 63322
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-05\\mano_izquierda_visible.png",
+      "sha256": "0759cff051ec3eaaf0aeb483c8383a185dc13084a35d468c5289ec629dc9da23",
+      "bytes": 2852
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-05\\pincel_visible.png",
+      "sha256": "7e84facba301eecdd3309ee4327fe68438c53a45c74907c22ad78d5c3a128c2d",
+      "bytes": 6182
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-05\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-06\\brazo_izquierdo_visible.png",
+      "sha256": "f91357244d5ee00016740f910b4eb144d28de57ece95700aa1f106ec335d44a7",
+      "bytes": 2425
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-06\\cuerpo.png",
+      "sha256": "5b589e957ade6f18b09654c3ba72975becb965948d42bd049f9fd760561c4bc0",
+      "bytes": 62965
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-06\\mano_izquierda_visible.png",
+      "sha256": "a1d3f4700e23000cd20e86c0bfcfc700cc68f07edb78e42bc02a70d7258efd3b",
+      "bytes": 2704
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-06\\pincel_visible.png",
+      "sha256": "346f2ee9d683f75bf03169ab771477732aee04c086d3566a17bda923983b77e0",
+      "bytes": 6062
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-06\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-07\\brazo_izquierdo_visible.png",
+      "sha256": "46372699aad5d71735e6467cb7725859f20d288b89f7c4081dfed9376ea1b947",
+      "bytes": 2518
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-07\\cuerpo.png",
+      "sha256": "7edff6049101021b380abe49f1b8387f935a6bfd74aea0c58050ea87e06be20e",
+      "bytes": 62038
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-07\\mano_izquierda_visible.png",
+      "sha256": "81e4bc27bb9d1db2c733dd93517d31442bd4adf38255788bc0cdbec3fe0e9457",
+      "bytes": 2771
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-07\\pincel_visible.png",
+      "sha256": "2729657e963f94a8e931422d67f9cc6e0cd06d6ccc882630ba236513b97d4d64",
+      "bytes": 6243
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-07\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-08\\brazo_izquierdo_visible.png",
+      "sha256": "3dae683f3d8096187eafe74558f22d12352317f93319b3ec509fc48618741972",
+      "bytes": 2530
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-08\\cuerpo.png",
+      "sha256": "d7a763e8590f631fe9d401a33b2127a83319c6e5a0b914f20d6b70c9406c4b43",
+      "bytes": 60087
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-08\\mano_izquierda_visible.png",
+      "sha256": "a14c6110a6be01ffa0428b8264302d89b0ed3beb4d7997987b427982f8747e3b",
+      "bytes": 2667
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-08\\pincel_visible.png",
+      "sha256": "37929d4b2f64642d173f7ba0a4a2ad7575e5d874d1facf8043976cf0b35deed9",
+      "bytes": 6111
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-08\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-09\\brazo_izquierdo_visible.png",
+      "sha256": "5b5cacd0258eb3cb21732c0493bb9f80bdd12b07477c3aa9423a4978b5eabfda",
+      "bytes": 2470
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-09\\cuerpo.png",
+      "sha256": "17b22cb263e48e3c690a357e00141ebf87522b486fa6c936d2d75e55f9c0d3e8",
+      "bytes": 61770
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-09\\mano_izquierda_visible.png",
+      "sha256": "b9bc1de446fda11dbc4041da2541469e9356a9e34f8351d58759e21c52b21397",
+      "bytes": 2793
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-09\\pincel_visible.png",
+      "sha256": "b5f921769d477fc4f799a97d38a4859723a3835c3a8f6961575c5692b7e72b59",
+      "bytes": 6197
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-09\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-10\\brazo_izquierdo_visible.png",
+      "sha256": "48ab1af003e7a49386d7c28aee9de7b63f14c909e89db686c2d6fc6db82a8934",
+      "bytes": 2404
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-10\\cuerpo.png",
+      "sha256": "6365790b18ff859b8ab5348633364a1360d19f887f13bf534a344136be352a71",
+      "bytes": 63188
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-10\\mano_izquierda_visible.png",
+      "sha256": "97c13dc5de5a3c39d46930fa6224a3b2b83b7a8ff56d7e62b406bd448ccfc487",
+      "bytes": 2717
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-10\\pincel_visible.png",
+      "sha256": "aed7a60a93115d0ef58b5f00fd2d80a97477c7ad71ceefe81c9ccd5dfcee3058",
+      "bytes": 6153
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-10\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-11\\brazo_izquierdo_visible.png",
+      "sha256": "3df7a19987592bc62f33cfb50e28b8d056dd225e20df2b2c5f9333a6b2447bec",
+      "bytes": 2396
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-11\\cuerpo.png",
+      "sha256": "ad7c7545f68893abf123f029ce3b823915549b42d09773ba965a814fcb8f2e66",
+      "bytes": 64049
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-11\\mano_izquierda_visible.png",
+      "sha256": "c12a5b8bf43ee8ce0e7f086dfe453367f3f037e481123bad239fb41041fc501f",
+      "bytes": 2718
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-11\\pincel_visible.png",
+      "sha256": "513fdb020adfc314ae664642e43331bd12b37508cc8c06b5620ba43365bb7472",
+      "bytes": 6228
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-11\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-12\\brazo_izquierdo_visible.png",
+      "sha256": "4d07bb23141b2c19200b1287975810579f30f8e3d7a4e0089540017a9e96fb14",
+      "bytes": 2381
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-12\\cuerpo.png",
+      "sha256": "08e370836e5fe8babb6330bf68db8e4bcde5e76dedc76d281cf53721af878ad7",
+      "bytes": 62230
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-12\\mano_izquierda_visible.png",
+      "sha256": "e27207b3baa0afc15dca47ee36ef39cadc0239808d9a865db4e73dca28452f66",
+      "bytes": 2734
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-12\\pincel_visible.png",
+      "sha256": "ec52c3d73bc545aaeb3bf6491195bd9060edb33941d98956d7711c19b63b272a",
+      "bytes": 6242
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-12\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-13\\brazo_izquierdo_visible.png",
+      "sha256": "abb5d2cc78d7a962f5e2d6a2d440cba600b360424d33b4d9f62e9cbe7a4158a6",
+      "bytes": 2378
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-13\\cuerpo.png",
+      "sha256": "7bd24a79d1f6bcb05be3d5b6bda51d4ff4c6916380287589098ba882077c2e67",
+      "bytes": 63044
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-13\\mano_izquierda_visible.png",
+      "sha256": "300ae681d6d50892f34dd963b3b942fcec89320832692ede455c8ad2f287110a",
+      "bytes": 2707
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-13\\pincel_visible.png",
+      "sha256": "d765459367a5aa84ba611f17dec205b2ffb118a6ee9bad0af4874baf8b39cbae",
+      "bytes": 6355
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-13\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-14\\brazo_izquierdo_visible.png",
+      "sha256": "05d7a2165aea068640902a55d215b6d98ed3bd4d7e98bc8ca0dcc45c695168c6",
+      "bytes": 2343
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-14\\cuerpo.png",
+      "sha256": "b868b66ceb4a00e4102a942b193e03ab38a099e0b0429f7f95933db46fe6c17d",
+      "bytes": 61574
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-14\\mano_izquierda_visible.png",
+      "sha256": "cf814b959735718b2045218c8e3bb6f056878332d54bec9a4af6fa00928b5289",
+      "bytes": 2746
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-14\\pincel_visible.png",
+      "sha256": "aef005adc61ee1f614740a8082adbde6a1e0b3f77e09d01b85478ce29369c275",
+      "bytes": 6317
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-14\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-15\\brazo_izquierdo_visible.png",
+      "sha256": "d9396bd8e571c733399a150a17a26024267e22328b2f44a819c5c12fb41238b0",
+      "bytes": 2437
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-15\\cuerpo.png",
+      "sha256": "e850ef930e1dac36fcdfb19e6793f76bfe9ae08a48586f6368ecb8e5e60d3d26",
+      "bytes": 62018
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-15\\mano_izquierda_visible.png",
+      "sha256": "5894117661b7e893baa642587cb17554c4e76671954ad47a016d60122ee1c735",
+      "bytes": 2604
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-15\\pincel_visible.png",
+      "sha256": "a03027fef5d790a9cc947a4461f0c4863d82b535db45fcea8e3b84c57bce01b1",
+      "bytes": 6258
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-15\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-16\\brazo_izquierdo_visible.png",
+      "sha256": "ee674754a154dd7047b100f3d69e089705dff58113fc5ff87697aac938fa4386",
+      "bytes": 2452
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-16\\cuerpo.png",
+      "sha256": "ed377c02d49af0408b1e225083228d230a628c8f02440a49f9602050ba4478d3",
+      "bytes": 61431
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-16\\mano_izquierda_visible.png",
+      "sha256": "cba1847d6b760764c2c80d50c4e89f1cdd829ee38777a447f45081eddf0a652e",
+      "bytes": 2677
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-16\\pincel_visible.png",
+      "sha256": "6565dbde74956f4fb80f64433db6cf9577b19d9398d1dbcc8bebb39476e92280",
+      "bytes": 6299
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\idle\\frame-16\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-01\\brazo_izquierdo_visible.png",
+      "sha256": "a7ed46aff463ca647605441315fcd16390bd78a30e16afe927eaca13f0a573f5",
+      "bytes": 3214
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-01\\cuerpo.png",
+      "sha256": "5501d7603cf68f3f9c385f845767b13e5064727395cab82fd1299aa16fec9163",
+      "bytes": 59604
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-01\\mano_izquierda_visible.png",
+      "sha256": "53eca070e8ca2014b9ec9a01de439a53811f3139b9b5b0ac1c65b4268462dd5f",
+      "bytes": 2758
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-01\\pincel_visible.png",
+      "sha256": "62596e0af0f19b814c9dfd0a4ac0d1df18837a9b49ed0ac51e4e052d81c13494",
+      "bytes": 5763
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-01\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-02\\brazo_izquierdo_visible.png",
+      "sha256": "6a156c8a9d6a03cd5a6be5beef8a9e510e3dfd3f8e007f88499275c5e64e4f42",
+      "bytes": 2616
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-02\\cuerpo.png",
+      "sha256": "43948b6f8c598a9e4fcfbed0e42f9fc6c18e45109a45bc269df1aded3ef27dae",
+      "bytes": 58178
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-02\\mano_izquierda_visible.png",
+      "sha256": "8bdea501ded8b272b22ec16a70b3a5cbd8b26c4f4b0898e72119c8a8786267b5",
+      "bytes": 2720
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-02\\pincel_visible.png",
+      "sha256": "a31e0ec6c12e2b471fffc23b60c4f470a82ce4d166ee411eceeb857c89a8b8ef",
+      "bytes": 5431
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-02\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-03\\brazo_izquierdo_visible.png",
+      "sha256": "2161532b2af15329a8c07606d260c9abfc70efa92041096ad0798694391a246d",
+      "bytes": 2132
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-03\\cuerpo.png",
+      "sha256": "0bab8fd7a2adaaf84aacdeafd66c3edfc71819da3382d9526dc6094efb33073b",
+      "bytes": 58671
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-03\\mano_izquierda_visible.png",
+      "sha256": "c1edb03800bb8a3e786bafccc4873fbf81093d50821d0b6af51658d3ad9461db",
+      "bytes": 2612
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-03\\pincel_visible.png",
+      "sha256": "345bf0ece428b350d9cad401b6b3923e000b983998bfa735cd989f0f58f39ebb",
+      "bytes": 5096
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-03\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-04\\brazo_izquierdo_visible.png",
+      "sha256": "cf99c2ad40c0df08cc4796dfff01df38d86755e78d9b52ac523224d3c0486e11",
+      "bytes": 1899
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-04\\cuerpo.png",
+      "sha256": "f1ecc8834255d69d03a801cfe6a63418c42fc7f4b9b628fdec18ae60c2d0d84d",
+      "bytes": 58254
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-04\\mano_izquierda_visible.png",
+      "sha256": "eea2c0024395720464233267e8836b0c854998c2a51be20f56524cc06849d7b2",
+      "bytes": 2644
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-04\\pincel_visible.png",
+      "sha256": "26ea1c3d54fd6ef1267a2a44605998e29394e597ddf9e41a837d69d3c51fdaf9",
+      "bytes": 4959
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-04\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-05\\brazo_izquierdo_visible.png",
+      "sha256": "33831a18a3835abb5f080d0a763ca9b9543e7430d576cf426ad1222fe45663ab",
+      "bytes": 2003
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-05\\cuerpo.png",
+      "sha256": "f806ced4edc050020d56ea65f6f6b2c60cb45aced956dc575c2d7dcffea9ce1c",
+      "bytes": 57360
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-05\\mano_izquierda_visible.png",
+      "sha256": "7d730000e892837ddf1e3cc7b2834467d8684a1a00661ada60b997bf739184b9",
+      "bytes": 2527
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-05\\pincel_visible.png",
+      "sha256": "536b8d476bf9a0a5d8e131500378d5a8f8748f45ebea738a7a9ece2edabbece6",
+      "bytes": 5044
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-05\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-06\\brazo_izquierdo_visible.png",
+      "sha256": "7a2e1c3472c0bcd7175a7ffd5fcbaf1df92a26f79210aabb523c2ce429255d79",
+      "bytes": 1525
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-06\\cuerpo.png",
+      "sha256": "0d609c8cfb29f3d09ca706bf02b7801ce127a61eb680c6cd17001fa53a31564b",
+      "bytes": 58498
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-06\\mano_izquierda_visible.png",
+      "sha256": "c37a4768aae353f5595f37169d08a607a27787d22e9f4f5e16586ff86f155e43",
+      "bytes": 2851
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-06\\pincel_visible.png",
+      "sha256": "09a86e2f4148ef0bddd32706d102b12837a9b19dc2184fdbd62095a1e795f587",
+      "bytes": 3978
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-06\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-07\\brazo_izquierdo_visible.png",
+      "sha256": "d5a9eff05b7c37a1e29089c3214ad3891c208601334ee8cab4fe811427f2f7b5",
+      "bytes": 2124
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-07\\cuerpo.png",
+      "sha256": "96c280cb7b1dea2891660adaf395f8c5fde717a985841cf7fc44a8bf1bba1e14",
+      "bytes": 58622
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-07\\mano_izquierda_visible.png",
+      "sha256": "cae04ec8fa811f96b19e39260b9fafc4c19d87f3f1b753bee77609e9707f94a3",
+      "bytes": 2485
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-07\\pincel_visible.png",
+      "sha256": "56f1869c9989b61b0e7c261d46b866f2b5a4a4bbf1706c594ffa48d50c9e8ee0",
+      "bytes": 3437
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-07\\tinta.png",
+      "sha256": "f9810a3f3a96deaaf7e59cdaa3e7270210c4826c99dc6eb85583c7bfb5c93aa5",
+      "bytes": 1304
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-08\\brazo_izquierdo_visible.png",
+      "sha256": "5bd206ec3b8a74868803a49f688acbe22cb7bdf5218949e73070ec43c6d38f8e",
+      "bytes": 1624
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-08\\cuerpo.png",
+      "sha256": "defba9b06e63f5520340a8cc9e2c729b3c42bfe19a02f2bf0a44ff1f616cd358",
+      "bytes": 58540
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-08\\mano_izquierda_visible.png",
+      "sha256": "2cf6fa45caa83431ec3ed4505bd03833751974d364846f6f57f6a4b864613ede",
+      "bytes": 2353
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-08\\pincel_visible.png",
+      "sha256": "204109887970a267e2864f2c3d42f8253e684b399a5b465fcd5e1baeea3116dd",
+      "bytes": 3507
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-08\\tinta.png",
+      "sha256": "3ebdf9c2c1b26ae6fac0d7e09b247a74578f2a19391fe2487fbf829c9c25788b",
+      "bytes": 1935
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-09\\brazo_izquierdo_visible.png",
+      "sha256": "b352b56c6ff33ef0dc72b98836449feabb4a1050cfdde773cddfa9f3af5406ec",
+      "bytes": 1595
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-09\\cuerpo.png",
+      "sha256": "dece23bfccb2171e6747a09578f5d1bb9c9302231e419a24b3d903960c494fd6",
+      "bytes": 58190
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-09\\mano_izquierda_visible.png",
+      "sha256": "80966cfb864d69fc1ce557cf658724dd6006fd3aab5bba8f6f5424dcd34222c5",
+      "bytes": 2389
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-09\\pincel_visible.png",
+      "sha256": "2faf422bd69bb673e1ac22e15c454bc15029bdfe68399744b09832b9a710914d",
+      "bytes": 3653
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-09\\tinta.png",
+      "sha256": "78e8fb4b8d0a770de04d51d1906d12512500325c10a380e74c0f9086584bc71b",
+      "bytes": 1273
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-10\\brazo_izquierdo_visible.png",
+      "sha256": "90793affde3e7191ad9c58b2c366d25b70eddb0b920084daccdafc89690e7765",
+      "bytes": 1691
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-10\\cuerpo.png",
+      "sha256": "b57334bade153fd8c7e66ecdc6effa5d6feb8b85905893282bc056f82f468af9",
+      "bytes": 58293
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-10\\mano_izquierda_visible.png",
+      "sha256": "6072275888c818948291a544e5c170bf86258a2779866c02698132938ad44164",
+      "bytes": 2484
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-10\\pincel_visible.png",
+      "sha256": "789cc8bbe1bf98fe09aabe14a469670f9129162814fcc3637432bb97b1431303",
+      "bytes": 3582
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-10\\tinta.png",
+      "sha256": "84a19ee9a06d17b2170656e56017fc47639fb5e9b9db6cf6604efe75f51d87e5",
+      "bytes": 973
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-11\\brazo_izquierdo_visible.png",
+      "sha256": "ba36de20e21233fb803fb3f2784d5f57faab36ed7385041c7daf67fb0ca44a40",
+      "bytes": 1815
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-11\\cuerpo.png",
+      "sha256": "7b9da26b8eab865f363f4d96a0fdfa46f46ea126220dc556ef67de6f4b586e04",
+      "bytes": 58886
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-11\\mano_izquierda_visible.png",
+      "sha256": "725595e04098b9806e61d20c7f66182b60cba62a452c63824a0956f880884d97",
+      "bytes": 2639
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-11\\pincel_visible.png",
+      "sha256": "2d895f19b0f9917309ce07ef5e34370ce9e12bee485fe6324491e0b5129f5a07",
+      "bytes": 4025
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-11\\tinta.png",
+      "sha256": "ef80d7bdc1b1abaf637d9bca2b4ae4f52225644be7fb8116173ed0065288e213",
+      "bytes": 677
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-12\\brazo_izquierdo_visible.png",
+      "sha256": "7e3cf5a4b6670f2a82691260b905c6222d0c13204fe575a8f45aaa729474924b",
+      "bytes": 1802
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-12\\cuerpo.png",
+      "sha256": "a18ccbba9c88a8d80d61a6a1b475455b3eb18df0a17d5d63de4b468a791e7d29",
+      "bytes": 57587
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-12\\mano_izquierda_visible.png",
+      "sha256": "8bbf571dc7c118b1b9de802546a66bf9e60c7144c452963ce730965a0d5d1298",
+      "bytes": 2507
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-12\\pincel_visible.png",
+      "sha256": "71290622b5559a1f347559341da25abe8c4f39e8aa23204289ccee6a24c6e05d",
+      "bytes": 5223
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-12\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-13\\brazo_izquierdo_visible.png",
+      "sha256": "f114989f893f64494614a1ce1bc3278437354626490ab111feef1eede25409d9",
+      "bytes": 1959
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-13\\cuerpo.png",
+      "sha256": "cdd0276e00242830e45994a5ca5db60b2b4879a2c99e57a1a4458086de43b62e",
+      "bytes": 58124
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-13\\mano_izquierda_visible.png",
+      "sha256": "221ccf14ef3e119c9fe11985047a67909216c49d9b705caa1344b54c8089e7aa",
+      "bytes": 2572
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-13\\pincel_visible.png",
+      "sha256": "30689d1bff2689ec2c1d4aa719d533538949437f6fb5c589450c25082e0517fb",
+      "bytes": 5576
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-13\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-14\\brazo_izquierdo_visible.png",
+      "sha256": "b26a5efa930962b149923f9f47ea7fa511df04914704d9d2b7e4ab8cb10ce645",
+      "bytes": 2507
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-14\\cuerpo.png",
+      "sha256": "ff7cdbe540fa4b3d2cdf764b3c3b83072c2cf455d92e99d8fa2ab044da22a2ca",
+      "bytes": 58286
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-14\\mano_izquierda_visible.png",
+      "sha256": "59fce65c517ebd0a897adb6fc5b5de4a5f22ecbeaed0b9688a17b46a1d6f327f",
+      "bytes": 2768
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-14\\pincel_visible.png",
+      "sha256": "bfe045c9493c2ed693554440e42b9d0ff9e137d8ce33c3c1522c3f5228c6a4e7",
+      "bytes": 5460
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-14\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-15\\brazo_izquierdo_visible.png",
+      "sha256": "3e98c951a55a5b70305c4dafe3554ce2f66929b8be05f9f537d696906f6c8364",
+      "bytes": 2748
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-15\\cuerpo.png",
+      "sha256": "1a7834b6f127603b07e6fada73935002228ecaf13fa797880fe027b50c1e0484",
+      "bytes": 59647
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-15\\mano_izquierda_visible.png",
+      "sha256": "968168feb8957ff57ec99ccadcfebb99e93f2ff19bb0512172e8cb1ea09a0bb7",
+      "bytes": 2576
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-15\\pincel_visible.png",
+      "sha256": "badf2c73070fd070c85179f584ef0ff6e8890c81fdd0933dda1d24ce3b7e2756",
+      "bytes": 5563
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-15\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-16\\brazo_izquierdo_visible.png",
+      "sha256": "06c8d400f7138cb76de8b4098f7dd1e1385e18bcd68dce50fd0dfa9a712815bb",
+      "bytes": 2989
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-16\\cuerpo.png",
+      "sha256": "f39ef87ccccb321cc436ca0fae625681ad01e3e9f189070268199d78f22cb719",
+      "bytes": 59220
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-16\\mano_izquierda_visible.png",
+      "sha256": "2645b6b3614fc0e7975ed2c3faf77250e4587f8318851c296482ce0f98c25c5f",
+      "bytes": 2596
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-16\\pincel_visible.png",
+      "sha256": "c1789b86ba87c08b2faea623b5369db688aa36dc16734af33d28829a354e0077",
+      "bytes": 5614
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\capas\\attack_brush\\frame-16\\tinta.png",
+      "sha256": "a07d12e52163ec3e7711c9d17aaf7d13d36a5a2a2cb1b24b14272fd6ddc6ac9d",
+      "bytes": 652
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\attack_brush\\brazo_izquierdo_visible.png",
+      "sha256": "1b6209f618fd764c2cbb5bdb59881b638e7a9323699b674b76c17d301e228acd",
+      "bytes": 23760
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\attack_brush\\cuerpo.png",
+      "sha256": "47915b46460b7c52c497ef6a5ba761aa8b1b4947372cf65efe5d973807c0f06f",
+      "bytes": 476773
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\attack_brush\\mano_izquierda_visible.png",
+      "sha256": "2a8597cb1660a04b92540d67de4bd42643d22628619ba1abf0904623ea339282",
+      "bytes": 24839
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\attack_brush\\pincel_visible.png",
+      "sha256": "bfe12740cb6d3ff48a9b644bdf54363e7bd3a47e2d1adf606fef95e88beb851f",
+      "bytes": 45586
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\attack_brush\\tinta.png",
+      "sha256": "544e3ffbadbe3c6b577ca2044c9a85031018cc1e96f152454699eee1d13bfc5a",
+      "bytes": 11035
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\idle\\brazo_izquierdo_visible.png",
+      "sha256": "4f796403b7734966746310ca34639c47acccb72454e9f00d825a706b00d23d77",
+      "bytes": 27114
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\idle\\cuerpo.png",
+      "sha256": "7f86613932c8f43680cf719eaeb9347e2912242256c7a15bbf19863be28c6ea7",
+      "bytes": 525961
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\idle\\mano_izquierda_visible.png",
+      "sha256": "80db929887f96efcd138c2b8ee30f3b135e2771602a76aac7dc66dabfa6062b3",
+      "bytes": 25819
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\idle\\pincel_visible.png",
+      "sha256": "41c33ec4b25adae0cbcaef51a7a38792c7a3fd20cd2f69f316554b2be74c1291",
+      "bytes": 58939
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\idle\\tinta.png",
+      "sha256": "5cfdb456c4ecdec7bd245f4351d1043b0957c8afbd45ff68028da67b4251eac0",
+      "bytes": 9285
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\idle_left\\brazo_izquierdo_visible.png",
+      "sha256": "8094326c261537eada5920a2bb7e9f5de1b712d39f5bb20f0bf85838f5128319",
+      "bytes": 33159
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\idle_left\\cuerpo.png",
+      "sha256": "b7992b205baeeda194d7e58e262453d22d08160ead0272bd74eb77f920f26b2a",
+      "bytes": 475040
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\idle_left\\mano_izquierda_visible.png",
+      "sha256": "877e1efb2083ee11f60d0ee476bdf197a1ec459a8a6fa073f0cc433f802f7d77",
+      "bytes": 26046
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\idle_left\\pincel_visible.png",
+      "sha256": "42b08dc59d6cca931dddb341a8180a9eea8dae8a99281fb87877594f9ce9ff50",
+      "bytes": 60695
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\idle_left\\tinta.png",
+      "sha256": "5cfdb456c4ecdec7bd245f4351d1043b0957c8afbd45ff68028da67b4251eac0",
+      "bytes": 9285
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\walk\\brazo_izquierdo_visible.png",
+      "sha256": "65c0bcd213606d1f5de16e3419087d0be51805ca955e51c68a69cd7e3631fd6f",
+      "bytes": 27368
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\walk\\cuerpo.png",
+      "sha256": "7f2058f46ad264de1fb4d4c51891d1451f7ede65eed4cba26ae7620e87ecead5",
+      "bytes": 379855
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\walk\\mano_izquierda_visible.png",
+      "sha256": "0296a3f4026aa29d45aba8bffa4c9894124ebe8c1f6823e0937c4fc1fc5af0a3",
+      "bytes": 19123
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\walk\\pincel_visible.png",
+      "sha256": "53d4bf9cf49bac96c998880244b24ad46c58dd47a30ad5733550c8aa4990690e",
+      "bytes": 45342
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\walk\\tinta.png",
+      "sha256": "4a7f26b6e7d804538495423e8fdf81e3e1d4b24ae4bed9e58697bbdbe3652522",
+      "bytes": 6974
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\walk_left\\brazo_izquierdo_visible.png",
+      "sha256": "60d15fe0f3cc3b4c7a13dff4f96223cb405419fe62fece4789568ac4669825fa",
+      "bytes": 28262
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\walk_left\\cuerpo.png",
+      "sha256": "636974d3ca745eb7bac9124dc0828c8291fc155a1aa4a57ab3616fc371663fec",
+      "bytes": 385620
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\walk_left\\mano_izquierda_visible.png",
+      "sha256": "7ae3a12323916ddfad26a054a04aed90a5e59fc5e96abf09500103a0b8264972",
+      "bytes": 18707
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\walk_left\\pincel_visible.png",
+      "sha256": "febf284de8b0845225bd569a304e9ff6da8b1645ee5ab9e50c556c63142755e4",
+      "bytes": 39468
+    },
+    {
+      "archivo": "04_Capas_Mugi_Movimiento\\atlases\\walk_left\\tinta.png",
+      "sha256": "4a7f26b6e7d804538495423e8fdf81e3e1d4b24ae4bed9e58697bbdbe3652522",
+      "bytes": 6974
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\LEEME_Claude.md",
+      "sha256": "353da00d6745cadf5366abad3e7a99ec00e130fe0e628929e5730948f7ac1bd9",
+      "bytes": 4130
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\manifest.json",
+      "sha256": "d0a4653f6c5e90a2f0124f6cfffc122f87ac671c0d9ea9e3e86cc0fd3dc61898",
+      "bytes": 24109
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\preview.html",
+      "sha256": "19b31e16bd75ea68ea1d22a5d3c7dc76303f107ab0087e70636eecd77a96ac4f",
+      "bytes": 18187
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\animation.json",
+      "sha256": "7a1846e7286130bd51fcee433c81fc071ec629400962f66d7bbac55d750b853c",
+      "bytes": 2567
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\attack_brush.gif",
+      "sha256": "a4ce94f8b709bbc806deb121413b9024d194f4e489be2f34914ea37d94205a08",
+      "bytes": 357309
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\spritesheet.png",
+      "sha256": "00dac35cabb7eaf1c3a092be7167b31b41cb8e6a0162bc8ed065133c94a09b45",
+      "bytes": 415849
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\animation.json",
+      "sha256": "d9985313ab3f7fd80638a4ceeffcfe6a989ffd48048df029b81c97bcb8d52be9",
+      "bytes": 3202
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\attack_charge.gif",
+      "sha256": "0c621f8bdc43f2382e587c8a71949197ded9a186b0f44354ff6bab0c06fd3ad3",
+      "bytes": 399663
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\spritesheet.png",
+      "sha256": "28dff09916060058d31adb29640a38c2cbec906562dd16e55b5a2bc956a52ee9",
+      "bytes": 460419
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\animation.json",
+      "sha256": "79613a244ada8e6533719e8077d4701905437041effe422c052b9e7c5cb80ebf",
+      "bytes": 3237
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\attack_ultimate.gif",
+      "sha256": "77d844d398189b266701e2dddebbc0de9a7d4756e6374441bcef3487bd2f015d",
+      "bytes": 430345
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\spritesheet.png",
+      "sha256": "dcc5350ac3280057b1afe435e5840f19015fade1b624f4ca2bbf6549fc62c73a",
+      "bytes": 504958
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\animation.json",
+      "sha256": "d7d9ba0414f52b3d4e110a29bba9672bc7be8f483c3be3e3fcd4a0943a64ee80",
+      "bytes": 2465
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\expression_focus.gif",
+      "sha256": "db865f9135485052b3737a068886fb4bab30169419ceea9790965ba4891af00b",
+      "bytes": 386702
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\spritesheet.png",
+      "sha256": "643c1a1e7716893b7e063de44306300aa58380123070bff31339331831cfccd2",
+      "bytes": 449298
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\animation.json",
+      "sha256": "75b7c3a3a5121d5f8902e34f7a98cde54db3eca014b3e30b3889ea4216da27cb",
+      "bytes": 2447
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\expression_happy.gif",
+      "sha256": "3fe7a856d424364230381c04ffb91f62d94eec835117bbcf23e6982848d5134a",
+      "bytes": 389579
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\spritesheet.png",
+      "sha256": "42286c6f36b6c57dc7127ba707d61838914fb19ba3112448f479addd6c4b8d92",
+      "bytes": 445260
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\animation.json",
+      "sha256": "200d52383b940d2d0d6c52dfb1c7d8f6b5b3c1486207d85ed6050407da5d92a5",
+      "bytes": 2504
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\expression_surprised.gif",
+      "sha256": "aa71faeb4434bee0b414c2963909f0b1b813e812f79cb328ab0c3a9062e183c9",
+      "bytes": 378083
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\spritesheet.png",
+      "sha256": "3943914ae44f0fdbbc4af0233c1fcc02fe5d99991b7dadf310a2eda366907efd",
+      "bytes": 438219
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\animation.json",
+      "sha256": "29c139eab8bbcadb265885fc06228a355dc392449e6ef4e5170d2d5755a4b22b",
+      "bytes": 3119
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\expression_victory.gif",
+      "sha256": "a11085993d585914696a8b639a6cc573c69ba9baf0e8cce96191c3bbc4e2ad80",
+      "bytes": 441314
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\spritesheet.png",
+      "sha256": "189f7d063d752809915285d42e708bf57c04478a83f715f90afa1147600cbbac",
+      "bytes": 516902
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-01.png",
+      "sha256": "53749ddf529546fbcab827ebd35b9cab6ff32c1217aec8851243e775eecfe4d2",
+      "bytes": 33520
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-02.png",
+      "sha256": "d38659e14a3653a5410ca1580a652998bc03f3652618ff2345bb59b0a26b2338",
+      "bytes": 33232
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-03.png",
+      "sha256": "cd07c7fc4026ec3ef5a82f182bfc9cc342b8460fd9834f5b09df729cafc3807c",
+      "bytes": 33604
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-04.png",
+      "sha256": "7dc3d616bd095fb9e98d21b0e71f90fc773e8ba9a457f0f5999409082c2cc0fd",
+      "bytes": 33501
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-05.png",
+      "sha256": "07e66a06d0771b30e08b82ad0dad45f723e0e1ce70a8acb45ae620eca21baeea",
+      "bytes": 33684
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-06.png",
+      "sha256": "ad438d9206c1d3afea9471a84fe41b49b8e2d38847b5c9318d0654e6a1c93364",
+      "bytes": 32765
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-07.png",
+      "sha256": "eaab4b2319e3e0a24b63e4b706164a78487de06c69446e97a2b4b3737f7ffb65",
+      "bytes": 31886
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-08.png",
+      "sha256": "518e86e08322aeb22bf13df9f02dc914a5014bd076b9d30ab5c9bbb49d526408",
+      "bytes": 32513
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-09.png",
+      "sha256": "c3a5a656e03b75219a1056adbff942440dc5449bf9a31edea49972f54da59cbe",
+      "bytes": 33616
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-10.png",
+      "sha256": "ce3693129cffdaf5acb17c65ecc6ac490386f5d0af0f062879db07fe4b607312",
+      "bytes": 32557
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-11.png",
+      "sha256": "99c48ea56befc1f22751f471fb4535bc14ca572bed966e3820753a5ee997ac00",
+      "bytes": 32400
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-12.png",
+      "sha256": "ab1032d4708ad1e4b05097ba0ea74c59dd57cae5566274f9b017b939768b6346",
+      "bytes": 32756
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-13.png",
+      "sha256": "e0ec8771e5ec1717dd53bb0328da2f7e0ffcb6af99f04badbf161622613b7a97",
+      "bytes": 33471
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-14.png",
+      "sha256": "ba88fa3a916975ffb9e93c65660ca49a5a9720d333e2b698e0c5fdac3fc2d337",
+      "bytes": 33226
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-15.png",
+      "sha256": "70f4de75c5d9d431e169ede04760aa584ff8f7844d5560c99ffb68d14d6e1d7a",
+      "bytes": 33303
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_victory\\frames\\expression_victory-16.png",
+      "sha256": "0f556a8bef19197ff818d67ef93202cceaaa2798b1f0ab790cbf839e34241a33",
+      "bytes": 33406
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-01.png",
+      "sha256": "367324c06dc123d44dee2f264f0f3e281c0114f8be44ee617dad2eb125c34519",
+      "bytes": 37937
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-02.png",
+      "sha256": "d7de6abd3154aed8e600db41193904676a5c49854c568c9186db2f4148276f82",
+      "bytes": 37858
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-03.png",
+      "sha256": "04e90d10af49dbadd25f897617c644ed6e3f821aaa46a288a345fee5054ec79f",
+      "bytes": 38136
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-04.png",
+      "sha256": "97089c319740ed8ea9c93a834b4748177683d43c094a8dd98e0fdfa6aad0f7b3",
+      "bytes": 37626
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-05.png",
+      "sha256": "9a1756fa039691262332a64882d7644a5829020cea6a8a02f3c58d58ba110f63",
+      "bytes": 37638
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-06.png",
+      "sha256": "d6807b35c31d6fba14c998267e1624cb30e57efe018ce4a2d7871f310b53ade6",
+      "bytes": 37213
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-07.png",
+      "sha256": "4f7e1a9abb97822af37b22252aa357628e054b663b494ed06d7b1f2dde6b1408",
+      "bytes": 36860
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-08.png",
+      "sha256": "3319037c4be17414b5ab75e6da1ef7b77c557b5aca51401f5901dc07a4a958ce",
+      "bytes": 36415
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-09.png",
+      "sha256": "38f21be572ecc791fef64ecc3bb5c3b1c2452f158e37a27258f2501a3fb4a4cf",
+      "bytes": 37206
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-10.png",
+      "sha256": "e578e4ff182fe89b9cb20e672b2641491053cd0803f2883c773edc0ba9cdc219",
+      "bytes": 37840
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-11.png",
+      "sha256": "227b213d6098a2c7d1bed134cd6535985d36017e4438b4977af6573826b25ccb",
+      "bytes": 38007
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_surprised\\frames\\expression_surprised-12.png",
+      "sha256": "9bf428d1b6fcb6f8429ce03ac882061ca53bcf6094f9efa0b8fa1160efb43017",
+      "bytes": 38246
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-01.png",
+      "sha256": "36c5c9a74ec4f6c7688b5dbefa340b923cc0c8852f44d70b7cd6bb87c7c837f9",
+      "bytes": 38986
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-02.png",
+      "sha256": "98c0230701b94cf4e64bf089c596aad6fb71da413fff7d1c23b9cee331292f1b",
+      "bytes": 37878
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-03.png",
+      "sha256": "dc2b9b730014bb354bce49597a832def533436177ae6e1229a3646683a71c2dd",
+      "bytes": 37847
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-04.png",
+      "sha256": "6dee07d39c2e1cb50ba27bd4b03388bb27cbdb12ec88f763a6202efcc6a68a25",
+      "bytes": 36819
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-05.png",
+      "sha256": "cac94f9ae7ff02fe9c753b734530053a1cfe848d4bda8be7c386ff0bbfb36622",
+      "bytes": 37965
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-06.png",
+      "sha256": "b7dd18a8b44b22284f6653c7a38a080602bd62f93cee575a1eb67d7150088ee2",
+      "bytes": 38580
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-07.png",
+      "sha256": "c31d869407dd37616b23f21245f8cfa2fb7de0efaa55fbe6b4f7f7c583311a66",
+      "bytes": 38948
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-08.png",
+      "sha256": "6586342980d21117532c03da46913a8d9e37c0b8f012b0d2d9f3fc0116b5f866",
+      "bytes": 38818
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-09.png",
+      "sha256": "cdd95c9c099ade77bff72330e63a45a0c87257a5e5900033ce117fa0f179d934",
+      "bytes": 38465
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-10.png",
+      "sha256": "16bd258c0bb38c29ba7a51ede6a2c8e31c86e37975d384125dccb217ad27ddfa",
+      "bytes": 38584
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-11.png",
+      "sha256": "557344888d36c59e02477529bdce2ea6aae5674f5bcae3d18c452f67e20acb3f",
+      "bytes": 38579
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_happy\\frames\\expression_happy-12.png",
+      "sha256": "7f49f33c7dbcea547ef5bf412973c5abd4aed943804c50191f4fd8bce737f16d",
+      "bytes": 38298
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-01.png",
+      "sha256": "58e96010ba6af4871600cc0926c4e1e85524d7b9a01a91cff6dad1eb262173c8",
+      "bytes": 39534
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-02.png",
+      "sha256": "f463af75238e09f8b0a4d792335334d387a87800d4c7b2e004f785bf30ea474c",
+      "bytes": 39769
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-03.png",
+      "sha256": "1be65abade761c6fc2c8c60c1c9e76c4df13dba4c15916571f1b5169660aa0c0",
+      "bytes": 38469
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-04.png",
+      "sha256": "1cdcb1eccef998823187e9370404f303a66d8d08940b112b8467e818462977c5",
+      "bytes": 37425
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-05.png",
+      "sha256": "332448c1fe7ff3aa36a430748cfe2f25be0e3b8a9d2bd156a9b6a7bf3e818920",
+      "bytes": 36446
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-06.png",
+      "sha256": "5d11d7807be5876ac5955ee0dd7ffacd6d8dbdbd618fa51b1dfb7bdb229f684f",
+      "bytes": 36033
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-07.png",
+      "sha256": "6dab2181f0b82fce1d4704f83d4b32410f5fbcd5324e36d31d82c900b72b31c3",
+      "bytes": 37542
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-08.png",
+      "sha256": "a207462509f6c934c9d0681431353852f92134f9fa8c874d3f51c2cccd695cfe",
+      "bytes": 38459
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-09.png",
+      "sha256": "d65c5d6a6e520a87384476925a6183b13009768fe89a9c35e5f8dfba15400925",
+      "bytes": 38818
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-10.png",
+      "sha256": "96111806a2e9de40425d73a3eb41b18cf44ea09fb0293a86976c18def8660103",
+      "bytes": 39413
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-11.png",
+      "sha256": "86dd57c475b1cc933a0e4b08284101b29bcdf97dbf1ef69ff561a0b5e1fa8f67",
+      "bytes": 39885
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\expression_focus\\frames\\expression_focus-12.png",
+      "sha256": "9ff23677d78397d96f66591b69c1439ba9b94e8ba49cde418412a648f7cd9182",
+      "bytes": 40061
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-01.png",
+      "sha256": "adac181675a028e70d0e98bd39362ed6c72c21d29cb92d56f48cccf0d32aa8e6",
+      "bytes": 33870
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-02.png",
+      "sha256": "eb70536b829cfb843437fb3a18191e651e4f90a9e219f203f6e12343233b8f06",
+      "bytes": 33285
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-03.png",
+      "sha256": "1ea951c2275070ee856d84e85935332ec1add8a826e4134df520c59e89b8e33a",
+      "bytes": 32868
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-04.png",
+      "sha256": "996af46c550642551e19a19c71819eb1c181a4e87b35486ae55b7a254b9a1efc",
+      "bytes": 32133
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-05.png",
+      "sha256": "539c9c9bf8ce9bd450ba0b29443b584feef9a32a33da3bcfa81ecc563de83a7f",
+      "bytes": 32839
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-06.png",
+      "sha256": "665b817d15e8585b6f25dc28624fe2d304c9856981fb761c7268cc94a6ad4d31",
+      "bytes": 33142
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-07.png",
+      "sha256": "aa1ac9670dba2b60ee20751573afa20a78ac5f1f456c2f7d1da36e3a4153c3aa",
+      "bytes": 34072
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-08.png",
+      "sha256": "8a79805a897723db7121191539a1a983990c2dae304ce199324d720510a32115",
+      "bytes": 31609
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-09.png",
+      "sha256": "564b70dc1dd0defc61a30c2ab66d1dde0098d54b0e495e6422b05d37565c0fd3",
+      "bytes": 30535
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-10.png",
+      "sha256": "fc45475a78b5edeb00a51719aff3a793dff5339eb4f906f921138d19128974eb",
+      "bytes": 30664
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-11.png",
+      "sha256": "493a2eb33628c5c29778d8a0093e1c0998f52a676f7ae6bb7245d4113590e406",
+      "bytes": 30408
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-12.png",
+      "sha256": "83d3d13728e31c685cb1157c4dfba15e76896e173faeca183225f7b936e2b114",
+      "bytes": 29706
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-13.png",
+      "sha256": "1278264ff59ea621a10ddb262532591debbdd5986af863e82e9e85107403a30a",
+      "bytes": 30477
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-14.png",
+      "sha256": "efaf34b138779fdc7150c8a197523ae26f3a9067d626d36519ce1ad7039663ea",
+      "bytes": 32754
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-15.png",
+      "sha256": "1921a1049c80558b934a0082ca7d23e2ff5d2a02334f83023750d6baf3652498",
+      "bytes": 33204
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_ultimate\\frames\\attack_ultimate-16.png",
+      "sha256": "4abcc0bc12da318341ef2ae183bc7a1c2495053a12c79c179ed1d0e3754a5992",
+      "bytes": 32920
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-01.png",
+      "sha256": "1e963547aa1c891d28071c585cc57c8df5b882040cbbb71321cd80057f378d11",
+      "bytes": 32927
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-02.png",
+      "sha256": "9e9118985822d3f0386318c1128ffce26400c44bae27bffdda9235f6e8bf2eab",
+      "bytes": 32593
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-03.png",
+      "sha256": "38e9d1f80abf0eab332621f0590a13c11445d077a1a85481ac9858fdb96797cb",
+      "bytes": 30786
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-04.png",
+      "sha256": "304f283796b9d26ca891a7638c055480fdd8402de5077e4dc4f8e79d737f0f40",
+      "bytes": 28258
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-05.png",
+      "sha256": "0c0f1c1733f00534f577bc1c7dc261ae33988c4e34f7417f6884a13a03c368af",
+      "bytes": 27225
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-06.png",
+      "sha256": "258598012d140a0bbceb23d27febd2095d666bfa9527b812091d2433ae65073a",
+      "bytes": 27485
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-07.png",
+      "sha256": "185b5e13b1342fba4f49e201262b57e257d26044c7e2b17f153f61faee446c39",
+      "bytes": 27895
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-08.png",
+      "sha256": "f5b3dbd4922138aeed8000d2444abc1f73f2d1b765ca79772ff392949d2cd2bc",
+      "bytes": 28214
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-09.png",
+      "sha256": "7dce87e19e1c8ca11d4e2e3be1664bd564c2cd397094a0cac15bc7d2e67fa4f2",
+      "bytes": 28348
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-10.png",
+      "sha256": "29754c0a7707c62293d27b7f874cd0c5b21375512e9c6b3595cdd0bf77591b59",
+      "bytes": 27323
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-11.png",
+      "sha256": "3fc5cf5af3d0f0d308154958c0c5d6e7acd507b67d7b97c3db9687f294029695",
+      "bytes": 27836
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-12.png",
+      "sha256": "57aece31ccf1092bf033f78069f7a1306b3341b51f6495dd25259e8f56e6d1ec",
+      "bytes": 27708
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-13.png",
+      "sha256": "ead6babc90aa10da90636af451d1279183e07452adbbcfc627bb3cc98bda0615",
+      "bytes": 29152
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-14.png",
+      "sha256": "e95ed7fec26b93b1ce265cb726b9a8422bd8b392e5f70f7404afc67d050dc00f",
+      "bytes": 30626
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-15.png",
+      "sha256": "228ef76e08eb08dc2b644c20936ac2cab83b9da71cd6cf646f0f20ff42238932",
+      "bytes": 32177
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_charge\\frames\\attack_charge-16.png",
+      "sha256": "744ac8f835ba5d769832ec89838fd338637f5751287fd550aef86e6c854e3242",
+      "bytes": 33046
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-01.png",
+      "sha256": "011e79c5f23fa8fbca7a245f66239a86fd4b4673964827bf4e5952ce028c4cec",
+      "bytes": 38130
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-02.png",
+      "sha256": "7046b0523c92499552d1b83ab771a22a95ac68575ff7a15e8d969bb5b6cf4779",
+      "bytes": 36527
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-03.png",
+      "sha256": "4f667b8e5b18924e76bac02354571782a06180a59bcf5f8ed59521befcdc9a52",
+      "bytes": 34418
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-04.png",
+      "sha256": "5728e2e658800cbb85896b8982cdaeb05ef2d5b24dc89d6abf2071903d547b1a",
+      "bytes": 34973
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-05.png",
+      "sha256": "516e598e031b8d067ab6ad0c232591158300959fe000a190a77dd1ec22aabdee",
+      "bytes": 33797
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-06.png",
+      "sha256": "54dfa28262d3785c49f1974f99b7f4833acc7aa711d3dbd2a8456f8a64b57592",
+      "bytes": 33540
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-07.png",
+      "sha256": "43a2905b90669cc87ef2f232481063f66126a5d6a2c724ee98a6bd2921be419c",
+      "bytes": 33899
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-08.png",
+      "sha256": "d0c562092d4c4380a2fd7c8e6bd0e9caab4f10431d1145ea63cc187bbee7d8e9",
+      "bytes": 33210
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-09.png",
+      "sha256": "19f1c948065bd249c50371221e6a45c66cbd1a55aabe9285fae8f0c63577fa06",
+      "bytes": 33847
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-10.png",
+      "sha256": "a215dfc024b3189e9de0e395fd5532758206e066eb32250f00f5dd9435f801b1",
+      "bytes": 35839
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-11.png",
+      "sha256": "621fff70b93754669cea35c4209191e46bc7f0033af0ccaf91d0d882eb9fbc67",
+      "bytes": 37121
+    },
+    {
+      "archivo": "05_Animaciones_Originales\\animations\\attack_brush\\frames\\attack_brush-12.png",
+      "sha256": "13dfb782dfc3e69e82604f6d7ac4ddc830d8f161ca03baf47c63f5bc08026427",
+      "bytes": 37316
+    }
+  ]
+}

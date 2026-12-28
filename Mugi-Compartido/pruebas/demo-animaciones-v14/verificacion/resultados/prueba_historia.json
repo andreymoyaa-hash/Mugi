@@ -1,0 +1,134 @@
+[
+ {
+  "prueba": "escritura con mouse >90 lanza ulti",
+  "pasa": true,
+  "detalle": [
+   [
+    true,
+    99
+   ],
+   50
+  ]
+ },
+ {
+  "prueba": "escritura con mouse irregular ≤90 lanza estándar",
+  "pasa": true,
+  "detalle": [
+   [
+    true,
+    81
+   ],
+   34,
+   [
+    "expression_focus",
+    "attack_standard_a",
+    null,
+    "idle"
+   ]
+  ]
+ },
+ {
+  "prueba": "monstruo vencido, tinta en el andén",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "recolectó 6/6 de tinta",
+  "pasa": true,
+  "detalle": "restore"
+ },
+ {
+  "prueba": "foto restaurada y puerta presente",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "salta y aterriza en la escalera",
+  "pasa": true,
+  "detalle": [
+   2126.696999999991,
+   358.9201880119216,
+   true,
+   "idle"
+  ]
+ },
+ {
+  "prueba": "baja la escalera sin despegarse",
+  "pasa": true,
+  "detalle": [
+   true,
+   [
+    "walk_left"
+   ]
+  ]
+ },
+ {
+  "prueba": "pasa la IC Card y sale",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "mismo tamaño dibujado en todos los clips y ningún reflejo",
+  "pasa": true,
+  "detalle": [
+   {
+    "1262:222x222": [
+     "idle",
+     "expression_focus",
+     "attack_ultimate",
+     "attack_charge",
+     "expression_happy",
+     "walk",
+     "expression_victory",
+     "walk_left",
+     "idle_left"
+    ]
+   },
+   0
+  ]
+ },
+ {
+  "prueba": "selector: fondo anterior funciona con ulti",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "ataques.html: ulti",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "22-movil-horizontal táctil y ulti",
+  "pasa": true,
+  "detalle": [
+   [
+    true,
+    true,
+    1.7778356504667654
+   ],
+   2.9058999999999995
+  ]
+ },
+ {
+  "prueba": "23-movil-vertical táctil y ulti",
+  "pasa": true,
+  "detalle": [
+   [
+    true,
+    true,
+    1.7777777777777777
+   ],
+   2.9057
+  ]
+ },
+ {
+  "prueba": "nunca se dibuja el Mugi vectorial de respaldo",
+  "pasa": true,
+  "detalle": []
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

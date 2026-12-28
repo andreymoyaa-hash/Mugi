@@ -1,0 +1,9 @@
+Sumi caminata v04 — balanceo y cola
+
+Abrir index.html sin servidor o abrir-demo.cmd. Las imágenes están incrustadas. La carpeta art contiene cinco capas PNG transparentes de 1024x1024. La plantilla contiene el código sin los datos de imagen para que Claude pueda leerlo con pocos tokens.
+
+Fuente: contacto A aprobado de sumi_caminata_v01. Cuatro capas forman una partición exacta del original, con cero bytes distintos al recomponer. La quinta es un solape de cadera para ocultar raíces de las patas durante el movimiento. No se redibujaron cara, colores, accesorios ni proporciones.
+
+Movimiento continuo, ciclo 880ms. Torso gira como pieza rígida ±0,65° sobre la cadera y se desplaza ±3px horizontalmente; desplazamiento vertical de su pivote 0. Cola rota ±5,5° con retraso de 0,7 radianes. Patas rígidas: apoyo y979, recorrido de apoyo 40px, elevación máxima12px durante el retorno. Suelo sincronizado con la fase de apoyo. No hay escalado variable, deformación ni espejado. La rotación sí desplaza ligeramente los contornos y puede producir escalones de píxel: revisar al tamaño real antes de aprobar.
+
+Controles: velocidad, pausa, pasos de 1/32 del ciclo y comparación con Cuerpo y cola desactivado. Independiente de app, sin seguimiento de Mugi ni colisiones. Mantener como propuesta hasta revisión visual de Andy. No usar los ensayos de morph de v03.

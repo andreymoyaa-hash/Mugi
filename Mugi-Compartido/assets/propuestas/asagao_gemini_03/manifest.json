@@ -1,0 +1,7552 @@
+{
+  "proyecto": "Mugi · Asagao 03 · Arte pixelado por capas",
+  "version": "asagao_gemini_03",
+  "carpeta_raiz": "assets/propuestas/asagao_gemini_03/",
+  "sistema_coordenadas": "origen [0,0] esquina superior izquierda, X hacia la derecha, Y hacia abajo, unidades en pixeles",
+  "paleta_referencia": {
+    "fondo_noche": "#161F2B",
+    "panel": "#223143",
+    "crema": "#F4F1E9",
+    "menta": "#8ED9CB",
+    "naranja_atardecer": "#EAA078",
+    "asagao_violeta": "#7C6BE0"
+  },
+  "generaciones_imagen_utilizadas": 4,
+  "verificacion_correa_png": {
+    "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/correa.png",
+    "uso_real_en_codigo": "pruebas/asagao-jugable-v02/js/escena.js (linea 117, drawVagon)",
+    "asignado_a_grupo": "01_tren_interior",
+    "nota": "correa.png (17x58) es la agarradera colgante (tsurikawa) del vagon interior, NO una correa del album. El album usa capas/cinta_sujecion.png aparte."
+  },
+  "resumen_auditoria": {
+    "total_archivos_verificados": 198,
+    "rutas_inexistentes": 0,
+    "fugas_magenta_en_capas_y_compat": 0
+  },
+  "combinaciones_retratos": {
+    "linea_ojos_constante_y": 102,
+    "escala_nativa_px": [
+      192,
+      192
+    ],
+    "verificacion_reducida_px": [
+      96,
+      96
+    ],
+    "mugi": {
+      "orientacion": "mira_al_centro_desde_la_izquierda",
+      "accesorios": "ninguno (sin pincel antes del hallazgo)",
+      "neutral": [
+        "mugi/capas/base_limpia.png",
+        "mugi/capas/ojos_abiertos.png",
+        "mugi/capas/cejas_neutral.png",
+        "mugi/capas/boca_cerrada.png"
+      ],
+      "alegria": [
+        "mugi/capas/base_limpia.png",
+        "mugi/capas/ojos_alegria.png",
+        "mugi/capas/cejas_alegria.png",
+        "mugi/capas/boca_abierta.png"
+      ],
+      "sorpresa": [
+        "mugi/capas/base_limpia.png",
+        "mugi/capas/ojos_sorpresa.png",
+        "mugi/capas/cejas_sorpresa.png",
+        "mugi/capas/boca_redondeada.png"
+      ],
+      "concentracion": [
+        "mugi/capas/base_limpia.png",
+        "mugi/capas/ojos_concentracion.png",
+        "mugi/capas/cejas_concentracion.png",
+        "mugi/capas/boca_concentracion.png"
+      ],
+      "preocupacion": [
+        "mugi/capas/base_limpia.png",
+        "mugi/capas/ojos_abiertos.png",
+        "mugi/capas/cejas_preocupacion.png",
+        "mugi/capas/boca_preocupacion.png"
+      ],
+      "habla_ciclo": [
+        "mugi/capas/boca_cerrada.png",
+        "mugi/capas/boca_entreabierta.png",
+        "mugi/capas/boca_abierta.png",
+        "mugi/capas/boca_redondeada.png"
+      ],
+      "parpadeo_ciclo": [
+        "mugi/capas/ojos_abiertos.png",
+        "mugi/capas/ojos_medio.png",
+        "mugi/capas/ojos_cerrados.png"
+      ]
+    },
+    "sumi": {
+      "orientacion": "mira_al_centro_desde_la_derecha",
+      "accesorios": "ninguno (sin libro ni puntero en retrato de busto)",
+      "neutral": [
+        "sumi/capas/base_limpia.png",
+        "sumi/capas/ojos_abiertos.png",
+        "sumi/capas/cejas_neutral.png",
+        "sumi/capas/boca_cerrada.png"
+      ],
+      "alegria": [
+        "sumi/capas/base_limpia.png",
+        "sumi/capas/ojos_alegria.png",
+        "sumi/capas/cejas_alegria.png",
+        "sumi/capas/boca_abierta.png"
+      ],
+      "sorpresa": [
+        "sumi/capas/base_limpia.png",
+        "sumi/capas/ojos_sorpresa.png",
+        "sumi/capas/cejas_sorpresa.png",
+        "sumi/capas/boca_redondeada.png"
+      ],
+      "concentracion": [
+        "sumi/capas/base_limpia.png",
+        "sumi/capas/ojos_concentracion.png",
+        "sumi/capas/cejas_concentracion.png",
+        "sumi/capas/boca_concentracion.png"
+      ],
+      "preocupacion": [
+        "sumi/capas/base_limpia.png",
+        "sumi/capas/ojos_abiertos.png",
+        "sumi/capas/cejas_preocupacion.png",
+        "sumi/capas/boca_preocupacion.png"
+      ],
+      "habla_ciclo": [
+        "sumi/capas/boca_cerrada.png",
+        "sumi/capas/boca_entreabierta.png",
+        "sumi/capas/boca_abierta.png",
+        "sumi/capas/boca_redondeada.png"
+      ],
+      "parpadeo_ciclo": [
+        "sumi/capas/ojos_abiertos.png",
+        "sumi/capas/ojos_medio.png",
+        "sumi/capas/ojos_cerrados.png"
+      ]
+    }
+  },
+  "estados_interfaz": {
+    "vidas_mugi": {
+      "cantidad": 3,
+      "tamano_base": [
+        19,
+        17
+      ],
+      "estados": [
+        "corazon_relleno_lleno",
+        "corazon_relleno_vacio",
+        "corazon_dano",
+        "corazon_recuperacion"
+      ],
+      "brillo_separado": "06_interfaz/capas/corazon_destello.png"
+    },
+    "sellos_sumimori": {
+      "cantidad": 5,
+      "tamano_base": [
+        24,
+        24
+      ],
+      "estados": {
+        "cerrado": "06_interfaz/capas/sello_asagao_cerrado.png",
+        "liberado": "06_interfaz/capas/sello_asagao_liberado.png",
+        "brillo": "06_interfaz/capas/sello_asagao_brillo.png"
+      }
+    },
+    "nueve_partes": {
+      "panel_dialogo": {
+        "archivo": "06_interfaz/capas/panel_dialogo_9slice.png",
+        "cortes_ltrb": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "margen_seguro_texto_ltrb": [
+          12,
+          10,
+          12,
+          10
+        ]
+      },
+      "panel_escritura": {
+        "archivo": "06_interfaz/capas/panel_escritura_9slice.png",
+        "cortes_ltrb": [
+          10,
+          10,
+          10,
+          10
+        ],
+        "zona_limpia_kana": "interior transparente completo"
+      },
+      "placa_nombre": {
+        "archivos": [
+          "placa_nombre_mugi_9slice.png",
+          "placa_nombre_sumi_9slice.png",
+          "placa_nombre_sumimori_9slice.png"
+        ],
+        "cortes_ltrb": [
+          8,
+          6,
+          8,
+          6
+        ],
+        "margen_texto_ltrb": [
+          10,
+          4,
+          10,
+          4
+        ]
+      },
+      "botones": {
+        "cortes_ltrb": [
+          8,
+          8,
+          8,
+          8
+        ],
+        "estados": [
+          "normal",
+          "pulsado",
+          "desactivado"
+        ],
+        "variantes": [
+          "boton",
+          "boton_primario"
+        ],
+        "altura_minima_tactil_px": 44
+      }
+    },
+    "iconos_sueltos": [
+      "icono_pista.png",
+      "icono_repetir_demo.png",
+      "icono_deshacer.png",
+      "icono_borrar.png",
+      "icono_lanzar.png",
+      "icono_cerrar.png"
+    ]
+  },
+  "assets": [
+    {
+      "ruta_relativa": "01_tren_interior/fuente/maestro_vagon_interior.png",
+      "grupo": "01_tren_interior",
+      "estado": "maestro_fuente",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "lienzo": [
+        1344,
+        756
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": -1,
+      "plano": "referencia",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "assets/propuestas/asagao_gemini_01/anden.png",
+        "pruebas/asagao-jugable-v02/art/v02/vagon.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 118893
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/fondo_urbano_lejos_dia.png",
+      "grupo": "01_tren_interior",
+      "estado": "reutilizado_v02",
+      "tamano_real": [
+        760,
+        170
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        115
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 1,
+      "plano": "fondo_paralaje",
+      "pieza_padre": null,
+      "movimiento_permitido": "scroll_horizontal_continuo_loop",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/ciudad_lejos_dia.png",
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/ciudad_lejos_dia.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/fondo_urbano_lejos_tarde.png",
+      "grupo": "01_tren_interior",
+      "estado": "reutilizado_v02",
+      "tamano_real": [
+        760,
+        170
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        115
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 2,
+      "plano": "fondo_paralaje",
+      "pieza_padre": null,
+      "movimiento_permitido": "scroll_horizontal_continuo_loop",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/ciudad_lejos_tarde.png",
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/ciudad_lejos_tarde.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/fondo_urbano_cerca_dia.png",
+      "grupo": "01_tren_interior",
+      "estado": "reutilizado_v02",
+      "tamano_real": [
+        700,
+        100
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        196
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 3,
+      "plano": "fondo_paralaje",
+      "pieza_padre": null,
+      "movimiento_permitido": "scroll_horizontal_continuo_loop",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/ciudad_cerca_dia.png",
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/ciudad_cerca_dia.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/fondo_urbano_cerca_tarde.png",
+      "grupo": "01_tren_interior",
+      "estado": "reutilizado_v02",
+      "tamano_real": [
+        700,
+        100
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        196
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 4,
+      "plano": "fondo_paralaje",
+      "pieza_padre": null,
+      "movimiento_permitido": "scroll_horizontal_continuo_loop",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/ciudad_cerca_tarde.png",
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/ciudad_cerca_tarde.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/puerta_interior_fondo.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 5,
+      "plano": "fondo_puerta",
+      "pieza_padre": "pared_posterior",
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        912,
+        512
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/puerta_hoja_izq.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        75,
+        253
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        639,
+        117
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 6,
+      "plano": "puerta_movil",
+      "pieza_padre": "puerta_interior_fondo",
+      "movimiento_permitido": "desplazamiento_x[-50,0]_con_clip_vano[639..789]",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        75,
+        253
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/puerta_hoja_izq_reflejo.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        75,
+        253
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        639,
+        117
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 7,
+      "plano": "brillo_vidrio",
+      "pieza_padre": "puerta_hoja_izq",
+      "movimiento_permitido": "hereda_padre",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        75,
+        253
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/puerta_hoja_der.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        75,
+        253
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        714,
+        117
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 8,
+      "plano": "puerta_movil",
+      "pieza_padre": "puerta_interior_fondo",
+      "movimiento_permitido": "desplazamiento_x[0,+50]_con_clip_vano[639..789]",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        75,
+        253
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/puerta_hoja_der_reflejo.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        75,
+        253
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        714,
+        117
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 9,
+      "plano": "brillo_vidrio",
+      "pieza_padre": "puerta_hoja_der",
+      "movimiento_permitido": "hereda_padre",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        75,
+        253
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/pared_posterior.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 10,
+      "plano": "escena_base",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        912,
+        512
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/marcos_ventanas.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 11,
+      "plano": "escena_marco",
+      "pieza_padre": "pared_posterior",
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        912,
+        512
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/reflejos_vidrio.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 12,
+      "plano": "brillo_vidrio",
+      "pieza_padre": "marcos_ventanas",
+      "movimiento_permitido": "estatico_alpha_modulable",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        912,
+        512
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/asientos.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 13,
+      "plano": "escena_medio",
+      "pieza_padre": "pared_posterior",
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        912,
+        512
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/suelo.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 14,
+      "plano": "escena_suelo",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        912,
+        512
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/luces_suelo.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 15,
+      "plano": "brillo_suelo",
+      "pieza_padre": "suelo",
+      "movimiento_permitido": "modulacion_alpha_por_hora",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        912,
+        512
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/pasamanos.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 16,
+      "plano": "escena_medio",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        912,
+        512
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/luces_techo.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 17,
+      "plano": "brillo_techo",
+      "pieza_padre": null,
+      "movimiento_permitido": "pulso_suave_opcional",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        912,
+        512
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/agarradera.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        17,
+        58
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        52,
+        49
+      ],
+      "pivote": [
+        8,
+        0
+      ],
+      "orden_dibujo": 18,
+      "plano": "frente_movil",
+      "pieza_padre": "pasamanos",
+      "movimiento_permitido": "oscilacion_pendular_deg[-14,+14]_o_cizalla_x[-10,+10]_desde_pivote_superior",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/correa.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        17,
+        58
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/capas/primer_plano.png",
+      "grupo": "01_tren_interior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 20,
+      "plano": "primer_plano",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        912,
+        512
+      ]
+    },
+    {
+      "ruta_relativa": "01_tren_interior/compat/vagon.png",
+      "grupo": "01_tren_interior",
+      "estado": "compat_v02",
+      "tamano_real": [
+        912,
+        512
+      ],
+      "lienzo": [
+        912,
+        512
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 10,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/vagon.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/compat/correa.png",
+      "grupo": "01_tren_interior",
+      "estado": "compat_v02",
+      "tamano_real": [
+        17,
+        58
+      ],
+      "lienzo": [
+        17,
+        58
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        8,
+        0
+      ],
+      "orden_dibujo": 18,
+      "plano": "compat_v02",
+      "pieza_padre": "pasamanos",
+      "movimiento_permitido": "cizalla_pendular_escena_js_linea_117",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/correa.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/compat/ciudad_lejos_dia.png",
+      "grupo": "01_tren_interior",
+      "estado": "reutilizado_v02",
+      "tamano_real": [
+        760,
+        170
+      ],
+      "lienzo": [
+        760,
+        170
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 1,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "scroll_x_loop",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/ciudad_lejos_dia.png",
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/ciudad_lejos_dia.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/compat/ciudad_cerca_dia.png",
+      "grupo": "01_tren_interior",
+      "estado": "reutilizado_v02",
+      "tamano_real": [
+        700,
+        100
+      ],
+      "lienzo": [
+        700,
+        100
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 3,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "scroll_x_loop",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/ciudad_cerca_dia.png",
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/ciudad_cerca_dia.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/compat/ciudad_lejos_tarde.png",
+      "grupo": "01_tren_interior",
+      "estado": "reutilizado_v02",
+      "tamano_real": [
+        760,
+        170
+      ],
+      "lienzo": [
+        760,
+        170
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 2,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "scroll_x_loop",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/ciudad_lejos_tarde.png",
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/ciudad_lejos_tarde.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/compat/ciudad_cerca_tarde.png",
+      "grupo": "01_tren_interior",
+      "estado": "reutilizado_v02",
+      "tamano_real": [
+        700,
+        100
+      ],
+      "lienzo": [
+        700,
+        100
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 4,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "scroll_x_loop",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/ciudad_cerca_tarde.png",
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/ciudad_cerca_tarde.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "01_tren_interior/preview_01_tren_interior.png",
+      "grupo": "01_tren_interior",
+      "estado": "preview",
+      "tamano_real": [
+        912,
+        1032
+      ],
+      "lienzo": [
+        912,
+        1032
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 99,
+      "plano": "preview",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/fuente/maestro_tren_exterior.png",
+      "grupo": "02_tren_exterior",
+      "estado": "maestro_fuente",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "lienzo": [
+        1344,
+        756
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": -1,
+      "plano": "referencia",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/escena/panorama.jpg"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 616727
+      }
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/sombra_anden.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        1744,
+        28
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        0,
+        238
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 0,
+      "plano": "sombra_suelo",
+      "pieza_padre": "carcasa",
+      "movimiento_permitido": "traslacion_x_con_tren",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        1744,
+        28
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/bajos.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        1744,
+        67
+      ],
+      "lienzo": [
+        1744,
+        308
+      ],
+      "offset": [
+        0,
+        242
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 1,
+      "plano": "tren_bajos",
+      "pieza_padre": "carcasa",
+      "movimiento_permitido": "traslacion_x_con_tren",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        1744,
+        67
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/interior_iluminado.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        1744,
+        250
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        1744,
+        246
+      ],
+      "orden_dibujo": 2,
+      "plano": "tren_fondo",
+      "pieza_padre": "carcasa",
+      "movimiento_permitido": "traslacion_x_con_tren",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/tren_interior.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/hoja_izq.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        52,
+        172
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        1527,
+        71
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 4,
+      "plano": "tren_puerta",
+      "pieza_padre": "carcasa",
+      "movimiento_permitido": "desplazamiento_x[-50,0]_por_vano_en_PUERTAS[165,465,765,979,1279,1579]",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/tren_hoja.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/hoja_izq_reflejo.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        52,
+        172
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        1527,
+        71
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 5,
+      "plano": "brillo_vidrio",
+      "pieza_padre": "hoja_izq",
+      "movimiento_permitido": "hereda_padre",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        52,
+        172
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/hoja_der.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        52,
+        172
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        1579,
+        71
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 4,
+      "plano": "tren_puerta",
+      "pieza_padre": "carcasa",
+      "movimiento_permitido": "desplazamiento_x[0,+50]_por_vano",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        52,
+        172
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/hoja_der_reflejo.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        52,
+        172
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        1579,
+        71
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 5,
+      "plano": "brillo_vidrio",
+      "pieza_padre": "hoja_der",
+      "movimiento_permitido": "hereda_padre",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        52,
+        172
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/mascara_deslizamiento.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        1744,
+        250
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 6,
+      "plano": "mascara_clip",
+      "pieza_padre": "carcasa",
+      "movimiento_permitido": "recorte_hojas_dentro_de_6_vanos[p-52..p+52,71..243]",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        1744,
+        250
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/carcasa.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        1744,
+        250
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        1744,
+        246
+      ],
+      "orden_dibujo": 7,
+      "plano": "tren_cuerpo",
+      "pieza_padre": null,
+      "movimiento_permitido": "traslacion_x_llegada_frenado",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/tren_cuerpo.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/cristales.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        1744,
+        250
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 8,
+      "plano": "tren_vidrio",
+      "pieza_padre": "carcasa",
+      "movimiento_permitido": "hereda_padre",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        1744,
+        250
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/reflejos.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        1744,
+        250
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 9,
+      "plano": "brillo_vidrio",
+      "pieza_padre": "carcasa",
+      "movimiento_permitido": "hereda_padre",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        1744,
+        250
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/sellos_indicadores.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        1744,
+        250
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 10,
+      "plano": "tren_indicadores",
+      "pieza_padre": "carcasa",
+      "movimiento_permitido": "pulso_lampara_ambar_al_abrir",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        1744,
+        250
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/luces.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        1744,
+        250
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 11,
+      "plano": "brillo_faros",
+      "pieza_padre": "carcasa",
+      "movimiento_permitido": "encendido_al_llegar",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        1744,
+        250
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/capas/luces_haz_faros.png",
+      "grupo": "02_tren_exterior",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        220,
+        110
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        1736,
+        148
+      ],
+      "pivote": [
+        0,
+        44
+      ],
+      "orden_dibujo": 12,
+      "plano": "brillo_aditivo",
+      "pieza_padre": "luces",
+      "movimiento_permitido": "blend_lighter_delante_de_trompa",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        220,
+        110
+      ]
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/compat/tren_cuerpo.png",
+      "grupo": "02_tren_exterior",
+      "estado": "compat_v02",
+      "tamano_real": [
+        1744,
+        250
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        1744,
+        246
+      ],
+      "orden_dibujo": 7,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "traslacion_x_llegada_frenado",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/tren_cuerpo.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/compat/tren_interior.png",
+      "grupo": "02_tren_exterior",
+      "estado": "compat_v02",
+      "tamano_real": [
+        1744,
+        250
+      ],
+      "lienzo": [
+        1744,
+        250
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        1744,
+        246
+      ],
+      "orden_dibujo": 2,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "traslacion_x_llegada_frenado",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/tren_interior.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/compat/tren_hoja.png",
+      "grupo": "02_tren_exterior",
+      "estado": "compat_v02",
+      "tamano_real": [
+        52,
+        172
+      ],
+      "lienzo": [
+        52,
+        172
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 4,
+      "plano": "compat_v02",
+      "pieza_padre": "tren_cuerpo",
+      "movimiento_permitido": "desplazamiento_x_espejado_para_hoja_der",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/tren_hoja.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "02_tren_exterior/preview_02_tren_exterior.png",
+      "grupo": "02_tren_exterior",
+      "estado": "preview",
+      "tamano_real": [
+        1344,
+        1068
+      ],
+      "lienzo": [
+        1344,
+        1068
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 99,
+      "plano": "preview",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "03_album/fuente/maestro_album_asagao.png",
+      "grupo": "03_album",
+      "estado": "maestro_fuente",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "lienzo": [
+        1344,
+        756
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": -1,
+      "plano": "referencia",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 660314
+      }
+    },
+    {
+      "ruta_relativa": "03_album/capas/tapa_cerrada_base.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        128,
+        128
+      ],
+      "lienzo": [
+        128,
+        128
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        64,
+        120
+      ],
+      "orden_dibujo": 1,
+      "plano": "prop_banco",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico_o_elevacion_al_recoger",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        54,
+        42
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/cinta_sujecion.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        128,
+        128
+      ],
+      "lienzo": [
+        128,
+        128
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        20,
+        64
+      ],
+      "orden_dibujo": 3,
+      "plano": "prop_detalle",
+      "pieza_padre": "tapa_cerrada_base",
+      "movimiento_permitido": "estatico_permanece_al_retirar_pincel",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        54,
+        42
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/pincel_removible.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        24,
+        120
+      ],
+      "lienzo": [
+        128,
+        128
+      ],
+      "offset": [
+        6,
+        4
+      ],
+      "pivote": [
+        12,
+        60
+      ],
+      "orden_dibujo": 2,
+      "plano": "prop_movil",
+      "pieza_padre": "tapa_cerrada_base",
+      "movimiento_permitido": "retiro_vertical_y_desaparece_del_album_sin_duplicar",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/pincel.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        9,
+        36
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/gota_luminosa.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        20,
+        35
+      ],
+      "lienzo": [
+        20,
+        35
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        10,
+        18
+      ],
+      "orden_dibujo": 4,
+      "plano": "fx_tinta",
+      "pieza_padre": null,
+      "movimiento_permitido": "recorrido_por_cerdas_y_caida_en_foto",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        16,
+        28
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/pose_intermedia_apertura.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        160,
+        171
+      ],
+      "lienzo": [
+        160,
+        171
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        80,
+        160
+      ],
+      "orden_dibujo": 5,
+      "plano": "transicion_apertura",
+      "pieza_padre": null,
+      "movimiento_permitido": "cuadro_intermedio_cerrado_a_abierto",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        160,
+        171
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/brillo_apertura.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        160,
+        171
+      ],
+      "lienzo": [
+        160,
+        171
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        80,
+        160
+      ],
+      "orden_dibujo": 6,
+      "plano": "brillo_aditivo",
+      "pieza_padre": "pose_intermedia_apertura",
+      "movimiento_permitido": "pulso_alpha_apertura_magica",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        160,
+        171
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/lomo_y_esquinas.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        320,
+        184
+      ],
+      "lienzo": [
+        320,
+        184
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        160,
+        92
+      ],
+      "orden_dibujo": 10,
+      "plano": "album_abierto",
+      "pieza_padre": null,
+      "movimiento_permitido": "escala_apertura_zoom",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        320,
+        184
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/bloque_paginas.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        320,
+        184
+      ],
+      "lienzo": [
+        320,
+        184
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        160,
+        92
+      ],
+      "orden_dibujo": 11,
+      "plano": "album_abierto",
+      "pieza_padre": "lomo_y_esquinas",
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        320,
+        184
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/pagina_girando.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        168,
+        172
+      ],
+      "lienzo": [
+        320,
+        184
+      ],
+      "offset": [
+        156,
+        6
+      ],
+      "pivote": [
+        4,
+        86
+      ],
+      "orden_dibujo": 14,
+      "plano": "album_animacion",
+      "pieza_padre": "bloque_paginas",
+      "movimiento_permitido": "escala_x[-1,+1]_desde_pliegue_central_x=160",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        168,
+        172
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/marcos_foto_vacios.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        320,
+        184
+      ],
+      "lienzo": [
+        320,
+        184
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        160,
+        92
+      ],
+      "orden_dibujo": 13,
+      "plano": "album_abierto",
+      "pieza_padre": "bloque_paginas",
+      "movimiento_permitido": "superpuesto_sobre_esquinas_de_fotos",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        320,
+        184
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/foto_estacion_gris_incompleta.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        210,
+        156
+      ],
+      "lienzo": [
+        210,
+        156
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        105,
+        78
+      ],
+      "orden_dibujo": 12,
+      "plano": "foto_album",
+      "pieza_padre": "bloque_paginas",
+      "movimiento_permitido": "base_antes_de_restaurar_mismo_encuadre_que_grupo_04",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "04_salida_ic/capas/encuadre_estacion_sin_salida.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        105,
+        78
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/foto_estacion_restaurada.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        210,
+        156
+      ],
+      "lienzo": [
+        210,
+        156
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        105,
+        78
+      ],
+      "orden_dibujo": 12,
+      "plano": "foto_album",
+      "pieza_padre": "bloque_paginas",
+      "movimiento_permitido": "revelada_con_mascara_desde_gota",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "04_salida_ic/capas/encuadre_estacion_restaurada.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        105,
+        78
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/mascara_revelado_tinta.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        210,
+        156
+      ],
+      "lienzo": [
+        210,
+        156
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        105,
+        112
+      ],
+      "orden_dibujo": 12,
+      "plano": "mascara_revelado",
+      "pieza_padre": "foto_estacion_restaurada",
+      "movimiento_permitido": "umbral_progresivo_255_a_0_para_expansion_de_color",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        105,
+        78
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/capas/recorte_salida_emerge.png",
+      "grupo": "03_album",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        210,
+        156
+      ],
+      "lienzo": [
+        210,
+        156
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        105,
+        116
+      ],
+      "orden_dibujo": 15,
+      "plano": "transicion_mundo",
+      "pieza_padre": "foto_estacion_restaurada",
+      "movimiento_permitido": "se_desprende_de_pagina_y_viaja_a_posicion_exacta_en_anden",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "04_salida_ic/capas/modulo_lejano.png",
+        "04_salida_ic/capas/modulo_cercano.png",
+        "04_salida_ic/capas/aleta_lejana.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        105,
+        78
+      ]
+    },
+    {
+      "ruta_relativa": "03_album/compat/album_cerrado.png",
+      "grupo": "03_album",
+      "estado": "compat_v02",
+      "tamano_real": [
+        54,
+        42
+      ],
+      "lienzo": [
+        54,
+        42
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        27,
+        40
+      ],
+      "orden_dibujo": 1,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "sobre_banco_sin_pincel",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/album_cerrado.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "03_album/compat/album_con_pincel.png",
+      "grupo": "03_album",
+      "estado": "compat_v02",
+      "tamano_real": [
+        54,
+        42
+      ],
+      "lienzo": [
+        54,
+        42
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        27,
+        40
+      ],
+      "orden_dibujo": 1,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "sobre_banco_con_pincel",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/album_con_pincel.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "03_album/compat/album_abierto.png",
+      "grupo": "03_album",
+      "estado": "compat_v02",
+      "tamano_real": [
+        320,
+        184
+      ],
+      "lienzo": [
+        320,
+        184
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        160,
+        92
+      ],
+      "orden_dibujo": 10,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "zoom_central_dialogo_y_restauracion",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/album_abierto.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "03_album/compat/pincel.png",
+      "grupo": "03_album",
+      "estado": "compat_v02",
+      "tamano_real": [
+        9,
+        36
+      ],
+      "lienzo": [
+        9,
+        36
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        4,
+        18
+      ],
+      "orden_dibujo": 2,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "retiro_hacia_mano_izq_de_Mugi",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/pincel.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "03_album/preview_03_album.png",
+      "grupo": "03_album",
+      "estado": "preview",
+      "tamano_real": [
+        760,
+        580
+      ],
+      "lienzo": [
+        760,
+        580
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 99,
+      "plano": "preview",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/fuente/maestro_salida_ic.png",
+      "grupo": "04_salida_ic",
+      "estado": "maestro_fuente",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "lienzo": [
+        1344,
+        756
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": -1,
+      "plano": "referencia",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "assets/propuestas/asagao_gemini_01/anden.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 534071
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/plano_limpio_sin_acceso.png",
+      "grupo": "04_salida_ic",
+      "estado": "reutilizado_v02",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "lienzo": [
+        1344,
+        756
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 0,
+      "plano": "escena_fondo",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico_sin_torniquetes_fantasma",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/anden_limpio.png",
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/anden_limpio.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/sombra_piso.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        196,
+        42
+      ],
+      "lienzo": [
+        196,
+        160
+      ],
+      "offset": [
+        0,
+        118
+      ],
+      "pivote": [
+        98,
+        21
+      ],
+      "orden_dibujo": 1,
+      "plano": "sombra_suelo",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico_en_coordenada_acceso",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        196,
+        42
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/contorno_tinta.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        196,
+        136
+      ],
+      "lienzo": [
+        196,
+        160
+      ],
+      "offset": [
+        0,
+        24
+      ],
+      "pivote": [
+        98,
+        122
+      ],
+      "orden_dibujo": 2,
+      "plano": "estado_ausente",
+      "pieza_padre": null,
+      "movimiento_permitido": "visible_con_forma<1_pulso_particulas",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        196,
+        136
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/modulo_lejano.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        150,
+        104
+      ],
+      "lienzo": [
+        150,
+        104
+      ],
+      "offset": [
+        22,
+        -42
+      ],
+      "pivote": [
+        75,
+        100
+      ],
+      "orden_dibujo": 3,
+      "plano": "detras_de_actor",
+      "pieza_padre": null,
+      "movimiento_permitido": "materializacion_por_bloques_fijo_en_piso",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/salida_lejos.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/aleta_lejana.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        30,
+        58
+      ],
+      "lienzo": [
+        30,
+        58
+      ],
+      "offset": [
+        82,
+        -124
+      ],
+      "pivote": [
+        0,
+        38
+      ],
+      "orden_dibujo": 4,
+      "plano": "pasillo_medio",
+      "pieza_padre": "modulo_lejano",
+      "movimiento_permitido": "retraccion_en_bisagra_hacia_modulo_lejano_abre[0..1]",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/salida_aleta.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/aleta_cercana.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        30,
+        58
+      ],
+      "lienzo": [
+        30,
+        58
+      ],
+      "offset": [
+        104,
+        -112
+      ],
+      "pivote": [
+        29,
+        20
+      ],
+      "orden_dibujo": 4,
+      "plano": "pasillo_medio",
+      "pieza_padre": "modulo_cercano",
+      "movimiento_permitido": "retraccion_en_bisagra_hacia_modulo_cercano_abre[0..1]",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        30,
+        58
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/modulo_cercano.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        150,
+        104
+      ],
+      "lienzo": [
+        150,
+        104
+      ],
+      "offset": [
+        0,
+        18
+      ],
+      "pivote": [
+        75,
+        100
+      ],
+      "orden_dibujo": 6,
+      "plano": "delante_de_actor",
+      "pieza_padre": null,
+      "movimiento_permitido": "ocluye_cuerpo_inferior_de_Mugi_al_cruzar",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/salida_cerca.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/lector_apagado.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        40,
+        26
+      ],
+      "lienzo": [
+        40,
+        26
+      ],
+      "offset": [
+        8,
+        22
+      ],
+      "pivote": [
+        20,
+        13
+      ],
+      "orden_dibujo": 7,
+      "plano": "delante_de_actor",
+      "pieza_padre": "modulo_cercano",
+      "movimiento_permitido": "estado_antes_de_activacion",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        40,
+        26
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/lector_activo.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        40,
+        26
+      ],
+      "lienzo": [
+        40,
+        26
+      ],
+      "offset": [
+        8,
+        22
+      ],
+      "pivote": [
+        20,
+        13
+      ],
+      "orden_dibujo": 7,
+      "plano": "delante_de_actor",
+      "pieza_padre": "modulo_cercano",
+      "movimiento_permitido": "estado_listo_para_tarjeta_IC",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/salida_lector.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/senal_cerrado.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        24,
+        32
+      ],
+      "lienzo": [
+        24,
+        32
+      ],
+      "offset": [
+        2,
+        42
+      ],
+      "pivote": [
+        12,
+        16
+      ],
+      "orden_dibujo": 8,
+      "plano": "delante_de_actor",
+      "pieza_padre": "modulo_cercano",
+      "movimiento_permitido": "paso_bloqueado",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        24,
+        32
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/senal_autorizado.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        24,
+        32
+      ],
+      "lienzo": [
+        24,
+        32
+      ],
+      "offset": [
+        2,
+        42
+      ],
+      "pivote": [
+        12,
+        16
+      ],
+      "orden_dibujo": 8,
+      "plano": "delante_de_actor",
+      "pieza_padre": "modulo_cercano",
+      "movimiento_permitido": "flecha_verde_al_pasar_tarjeta",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        24,
+        32
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/tarjeta_ic.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        42,
+        34
+      ],
+      "lienzo": [
+        42,
+        34
+      ],
+      "offset": [
+        12,
+        -6
+      ],
+      "pivote": [
+        21,
+        17
+      ],
+      "orden_dibujo": 9,
+      "plano": "actor_prop",
+      "pieza_padre": null,
+      "movimiento_permitido": "acercamiento_y_toque_sobre_lector",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        34,
+        28
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/luz_lector.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        64,
+        48
+      ],
+      "lienzo": [
+        64,
+        48
+      ],
+      "offset": [
+        -4,
+        2
+      ],
+      "pivote": [
+        32,
+        24
+      ],
+      "orden_dibujo": 10,
+      "plano": "brillo_aditivo",
+      "pieza_padre": "lector_activo",
+      "movimiento_permitido": "pulso_senoidal_azul_celeste",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        64,
+        48
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/luz_autorizacion.png",
+      "grupo": "04_salida_ic",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        48,
+        56
+      ],
+      "lienzo": [
+        48,
+        56
+      ],
+      "offset": [
+        -8,
+        26
+      ],
+      "pivote": [
+        24,
+        28
+      ],
+      "orden_dibujo": 10,
+      "plano": "brillo_aditivo",
+      "pieza_padre": "senal_autorizado",
+      "movimiento_permitido": "destello_menta_al_autorizar",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        48,
+        56
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/encuadre_estacion_sin_salida.png",
+      "grupo": "04_salida_ic",
+      "estado": "compartido_grupo_03",
+      "tamano_real": [
+        210,
+        156
+      ],
+      "lienzo": [
+        210,
+        156
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        105,
+        78
+      ],
+      "orden_dibujo": 0,
+      "plano": "foto_compartida",
+      "pieza_padre": null,
+      "movimiento_permitido": "encuadre_exacto_e[762,128,396,294]_anden_limpio",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        210,
+        156
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/capas/encuadre_estacion_restaurada.png",
+      "grupo": "04_salida_ic",
+      "estado": "compartido_grupo_03",
+      "tamano_real": [
+        210,
+        156
+      ],
+      "lienzo": [
+        210,
+        156
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        105,
+        78
+      ],
+      "orden_dibujo": 0,
+      "plano": "foto_compartida",
+      "pieza_padre": null,
+      "movimiento_permitido": "encuadre_exacto_con_acceso_restaurado",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        210,
+        156
+      ]
+    },
+    {
+      "ruta_relativa": "04_salida_ic/compat/anden_limpio.png",
+      "grupo": "04_salida_ic",
+      "estado": "compat_v02",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "lienzo": [
+        1344,
+        756
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 0,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/anden_limpio.png",
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/anden_limpio.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/compat/salida_lejos.png",
+      "grupo": "04_salida_ic",
+      "estado": "compat_v02",
+      "tamano_real": [
+        150,
+        104
+      ],
+      "lienzo": [
+        150,
+        104
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        75,
+        100
+      ],
+      "orden_dibujo": 3,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "detras_de_Mugi",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/salida_lejos.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/compat/salida_cerca.png",
+      "grupo": "04_salida_ic",
+      "estado": "compat_v02",
+      "tamano_real": [
+        150,
+        104
+      ],
+      "lienzo": [
+        150,
+        104
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        75,
+        100
+      ],
+      "orden_dibujo": 6,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "delante_de_Mugi",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/salida_cerca.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/compat/salida_lector.png",
+      "grupo": "04_salida_ic",
+      "estado": "compat_v02",
+      "tamano_real": [
+        40,
+        26
+      ],
+      "lienzo": [
+        40,
+        26
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        20,
+        13
+      ],
+      "orden_dibujo": 7,
+      "plano": "compat_v02",
+      "pieza_padre": "salida_cerca",
+      "movimiento_permitido": "sobre_panel_lector",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/salida_lector.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/compat/salida_aleta.png",
+      "grupo": "04_salida_ic",
+      "estado": "compat_v02",
+      "tamano_real": [
+        30,
+        58
+      ],
+      "lienzo": [
+        30,
+        58
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        38
+      ],
+      "orden_dibujo": 4,
+      "plano": "compat_v02",
+      "pieza_padre": "salida_lejos",
+      "movimiento_permitido": "recorte_progresivo_en_salidaLejos",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/salida_aleta.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "04_salida_ic/preview_04_salida_ic.png",
+      "grupo": "04_salida_ic",
+      "estado": "preview",
+      "tamano_real": [
+        914,
+        682
+      ],
+      "lienzo": [
+        914,
+        682
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 99,
+      "plano": "preview",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "05_retratos/fuente/mugi_ref_idle_sp_f0.png",
+      "grupo": "05_retratos",
+      "estado": "maestro_fuente",
+      "tamano_real": [
+        384,
+        384
+      ],
+      "lienzo": [
+        384,
+        384
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        192,
+        361
+      ],
+      "orden_dibujo": -1,
+      "plano": "referencia",
+      "pieza_padre": null,
+      "movimiento_permitido": "pose_unica_extraida",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "05_retratos/fuente/sumi_ref_izq_f11.png",
+      "grupo": "05_retratos",
+      "estado": "maestro_fuente",
+      "tamano_real": [
+        384,
+        384
+      ],
+      "lienzo": [
+        384,
+        384
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        192,
+        362
+      ],
+      "orden_dibujo": -1,
+      "plano": "referencia",
+      "pieza_padre": null,
+      "movimiento_permitido": "pose_unica_extraida",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/base_limpia.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 0,
+      "plano": "busto_base",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico_hocico_y_nariz_fijos|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/ojos_abiertos.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "intercambio_estado|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/ojos_medio.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "parpadeo_intermedio|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/ojos_cerrados.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "parpadeo_cerrado|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/ojos_alegria.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_alegria|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/ojos_sorpresa.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_sorpresa|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/ojos_concentracion.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_concentracion|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/cejas_neutral.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 2,
+      "plano": "cejas",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_neutral|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/cejas_alegria.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 2,
+      "plano": "cejas",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_alegria|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/cejas_sorpresa.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 2,
+      "plano": "cejas",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_sorpresa|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/cejas_concentracion.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 2,
+      "plano": "cejas",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_concentracion|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/cejas_preocupacion.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 2,
+      "plano": "cejas",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_preocupacion|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/boca_cerrada.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "reposo_sin_linea_nariz|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/boca_entreabierta.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "habla_suave|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/boca_abierta.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "habla_enfasis_y_alegria|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/boca_redondeada.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "sorpresa_y_habla_o|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/boca_concentracion.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_concentracion|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/capas/boca_preocupacion.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_preocupacion|mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/combinaciones/neutral.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/combinaciones/alegria.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/combinaciones/sorpresa.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/combinaciones/concentracion.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/combinaciones/preocupacion.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/combinaciones/habla_entreabierta.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/combinaciones/habla_abierta.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/combinaciones/habla_redondeada.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/combinaciones/parpadeo_medio.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/mugi/combinaciones/parpadeo_cerrado.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/mugi_idle_sp.png",
+        "pruebas/asagao-jugable-v02/art/v02/mugi_habla_sp.png",
+        "pruebas/asagao-jugable-v02/art/v11/gestos11.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/mugi_neutral.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/mugi_alegria.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/mugi_sorpresa.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/mugi_concentracion.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/mugi_preocupacion.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/mugi_habla.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_derecha_desde_izquierda",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/base_limpia.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 0,
+      "plano": "busto_base",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico_hocico_y_nariz_fijos|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/ojos_abiertos.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "intercambio_estado|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/ojos_medio.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "parpadeo_intermedio|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/ojos_cerrados.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "parpadeo_cerrado|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/ojos_alegria.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_alegria|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/ojos_sorpresa.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_sorpresa|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/ojos_concentracion.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 1,
+      "plano": "ojos",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_concentracion|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/cejas_neutral.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 2,
+      "plano": "cejas",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_neutral|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/cejas_alegria.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 2,
+      "plano": "cejas",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_alegria|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/cejas_sorpresa.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 2,
+      "plano": "cejas",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_sorpresa|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/cejas_concentracion.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 2,
+      "plano": "cejas",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_concentracion|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/cejas_preocupacion.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 2,
+      "plano": "cejas",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_preocupacion|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/boca_cerrada.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "reposo_sin_linea_nariz|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/boca_entreabierta.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "habla_suave|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/boca_abierta.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "habla_enfasis_y_alegria|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/boca_redondeada.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "sorpresa_y_habla_o|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/boca_concentracion.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_concentracion|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/capas/boca_preocupacion.png",
+      "grupo": "05_retratos",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 3,
+      "plano": "boca",
+      "pieza_padre": "base_limpia",
+      "movimiento_permitido": "expresion_preocupacion|mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/combinaciones/neutral.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/combinaciones/alegria.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/combinaciones/sorpresa.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/combinaciones/concentracion.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/combinaciones/preocupacion.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/combinaciones/habla_entreabierta.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/combinaciones/habla_abierta.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/combinaciones/habla_redondeada.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/combinaciones/parpadeo_medio.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/sumi/combinaciones/parpadeo_cerrado.png",
+      "grupo": "05_retratos",
+      "estado": "combinacion_compuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "retrato_compuesto",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sumi.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_alegria.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_sorpresa.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_concentracion.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_medio.png",
+        "pruebas/asagao-jugable-v02/art/v02/sumi_izq_cerrado.png",
+        "assets/propuestas/sumi_capas_v04/manifest.json"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/sumi_neutral.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/sumi_alegria.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/sumi_sorpresa.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/sumi_concentracion.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/sumi_preocupacion.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/compat/sumi_habla.png",
+      "grupo": "05_retratos",
+      "estado": "compat_propuesta",
+      "tamano_real": [
+        192,
+        192
+      ],
+      "lienzo": [
+        192,
+        192
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        96,
+        102
+      ],
+      "orden_dibujo": 10,
+      "plano": "dialogo_retrato",
+      "pieza_padre": null,
+      "movimiento_permitido": "mira_izquierda_desde_derecha",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "05_retratos/preview_05_retratos.png",
+      "grupo": "05_retratos",
+      "estado": "preview",
+      "tamano_real": [
+        1408,
+        528
+      ],
+      "lienzo": [
+        1408,
+        528
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 99,
+      "plano": "preview",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "06_interfaz/fuente/paleta_y_cortes_interfaz.png",
+      "grupo": "06_interfaz",
+      "estado": "maestro_fuente",
+      "tamano_real": [
+        360,
+        140
+      ],
+      "lienzo": [
+        360,
+        140
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": -1,
+      "plano": "referencia",
+      "pieza_padre": null,
+      "movimiento_permitido": "guia_paleta_y_cortes_9slice",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/corazon_silueta_borde.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        19,
+        17
+      ],
+      "lienzo": [
+        19,
+        17
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        9,
+        8
+      ],
+      "orden_dibujo": 1,
+      "plano": "hud_vida",
+      "pieza_padre": null,
+      "movimiento_permitido": "base_comun_corazon",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        38,
+        34
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/corazon_relleno_lleno.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        19,
+        17
+      ],
+      "lienzo": [
+        19,
+        17
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        9,
+        8
+      ],
+      "orden_dibujo": 2,
+      "plano": "hud_vida",
+      "pieza_padre": "corazon_silueta_borde",
+      "movimiento_permitido": "estado_vida_activa",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        38,
+        34
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/corazon_relleno_vacio.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        19,
+        17
+      ],
+      "lienzo": [
+        19,
+        17
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        9,
+        8
+      ],
+      "orden_dibujo": 2,
+      "plano": "hud_vida",
+      "pieza_padre": "corazon_silueta_borde",
+      "movimiento_permitido": "estado_vida_perdida",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        38,
+        34
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/corazon_destello.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        19,
+        17
+      ],
+      "lienzo": [
+        19,
+        17
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        9,
+        8
+      ],
+      "orden_dibujo": 3,
+      "plano": "hud_brillo",
+      "pieza_padre": "corazon_silueta_borde",
+      "movimiento_permitido": "brillo_separado",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        38,
+        34
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/corazon_dano.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        19,
+        17
+      ],
+      "lienzo": [
+        19,
+        17
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        9,
+        8
+      ],
+      "orden_dibujo": 4,
+      "plano": "hud_estado",
+      "pieza_padre": null,
+      "movimiento_permitido": "animacion_impacto_1_corazon_afectado",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        38,
+        34
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/corazon_recuperacion.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        19,
+        17
+      ],
+      "lienzo": [
+        19,
+        17
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        9,
+        8
+      ],
+      "orden_dibujo": 4,
+      "plano": "hud_estado",
+      "pieza_padre": null,
+      "movimiento_permitido": "animacion_curacion",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        38,
+        34
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/compat/corazon.png",
+      "grupo": "06_interfaz",
+      "estado": "compat_v02",
+      "tamano_real": [
+        19,
+        17
+      ],
+      "lienzo": [
+        19,
+        17
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        9,
+        8
+      ],
+      "orden_dibujo": 2,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "escala_entera_2x_o_3x",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/corazon.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "06_interfaz/compat/corazon_vacio.png",
+      "grupo": "06_interfaz",
+      "estado": "compat_v02",
+      "tamano_real": [
+        19,
+        17
+      ],
+      "lienzo": [
+        19,
+        17
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        9,
+        8
+      ],
+      "orden_dibujo": 2,
+      "plano": "compat_v02",
+      "pieza_padre": null,
+      "movimiento_permitido": "escala_entera_2x_o_3x",
+      "archivo_v02": "pruebas/asagao-jugable-v02/art/v02/corazon_vacio.png",
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/sello_asagao_cerrado.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        24,
+        24
+      ],
+      "lienzo": [
+        24,
+        24
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        12,
+        12
+      ],
+      "orden_dibujo": 1,
+      "plano": "hud_sellos_jefe",
+      "pieza_padre": null,
+      "movimiento_permitido": "5_sellos_Sumimori_cerrado",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "assets/propuestas/asagao_gemini_02/jefe_asagao.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        32,
+        32
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/sello_asagao_liberado.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        24,
+        24
+      ],
+      "lienzo": [
+        24,
+        24
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        12,
+        12
+      ],
+      "orden_dibujo": 2,
+      "plano": "hud_sellos_jefe",
+      "pieza_padre": null,
+      "movimiento_permitido": "flor_asagao_abierta_al_romper_sello",
+      "archivo_v02": null,
+      "reutilizaciones": [
+        "assets/propuestas/asagao_gemini_02/jefe_asagao.png"
+      ],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        32,
+        32
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/sello_asagao_brillo.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        24,
+        24
+      ],
+      "lienzo": [
+        24,
+        24
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        12,
+        12
+      ],
+      "orden_dibujo": 3,
+      "plano": "hud_brillo",
+      "pieza_padre": "sello_asagao_liberado",
+      "movimiento_permitido": "destello_aditivo_al_liberar",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        32,
+        32
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/panel_dialogo_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        64,
+        64
+      ],
+      "lienzo": [
+        64,
+        64
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 1,
+      "plano": "dialogo",
+      "pieza_padre": null,
+      "movimiento_permitido": "escalable_9slice_cortes[10,10,10,10]_margen_texto[12,10,12,10]",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        616,
+        110
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/panel_escritura_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        64,
+        64
+      ],
+      "lienzo": [
+        64,
+        64
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 2,
+      "plano": "escritura",
+      "pieza_padre": null,
+      "movimiento_permitido": "marco_hueco_9slice_cortes[10,10,10,10]_centro_despejado_para_kana",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        360,
+        360
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/lienzo_escritura_guia.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        128,
+        128
+      ],
+      "lienzo": [
+        128,
+        128
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        64,
+        64
+      ],
+      "orden_dibujo": 1,
+      "plano": "escritura_guia",
+      "pieza_padre": "panel_escritura_9slice",
+      "movimiento_permitido": "cruz_guia_transparente_sobre_papel_#F4F1E9",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        340,
+        340
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/placa_nombre_mugi_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        48,
+        24
+      ],
+      "lienzo": [
+        48,
+        24
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 3,
+      "plano": "dialogo_nombre",
+      "pieza_padre": "panel_dialogo_9slice",
+      "movimiento_permitido": "9slice_cortes[8,6,8,6]",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        110,
+        26
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/placa_nombre_sumi_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        48,
+        24
+      ],
+      "lienzo": [
+        48,
+        24
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 3,
+      "plano": "dialogo_nombre",
+      "pieza_padre": "panel_dialogo_9slice",
+      "movimiento_permitido": "9slice_cortes[8,6,8,6]",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        110,
+        26
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/placa_nombre_sumimori_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        48,
+        24
+      ],
+      "lienzo": [
+        48,
+        24
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 3,
+      "plano": "dialogo_nombre",
+      "pieza_padre": "panel_dialogo_9slice",
+      "movimiento_permitido": "9slice_cortes[8,6,8,6]",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        140,
+        26
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/marco_retrato_mugi.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        108,
+        108
+      ],
+      "lienzo": [
+        108,
+        108
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        54,
+        54
+      ],
+      "orden_dibujo": 3,
+      "plano": "dialogo_retrato",
+      "pieza_padre": "panel_dialogo_9slice",
+      "movimiento_permitido": "apertura_interior_96x96_en[6,6]_escalable_2x",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        108,
+        108
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/marco_retrato_sumi.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        108,
+        108
+      ],
+      "lienzo": [
+        108,
+        108
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        54,
+        54
+      ],
+      "orden_dibujo": 3,
+      "plano": "dialogo_retrato",
+      "pieza_padre": "panel_dialogo_9slice",
+      "movimiento_permitido": "apertura_interior_96x96_en[6,6]_escalable_2x",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        108,
+        108
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/fondo_retrato_mugi.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        96,
+        96
+      ],
+      "lienzo": [
+        96,
+        96
+      ],
+      "offset": [
+        6,
+        6
+      ],
+      "pivote": [
+        48,
+        48
+      ],
+      "orden_dibujo": 1,
+      "plano": "dialogo_retrato",
+      "pieza_padre": "marco_retrato_mugi",
+      "movimiento_permitido": "estatico_detras_de_retrato",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/fondo_retrato_sumi.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        96,
+        96
+      ],
+      "lienzo": [
+        96,
+        96
+      ],
+      "offset": [
+        6,
+        6
+      ],
+      "pivote": [
+        48,
+        48
+      ],
+      "orden_dibujo": 1,
+      "plano": "dialogo_retrato",
+      "pieza_padre": "marco_retrato_sumi",
+      "movimiento_permitido": "estatico_detras_de_retrato",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        96,
+        96
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/indicador_avance.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        16,
+        14
+      ],
+      "lienzo": [
+        16,
+        14
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        8,
+        7
+      ],
+      "orden_dibujo": 4,
+      "plano": "dialogo_indicador",
+      "pieza_padre": "panel_dialogo_9slice",
+      "movimiento_permitido": "rebote_vertical_2px_en_esquina_inf_der",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        20,
+        18
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/indicador_avance_activo.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        16,
+        14
+      ],
+      "lienzo": [
+        16,
+        14
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        8,
+        7
+      ],
+      "orden_dibujo": 4,
+      "plano": "dialogo_indicador",
+      "pieza_padre": "panel_dialogo_9slice",
+      "movimiento_permitido": "cuadro_activo_rebote",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        20,
+        18
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/boton_normal_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        48,
+        36
+      ],
+      "lienzo": [
+        48,
+        36
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 2,
+      "plano": "boton_9slice",
+      "pieza_padre": null,
+      "movimiento_permitido": "9slice_cortes[8,8,8,8]_min_altura_44px_tactil",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        140,
+        44
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/boton_pulsado_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        48,
+        36
+      ],
+      "lienzo": [
+        48,
+        36
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 2,
+      "plano": "boton_9slice",
+      "pieza_padre": null,
+      "movimiento_permitido": "9slice_cortes[8,8,8,8]_min_altura_44px_tactil",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        140,
+        44
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/boton_desactivado_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        48,
+        36
+      ],
+      "lienzo": [
+        48,
+        36
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 2,
+      "plano": "boton_9slice",
+      "pieza_padre": null,
+      "movimiento_permitido": "9slice_cortes[8,8,8,8]_min_altura_44px_tactil",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        140,
+        44
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/boton_primario_normal_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        48,
+        36
+      ],
+      "lienzo": [
+        48,
+        36
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 2,
+      "plano": "boton_9slice",
+      "pieza_padre": null,
+      "movimiento_permitido": "9slice_cortes[8,8,8,8]_min_altura_44px_tactil",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        140,
+        44
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/boton_primario_pulsado_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        48,
+        36
+      ],
+      "lienzo": [
+        48,
+        36
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 2,
+      "plano": "boton_9slice",
+      "pieza_padre": null,
+      "movimiento_permitido": "9slice_cortes[8,8,8,8]_min_altura_44px_tactil",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        140,
+        44
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/boton_primario_desactivado_9slice.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        48,
+        36
+      ],
+      "lienzo": [
+        48,
+        36
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 2,
+      "plano": "boton_9slice",
+      "pieza_padre": null,
+      "movimiento_permitido": "9slice_cortes[8,8,8,8]_min_altura_44px_tactil",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        140,
+        44
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/icono_pista.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        20,
+        20
+      ],
+      "lienzo": [
+        20,
+        20
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        10,
+        10
+      ],
+      "orden_dibujo": 3,
+      "plano": "icono_boton",
+      "pieza_padre": null,
+      "movimiento_permitido": "icono_suelto_centrado_izquierda_en_boton",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        24,
+        24
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/icono_repetir_demo.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        20,
+        20
+      ],
+      "lienzo": [
+        20,
+        20
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        10,
+        10
+      ],
+      "orden_dibujo": 3,
+      "plano": "icono_boton",
+      "pieza_padre": null,
+      "movimiento_permitido": "icono_suelto_centrado_izquierda_en_boton",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        24,
+        24
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/icono_deshacer.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        20,
+        20
+      ],
+      "lienzo": [
+        20,
+        20
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        10,
+        10
+      ],
+      "orden_dibujo": 3,
+      "plano": "icono_boton",
+      "pieza_padre": null,
+      "movimiento_permitido": "icono_suelto_centrado_izquierda_en_boton",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        24,
+        24
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/icono_borrar.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        20,
+        20
+      ],
+      "lienzo": [
+        20,
+        20
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        10,
+        10
+      ],
+      "orden_dibujo": 3,
+      "plano": "icono_boton",
+      "pieza_padre": null,
+      "movimiento_permitido": "icono_suelto_centrado_izquierda_en_boton",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        24,
+        24
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/icono_lanzar.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        20,
+        20
+      ],
+      "lienzo": [
+        20,
+        20
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        10,
+        10
+      ],
+      "orden_dibujo": 3,
+      "plano": "icono_boton",
+      "pieza_padre": null,
+      "movimiento_permitido": "icono_suelto_centrado_izquierda_en_boton",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        24,
+        24
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/capas/icono_cerrar.png",
+      "grupo": "06_interfaz",
+      "estado": "aprobado_propuesta",
+      "tamano_real": [
+        20,
+        20
+      ],
+      "lienzo": [
+        20,
+        20
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        10,
+        10
+      ],
+      "orden_dibujo": 3,
+      "plano": "icono_boton",
+      "pieza_padre": null,
+      "movimiento_permitido": "icono_suelto_centrado_izquierda_en_boton",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": true,
+        "fugas_magenta": 0
+      },
+      "tamano_recomendado_juego": [
+        24,
+        24
+      ]
+    },
+    {
+      "ruta_relativa": "06_interfaz/preview_06_interfaz.png",
+      "grupo": "06_interfaz",
+      "estado": "preview",
+      "tamano_real": [
+        1120,
+        620
+      ],
+      "lienzo": [
+        1120,
+        620
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 99,
+      "plano": "preview",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      }
+    },
+    {
+      "ruta_relativa": "REVISION.png",
+      "grupo": "general",
+      "estado": "lamina_revision",
+      "tamano_real": [
+        1920,
+        1620
+      ],
+      "lienzo": [
+        1920,
+        1620
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "pivote": [
+        0,
+        0
+      ],
+      "orden_dibujo": 100,
+      "plano": "revision_general",
+      "pieza_padre": null,
+      "movimiento_permitido": "estatico",
+      "archivo_v02": null,
+      "reutilizaciones": [],
+      "auditoria": {
+        "formato": "PNG_RGBA",
+        "tiene_transparencia": false,
+        "fugas_magenta": 0
+      }
+    }
+  ]
+}

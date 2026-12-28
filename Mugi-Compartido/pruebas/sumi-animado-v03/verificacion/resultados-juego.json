@@ -1,0 +1,124 @@
+[
+ {
+  "prueba": "a tamaño de juego no cambia nada fuera de la boca",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "a tamaño de juego la nariz no cambia al alternar bocas",
+  "pasa": true,
+  "detalle": {
+   "1920x1080": 0,
+   "1280x720": 0,
+   "celular acostado": 0,
+   "celular parado": 0
+  }
+ },
+ {
+  "prueba": "la sonrisa cerrada se ve como un trazo continuo",
+  "pasa": true,
+  "detalle": {
+   "1920x1080": [
+    1,
+    1
+   ],
+   "1280x720": [
+    1,
+    1
+   ],
+   "celular acostado": [
+    1,
+    1
+   ],
+   "celular parado": [
+    0.86,
+    1
+   ]
+  }
+ },
+ {
+  "prueba": "las cuatro bocas se distinguen entre sí",
+  "pasa": true,
+  "detalle": {
+   "1920x1080": {
+    "suave": 121,
+    "duro": 102
+   },
+   "1280x720": {
+    "suave": 47,
+    "duro": 38
+   },
+   "celular acostado": {
+    "suave": 82,
+    "duro": 75
+   },
+   "celular parado": {
+    "suave": 23,
+    "duro": 20
+   }
+  }
+ },
+ {
+  "prueba": "la redondeada queda alineada con la mediana (menos de medio píxel real)",
+  "pasa": true,
+  "detalle": {
+   "1920x1080": [
+    1.9,
+    0.04
+   ],
+   "1280x720": [
+    1.19,
+    0
+   ],
+   "celular acostado": [
+    1.51,
+    0.03
+   ],
+   "celular parado": [
+    0.9,
+    0.03
+   ]
+  }
+ },
+ {
+  "prueba": "vista a tamaño de juego en 1920×1080",
+  "pasa": true,
+  "detalle": {
+   "bocas": 3,
+   "lado": 235,
+   "css": 235,
+   "dentro": true,
+   "grande": true,
+   "ancho": true
+  }
+ },
+ {
+  "prueba": "vista a tamaño de juego en 1280×720",
+  "pasa": true,
+  "detalle": {
+   "bocas": 3,
+   "lado": 144,
+   "css": 144,
+   "dentro": true,
+   "grande": true,
+   "ancho": true
+  }
+ },
+ {
+  "prueba": "vista a tamaño de juego en 390×844",
+  "pasa": true,
+  "detalle": {
+   "bocas": 3,
+   "lado": 107,
+   "css": 53.5,
+   "dentro": true,
+   "grande": true,
+   "ancho": true
+  }
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumi: caminata v01</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 20px; background: #f3efe6; color: #33241d; font: 16px/1.45 system-ui, sans-serif; }
+  main { max-width: 1240px; margin: 0 auto; }
+  h1 { font-size: 1.35rem; margin: 0 0 4px; }
+  .nota { margin: 0 0 16px; max-width: 75ch; }
+  .vistas { display: flex; gap: 12px; align-items: flex-start; }
+  figure { margin: 0; min-width: 0; }
+  #vista { flex: 1 1 0; }
+  #comparacion { flex: 0 0 430px; }
+  canvas { display: block; width: 100%; image-rendering: pixelated; border-radius: 8px; background: #cfe0d8; }
+  figcaption { font-size: .9rem; padding: 4px 2px; }
+  .controles { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 12px; align-items: center; }
+  .grupo { display: flex; gap: 6px; align-items: center; }
+  button { font: inherit; min-height: 44px; padding: 0 14px; border: 2px solid #4f6b56; border-radius: 8px; background: #fff; color: inherit; cursor: pointer; }
+  button[aria-pressed="true"] { background: #4f6b56; color: #fff; }
+  button:focus-visible, input:focus-visible { outline: 3px solid #b5651d; outline-offset: 2px; }
+  #cuadro { min-width: 8.5em; font-variant-numeric: tabular-nums; }
+  input[type=range] { width: 220px; accent-color: #4f6b56; }
+  [hidden] { display: none !important; }
+  @media (max-width: 820px) { body { padding: 12px; } .vistas { flex-direction: column; } #vista, #comparacion { flex: none; width: 100%; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Sumi: caminata v01, prueba para revisar</h1>
+  <p class="nota">Las patas de esta prueba son un dibujo provisorio: la pose v05 trae una sola posición de cada pata. El detalle está en INFORME.md.</p>
+  <div class="vistas">
+    <figure id="vista"><canvas id="escena"></canvas><figcaption id="leyenda"></figcaption></figure>
+    <figure id="comparacion" hidden><canvas id="original"></canvas><figcaption>Pose original v05, misma escala</figcaption></figure>
+  </div>
+  <div class="controles">
+    <div class="grupo">
+      <button id="pausa">Pausar</button>
+      <button id="anterior" aria-label="Cuadro anterior">◀ Cuadro</button>
+      <button id="siguiente" aria-label="Cuadro siguiente">Cuadro ▶</button>
+    </div>
+    <div class="grupo">
+      <input id="barra" type="range" min="0" step="1" value="0" aria-label="Elegir cuadro">
+      <span id="cuadro"></span>
+    </div>
+    <div class="grupo" id="velocidades" role="group" aria-label="Velocidad">
+      <button data-v="1">Normal</button><button data-v="0.5">Lenta ½</button><button data-v="0.2">Muy lenta ⅕</button>
+    </div>
+    <div class="grupo" role="group" aria-label="Modo">
+      <button id="lugar">En el lugar</button><button id="avance">Avanzando</button>
+    </div>
+    <div class="grupo">
+      <button id="comparar" aria-pressed="false">Comparar con la original</button>
+      <button id="guia" aria-pressed="false">Guía de apoyo</button>
+    </div>
+  </div>
+  <p class="nota" style="margin-top:12px">Teclado: espacio pausa, flechas izquierda y derecha cambian de cuadro.</p>
+</main>
+<script type="module" src="./demo.js"></script>
+</body>
+</html>

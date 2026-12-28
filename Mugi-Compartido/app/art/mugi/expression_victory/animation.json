@@ -1,0 +1,167 @@
+{
+  "id": "expression_victory",
+  "label": "Victoria",
+  "gif": "expression_victory.gif",
+  "spritesheet": "spritesheet.png",
+  "frameWidth": 312,
+  "frameHeight": 312,
+  "frameCount": 16,
+  "columns": 4,
+  "rows": 4,
+  "spacing": 0,
+  "margin": 0,
+  "frameDurationsMs": [
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80,
+    80
+  ],
+  "durationMs": 1280,
+  "loopInGame": false,
+  "transparent": true,
+  "uniqueFrames": 16,
+  "direction": "three-quarter-right",
+  "frames": [
+    {
+      "index": 0,
+      "file": "frames/expression_victory-01.png",
+      "x": 0,
+      "y": 0,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 1,
+      "file": "frames/expression_victory-02.png",
+      "x": 312,
+      "y": 0,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 2,
+      "file": "frames/expression_victory-03.png",
+      "x": 624,
+      "y": 0,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 3,
+      "file": "frames/expression_victory-04.png",
+      "x": 936,
+      "y": 0,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 4,
+      "file": "frames/expression_victory-05.png",
+      "x": 0,
+      "y": 312,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 5,
+      "file": "frames/expression_victory-06.png",
+      "x": 312,
+      "y": 312,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 6,
+      "file": "frames/expression_victory-07.png",
+      "x": 624,
+      "y": 312,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 7,
+      "file": "frames/expression_victory-08.png",
+      "x": 936,
+      "y": 312,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 8,
+      "file": "frames/expression_victory-09.png",
+      "x": 0,
+      "y": 624,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 9,
+      "file": "frames/expression_victory-10.png",
+      "x": 312,
+      "y": 624,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 10,
+      "file": "frames/expression_victory-11.png",
+      "x": 624,
+      "y": 624,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 11,
+      "file": "frames/expression_victory-12.png",
+      "x": 936,
+      "y": 624,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 12,
+      "file": "frames/expression_victory-13.png",
+      "x": 0,
+      "y": 936,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 13,
+      "file": "frames/expression_victory-14.png",
+      "x": 312,
+      "y": 936,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 14,
+      "file": "frames/expression_victory-15.png",
+      "x": 624,
+      "y": 936,
+      "width": 312,
+      "height": 312
+    },
+    {
+      "index": 15,
+      "file": "frames/expression_victory-16.png",
+      "x": 936,
+      "y": 936,
+      "width": 312,
+      "height": 312
+    }
+  ],
+  "note": "Rendered whole-character frames, not separated body layers. GIF loops for preview; use loopInGame for game behavior."
+}

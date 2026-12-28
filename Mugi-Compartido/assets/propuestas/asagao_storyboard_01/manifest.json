@@ -1,0 +1,5383 @@
+{
+  "proyecto": "Una foto de los dos · Capítulo 1 · Storyboard ilustrado por capas",
+  "version": "asagao_storyboard_01",
+  "carpeta_raiz": "assets/propuestas/asagao_storyboard_01/",
+  "cuadricula_referencia": [
+    480,
+    270
+  ],
+  "relacion_aspecto": "16:9",
+  "sistema_coordenadas": "origen [0,0] superior izquierda, X derecha, Y abajo, px",
+  "sin_texto_ni_ui_horneados": true,
+  "lamina_revision": "REVISION_STORYBOARD.png",
+  "generaciones_imagen_utilizadas": {
+    "exitosas": 5,
+    "maestros_generados": [
+      "fuentes/maestro_01_avion_cabina.png",
+      "fuentes/maestro_02_vestibulo_llegadas.png",
+      "fuentes/maestro_04_entrada_aeropuerto.png",
+      "fuentes/maestro_17_mostrador_perdidos.png",
+      "fuentes/maestro_18_contraplano_vias.png"
+    ],
+    "limite_cuota_alcanzado": true,
+    "detalle_cuota": "HTTP 429 RESOURCE_EXHAUSTED al solicitar el 6.º maestro opcional (maestro_utileria_capitulo01). Todos los 18 capítulos (54 planos) fueron igualmente completados con utilería pixel art nítida derivada de los 5 maestros generados y de asagao_gemini_03; no se reintentó tras el 429.",
+    "opcional_post_cuota": [
+      "maestro_utileria_capitulo01 (opcional: libreta 01C, detalle mano izquierda 07B, fotos de viaje 08A y esquina doblada 12A ilustradas por IA si se desea sustituir las versiones pixel-art actuales en compartidos/)"
+    ]
+  },
+  "auditoria": {
+    "escenas_completadas": 18,
+    "planos_completados": 54,
+    "total_archivos_png_verificados": 356,
+    "fugas_magenta_totales": 0,
+    "mugi_sin_pincel_hasta_07B": true,
+    "mugi_zurdo_sin_espejar": true,
+    "toma_18_contraplano_original_sin_fotografo": true
+  },
+  "fuentes_maestras": [
+    {
+      "archivo": "fuentes/maestro_01_avion_cabina.png",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "origen": "generador_imagenes_ia"
+    },
+    {
+      "archivo": "fuentes/maestro_02_vestibulo_llegadas.png",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "origen": "generador_imagenes_ia"
+    },
+    {
+      "archivo": "fuentes/maestro_04_entrada_aeropuerto.png",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "origen": "generador_imagenes_ia"
+    },
+    {
+      "archivo": "fuentes/maestro_17_mostrador_perdidos.png",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "origen": "generador_imagenes_ia"
+    },
+    {
+      "archivo": "fuentes/maestro_18_contraplano_vias.png",
+      "tamano_real": [
+        1344,
+        756
+      ],
+      "origen": "generador_imagenes_ia"
+    }
+  ],
+  "compartidos": [
+    {
+      "archivo": "compartidos/boceto_mugi_dormido.png",
+      "tamano_real": [
+        260,
+        170
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/cartel_llegadas_vacio.png",
+      "tamano_real": [
+        56,
+        32
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/charco_reflejo_verde.png",
+      "tamano_real": [
+        160,
+        34
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/charco_seco.png",
+      "tamano_real": [
+        160,
+        34
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/dedos_izq_frente_07B.png",
+      "tamano_real": [
+        160,
+        132
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/esquina_doblada_hilos.png",
+      "tamano_real": [
+        180,
+        120
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/etiquetas_reverso_vacias.png",
+      "tamano_real": [
+        120,
+        64
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/foto_asagao_color_referencia.png",
+      "tamano_real": [
+        272,
+        130
+      ],
+      "tiene_transparencia": false,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/foto_asagao_con_maceta_y_silueta_gris.png",
+      "tamano_real": [
+        272,
+        130
+      ],
+      "tiene_transparencia": false,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/foto_viaje_callejon_faroles.png",
+      "tamano_real": [
+        96,
+        72
+      ],
+      "tiene_transparencia": false,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/foto_viaje_puente_rojo.png",
+      "tamano_real": [
+        96,
+        72
+      ],
+      "tiene_transparencia": false,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/lapiz_libreta.png",
+      "tamano_real": [
+        260,
+        170
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/libreta_abierta_avion.png",
+      "tamano_real": [
+        260,
+        170
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/libreta_pequena.png",
+      "tamano_real": [
+        74,
+        48
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/luz_cerdas_07B.png",
+      "tamano_real": [
+        160,
+        132
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/maceta_asagao_rota.png",
+      "tamano_real": [
+        68,
+        71
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/maceta_asagao_rota_hi.png",
+      "tamano_real": [
+        200,
+        208
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/maleta_mugi.png",
+      "tamano_real": [
+        42,
+        56
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/mapa_ruta_vacio.png",
+      "tamano_real": [
+        160,
+        38
+      ],
+      "tiene_transparencia": false,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/maquina_expendedora.png",
+      "tamano_real": [
+        48,
+        77
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/maquina_expendedora_hi.png",
+      "tamano_real": [
+        148,
+        238
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/pasajeros_fondo.png",
+      "tamano_real": [
+        480,
+        270
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/pasajeros_frente.png",
+      "tamano_real": [
+        480,
+        270
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/pata_izq_mugi_atrapa.png",
+      "tamano_real": [
+        160,
+        132
+      ],
+      "tiene_transparencia": false,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/pincel_atrapado_07B.png",
+      "tamano_real": [
+        160,
+        132
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/portada_interior_gastada.png",
+      "tamano_real": [
+        320,
+        184
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/reflejo_flor_expendedora.png",
+      "tamano_real": [
+        24,
+        24
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/tarjeta_mugi_lila.png",
+      "tamano_real": [
+        42,
+        34
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/tarjeta_sumi_menta.png",
+      "tamano_real": [
+        42,
+        34
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/telefono_pequeno.png",
+      "tamano_real": [
+        12,
+        18
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/telefono_repisa.png",
+      "tamano_real": [
+        36,
+        60
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    },
+    {
+      "archivo": "compartidos/visor_telefono.png",
+      "tamano_real": [
+        480,
+        270
+      ],
+      "tiene_transparencia": true,
+      "fugas_magenta": 0
+    }
+  ],
+  "escenas": [
+    {
+      "id": 1,
+      "key": "avion",
+      "titulo": "El asiento de la ventana",
+      "tipo": "Prólogo",
+      "carpeta": "escena_01_avion",
+      "mugi_tiene_pincel": false,
+      "nota_pincel": "Sin pincel (01-07A)",
+      "reutilizaciones": [
+        "fuentes/maestro_01_avion_cabina.png",
+        "compartidos/libreta_abierta_avion.png",
+        "compartidos/boceto_mugi_dormido.png",
+        "compartidos/lapiz_libreta.png",
+        "asagao_gemini_03/05_retratos/mugi/combinaciones/concentracion.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_01_avion/capas/bandeja_avion_fondo.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/boceto_mugi_dormido.png",
+          "plano": "personajes",
+          "tamano_real": [
+            324,
+            212
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            162,
+            212
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/cabina_avion.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/cielo_amanecer.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/cristal_ventana.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/lapiz_apoyado.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            324,
+            212
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            162,
+            106
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/libreta_abierta.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            324,
+            212
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            162,
+            106
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/luz_amanecer.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/luz_ventana_libreta.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/nubes_lejos.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/reflejo_mugi.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_01_avion/capas/ventana_ala_y_nubes.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "01A",
+          "nombre": "Avión sobre las nubes",
+          "archivo_escena": "escena_01_avion/planos/01A.png",
+          "archivo_indice_plano": "planos/01A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "01B",
+          "nombre": "Ventanilla y reflejo de Mugi",
+          "archivo_escena": "escena_01_avion/planos/01B.png",
+          "archivo_indice_plano": "planos/01B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "01C",
+          "nombre": "Última página de la libreta",
+          "archivo_escena": "escena_01_avion/planos/01C.png",
+          "archivo_indice_plano": "planos/01C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "key": "llegadas",
+      "titulo": "Llegadas",
+      "tipo": "Prólogo",
+      "carpeta": "escena_02_llegadas",
+      "mugi_tiene_pincel": false,
+      "nota_pincel": "Sin pincel (01-07A)",
+      "reutilizaciones": [
+        "fuentes/maestro_02_vestibulo_llegadas.png",
+        "compartidos/pasajeros_fondo.png",
+        "compartidos/pasajeros_frente.png",
+        "compartidos/maleta_mugi.png",
+        "compartidos/cartel_llegadas_vacio.png",
+        "art/v02/mugi_idle_sp.png",
+        "art/v02/sumi_izq_sumi.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_02_llegadas/capas/cartel_vacio.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            56,
+            32
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            28,
+            16
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/luz_vestibulo.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/maleta_mugi.png",
+          "plano": "personajes",
+          "tamano_real": [
+            42,
+            56
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            21,
+            56
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/mugi_habla_sin_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            102,
+            102
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            51,
+            102
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/mugi_llegando_sin_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            96,
+            96
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            48,
+            96
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/mugi_saluda_sin_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            102,
+            102
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            51,
+            102
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/pasajeros_fondo.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/pasajeros_frente.png",
+          "plano": "primer_plano",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/sumi_alegria.png",
+          "plano": "personajes",
+          "tamano_real": [
+            102,
+            102
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            51,
+            102
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/sumi_ayuda_maleta.png",
+          "plano": "personajes",
+          "tamano_real": [
+            102,
+            102
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            51,
+            102
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/sumi_de_puntillas.png",
+          "plano": "personajes",
+          "tamano_real": [
+            98,
+            98
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            49,
+            98
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_02_llegadas/capas/vestibulo_llegadas.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "02A",
+          "nombre": "Cartel entre pasajeros",
+          "archivo_escena": "escena_02_llegadas/planos/02A.png",
+          "archivo_indice_plano": "planos/02A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "02B",
+          "nombre": "Se reconocen",
+          "archivo_escena": "escena_02_llegadas/planos/02B.png",
+          "archivo_indice_plano": "planos/02B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "02C",
+          "nombre": "Maleta enganchada",
+          "archivo_escena": "escena_02_llegadas/planos/02C.png",
+          "archivo_indice_plano": "planos/02C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "key": "autofoto",
+      "titulo": "Una para el recuerdo",
+      "tipo": "Prólogo",
+      "carpeta": "escena_03_autofoto",
+      "mugi_tiene_pincel": false,
+      "nota_pincel": "Sin pincel (01-07A)",
+      "reutilizaciones": [
+        "fuentes/maestro_02_vestibulo_llegadas.png",
+        "compartidos/telefono_repisa.png",
+        "asagao_gemini_03/05_retratos/mugi/combinaciones/parpadeo_cerrado.png",
+        "asagao_gemini_03/05_retratos/sumi/combinaciones/alegria.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_03_autofoto/capas/destello_temporizador.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_03_autofoto/capas/foto_ojos_cerrados.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_03_autofoto/capas/foto_recuerdo_izquierda.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_03_autofoto/capas/luz_reloj_pared.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_03_autofoto/capas/mugi_posando_sin_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            108,
+            108
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            54,
+            108
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_03_autofoto/capas/sumi_corriendo_pose.png",
+          "plano": "personajes",
+          "tamano_real": [
+            108,
+            108
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            54,
+            108
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_03_autofoto/capas/telefono_en_repisa.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            36,
+            60
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            18,
+            30
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_03_autofoto/capas/velo_enfoque.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "03A",
+          "nombre": "Temporizador",
+          "archivo_escena": "escena_03_autofoto/planos/03A.png",
+          "archivo_indice_plano": "planos/03A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "03B",
+          "nombre": "Ojos cerrados",
+          "archivo_escena": "escena_03_autofoto/planos/03B.png",
+          "archivo_indice_plano": "planos/03B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "03C",
+          "nombre": "Promesa en el andén",
+          "archivo_escena": "escena_03_autofoto/planos/03C.png",
+          "archivo_indice_plano": "planos/03C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "key": "entrada",
+      "titulo": "El sonido de la entrada",
+      "tipo": "Prólogo",
+      "carpeta": "escena_04_entrada",
+      "mugi_tiene_pincel": false,
+      "nota_pincel": "Sin pincel (01-07A)",
+      "reutilizaciones": [
+        "fuentes/maestro_04_entrada_aeropuerto.png",
+        "asagao_gemini_03/04_salida_ic/capas/modulo_lejano.png",
+        "asagao_gemini_03/04_salida_ic/capas/modulo_cercano.png",
+        "asagao_gemini_03/04_salida_ic/capas/aleta_lejana.png",
+        "compartidos/tarjeta_sumi_menta.png",
+        "compartidos/tarjeta_mugi_lila.png",
+        "compartidos/libreta_pequena.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_04_entrada/capas/aleta_abierta_borde.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            5,
+            58
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            2,
+            29
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/aleta_cercana.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            30,
+            58
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            15,
+            29
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/aleta_lejana.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            30,
+            58
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            15,
+            29
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/entrada_aeropuerto_dia.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/libreta_sobre_lector.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            74,
+            48
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            37,
+            24
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/luz_autorizacion.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            48,
+            56
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            24,
+            28
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/luz_lector.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            64,
+            48
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            32,
+            24
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/modulo_cercano.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            150,
+            104
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            75,
+            52
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/modulo_lejano.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            150,
+            104
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            75,
+            52
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/senal_autorizado.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            24,
+            32
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            16
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/senal_cerrado.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            24,
+            32
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            16
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/tarjeta_mugi_lila.png",
+          "plano": "personajes",
+          "tamano_real": [
+            62,
+            50
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            31,
+            50
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_04_entrada/capas/tarjeta_sumi_menta.png",
+          "plano": "personajes",
+          "tamano_real": [
+            62,
+            50
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            31,
+            50
+          ],
+          "orden_sugerido": 13,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "04A",
+          "nombre": "El lector se enciende",
+          "archivo_escena": "escena_04_entrada/planos/04A.png",
+          "archivo_indice_plano": "planos/04A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "04B",
+          "nombre": "¿Tarjeta o libreta?",
+          "archivo_escena": "escena_04_entrada/planos/04B.png",
+          "archivo_indice_plano": "planos/04B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "04C",
+          "nombre": "Dos luces verdes",
+          "archivo_escena": "escena_04_entrada/planos/04C.png",
+          "archivo_indice_plano": "planos/04C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "key": "vagon",
+      "titulo": "La ventana",
+      "tipo": "Prólogo",
+      "carpeta": "escena_05_vagon",
+      "mugi_tiene_pincel": false,
+      "nota_pincel": "Sin pincel (01-07A)",
+      "reutilizaciones": [
+        "asagao_gemini_03/01_tren_interior/compat/vagon.png",
+        "asagao_gemini_03/01_tren_interior/compat/correa.png",
+        "asagao_gemini_03/01_tren_interior/compat/ciudad_lejos_tarde.png",
+        "asagao_gemini_03/01_tren_interior/compat/ciudad_cerca_tarde.png",
+        "compartidos/mapa_ruta_vacio.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_05_vagon/capas/agarraderas_vagon.png",
+          "plano": "primer_plano",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_05_vagon/capas/interior_vagon.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_05_vagon/capas/luces_vagon_encendidas.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_05_vagon/capas/mapa_ruta_vacio.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            160,
+            38
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            80,
+            19
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_05_vagon/capas/mugi_concentrado_sin_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            106,
+            106
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            53,
+            106
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_05_vagon/capas/mugi_vagon_sin_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            106,
+            106
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            53,
+            106
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_05_vagon/capas/paisaje_tarde_scroll.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_05_vagon/capas/reflejo_cristal_trazo.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_05_vagon/capas/sumi_observa.png",
+          "plano": "personajes",
+          "tamano_real": [
+            106,
+            106
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            53,
+            106
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_05_vagon/capas/sumi_sonrie.png",
+          "plano": "personajes",
+          "tamano_real": [
+            106,
+            106
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            53,
+            106
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_05_vagon/capas/sumi_vagon_libro.png",
+          "plano": "personajes",
+          "tamano_real": [
+            106,
+            106
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            53,
+            106
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "05A",
+          "nombre": "Mapa del vagón",
+          "archivo_escena": "escena_05_vagon/planos/05A.png",
+          "archivo_indice_plano": "planos/05A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "05B",
+          "nombre": "La primera letra",
+          "archivo_escena": "escena_05_vagon/planos/05B.png",
+          "archivo_indice_plano": "planos/05B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "05C",
+          "nombre": "Trazo en el cristal",
+          "archivo_escena": "escena_05_vagon/planos/05C.png",
+          "archivo_indice_plano": "planos/05C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "key": "banca",
+      "titulo": "Último asiento",
+      "tipo": "Prólogo",
+      "carpeta": "escena_06_banca",
+      "mugi_tiene_pincel": false,
+      "nota_pincel": "Sin pincel (01-07A)",
+      "reutilizaciones": [
+        "asagao_gemini_03/04_salida_ic/compat/anden_limpio.png",
+        "asagao_gemini_03/02_tren_exterior/compat/tren_cuerpo.png",
+        "asagao_gemini_03/03_album/compat/album_con_pincel.png",
+        "compartidos/maceta_asagao_rota.png",
+        "compartidos/telefono_pequeno.png",
+        "compartidos/visor_telefono.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_06_banca/capas/album_cerrado_hi.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            128,
+            128
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            64,
+            64
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/album_en_banco.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            24,
+            19
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            9
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/anden_asagao_grieta.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/cinta_meciendose.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            128,
+            128
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            64,
+            64
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/mugi_baja_sin_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/mugi_posa_flores_sin_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            96,
+            96
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            48,
+            96
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/pincel_sujeto_hi.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            24,
+            120
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            60
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/primer_plano_banco.png",
+          "plano": "primer_plano",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/sumi_apunta_telefono.png",
+          "plano": "personajes",
+          "tamano_real": [
+            96,
+            96
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            48,
+            96
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/sumi_baja_telefono.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/telefono_en_banco.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            24,
+            40
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            20
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/telefono_mano_sumi.png",
+          "plano": "personajes",
+          "tamano_real": [
+            12,
+            18
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            6,
+            18
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/tren_partiendo.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            624,
+            90
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            312,
+            45
+          ],
+          "orden_sugerido": 13,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_06_banca/capas/visor_telefono.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 14,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "06A",
+          "nombre": "Llegada a Asagao",
+          "archivo_escena": "escena_06_banca/planos/06A.png",
+          "archivo_indice_plano": "planos/06A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "06B",
+          "nombre": "Encuadre del teléfono",
+          "archivo_escena": "escena_06_banca/planos/06B.png",
+          "archivo_indice_plano": "planos/06B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "06C",
+          "nombre": "Algo sobre la banca",
+          "archivo_escena": "escena_06_banca/planos/06C.png",
+          "archivo_indice_plano": "planos/06C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "key": "pincel",
+      "titulo": "¿De quién es?",
+      "tipo": "Prólogo",
+      "carpeta": "escena_07_pincel",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Transfiere a mano izquierda en 07B",
+      "reutilizaciones": [
+        "asagao_gemini_03/04_salida_ic/compat/anden_limpio.png",
+        "asagao_gemini_03/03_album/compat/album_cerrado.png",
+        "compartidos/pata_izq_mugi_atrapa.png",
+        "compartidos/pincel_atrapado_07B.png",
+        "compartidos/luz_cerdas_07B.png",
+        "compartidos/portada_interior_gastada.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_07_pincel/capas/album_sin_pincel_banco.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            24,
+            19
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            9
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/anden_desenfoque_suave.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/detalle_dedos_frente.png",
+          "plano": "primer_plano",
+          "tamano_real": [
+            160,
+            132
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            80,
+            66
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/detalle_pata_izquierda.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            160,
+            132
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            80,
+            66
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/detalle_pincel_rueda.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            160,
+            132
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            80,
+            66
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/luz_cerdas_unica.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            160,
+            132
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            80,
+            66
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/mugi_atrapa_con_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/mugi_llama_sin_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/portada_interior_gastada.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            320,
+            184
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            160,
+            92
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/sumi_escucha.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/sumi_mira_asombrado.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_07_pincel/capas/telefono_en_banco.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            12,
+            18
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            6,
+            9
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "07A",
+          "nombre": "¿Quién lo dejó?",
+          "archivo_escena": "escena_07_pincel/planos/07A.png",
+          "archivo_indice_plano": "planos/07A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "07B",
+          "nombre": "El pincel rueda",
+          "archivo_escena": "escena_07_pincel/planos/07B.png",
+          "archivo_indice_plano": "planos/07B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "07C",
+          "nombre": "Una luz fugaz",
+          "archivo_escena": "escena_07_pincel/planos/07C.png",
+          "archivo_indice_plano": "planos/07C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "key": "pared",
+      "titulo": "Encuentra la diferencia",
+      "tipo": "Prólogo",
+      "carpeta": "escena_08_pared",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "asagao_gemini_03/03_album/compat/album_abierto.png",
+        "compartidos/foto_viaje_puente_rojo.png",
+        "compartidos/foto_viaje_callejon_faroles.png",
+        "compartidos/foto_asagao_con_maceta_y_silueta_gris.png",
+        "compartidos/maceta_asagao_rota.png",
+        "asagao_gemini_03/04_salida_ic/capas/contorno_tinta.png",
+        "art/escena/gota.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_08_pared/capas/album_cerrado_suelo.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            22,
+            17
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            11,
+            8
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_08_pared/capas/album_tres_fotos.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            320,
+            184
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            160,
+            92
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_08_pared/capas/anden_asagao_grieta.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_08_pared/capas/contorno_tinta_ausente.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            78,
+            54
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            39,
+            27
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_08_pared/capas/gota_bajo_pie.png",
+          "plano": "personajes",
+          "tamano_real": [
+            24,
+            24
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            24
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_08_pared/capas/mugi_con_pincel.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_08_pared/capas/mugi_levanta_pie.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_08_pared/capas/sumi_alerta.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_08_pared/capas/sumi_prueba_tarjeta.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_08_pared/capas/tarjeta_sumi_en_aire.png",
+          "plano": "personajes",
+          "tamano_real": [
+            22,
+            18
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            11,
+            18
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "08A",
+          "nombre": "La maceta rota",
+          "archivo_escena": "escena_08_pared/planos/08A.png",
+          "archivo_indice_plano": "planos/08A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "08B",
+          "nombre": "Donde estaba el lector",
+          "archivo_escena": "escena_08_pared/planos/08B.png",
+          "archivo_indice_plano": "planos/08B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "08C",
+          "nombre": "Debajo del pie",
+          "archivo_escena": "escena_08_pared/planos/08C.png",
+          "archivo_indice_plano": "planos/08C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "key": "a",
+      "titulo": "あ · La primera marca",
+      "tipo": "Exploración",
+      "carpeta": "escena_09_a",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "asagao_gemini_03/04_salida_ic/compat/anden_limpio.png",
+        "compartidos/maceta_asagao_rota.png",
+        "art/escena/frasco_tinta.png",
+        "art/escena/gota.png",
+        "asagao_gemini_03/03_album/compat/album_abierto.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_09_a/capas/album_maceta_azul.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            224,
+            129
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            112,
+            64
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/disparo_tinta_a.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/etiqueta_gastada_vacia.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            36,
+            36
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            18,
+            18
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/frasco_tinta_01.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            16,
+            26
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            8,
+            13
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/gota_asoma_frasco.png",
+          "plano": "personajes",
+          "tamano_real": [
+            24,
+            24
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            24
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/gota_recibe_tinta.png",
+          "plano": "personajes",
+          "tamano_real": [
+            30,
+            30
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            15,
+            30
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/mugi_alegre.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/mugi_lanza_tinta.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/mugi_observa.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/sumi_aparta_paso.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/sumi_asombrado.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_09_a/capas/sumi_sonrie.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "09A",
+          "nombre": "La etiqueta borrada",
+          "archivo_escena": "escena_09_a/planos/09A.png",
+          "archivo_indice_plano": "planos/09A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "09B",
+          "nombre": "Primer trazo libre",
+          "archivo_escena": "escena_09_a/planos/09B.png",
+          "archivo_indice_plano": "planos/09B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "09C",
+          "nombre": "La maceta recupera color",
+          "archivo_escena": "escena_09_a/planos/09C.png",
+          "archivo_indice_plano": "planos/09C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "key": "i",
+      "titulo": "い · La prueba",
+      "tipo": "Exploración",
+      "carpeta": "escena_10_i",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "asagao_gemini_03/04_salida_ic/compat/anden_limpio.png",
+        "compartidos/maquina_expendedora.png",
+        "art/escena/frasco_tinta.png",
+        "art/escena/gota.png",
+        "asagao_gemini_03/03_album/compat/album_abierto.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_10_i/capas/album_ventanas_amarillas.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            224,
+            129
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            112,
+            64
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_10_i/capas/frasco_tinta_02.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            16,
+            26
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            8,
+            13
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_10_i/capas/gota_impacto_doble.png",
+          "plano": "personajes",
+          "tamano_real": [
+            30,
+            30
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            15,
+            30
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_10_i/capas/manchas_moviles.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_10_i/capas/maquina_expendedora.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            48,
+            77
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            24,
+            38
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_10_i/capas/mugi_disparo_doble.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            47
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_10_i/capas/mugi_divertido.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_10_i/capas/proyectil_doble_i.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_10_i/capas/sumi_observa_sombra.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_10_i/capas/sumi_sorprendido.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "10A",
+          "nombre": "Sombra inquieta",
+          "archivo_escena": "escena_10_i/planos/10A.png",
+          "archivo_indice_plano": "planos/10A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "10B",
+          "nombre": "Dos líneas",
+          "archivo_escena": "escena_10_i/planos/10B.png",
+          "archivo_indice_plano": "planos/10B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "10C",
+          "nombre": "Luces en la página",
+          "archivo_escena": "escena_10_i/planos/10C.png",
+          "archivo_indice_plano": "planos/10C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "key": "u",
+      "titulo": "う · La pausa",
+      "tipo": "Exploración",
+      "carpeta": "escena_11_u",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "asagao_gemini_03/04_salida_ic/compat/anden_limpio.png",
+        "compartidos/charco_reflejo_verde.png",
+        "compartidos/charco_seco.png",
+        "compartidos/tarjeta_mugi_lila.png",
+        "art/escena/frasco_tinta.png",
+        "art/escena/gota.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_11_u/capas/charco_reflejo_verde.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            160,
+            34
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            80,
+            17
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/charco_seco.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            160,
+            34
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            80,
+            17
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/destello_pared_verde.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/frasco_tinta_03.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            16,
+            26
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            8,
+            13
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/gota_ras_suelo.png",
+          "plano": "personajes",
+          "tamano_real": [
+            42,
+            20
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            21,
+            20
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/mugi_corre_tarjeta.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/mugi_mira_charco.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/mugi_salta_onda.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            47
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/onda_tinta_u.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/sumi_acompana.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/sumi_confirma.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_11_u/capas/tarjeta_mugi_mano.png",
+          "plano": "personajes",
+          "tamano_real": [
+            18,
+            14
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            9,
+            14
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "11A",
+          "nombre": "El lector reflejado",
+          "archivo_escena": "escena_11_u/planos/11A.png",
+          "archivo_indice_plano": "planos/11A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "11B",
+          "nombre": "Onda a ras del suelo",
+          "archivo_escena": "escena_11_u/planos/11B.png",
+          "archivo_indice_plano": "planos/11B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "11C",
+          "nombre": "Medio pitido",
+          "archivo_escena": "escena_11_u/planos/11C.png",
+          "archivo_indice_plano": "planos/11C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "key": "e",
+      "titulo": "え · Algo tira del otro lado",
+      "tipo": "Exploración",
+      "carpeta": "escena_12_e",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "asagao_gemini_03/04_salida_ic/compat/anden_limpio.png",
+        "art/v02/banco.png",
+        "compartidos/esquina_doblada_hilos.png",
+        "art/escena/frasco_tinta.png",
+        "art/escena/gota.png",
+        "asagao_gemini_03/03_album/compat/album_abierto.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_12_e/capas/album_lector_tapado.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            224,
+            129
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            112,
+            64
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_12_e/capas/album_pagina_tensa.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            164,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            82,
+            47
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_12_e/capas/corte_tinta_e.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_12_e/capas/esquina_doblada_hilos.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            134,
+            90
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            67,
+            45
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_12_e/capas/frasco_tinta_04.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            16,
+            26
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            8,
+            13
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_12_e/capas/gota_hilos.png",
+          "plano": "personajes",
+          "tamano_real": [
+            30,
+            30
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            15,
+            30
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_12_e/capas/mugi_corte_e.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            47
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_12_e/capas/mugi_preocupado.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_12_e/capas/segunda_banca.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            56,
+            30
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            28,
+            15
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_12_e/capas/sumi_suelta_album.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "12A",
+          "nombre": "La página se tensa",
+          "archivo_escena": "escena_12_e/planos/12A.png",
+          "archivo_indice_plano": "planos/12A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "12B",
+          "nombre": "El corte",
+          "archivo_escena": "escena_12_e/planos/12B.png",
+          "archivo_indice_plano": "planos/12B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "12C",
+          "nombre": "La tinta vuelve",
+          "archivo_escena": "escena_12_e/planos/12C.png",
+          "archivo_indice_plano": "planos/12C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "key": "o",
+      "titulo": "お · Una palabra",
+      "tipo": "Exploración",
+      "carpeta": "escena_13_o",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "asagao_gemini_03/04_salida_ic/compat/anden_limpio.png",
+        "compartidos/maceta_asagao_rota.png",
+        "compartidos/etiquetas_reverso_vacias.png",
+        "art/escena/frasco_tinta.png",
+        "art/escena/jefe_asagao.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_13_o/capas/espiral_tinta_o.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_13_o/capas/etiquetas_reverso_vacias.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            120,
+            64
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            60,
+            32
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_13_o/capas/frasco_tinta_05_flores.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            16,
+            26
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            8,
+            13
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_13_o/capas/luz_nucleo_flor.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_13_o/capas/mugi_asombrado_jefe.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_13_o/capas/mugi_feliz_ao.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_13_o/capas/mugi_nota_parecido.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_13_o/capas/sumi_atras_alerta.png",
+          "plano": "personajes",
+          "tamano_real": [
+            88,
+            88
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            44,
+            88
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_13_o/capas/sumimori_revelacion.png",
+          "plano": "personajes",
+          "tamano_real": [
+            118,
+            118
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            59,
+            118
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "13A",
+          "nombre": "Una marca a la derecha",
+          "archivo_escena": "escena_13_o/planos/13A.png",
+          "archivo_indice_plano": "planos/13A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "13B",
+          "nombre": "Dos etiquetas juntas",
+          "archivo_escena": "escena_13_o/planos/13B.png",
+          "archivo_indice_plano": "planos/13B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "13C",
+          "nombre": "La flor se levanta",
+          "archivo_escena": "escena_13_o/planos/13C.png",
+          "archivo_indice_plano": "planos/13C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "key": "sellos",
+      "titulo": "Cinco marcas",
+      "tipo": "Combate",
+      "carpeta": "escena_14_sellos",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "asagao_gemini_03/04_salida_ic/compat/anden_limpio.png",
+        "art/escena/jefe_asagao.png",
+        "art/escena/gota.png",
+        "art/escena/frasco_tinta.png",
+        "asagao_gemini_03/06_interfaz/capas/sello_asagao_cerrado.png",
+        "asagao_gemini_03/06_interfaz/capas/sello_asagao_liberado.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_14_sellos/capas/album_inclinado_reflejo.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            44,
+            26
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            22,
+            13
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/aviso_onda_suelo.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/cinco_sellos_cerrados.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/flor_cerrada_papel.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            26,
+            26
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            13,
+            13
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/frasco_recogido.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            16,
+            26
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            8,
+            13
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/gota_protegida.png",
+          "plano": "personajes",
+          "tamano_real": [
+            24,
+            24
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            24
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/gotas_regresando.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/mugi_en_combate.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/mugi_frente_jefe.png",
+          "plano": "primer_plano",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            46
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/mugi_quieto.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/sellos_progreso_3de5.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/sumi_detras.png",
+          "plano": "personajes",
+          "tamano_real": [
+            88,
+            88
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            44,
+            88
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/sumi_inclina_album.png",
+          "plano": "personajes",
+          "tamano_real": [
+            88,
+            88
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            44,
+            88
+          ],
+          "orden_sugerido": 13,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/sumi_recoge_frasco.png",
+          "plano": "personajes",
+          "tamano_real": [
+            90,
+            90
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            45,
+            90
+          ],
+          "orden_sugerido": 14,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_14_sellos/capas/sumimori_cuerpo.png",
+          "plano": "personajes",
+          "tamano_real": [
+            118,
+            118
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            59,
+            118
+          ],
+          "orden_sugerido": 15,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "14A",
+          "nombre": "Protege a la Gota",
+          "archivo_escena": "escena_14_sellos/planos/14A.png",
+          "archivo_indice_plano": "planos/14A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "14B",
+          "nombre": "Los sellos responden",
+          "archivo_escena": "escena_14_sellos/planos/14B.png",
+          "archivo_indice_plano": "planos/14B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "14C",
+          "nombre": "La flor se cierra",
+          "archivo_escena": "escena_14_sellos/planos/14C.png",
+          "archivo_indice_plano": "planos/14C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "key": "ayuda",
+      "titulo": "La pista de Sumi",
+      "tipo": "Rama opcional",
+      "carpeta": "escena_15_ayuda",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "asagao_gemini_03/05_retratos/sumi/combinaciones/neutral.png",
+        "asagao_gemini_03/05_retratos/sumi/combinaciones/concentracion.png",
+        "asagao_gemini_03/06_interfaz/capas/panel_dialogo_9slice.png",
+        "asagao_gemini_03/06_interfaz/capas/panel_escritura_9slice.png",
+        "asagao_gemini_03/06_interfaz/capas/lienzo_escritura_guia.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_15_ayuda/capas/fondo_atenuado_asagao.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_15_ayuda/capas/frasco_a_salvo.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            16,
+            26
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            8,
+            13
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_15_ayuda/capas/libreta_ayuda_vacia.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            192,
+            126
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            96,
+            63
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_15_ayuda/capas/lienzo_escritura_limpio.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            144,
+            144
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            72,
+            72
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_15_ayuda/capas/marco_escritura_9slice.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            156,
+            156
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            78,
+            78
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_15_ayuda/capas/mugi_descanso.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_15_ayuda/capas/panel_ayuda_base.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            396,
+            198
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            198,
+            99
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_15_ayuda/capas/sumi_consuela.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_15_ayuda/capas/sumi_retrato_amable.png",
+          "plano": "personajes",
+          "tamano_real": [
+            132,
+            132
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            66,
+            132
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_15_ayuda/capas/sumi_retrato_concentrado.png",
+          "plano": "personajes",
+          "tamano_real": [
+            132,
+            132
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            66,
+            132
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "15A",
+          "nombre": "¿Una pista?",
+          "archivo_escena": "escena_15_ayuda/planos/15A.png",
+          "archivo_indice_plano": "planos/15A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "15B",
+          "nombre": "Demostración opcional",
+          "archivo_escena": "escena_15_ayuda/planos/15B.png",
+          "archivo_indice_plano": "planos/15B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "15C",
+          "nombre": "Volver a intentar",
+          "archivo_escena": "escena_15_ayuda/planos/15C.png",
+          "archivo_indice_plano": "planos/15C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "key": "foto",
+      "titulo": "Lo que le falta a la foto",
+      "tipo": "Desenlace",
+      "carpeta": "escena_16_foto",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "asagao_gemini_03/03_album/compat/album_abierto.png",
+        "asagao_gemini_03/03_album/capas/foto_estacion_restaurada.png",
+        "asagao_gemini_03/03_album/capas/recorte_salida_emerge.png",
+        "asagao_gemini_03/04_salida_ic/capas/modulo_lejano.png",
+        "asagao_gemini_03/04_salida_ic/capas/modulo_cercano.png",
+        "compartidos/tarjeta_sumi_menta.png",
+        "compartidos/tarjeta_mugi_lila.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_16_foto/capas/album_abierto_16A.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            320,
+            184
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            160,
+            92
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/album_restaurado_16B.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            320,
+            184
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            160,
+            92
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/aleta_cerrada_1.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            13,
+            25
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            6,
+            12
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/aleta_cerrada_2.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            13,
+            25
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            6,
+            12
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/brillo_revelado_azul.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/luz_lector_activo.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            28,
+            22
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            14,
+            11
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/mugi_tiene_tarjeta_sumi.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/recorte_salida_emerge.png",
+          "plano": "efectos_tinta",
+          "tamano_real": [
+            126,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            63,
+            47
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/salida_cerca_restaurada.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            64,
+            44
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            32,
+            22
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/salida_lejos_restaurada.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            64,
+            44
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            32,
+            22
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/sumi_tiene_tarjeta_mugi.png",
+          "plano": "personajes",
+          "tamano_real": [
+            94,
+            94
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            47,
+            94
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/tarjeta_mugi_en_mano_sumi.png",
+          "plano": "personajes",
+          "tamano_real": [
+            22,
+            18
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            11,
+            18
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/tarjeta_sumi_en_mano_mugi.png",
+          "plano": "personajes",
+          "tamano_real": [
+            22,
+            18
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            11,
+            18
+          ],
+          "orden_sugerido": 13,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_16_foto/capas/tarjeta_sumi_sobre_album.png",
+          "plano": "personajes",
+          "tamano_real": [
+            52,
+            42
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            26,
+            42
+          ],
+          "orden_sugerido": 14,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "16A",
+          "nombre": "La tarjeta prestada",
+          "archivo_escena": "escena_16_foto/planos/16A.png",
+          "archivo_indice_plano": "planos/16A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "16B",
+          "nombre": "La fotografía toma cuerpo",
+          "archivo_escena": "escena_16_foto/planos/16B.png",
+          "archivo_indice_plano": "planos/16B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "16C",
+          "nombre": "¿Quién pasa primero?",
+          "archivo_escena": "escena_16_foto/planos/16C.png",
+          "archivo_indice_plano": "planos/16C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "key": "salida",
+      "titulo": "Dos pitidos",
+      "tipo": "Desenlace",
+      "carpeta": "escena_17_salida",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "fuentes/maestro_17_mostrador_perdidos.png",
+        "asagao_gemini_03/04_salida_ic/capas/modulo_lejano.png",
+        "asagao_gemini_03/04_salida_ic/capas/modulo_cercano.png",
+        "asagao_gemini_03/05_retratos/mugi/combinaciones/habla_abierta.png",
+        "asagao_gemini_03/05_retratos/sumi/combinaciones/alegria.png",
+        "compartidos/telefono_repisa.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_17_salida/capas/album_con_flor_mostrador.png",
+          "plano": "fondo",
+          "tamano_real": [
+            26,
+            20
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            13,
+            10
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/foto_ambos_ojos_abiertos.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/luz_autorizacion_cruce.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            24,
+            28
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            14
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/mugi_cruza_salida.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/mugi_recuerda_foto.png",
+          "plano": "personajes",
+          "tamano_real": [
+            102,
+            102
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            51,
+            102
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/salida_cerca_delante.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            64,
+            44
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            32,
+            22
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/sumi_cruza_detras.png",
+          "plano": "personajes",
+          "tamano_real": [
+            92,
+            92
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            46,
+            92
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/sumi_responde.png",
+          "plano": "personajes",
+          "tamano_real": [
+            102,
+            102
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            51,
+            102
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/tarjeta_mugi_cruza.png",
+          "plano": "personajes",
+          "tamano_real": [
+            20,
+            16
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            10,
+            16
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/tarjeta_sumi_cruza.png",
+          "plano": "personajes",
+          "tamano_real": [
+            20,
+            16
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            10,
+            16
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/telefono_en_mostrador.png",
+          "plano": "fondo",
+          "tamano_real": [
+            24,
+            40
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            20
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_17_salida/capas/vestibulo_objetos_perdidos.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "17A",
+          "nombre": "Dos cruces",
+          "archivo_escena": "escena_17_salida/planos/17A.png",
+          "archivo_indice_plano": "planos/17A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "17B",
+          "nombre": "La promesa",
+          "archivo_escena": "escena_17_salida/planos/17B.png",
+          "archivo_indice_plano": "planos/17B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "17C",
+          "nombre": "Esta vez sí",
+          "archivo_escena": "escena_17_salida/planos/17C.png",
+          "archivo_indice_plano": "planos/17C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "key": "reverso",
+      "titulo": "La última página",
+      "tipo": "Desenlace",
+      "carpeta": "escena_18_reverso",
+      "mugi_tiene_pincel": true,
+      "nota_pincel": "Siempre en mano izquierda",
+      "reutilizaciones": [
+        "fuentes/maestro_18_contraplano_vias.png",
+        "fuentes/maestro_17_mostrador_perdidos.png",
+        "compartidos/telefono_pequeno.png",
+        "compartidos/reflejo_flor_expendedora.png",
+        "asagao_gemini_03/03_album/capas/tapa_cerrada_base.png",
+        "asagao_gemini_03/03_album/capas/pincel_removible.png"
+      ],
+      "capas": [
+        {
+          "archivo": "escena_18_reverso/capas/album_en_banca_18.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 1,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/album_en_mostrador.png",
+          "plano": "fondo",
+          "tamano_real": [
+            128,
+            128
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            64,
+            64
+          ],
+          "orden_sugerido": 2,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/cinta_suelta_mostrador.png",
+          "plano": "fondo",
+          "tamano_real": [
+            128,
+            128
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            64,
+            64
+          ],
+          "orden_sugerido": 3,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/contraplano_fondo_vias.png",
+          "plano": "fondo",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 4,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/foto_deslizandose_reverso.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            124,
+            82
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            62,
+            41
+          ],
+          "orden_sugerido": 5,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/foto_reverso_enmarcada.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 6,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/foto_reverso_reflejo_flor.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 7,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/luz_instante_pincel.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 8,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/mostrador_madera_primer_plano.png",
+          "plano": "primer_plano",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 9,
+          "tiene_transparencia": false,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/mugi_sumi_cuatro_manos.png",
+          "plano": "personajes",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            270
+          ],
+          "orden_sugerido": 10,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/pincel_guardandose.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            24,
+            120
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            12,
+            60
+          ],
+          "orden_sugerido": 11,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/reflejo_flor_expendedora.png",
+          "plano": "iluminacion_y_efectos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 12,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/telefono_en_banca_18.png",
+          "plano": "plano_medio_y_objetos",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 13,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        },
+        {
+          "archivo": "escena_18_reverso/capas/vias_primer_plano.png",
+          "plano": "primer_plano",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "lienzo_escena": [
+            480,
+            270
+          ],
+          "pivote": [
+            240,
+            135
+          ],
+          "orden_sugerido": 14,
+          "tiene_transparencia": true,
+          "fugas_magenta": 0
+        }
+      ],
+      "planos": [
+        {
+          "shot": "18A",
+          "nombre": "Un papel se desliza",
+          "archivo_escena": "escena_18_reverso/planos/18A.png",
+          "archivo_indice_plano": "planos/18A.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "18B",
+          "nombre": "El otro lado de las vías",
+          "archivo_escena": "escena_18_reverso/planos/18B.png",
+          "archivo_indice_plano": "planos/18B.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        },
+        {
+          "shot": "18C",
+          "nombre": "La pregunta",
+          "archivo_escena": "escena_18_reverso/planos/18C.png",
+          "archivo_indice_plano": "planos/18C.png",
+          "tamano_real": [
+            480,
+            270
+          ],
+          "texto_horneado": false,
+          "fugas_magenta": 0
+        }
+      ]
+    }
+  ]
+}

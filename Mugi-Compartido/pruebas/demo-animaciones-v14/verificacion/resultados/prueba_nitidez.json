@@ -1,0 +1,171 @@
+[
+ {
+  "prueba": "escritorio: Nítido apaga el suavizado del fondo, sin filtros",
+  "pasa": true,
+  "detalle": {
+   "escala en pantalla": 0.868
+  }
+ },
+ {
+  "prueba": "escritorio: mismo tamaño y lugar del fondo, cámara, distribución y partida",
+  "pasa": true,
+  "detalle": [
+   -1528.1013,
+   -103.2489,
+   2500,
+   675.1055
+  ]
+ },
+ {
+  "prueba": "escritorio: Mugi se dibuja igual",
+  "pasa": true,
+  "detalle": [
+   false,
+   "none",
+   [
+    1152,
+    768,
+    384,
+    384,
+    207,
+    371,
+    222,
+    222
+   ]
+  ]
+ },
+ {
+  "prueba": "escritorio: el selector entra y no tapa los controles",
+  "pasa": true,
+  "detalle": [
+   [],
+   true
+  ]
+ },
+ {
+  "prueba": "escritorio: el fondo no parpadea al mover la cámara",
+  "pasa": true,
+  "detalle": {
+   "diferencia máxima (0-255)": {
+    "suavizado": 5,
+    "nitido": 0
+   }
+  }
+ },
+ {
+  "prueba": "movil-vertical: Nítido apaga el suavizado del fondo, sin filtros",
+  "pasa": true,
+  "detalle": {
+   "escala en pantalla": 0.514
+  }
+ },
+ {
+  "prueba": "movil-vertical: mismo tamaño y lugar del fondo, cámara, distribución y partida",
+  "pasa": true,
+  "detalle": [
+   -1528.5561,
+   -103.2489,
+   2500,
+   675.1055
+  ]
+ },
+ {
+  "prueba": "movil-vertical: Mugi se dibuja igual",
+  "pasa": true,
+  "detalle": [
+   false,
+   "none",
+   [
+    1152,
+    768,
+    384,
+    384,
+    122,
+    219,
+    132,
+    132
+   ]
+  ]
+ },
+ {
+  "prueba": "movil-vertical: el selector entra y no tapa los controles",
+  "pasa": true,
+  "detalle": [
+   [],
+   true
+  ]
+ },
+ {
+  "prueba": "movil-vertical: el fondo no parpadea al mover la cámara",
+  "pasa": true,
+  "detalle": {
+   "diferencia máxima (0-255)": {
+    "suavizado": 0,
+    "nitido": 0
+   }
+  }
+ },
+ {
+  "prueba": "movil-horizontal: Nítido apaga el suavizado del fondo, sin filtros",
+  "pasa": true,
+  "detalle": {
+   "escala en pantalla": 0.953
+  }
+ },
+ {
+  "prueba": "movil-horizontal: mismo tamaño y lugar del fondo, cámara, distribución y partida",
+  "pasa": true,
+  "detalle": [
+   -1528.248,
+   -103.2489,
+   2500,
+   675.1055
+  ]
+ },
+ {
+  "prueba": "movil-horizontal: Mugi se dibuja igual",
+  "pasa": true,
+  "detalle": [
+   false,
+   "none",
+   [
+    1152,
+    768,
+    384,
+    384,
+    227,
+    407,
+    244,
+    244
+   ]
+  ]
+ },
+ {
+  "prueba": "movil-horizontal: el selector entra y no tapa los controles",
+  "pasa": true,
+  "detalle": [
+   [],
+   true
+  ]
+ },
+ {
+  "prueba": "movil-horizontal: el fondo no parpadea al mover la cámara",
+  "pasa": true,
+  "detalle": {
+   "diferencia máxima (0-255)": {
+    "suavizado": 3,
+    "nitido": 0
+   }
+  }
+ },
+ {
+  "prueba": "recuerda la opción al recargar",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "sin errores",
+  "pasa": true,
+  "detalle": []
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "prueba": "las 12 capas son copias idénticas (8 de v02, 2 de v03 y 2 de v04)",
+  "pasa": true,
+  "detalle": ""
+ },
+ {
+  "prueba": "la pose neutral coincide con la v03",
+  "pasa": true,
+  "detalle": "0 píxeles distintos de 1.048.576"
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "prueba": "cada boca del diálogo coincide con su recomposición de referencia",
+  "pasa": true,
+  "detalle": {
+   "boca_cerrada_amable_sin_conexion": 0,
+   "boca_apertura_pequena": 0,
+   "boca_apertura_mediana": 0,
+   "boca_redondeada_centrada": 0
+  }
+ },
+ {
+  "prueba": "al cambiar de boca no cambia ningún píxel fuera de ella",
+  "pasa": true,
+  "detalle": {
+   "n": 18,
+   "fuera": 0,
+   "nariz": 0,
+   "pixelesNariz": 1013,
+   "zona": [
+    520,
+    393,
+    613,
+    450
+   ]
+  }
+ },
+ {
+  "prueba": "la nariz es idéntica con todas las bocas",
+  "pasa": true,
+  "detalle": 1013
+ },
+ {
+  "prueba": "sin errores ni recursos faltantes",
+  "pasa": true,
+  "detalle": []
+ }
+]

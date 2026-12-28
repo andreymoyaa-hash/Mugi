@@ -1,0 +1,9 @@
+Sumi caminata v03 — prueba para corregir el tirón
+
+Demo index.html autónoma; servidor opcional en puerto 8119. Solo usa los 16 archivos WebP enumerados por manifest.json (art conserva además ensayos anteriores que NO deben integrarse).
+
+Esta versión descarta la mezcla de poses generadas: recorta las patas de contacto A y las desplaza como piezas rígidas, con máximo 16px de recorrido horizontal y 16px de elevación. No hay escalado ni estiramiento de esas piezas. Cabeza y cuerpo hasta y879 son idénticos en los 16 cuadros. El cuerpo está fijo y la parte superior de las patas queda oculta detrás de él.
+
+Ciclo 800ms, 16 cuadros a 20fps. Anclaje x511/y979. La pata de apoyo mantiene y979. Pasos cortos deliberados. Verificacion.json registra las posiciones del ciclo. No es un ciclo de dibujos nuevos ni la caminata final aprobada. Las pruebas anteriores de interpolación geométrica se descartaron visualmente; no usar sumi-ciclo-continuo.cjs para entregar assets.
+
+No modifica app ni imágenes originales; no tiene seguimiento de Mugi, colisiones ni cambio de dirección. Revisar visualmente antes de integrar.

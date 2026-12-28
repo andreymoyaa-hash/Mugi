@@ -1,0 +1,308 @@
+{
+  "version": 10,
+  "dominantHand": "left",
+  "mirror": false,
+  "definitions": {
+    "attack_standard_a": {
+      "label": "Empujón de tinta",
+      "releaseSource": "attack_charge",
+      "releaseSourceFrame": 6,
+      "frames": [
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 0,
+          "d": 55,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 1,
+          "d": 50,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "expression_focus",
+          "sourceFrame": 2,
+          "d": 45,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "expression_focus",
+          "sourceFrame": 3,
+          "d": 50,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "expression_focus",
+          "sourceFrame": 4,
+          "d": 55,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "expression_focus",
+          "sourceFrame": 5,
+          "d": 80,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 3,
+          "d": 45,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 4,
+          "d": 45,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 5,
+          "d": 45,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 6,
+          "d": 65,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 7,
+          "d": 65,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 8,
+          "d": 65,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 9,
+          "d": 65,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 10,
+          "d": 65,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 12,
+          "d": 65,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_charge",
+          "sourceFrame": 15,
+          "d": 60,
+          "closedEyes": false
+        }
+      ]
+    },
+    "attack_standard_b": {
+      "label": "Pincelada lateral",
+      "releaseSource": "attack_brush",
+      "releaseSourceFrame": 7,
+      "frames": [
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 0,
+          "d": 50,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 1,
+          "d": 45,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 2,
+          "d": 50,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 3,
+          "d": 65,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 4,
+          "d": 75,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 5,
+          "d": 45,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 6,
+          "d": 45,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 7,
+          "d": 65,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 8,
+          "d": 70,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 9,
+          "d": 70,
+          "closedEyes": true
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 10,
+          "d": 65,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 11,
+          "d": 60,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 13,
+          "d": 60,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_brush",
+          "sourceFrame": 15,
+          "d": 60,
+          "closedEyes": false
+        }
+      ]
+    },
+    "attack_perfect": {
+      "label": "Trazo del álbum",
+      "releaseSource": "attack_ultimate",
+      "releaseSourceFrame": 6,
+      "frames": [
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 4,
+          "d": 35,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 5,
+          "d": 35,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 6,
+          "d": 50,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 7,
+          "d": 50,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 8,
+          "d": 55,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 9,
+          "d": 55,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 10,
+          "d": 50,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 11,
+          "d": 50,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 12,
+          "d": 50,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 14,
+          "d": 50,
+          "closedEyes": false
+        },
+        {
+          "sourceClip": "attack_ultimate",
+          "sourceFrame": 15,
+          "d": 50,
+          "closedEyes": false
+        }
+      ]
+    }
+  },
+  "cinematic": {
+    "duration": 3.32,
+    "writeStart": 0.74,
+    "writeEnd": 2.55,
+    "exitStart": 3.02,
+    "framingFunction": "MugiCinematic.framing",
+    "armIKTarget": "wrist",
+    "shoulder": [
+      421,
+      435
+    ],
+    "wristSource": [
+      342,
+      418
+    ],
+    "armCalibration": {
+      "forearmScale": 0.6,
+      "upperLength": 110,
+      "upperVisualLength": 90,
+      "rootInset": 20,
+      "forearmLength": 100,
+      "forearmVisualLength": 90
+    },
+    "cloth": "continuous textured triangle strip",
+    "hand": "existing source pixels, fixed brush grip",
+    "modules": [
+      "js/mugi-writing.js",
+      "js/mugi-cine-light.js",
+      "js/mugi-joints.js",
+      "js/mugi-cinematic.js"
+    ],
+    "freezesWorld": true,
+    "projectiles": 1
+  }
+}

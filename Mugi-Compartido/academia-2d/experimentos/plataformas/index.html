@@ -1,0 +1,29 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Experimento: física de plataformas</title>
+<style>body{margin:0;background:#17151f;color:#ece9f5;font:14px system-ui;padding:14px}canvas{image-rendering:pixelated;width:min(960px,100%);border-radius:8px;background:#0f0e14;touch-action:none}
+label{margin-right:12px}.pad button{font-size:22px;width:64px;height:64px;margin:6px;border-radius:12px;background:#2f2a40;color:#fff;border:1px solid #3a3550}</style></head><body>
+<h1 style="font-size:18px">Física de plataformas · paso fijo, coyote time, jump buffering, salto variable</h1>
+<p>Flechas o A/D para moverte, Espacio o W para saltar (mantené para saltar más alto). En el celular, los botones de abajo.</p>
+<div><label><input type="checkbox" id="coy" checked> Coyote time (0,10 s)</label><label><input type="checkbox" id="buf" checked> Jump buffering (0,10 s)</label>
+<label><input type="checkbox" id="var" checked> Salto variable</label><label>Hz simulados de pantalla <select id="hz"><option>30</option><option selected>60</option><option>144</option></select></label></div>
+<canvas id="c" width="320" height="180"></canvas>
+<div class="pad"><button data-k="left">◀</button><button data-k="right">▶</button><button data-k="jump">⤒</button></div>
+<p id="info"></p>
+<script src="physics.js"></script>
+<script>
+const MAP=['....................','....................','..............###...','....................','.......####.........','....................','####........###.....','####################','####################','####################','####################'];
+const W=Plat.makeWorld(MAP),b=Plat.makeBody(20,80),c=document.getElementById('c'),x=c.getContext('2d');x.imageSmoothingEnabled=false;
+const keys={};let jumpEdge=false;const base={...Plat.C};
+addEventListener('keydown',e=>{if(['Space','KeyW','ArrowUp'].includes(e.code)&&!keys.jump)jumpEdge=true;keys[{ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',Space:'jump',KeyW:'jump',ArrowUp:'jump'}[e.code]]=true;});
+addEventListener('keyup',e=>{keys[{ArrowLeft:'left',KeyA:'left',ArrowRight:'right',KeyD:'right',Space:'jump',KeyW:'jump',ArrowUp:'jump'}[e.code]]=false;});
+document.querySelectorAll('[data-k]').forEach(bt=>{bt.onpointerdown=()=>{if(bt.dataset.k==='jump'&&!keys.jump)jumpEdge=true;keys[bt.dataset.k]=true;};bt.onpointerup=bt.onpointerleave=()=>keys[bt.dataset.k]=false;});
+const loop=Plat.makeLoop(dt=>{Plat.C.COYOTE=document.getElementById('coy').checked?base.COYOTE:0;Plat.C.BUFFER=document.getElementById('buf').checked?base.BUFFER:1e-6;
+ Plat.step(W,b,{left:keys.left,right:keys.right,jumpPressed:jumpEdge,jumpHeld:keys.jump||!document.getElementById('var').checked&&b.vy<0},dt);jumpEdge=false;
+ if(b.y>200){b.x=20;b.y=80;b.vx=b.vy=0;}});
+let acc=0,last=performance.now();
+function frame(t){const hz=+document.getElementById('hz').value;acc+=(t-last)/1000;last=t;if(acc>=1/hz){const a=loop(acc);acc=0;draw(a);}requestAnimationFrame(frame);}
+function draw(a){x.fillStyle='#1d1a28';x.fillRect(0,0,320,180);for(let y=0;y<W.h;y++)for(let i=0;i<W.w;i++)if(MAP[y][i]==='#'){x.fillStyle='#4f8a6a';x.fillRect(i*16,y*16,16,16);x.fillStyle='#3a6a51';x.fillRect(i*16,y*16,16,2);}
+ const px=Math.round(b.prevX+(b.x-b.prevX)*a),py=Math.round(b.prevY+(b.y-b.prevY)*a);x.fillStyle='#b79fdc';x.fillRect(px,py,b.w,b.h);x.fillStyle='#2a2633';x.fillRect(px+6,py+3,2,2);
+ document.getElementById('info').textContent=`saltos: ${b.jumps} · en el suelo: ${b.onGround?'sí':'no'} · coyote restante: ${Math.max(0,b.coyote).toFixed(2)} s`;}
+requestAnimationFrame(frame);
+</script></body></html>
