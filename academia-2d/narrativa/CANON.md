@@ -8,8 +8,9 @@ Lo que ya existe en el proyecto (fuente entre paréntesis). Todo lo demás está
   (DIRECCION_VISUAL.md; pack de ataques; pedido de Andy).
 - **Sumi**: tanuki café/canela, robusto, haori verde, túnica crema, cola corta sin anillos, puntero en la
   **mano derecha** (decisión de Andy, 26 dic) y libro en la izquierda. Enseña la escritura.
-  *Diferencia a resolver*: `DIRECCION_VISUAL.md` dice «chaqueta verde salvia, lápiz óptico y tablilla»;
-  el pedido de Andy dice haori, puntero y libro.
+  *Vestuario (28 dic)*: el arte de Andy (maestro v03, pose v05 y las 12 poses v01) muestra haori, puntero y libro,
+  igual que su pedido. Se toma como canon; `DIRECCION_VISUAL.md` («chaqueta verde salvia, lápiz óptico y tablilla»)
+  queda desactualizado en ese punto.
 - **Borrón**: monstruo de tinta que se lleva la tinta de los lugares. «¡Grrr! Esta tinta es mía.» (storyboard).
 
 ## Mundo y premisa (storyboard de la estación Asagao)

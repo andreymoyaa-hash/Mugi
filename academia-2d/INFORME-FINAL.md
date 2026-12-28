@@ -100,7 +100,7 @@ Ajustes > Uso.
 ## Narrativa, relevo y mapa de estudio
 
 - [`narrativa/CANON.md`](narrativa/CANON.md): lo ya decidido, con un conflicto pendiente (el documento de
-  diseño dice chaqueta y tablilla; vos dijiste haori, puntero y libro).
+  diseño decía chaqueta y tablilla; tu arte y tu pedido dicen haori, puntero y libro, y eso quedó como canon el 28 dic).
 - [`narrativa/GUIA-HISTORIA.md`](narrativa/GUIA-HISTORIA.md): decisiones que te tocan, arco en tres actos y
   kishōtenketsu por estación.
 - [`relevo/README.md`](relevo/README.md) y [`relevo/PROMPT-MAESTRO.md`](relevo/PROMPT-MAESTRO.md): cómo armar

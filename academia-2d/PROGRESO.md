@@ -35,3 +35,4 @@ Entorno: contenedor en la nube (Linux), clon de `andreymoyaa-hash/mugi`. La comp
 | 17:05 | Prompts de fondos para ChatGPT y Gemini: estilo fijo, 26 lugares con capas, guía de cuotas y `preparar-fondo.py` (`prompts-fondos/`) | hecho |
 
 Las horas son del reloj del contenedor (UTC).
+| 28 dic | Examen del arte real (rama de respaldo de Andy): Sumi 12 poses v01 sin segundo paso; Mugi v14 solo como dato; vestuario de Sumi confirmado por su arte | hecho |

@@ -68,3 +68,6 @@ estén los PNG. No acepto ni rechazo el diagnóstico previo (07–12 sin alterna
 4. Probar órdenes alternativos en el campo «Orden de Sumi» (por ejemplo, si 07–12 son buenas poses
    pero con la pierna equivocada, no hay orden que lo arregle: va a redibujo).
 5. Redibujar solo lo que el informe marque como «redibujar», con `academia-2d/animacion/guia-sumi-caminata/GUIA.md`.
+
+## Con el arte real (28 dic)
+Las 12 poses v01 de Sumi repiten la misma pierna adelante en los dos contactos (01 y 09) y parecen tener tres apoyos en 12 cuadros. Detalle en `sumi-real-12-v01/LEEME.md`.

@@ -1,5 +1,11 @@
 # Guía de dibujo: caminata de Sumi en 12 fotogramas
 
+> **Estado 28 dic**: las 12 poses v01 de Andy (rama `respaldo/asagao-karakasa`) tienen bien la cabeza, el suelo, el
+> enlace, el rebote y la identidad (puntero en la derecha, libro en la izquierda). Lo que falta es el segundo paso:
+> 01 y 09 tienen la misma pierna adelante y no hay contacto con la pierna lejana adelante. Pedido: dibujar el ciclo
+> con la tabla de 12 poses de abajo, tomando la pose 01 de v01 como primer contacto y la 07 con la pierna lejana
+> adelante, 15–20 % más oscura. Detalle: `../../evaluaciones/sumi-real-12-v01/LEEME.md`.
+
 Para que una persona, ChatGPT o Gemini dibujen (o redibujen) las poses. La hoja
 `hoja-referencia-sumi-12.png` muestra la maqueta de cada pose con el esqueleto: es una **referencia de
 posición**, no de estilo. El estilo y el diseño salen del arte aprobado de Sumi.

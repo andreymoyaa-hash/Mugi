@@ -1,0 +1,636 @@
+{
+ "files": [
+  "sumi_walk_01.png",
+  "sumi_walk_02.png",
+  "sumi_walk_03.png",
+  "sumi_walk_04.png",
+  "sumi_walk_05.png",
+  "sumi_walk_06.png",
+  "sumi_walk_07.png",
+  "sumi_walk_08.png",
+  "sumi_walk_09.png",
+  "sumi_walk_10.png",
+  "sumi_walk_11.png",
+  "sumi_walk_12.png"
+ ],
+ "report": {
+  "frames": 12,
+  "width": 384,
+  "height": 384,
+  "perFrame": [
+   {
+    "i": 0,
+    "bbox": {
+     "top": 24,
+     "bottom": 363,
+     "left": 55,
+     "right": 311,
+     "width": 257,
+     "height": 340,
+     "area": 57158,
+     "cx": 197.26229049301935,
+     "cy": 198.95153784247174
+    },
+    "headWidth": 198,
+    "feet": [
+     {
+      "x": 140.6,
+      "low": 360,
+      "contact": false,
+      "lum": 43.9
+     },
+     {
+      "x": 243.4,
+      "low": 363,
+      "contact": true,
+      "lum": 56.4
+     }
+    ],
+    "torso": {
+     "x": 188.4876447063776,
+     "y": 244.35222058513997
+    }
+   },
+   {
+    "i": 1,
+    "bbox": {
+     "top": 24,
+     "bottom": 363,
+     "left": 57,
+     "right": 311,
+     "width": 255,
+     "height": 340,
+     "area": 55342,
+     "cx": 198.12955802103286,
+     "cy": 194.4682519605363
+    },
+    "headWidth": 198,
+    "feet": [
+     {
+      "x": 227.1,
+      "low": 363,
+      "contact": true,
+      "lum": 55.2
+     }
+    ],
+    "torso": {
+     "x": 187.6227238398926,
+     "y": 243.33506755055802
+    }
+   },
+   {
+    "i": 2,
+    "bbox": {
+     "top": 27,
+     "bottom": 363,
+     "left": 59,
+     "right": 313,
+     "width": 255,
+     "height": 337,
+     "area": 53098,
+     "cx": 200.43611812120983,
+     "cy": 191.92673923688275
+    },
+    "headWidth": 198,
+    "feet": [
+     {
+      "x": 210.3,
+      "low": 363,
+      "contact": true,
+      "lum": 52.8
+     }
+    ],
+    "torso": {
+     "x": 189.98497065901128,
+     "y": 244.61008147929243
+    }
+   },
+   {
+    "i": 3,
+    "bbox": {
+     "top": 32,
+     "bottom": 363,
+     "left": 60,
+     "right": 313,
+     "width": 254,
+     "height": 332,
+     "area": 54028,
+     "cx": 199.87502776338195,
+     "cy": 198.93908714000148
+    },
+    "headWidth": 197.8,
+    "feet": [
+     {
+      "x": 168.7,
+      "low": 363,
+      "contact": true,
+      "lum": 47.2
+     }
+    ],
+    "torso": {
+     "x": 190.9491147597205,
+     "y": 246.14120975693402
+    }
+   },
+   {
+    "i": 4,
+    "bbox": {
+     "top": 27,
+     "bottom": 362,
+     "left": 59,
+     "right": 316,
+     "width": 258,
+     "height": 336,
+     "area": 53892,
+     "cx": 200.05249387664216,
+     "cy": 193.2703926371261
+    },
+    "headWidth": 199,
+    "feet": [
+     {
+      "x": 213,
+      "low": 362,
+      "contact": true,
+      "lum": 58.8
+     }
+    ],
+    "torso": {
+     "x": 191.75796800067903,
+     "y": 243.52786147774052
+    }
+   },
+   {
+    "i": 5,
+    "bbox": {
+     "top": 30,
+     "bottom": 363,
+     "left": 60,
+     "right": 316,
+     "width": 257,
+     "height": 334,
+     "area": 52736,
+     "cx": 200.04772830703882,
+     "cy": 193.8998407160194
+    },
+    "headWidth": 198,
+    "feet": [
+     {
+      "x": 195.4,
+      "low": 363,
+      "contact": true,
+      "lum": 55.8
+     }
+    ],
+    "torso": {
+     "x": 192.08881958388517,
+     "y": 244.95672234801555
+    }
+   },
+   {
+    "i": 6,
+    "bbox": {
+     "top": 31,
+     "bottom": 363,
+     "left": 58,
+     "right": 315,
+     "width": 258,
+     "height": 333,
+     "area": 51870,
+     "cx": 198.7531328320802,
+     "cy": 191.24449585502217
+    },
+    "headWidth": 198,
+    "feet": [
+     {
+      "x": 173.7,
+      "low": 363,
+      "contact": true,
+      "lum": 52.8
+     }
+    ],
+    "torso": {
+     "x": 190.00541739538454,
+     "y": 244.66544384251162
+    }
+   },
+   {
+    "i": 7,
+    "bbox": {
+     "top": 29,
+     "bottom": 362,
+     "left": 58,
+     "right": 315,
+     "width": 258,
+     "height": 334,
+     "area": 54019,
+     "cx": 198.64281086284456,
+     "cy": 195.35232047983118
+    },
+    "headWidth": 198,
+    "feet": [
+     {
+      "x": 148.6,
+      "low": 362,
+      "contact": true,
+      "lum": 49.4
+     }
+    ],
+    "torso": {
+     "x": 189.82668784067985,
+     "y": 243.31074295034122
+    }
+   },
+   {
+    "i": 8,
+    "bbox": {
+     "top": 30,
+     "bottom": 363,
+     "left": 56,
+     "right": 312,
+     "width": 257,
+     "height": 334,
+     "area": 55723,
+     "cx": 197.45340344202575,
+     "cy": 201.03612511889165
+    },
+    "headWidth": 198,
+    "feet": [
+     {
+      "x": 141.3,
+      "low": 363,
+      "contact": true,
+      "lum": 48.4
+     },
+     {
+      "x": 230.9,
+      "low": 358,
+      "contact": false,
+      "lum": 40.3
+     }
+    ],
+    "torso": {
+     "x": 189.31503407155026,
+     "y": 245.56805792163544
+    }
+   },
+   {
+    "i": 9,
+    "bbox": {
+     "top": 27,
+     "bottom": 363,
+     "left": 56,
+     "right": 310,
+     "width": 255,
+     "height": 337,
+     "area": 53854,
+     "cx": 198.05821294611357,
+     "cy": 194.661807850856
+    },
+    "headWidth": 197,
+    "feet": [
+     {
+      "x": 220.2,
+      "low": 363,
+      "contact": true,
+      "lum": 50.3
+     }
+    ],
+    "torso": {
+     "x": 187.6071139510117,
+     "y": 244.70313099041533
+    }
+   },
+   {
+    "i": 10,
+    "bbox": {
+     "top": 27,
+     "bottom": 362,
+     "left": 55,
+     "right": 311,
+     "width": 257,
+     "height": 336,
+     "area": 54651,
+     "cx": 198.05324696711864,
+     "cy": 196.59576220014273
+    },
+    "headWidth": 198,
+    "feet": [
+     {
+      "x": 212.7,
+      "low": 362,
+      "contact": true,
+      "lum": 52.6
+     }
+    ],
+    "torso": {
+     "x": 187.91999830235125,
+     "y": 244.66687887276123
+    }
+   },
+   {
+    "i": 11,
+    "bbox": {
+     "top": 26,
+     "bottom": 363,
+     "left": 54,
+     "right": 311,
+     "width": 258,
+     "height": 338,
+     "area": 56124,
+     "cx": 197.06963153018316,
+     "cy": 199.2488953032571
+    },
+    "headWidth": 198,
+    "feet": [
+     {
+      "x": 144.5,
+      "low": 354,
+      "contact": false,
+      "lum": 40.4
+     },
+     {
+      "x": 221.9,
+      "low": 363,
+      "contact": true,
+      "lum": 57.5
+     }
+    ],
+    "torso": {
+     "x": 187.70390303852184,
+     "y": 244.85002330804764
+    }
+   }
+  ],
+  "alternation": {
+   "ok": false,
+   "verdict": "la misma pata adelanta dos veces seguidas",
+   "steps": [
+    {
+     "frame": 0,
+     "separation": 102.9,
+     "colorDiff": [
+      22.3,
+      16.1,
+      12.3
+     ],
+     "contrast": 30.1,
+     "leg": "A"
+    },
+    {
+     "frame": 8,
+     "separation": 89.7,
+     "colorDiff": [
+      18.5,
+      12.4,
+      9.9
+     ],
+     "contrast": 24.3,
+     "leg": "A"
+    }
+   ],
+   "repeats": [
+    [
+     0,
+     8
+    ],
+    [
+     8,
+     0
+    ]
+   ],
+   "identicalHalves": 0,
+   "lowContrast": false
+  },
+  "headScale": {
+   "values": [
+    198,
+    198,
+    198,
+    197.8,
+    199,
+    198,
+    198,
+    198,
+    198,
+    197,
+    198,
+    198
+   ],
+   "mean": 197.98333333333335,
+   "relStd": 0.002080849750704312,
+   "maxDev": 0.005135112383197162,
+   "worst": 4,
+   "ok": true,
+   "verdict": "estable"
+  },
+  "loopSeam": {
+   "diffs": [
+    0.0723,
+    0.0914,
+    0.1234,
+    0.1289,
+    0.0701,
+    0.0519,
+    0.0965,
+    0.0908,
+    0.1121,
+    0.0375,
+    0.0605,
+    0.064
+   ],
+   "median": 0.09077940153096731,
+   "seam": 0.06395269346458843,
+   "ratio": 0.704484634025401,
+   "ok": true,
+   "jumps": [],
+   "verdict": "enlace suave"
+  },
+  "groundContact": {
+   "baseline": 363,
+   "offsets": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "ok": true,
+   "verdict": "pies en el suelo"
+  },
+  "footSlide": {
+   "ok": null,
+   "verdict": "no se puede medir: los pies se superponen en casi todos los fotogramas"
+  },
+  "bob": {
+   "values": [
+    244.35222058513997,
+    243.33506755055802,
+    244.61008147929243,
+    246.14120975693402,
+    243.52786147774052,
+    244.95672234801555,
+    244.66544384251162,
+    243.31074295034122,
+    245.56805792163544,
+    244.70313099041533,
+    244.66687887276123,
+    244.85002330804764
+   ],
+   "amplitude": 2.8304668065927956,
+   "twoPerCycle": 0.49459327140962467,
+   "onePerCycle": 0.07150971871582698,
+   "ok": true,
+   "verdict": "dos subidas por ciclo"
+  },
+  "isWalk": true,
+  "summary": [
+   {
+    "check": "alternation",
+    "ok": false,
+    "verdict": "la misma pata adelanta dos veces seguidas"
+   },
+   {
+    "check": "headScale",
+    "ok": true,
+    "verdict": "estable"
+   },
+   {
+    "check": "loopSeam",
+    "ok": true,
+    "verdict": "enlace suave"
+   },
+   {
+    "check": "groundContact",
+    "ok": true,
+    "verdict": "pies en el suelo"
+   },
+   {
+    "check": "footSlide",
+    "ok": null,
+    "verdict": "no se puede medir: los pies se superponen en casi todos los fotogramas"
+   },
+   {
+    "check": "bob",
+    "ok": true,
+    "verdict": "dos subidas por ciclo"
+   }
+  ]
+ },
+ "fixes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": 0,
+   "scale": 1,
+   "anchorX": 183,
+   "anchorY": 363,
+   "needsRedraw": false
+  },
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": 0,
+   "scale": 1,
+   "anchorX": 184,
+   "anchorY": 363,
+   "needsRedraw": false
+  },
+  {
+   "i": 2,
+   "dx": 0,
+   "dy": 0,
+   "scale": 1,
+   "anchorX": 186,
+   "anchorY": 363,
+   "needsRedraw": false
+  },
+  {
+   "i": 3,
+   "dx": 0,
+   "dy": 0,
+   "scale": 1,
+   "anchorX": 187,
+   "anchorY": 363,
+   "needsRedraw": false
+  },
+  {
+   "i": 4,
+   "dx": 0,
+   "dy": 1,
+   "scale": 1,
+   "anchorX": 188,
+   "anchorY": 362,
+   "needsRedraw": false
+  },
+  {
+   "i": 5,
+   "dx": 0,
+   "dy": 0,
+   "scale": 1,
+   "anchorX": 188,
+   "anchorY": 363,
+   "needsRedraw": false
+  },
+  {
+   "i": 6,
+   "dx": 0,
+   "dy": 0,
+   "scale": 1,
+   "anchorX": 187,
+   "anchorY": 363,
+   "needsRedraw": false
+  },
+  {
+   "i": 7,
+   "dx": 0,
+   "dy": 1,
+   "scale": 1,
+   "anchorX": 187,
+   "anchorY": 362,
+   "needsRedraw": false
+  },
+  {
+   "i": 8,
+   "dx": 0,
+   "dy": 0,
+   "scale": 1,
+   "anchorX": 184,
+   "anchorY": 363,
+   "needsRedraw": false
+  },
+  {
+   "i": 9,
+   "dx": 0,
+   "dy": 0,
+   "scale": 1,
+   "anchorX": 183,
+   "anchorY": 363,
+   "needsRedraw": false
+  },
+  {
+   "i": 10,
+   "dx": 0,
+   "dy": 1,
+   "scale": 1,
+   "anchorX": 183,
+   "anchorY": 362,
+   "needsRedraw": false
+  },
+  {
+   "i": 11,
+   "dx": 0,
+   "dy": 0,
+   "scale": 1,
+   "anchorX": 183,
+   "anchorY": 363,
+   "needsRedraw": false
+  }
+ ]
+}

@@ -5,7 +5,7 @@ Lo ya estudiado está en `investigacion/01` a `11`.
 
 | Orden | Tema | Por qué importa para Mugi | Fuentes para empezar | Quién | Entrega |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Caminata con el arte real de Mugi v14 y Sumi | Es la prioridad P0 y falta el arte | Richard Williams, *The Animator's Survival Kit*; Slynyrd, «Pixelblog 17: Walk cycles» | Claude analiza; ChatGPT o Gemini dibujan | Ciclos que pasan el analizador |
+| 1 | Caminata con el arte real de Mugi v14 y Sumi (examinada el 28 dic: falta el segundo paso de Sumi) | Es la prioridad P0 | Richard Williams, *The Animator's Survival Kit*; Slynyrd, «Pixelblog 17: Walk cycles» | Claude analiza; ChatGPT o Gemini dibujan | Ciclos que pasan el analizador |
 | 2 | Prueba con jugadores de la estación Asagao (guion listo: `evaluaciones/guion-prueba-jugadores.md`) | Saber si se entiende y si enseña | Games User Research, «Five essential playtests» | Andy organiza; Claude prepara guion y analiza | Notas en `evaluaciones/` |
 | 3 | Reconocimiento de trazos con trazos reales | El combate depende de esto | Documentación del reconocedor actual; trazos guardados con «Copiar mis trazos» | Claude | Umbrales calibrados |
 | 4 | Repaso espaciado (FSRS) dentro del juego (prototipo hecho: `experimentos/repaso-fsrs/`) | Que el jugador recuerde días después | open-spaced-repetition/FSRS | Claude | Prototipo en `experimentos/` |
