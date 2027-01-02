@@ -12,8 +12,8 @@ Qué adjuntar en el chat (un chat nuevo, fuera del proyecto de historia):
 2. `animacion/esqueleto-caminata/gemini-paso-A.png` para la hoja A; después `gemini-paso-B.png` y la hoja A que salió,
    para la hoja B.
 3. Pegá el texto de abajo, y al final el agregado del personaje (el de `prompts/gemini/07-caminata-de-perfil.md`).
-4. Para la hoja B, en el mismo chat, pegá: «Ahora la HOJA B: mismos cuadros con piernas y brazos intercambiados, como
-   en la tabla de abajo (cuadros 5 a 8)». Ya está incluida al final del texto.
+4. Para la hoja B, en el mismo chat, adjuntá `gemini-paso-B.png` y la hoja A que salió, y escribí: «Ahora dibujá la
+   HOJA B». Las poses de la hoja B ya están en el texto.
 
 ```
 Vas a dibujar la caminata de un personaje de videojuego en PIXEL ART, usando la imagen adjunta del personaje como único modelo de diseño (cara, ojos, colores, ropa, accesorios, cola, contorno, proporciones de dos cabezas de alto). No cambies el diseño.
