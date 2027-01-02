@@ -31,3 +31,8 @@ reemplazá el objeto `DATOS` de `index.html` por el contenido de `datos.json`.
 
 Modelo: cada pie sigue 8 fases (0 a 4 en el suelo, de +zancada a −zancada a velocidad constante; 5 a 7 en el aire).
 La pierna lejana va 4 fases detrás. Las rodillas salen por cinemática inversa de dos huesos.
+
+## Hacia la izquierda
+`gemini-paso-A-izquierda.png` y `gemini-paso-B-izquierda.png`: el mismo esqueleto mirando a la izquierda (cada celda
+espejada en su lugar). El esqueleto no tiene manos, así que espejarlo no cambia accesorios; en el dibujo final los
+accesorios se quedan en su mano anatómica (ver `prompts/gemini/08-caminata-de-perfil-izquierda.md`).

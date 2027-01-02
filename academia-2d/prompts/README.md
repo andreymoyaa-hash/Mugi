@@ -8,6 +8,7 @@
 | `02-jefes-osaka.md` | Maestros de los 10 jefes de Osaka con el lenguaje visual de los yokai. |
 | `03-caminata-8-cuadros.md` | Caminata completa con dos pasos, celda por celda como el esqueleto (v3). |
 | `07-caminata-de-perfil.md` | Caminata de perfil a la derecha desde el maestro de tres cuartos (perfil quieto + hojas A y B). |
+| `08-caminata-de-perfil-izquierda.md` | La misma caminata mirando a la izquierda, con los accesorios en su mano correcta. |
 | `04-caminata-segunda-mitad.md` | Pedir solo el paso que falta a partir de una hoja buena, con tabla de control (v3). |
 | `05-retratos-dialogo.md` | Seis retratos por personaje para el cuadro de diálogo. |
 | `06-personajes-osaka.md` | Obaa-chan Kuri, Ken y Hoshi (propuesta). |
@@ -32,4 +33,4 @@ fijos, regla de los dos pasos, PNG en vez de JPEG, control previo en una línea,
 y para la historia, reglas didácticas y el formato de escena de los storyboards.
 
 
-ChatGPT: `chatgpt/06-caminata-de-perfil-imagen.md` dibuja la misma caminata de perfil con el generador de imágenes de ChatGPT.
+ChatGPT: `chatgpt/06-caminata-de-perfil-imagen.md` dibuja la misma caminata de perfil con el generador de imágenes de ChatGPT, a la derecha y a la izquierda.

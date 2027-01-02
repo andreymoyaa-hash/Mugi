@@ -1,8 +1,8 @@
 # Gemini · caminata de PERFIL mirando a la derecha (2 ene 2027)
 
 Regla nueva de Andy: al caminar, los personajes van **de perfil, mirando a la derecha**, que es hacia donde avanza
-el juego. Para caminar a la izquierda el motor voltea el sprite; como eso cambia los accesorios de mano, si hace falta
-la versión a la izquierda se pide aparte más adelante.
+el juego. La caminata a la izquierda se pide aparte (Andy, 2 ene) para que los accesorios sigan en su mano correcta:
+ver `08-caminata-de-perfil-izquierda.md`.
 
 El maestro está de tres cuartos, así que primero se pide un perfil quieto y después las dos hojas de caminata.
 Todo en el **mismo chat**, en este orden:
