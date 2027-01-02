@@ -21,7 +21,7 @@ Identidad que no cambia:
 Hoja: 2048 × 2048 píxeles, cuadrícula de 2 × 2 celdas iguales de 1024 × 1024 (o la cuadrícula que indique el pedido). Fondo magenta puro #FF00FF plano en toda la hoja, sin degradados, sombras, brillos ni suelo dibujado.
 Escala: el personaje mide lo mismo en todas las celdas, como si estuviera parado a la misma distancia de la cámara. La cabeza tiene exactamente el mismo tamaño en todas.
 Suelo: las plantas de los pies (o el pie de apoyo) tocan una línea imaginaria a 88 % de la altura de cada celda, igual en todas. Margen libre de al menos 10 % por cada lado: no se corta la cola, las orejas, los pies ni los accesorios.
-Cámara: tres cuartos mirando a la DERECHA, misma altura de cámara en todas las celdas.
+Cámara: tres cuartos mirando a la DERECHA, misma altura de cámara en todas las celdas (en las caminatas, de PERFIL mirando a la derecha: ver 07-caminata-de-perfil.md).
 Pixel art: píxeles cuadrados del mismo tamaño en toda la hoja, contornos de 1 píxel del color del maestro, sin antialias contra el fondo, sin desenfoque, sin degradados nuevos, sin semitransparencias.
 Nada de texto, números, líneas divisorias, marcos, sombras en el piso, efectos ni firmas.
 Entregá el archivo en PNG.
