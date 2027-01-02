@@ -6,8 +6,8 @@
 | `00-reglas-de-hoja.md` | Bloque fijo al inicio de cada chat: maestro, hoja 2 × 2, magenta, escala, suelo, PNG y control previo. |
 | `01-reacciones.md` | Emociones que faltan: miedo, tristeza, orgullo e idle secundario de Mugi; sorpresa, miedo y tristeza de Sumi. |
 | `02-jefes-osaka.md` | Maestros de los 10 jefes de Osaka con el lenguaje visual de los yokai. |
-| `03-caminata-8-cuadros.md` | Caminata completa con dos pasos (la que falta en 12_Pruebas). |
-| `04-caminata-segunda-mitad.md` | Pedir solo el paso que falta a partir de una hoja buena. |
+| `03-caminata-8-cuadros.md` | Caminata completa con dos pasos, celda por celda como el esqueleto (v3). |
+| `04-caminata-segunda-mitad.md` | Pedir solo el paso que falta a partir de una hoja buena, con tabla de control (v3). |
 | `05-retratos-dialogo.md` | Seis retratos por personaje para el cuadro de diálogo. |
 | `06-personajes-osaka.md` | Obaa-chan Kuri, Ken y Hoshi (propuesta). |
 | `../prompts-fondos/lugares/026–030` | Fondos de los cinco lugares nuevos de Osaka (mismo estilo fijo de siempre). |
