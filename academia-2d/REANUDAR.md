@@ -1,5 +1,15 @@
 # Cómo retomar este trabajo
 
+## Desde el 2 ene 2027
+1. `git fetch origin && git checkout claude/osaka-animacion-nocturna`
+2. Leer `investigacion/15` a `18`, `narrativa/osaka/LEEME.md` y `prompts/README.md`.
+3. Lo que espera a Andy: elegir el orden de caminata en el laboratorio v03, aprobar los 10 lugares y jefes de Osaka,
+   y generar en Gemini la segunda mitad de las caminatas (`prompts/gemini/04`).
+4. Cuando lleguen hojas nuevas a Drive (`12_Pruebas/entregas/`): recortarlas con `herramientas/py/cortar-hoja.py`,
+   sumarlas a `pruebas/laboratorio-v03/js/datos.js` y correr `prueba/harness.cjs`.
+
+## Antes (26 dic 2026)
+
 1. `git fetch origin && git checkout claude/academia-2d-nocturna`
 2. Leer `academia-2d/CLAUDE.md`, luego `PROGRESO.md` y `PENDIENTES.md`.
 3. Primera tarea abierta: analizar los archivos reales en cuanto estén en el repositorio.

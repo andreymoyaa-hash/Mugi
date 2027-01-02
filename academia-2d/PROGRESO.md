@@ -1,5 +1,18 @@
 # Progreso de la Academia 2D nocturna
 
+## Noche del 2 ene 2027 · rama `claude/osaka-animacion-nocturna` (sale de `claude/academia-2d-nocturna`)
+Pedido de Andy: investigar caminata, animación, dibujo, pixel art, programación, conectores, addons y Gems; pruebas con
+12_Pruebas; mejorar prompts de Gemini (dibujo) y ChatGPT (historia); storyboards de Osaka con 10 lugares y un jefe por lugar.
+| Hora UTC | Etapa | Estado |
+| --- | --- | --- |
+| 09:15 | 12_Pruebas encontrada en Google Drive (no en el repo); leídos storyboards v2, checklist y prompts | hecho |
+| 09:20 | Medición: caminata de Mugi sin pincel y caminata nueva de Sumi tienen un solo paso | hecho |
+| 09:25 | Investigación 15 a 17 (caminata aplicada, referencias, conectores y Gems) | hecho |
+| 09:30 | Laboratorio v03 (caminata, emociones, interfaz) con capturas sin navegador | hecho |
+| 09:36 | Storyboards de Osaka: 65 escenas, 10 jefes, currículo y página con bocetos | hecho |
+| 09:40 | Prompts v2 de Gemini y ChatGPT, 5 Gems, fondos 026–030 | hecho |
+| 09:50 | Investigación 18 (programación) y conversor storyboard → JSON | hecho |
+
 Rama: `claude/academia-2d-nocturna` · Inicio: 2026-12-26 08:29 UTC (02:29 Costa Rica)
 Entrega: sábado 26 de diciembre de 2026, 7:00 p. m. de Costa Rica (01:00 UTC del 27; Andy amplió el plazo). Todo quedó listo a las 09:02 UTC.
 Entorno: contenedor en la nube (Linux), clon de `andreymoyaa-hash/mugi`. La computadora de Andy no se usa.

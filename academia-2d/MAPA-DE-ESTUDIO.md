@@ -23,3 +23,9 @@ Lo ya estudiado está en `investigacion/01` a `11`.
 - Cada tema termina con su archivo en `investigacion/` y, si cambia cómo se trabaja, con la skill actualizada
   (`skills/fuente/` y `python3 skills/generar_skills.py`).
 - Para ahorrar cuota, ver `USO-DE-CUOTAS.md`.
+
+## Agregado el 2 ene 2027
+- `investigacion/15-caminata-y-emociones-aplicadas.md`: medición de 12_Pruebas, un solo paso, emociones en capas.
+- `investigacion/16-pixel-art-y-juegos-de-referencia-2.md`: densidad de píxel y 13 juegos de referencia.
+- `investigacion/17-herramientas-ia-conectores-gems.md`: conectores, Aseprite MCP, PixelLab, Proyectos de ChatGPT y Gems.
+- `investigacion/18-programacion-animacion-y-escenas.md`: fase por distancia, emociones, diálogo y escenas en JSON.
