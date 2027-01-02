@@ -42,7 +42,7 @@ personajes, arte, música ni niveles. Donde no jugué ni vi el juego esta noche,
 
 ## 4. Pixel art: ejercicios que hice esta noche
 
-- Recorte de hojas 2×2 de Gemini con fondo magenta → celdas de 384×384 con suelo en la fila 362 (`herramientas/cortar-hoja.py`).
+- Recorte de hojas 2×2 de Gemini con fondo magenta → celdas de 384×384 con suelo en la fila 362 (`herramientas/py/cortar-hoja.py`).
 - Igualación de escala por hoja (P3 de Sumi era 6 % más grande).
 - Medición de duplicados entre cuadros (diferencia absoluta media) para detectar ciclos de un solo paso.
 

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mugi · Laboratorio v03</title>
+<meta name="claude:search" content="Laboratorio de animación para un juego educativo de pixel art con un mapache y un tanuki. Compara ciclos de caminata, prueba emociones con globos y muestra una interfaz de juego con diálogo en kana, cartel de jefe, pregunta de hiragana y mapa. Escenario de estación de tren en pixel art.">
+<link rel="stylesheet" href="css/lab.css">
+</head>
+<body>
+<header>
+  <h1>Mugi · Laboratorio v03</h1>
+  <p class="sub">Pruebas con los assets de 12_Pruebas: caminata, emociones e interfaz. 2 ene 2027.</p>
+  <nav id="tabs">
+    <button data-tab="caminata" class="on">Caminata</button>
+    <button data-tab="emociones">Emociones</button>
+    <button data-tab="interfaz">Interfaz</button>
+    <button data-tab="notas">Qué mirar</button>
+  </nav>
+</header>
+
+<main>
+  <div id="escenario-wrap"><canvas id="escenario" width="1280" height="540"></canvas></div>
+  <div id="cargando">Cargando dibujos…</div>
+
+  <section id="p-caminata" class="panel on">
+    <div class="fila">
+      <label>Mugi <select id="c-mugi">
+        <option value="mugi_walk_v14">v14 con pincel (12 cuadros)</option>
+        <option value="mugi_walk_sinpincel">12_Pruebas sin pincel (8 cuadros)</option>
+        <option value="">Ninguno</option>
+      </select></label>
+      <label>Sumi <select id="c-sumi">
+        <option value="sumi_walk_nueva">12_Pruebas nueva (8 cuadros)</option>
+        <option value="sumi_walk_v01">v01 con puntero (12 cuadros)</option>
+        <option value="">Ninguna</option>
+      </select></label>
+    </div>
+    <div class="fila">
+      <label>Modo <select id="c-modo">
+        <option value="anden">Caminan por el andén</option>
+        <option value="lugar">En el lugar, con papel cebolla</option>
+      </select></label>
+      <label>Cuadros por segundo <input id="c-fps" type="range" min="4" max="16" value="10"><b id="c-fps-v">10</b></label>
+    </div>
+    <div class="fila checks">
+      <label><input id="c-distancia" type="checkbox" checked> Fase por distancia (sin patinar)</label>
+      <label><input id="c-tono" type="checkbox"> Cambiar tono de piernas en la 2.ª mitad</label>
+      <label><input id="c-sombra" type="checkbox" checked> Sombra de contacto</label>
+      <label><input id="c-rebote" type="checkbox"> Rebote extra (onda triangular)</label>
+      <label><input id="c-densidad" type="checkbox"> Mismo tamaño de píxel que el fondo</label>
+    </div>
+    <div class="fila">
+      <label class="ancho">Orden de Sumi <input id="c-orden-sumi" type="text" value="1,2,3,4,5,6,7,8"></label>
+      <button id="c-orden-claude" class="chico">Orden que propongo</button>
+      <button id="c-orden-gemini" class="chico">Orden de Gemini</button>
+    </div>
+    <div class="fila">
+      <label class="ancho">Orden de Mugi <input id="c-orden-mugi" type="text" value=""></label>
+      <button id="c-pausa" class="chico">Pausa</button>
+      <button id="c-paso" class="chico">Cuadro siguiente</button>
+    </div>
+    <p class="ayuda" id="c-info"></p>
+  </section>
+
+  <section id="p-emociones" class="panel">
+    <div class="fila">
+      <label>Quién <select id="e-quien">
+        <option value="mugi">Mugi</option>
+        <option value="sumi">Sumi</option>
+      </select></label>
+      <button id="e-secuencia" class="chico">Ver escena: «la salida desapareció»</button>
+    </div>
+    <div class="fila botones" id="e-botones">
+      <button data-e="alegria">Alegría</button>
+      <button data-e="sorpresa">Sorpresa</button>
+      <button data-e="concentracion">Concentración</button>
+      <button data-e="miedo">Miedo</button>
+      <button data-e="tristeza">Tristeza</button>
+      <button data-e="orgullo">Orgullo</button>
+      <button data-e="reposo">Reposo</button>
+    </div>
+    <p class="ayuda">La emoción sale del dibujo (hojas de reacciones de 12_Pruebas). El motor solo la acentúa con movimiento
+      y un globo. Donde no hay dibujo para esa emoción, lo digo en pantalla.</p>
+  </section>
+
+  <section id="p-interfaz" class="panel">
+    <div class="fila">
+      <label>Texto <select id="i-modo">
+        <option value="kana-es">Kana + español</option>
+        <option value="kana-romaji">Kana + rōmaji</option>
+        <option value="kana">Solo kana</option>
+        <option value="es">Solo español</option>
+      </select></label>
+      <button id="i-siguiente" class="chico">Siguiente línea</button>
+      <button id="i-reiniciar" class="chico">Desde el inicio</button>
+    </div>
+    <div class="fila botones">
+      <button id="i-jefe" class="chico">Presentación del jefe</button>
+      <button id="i-quiz" class="chico">Pregunta de kana</button>
+      <button id="i-escribir" class="chico">Escribir き</button>
+      <button id="i-mapa" class="chico">Mapa de Osaka</button>
+    </div>
+    <p class="ayuda">Tocá el escenario para avanzar el diálogo. La escritura cuenta trazos y su orden aproximado;
+      no es el reconocedor real de la demo.</p>
+  </section>
+
+  <section id="p-notas" class="panel">
+    <h2>Qué mirar, en orden</h2>
+    <ol>
+      <li><b>Caminata de Mugi sin pincel.</b> Elegila y mirá los pies: los cuadros 5 a 8 repiten el paso de 1 a 4,
+        así que siempre adelanta la misma pata. Activá «Cambiar tono de piernas» y compará. Es un parche; lo bueno es pedir la
+        segunda mitad a Gemini.</li>
+      <li><b>Sumi nueva.</b> Probá «Orden que propongo» contra «Orden de Gemini». Decime cuál se ve como dos pasos.</li>
+      <li><b>Fase por distancia.</b> Apagala y mirá cómo patinan los pies. Encendida, cada uno anima según lo que avanza.</li>
+      <li><b>Mismo tamaño de píxel.</b> Activalo: así se vería Mugi con la misma densidad que el fondo de la estación.</li>
+      <li><b>Emociones.</b> La escena «la salida desapareció» encadena sorpresa, miedo, concentración y alegría.</li>
+      <li><b>Interfaz.</b> El cuadro de diálogo con los cuatro modos de texto, el cartel del jefe, la pregunta de kana y el mapa.</li>
+    </ol>
+    <p>Los dibujos son de tus carpetas: 12_Pruebas (Drive) y la caminata v14 y las 12 poses de Sumi del repositorio.
+      El fondo es la propuesta A de la estación de Osaka. Nada de esto es arte final.</p>
+  </section>
+</main>
+
+<script src="js/datos.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/emociones.js"></script>
+<script src="js/interfaz.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

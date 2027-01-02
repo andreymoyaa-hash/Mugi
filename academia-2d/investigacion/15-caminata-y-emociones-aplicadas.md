@@ -10,14 +10,14 @@ Lo marcado «medido» salió de un script; lo marcado «visto» es mi lectura de
 | --- | --- | --- |
 | `entregas/Gemini-Continuidad-v07/Revision09/05` | Mugi sin pincel caminando, 8 cuadros de 384×384 | **Medido:** los cuadros 5–8 son casi copias de 1–4 (diferencia 16–36 contra 56–120 entre poses distintas). Es **un solo paso dibujado dos veces**: la misma pata adelante en los dos contactos. |
 | `Revision09/04` | Mugi con pincel, 7 recortes + 8 originales | Misma estructura que 05 (no la medí entera). |
-| `entregas/Nueva Caminata/07-P1, P2, P3` | Sumi caminando, hojas 2×2 | **Medido:** P1 y P2 son la misma hoja (diferencia media 1,8 de 255). Hay 8 poses distintas, no 12. P3 viene dibujada **6 % más grande** que P1: hay que igualar la escala por hoja antes de animar. **Visto:** en la pose 4 la pierna lejana (más oscura) va adelante, así que esta vez sí hay material para el segundo paso. **Visto:** esta caminata no trae puntero ni libro. |
+| `entregas/Nueva Caminata/07-P1, P2, P3` | Sumi caminando, hojas 2×2 | **Medido:** P1 y P2 son la misma hoja (diferencia media 1,8 de 255). Hay 8 poses distintas, no 12. P3 viene dibujada **6 % más grande** que P1: hay que igualar la escala por hoja antes de animar. **Medido:** el pie delantero llega a su punto más adelantado una sola vez por vuelta (cuadros 1 y 7 a 307 px, el resto 266–301): las 8 poses son **un solo paso**, igual que Mugi sin pincel. **Visto:** esta caminata no trae puntero ni libro. |
 | `Asagao-v12-Gemini/01-Mugi-reacciones` | 10 hojas de reacciones de Mugi + maestro | Buenas para emociones: concentración, sorpresa, celebración. |
 | `Asagao-v12-Gemini/02-Sumi-reacciones` | Sumi con cartel y con álbum | Sumi sostiene el cartel con la izquierda: es un accesorio de escena, no contradice el canon del puntero. |
 | `storyboards-canon/v2` | Storyboards v2 (55 escenas), discrepancias y fichas de yokai | Los leí enteros. Son la base de los storyboards de Osaka. |
 
-El analizador del repo (`herramientas/cli/analizar-carpeta.cjs`) dice que Sumi nueva repite pata (cuadros 1 y 6).
-Como distingue las piernas por tono y esta hoja tiene la pierna lejana apenas más oscura, **no me fío del todo de esa
-medida**: en la demo dejé un editor de orden para que lo juzgues en movimiento.
+El analizador del repo (`herramientas/cli/analizar-carpeta.cjs`) también dice que Sumi nueva repite pata (cuadros 1 y 6),
+y la medida del pie delantero lo confirma. En la demo dejé un editor de orden con la propuesta «8 cuadros normales + los
+mismos 8 con el tono de piernas cambiado» (16 en total), para que lo juzgues en movimiento.
 
 ## 2. Por qué se ve «cojo» un ciclo de un solo paso
 
@@ -70,7 +70,7 @@ no requieren redibujar y se leen incluso en la pantalla pequeña del teléfono.
 
 1. Sumi: igualar escala de P1 y P3 (hecho en la demo), elegir orden en el editor y pedir la segunda mitad si hace falta.
 2. Mugi sin pincel: pedir la segunda mitad del paso (prompt 04) o usar el intercambio de tono mientras tanto.
-3. Reacciones: recortar las 10 hojas de Mugi con `herramientas/cortar-hoja.py` (nuevo) y cargarlas en el motor de emociones.
+3. Reacciones: recortar las 10 hojas de Mugi con `herramientas/py/cortar-hoja.py` (nuevo) y cargarlas en el motor de emociones.
 4. Idle secundario de los dos.
 
 ## Fuentes
@@ -78,4 +78,4 @@ no requieren redibujar y se leen incluso en la pantalla pequeña del teléfono.
   contact/down/pass/swing, brazos opuestos a piernas.
 - Slynyrd, *Pixelblog 8 – Intro to Animation* (resultado de búsqueda).
 - Richard Williams, *The Animator's Survival Kit* (referencia clásica, ya citada en 01).
-- Medición propia con `herramientas/cortar-hoja.py` y `analizar-carpeta.cjs` sobre 12_Pruebas.
+- Medición propia con `herramientas/py/cortar-hoja.py` y `analizar-carpeta.cjs` sobre 12_Pruebas.

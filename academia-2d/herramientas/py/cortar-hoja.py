@@ -6,11 +6,14 @@ import sys, numpy as np
 from PIL import Image
 def key(im):
     a=np.asarray(im.convert('RGB')).astype(int)
+    d=np.sqrt((a[...,0]-255)**2+(a[...,1]-0)**2+(a[...,2]-255)**2)
+    bg=d<115
+    alpha=np.where(bg,0,255).astype(np.uint8)
+    # halo: pixeles tenidos de magenta pegados al fondo -> transparentes
+    t=np.zeros_like(bg); t[1:]|=bg[:-1]; t[:-1]|=bg[1:]; t[:,1:]|=bg[:,:-1]; t[:,:-1]|=bg[:,1:]
     r,g,b=a[...,0],a[...,1],a[...,2]
-    mag=(r>170)&(b>170)&(g<110)&(np.abs(r-b)<90)
-    # halo: mezcla de magenta en los bordes
-    halo=(r>140)&(b>140)&(g<140)&((r+b)/2-g>90)
-    alpha=np.where(mag|halo,0,255).astype(np.uint8)
+    halo=t & (d<185) & ((r+b)/2-g>110)
+    alpha[halo]=0
     rgba=np.dstack([a.astype(np.uint8),alpha])
     return Image.fromarray(rgba,'RGBA')
 def cells(path):
