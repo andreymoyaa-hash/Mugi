@@ -14,5 +14,7 @@ No espejes la imagen: el personaje sigue mirando a la derecha y los accesorios s
 Antes de generar, respondé en una línea qué pierna adelanta en la celda de arriba a la izquierda de la hoja adjunta y cuál va a adelantar en la nueva.
 ```
 
+Para Sumi, la caminata nueva trae un solo paso repartido en dos hojas (P1 y P3): pedilo dos veces, una con P1 y otra con P3, y van a salir los 8 cuadros del segundo paso.
+
 Cuando llegue, la subís a Drive (`12_Pruebas/entregas/Nueva Caminata/`) y yo la recorto, igualo la escala y la
 pruebo en el laboratorio con el orden 1–8.
