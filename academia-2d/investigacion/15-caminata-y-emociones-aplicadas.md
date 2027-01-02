@@ -28,8 +28,8 @@ queda atrás: el cerebro lo lee como cojera o como patinar sobre un pie. Tres sa
    y aclarar la de atrás. En chibi con patas cortas casi no se nota que la forma es la misma. Lo usaron muchos juegos
    de 16 bits para ahorrar cuadros. Sirve como parche, no como arte final.
 2. **Pedir solo la segunda mitad:** mandarle a Gemini los cuadros 1–4 y pedir los mismos cuatro con la **otra pierna**
-   adelante, misma cámara y escala (prompt en `prompts/gemini/04-caminata-segunda-mitad.md`).
-3. **Dibujar 8 cuadros desde cero con la regla de dos contactos** (prompt 03). Es lo que hace un estudio.
+   adelante, misma cámara y escala (prompt en `academia-2d/prompts/gemini/04-caminata-segunda-mitad.md`).
+3. **Dibujar 8 cuadros desde cero con la regla de dos contactos** (`prompts/gemini/03-caminata-8-cuadros.md`). Es lo que hace un estudio.
 
 ## 3. Reglas de peso que ahora puedo comprobar
 
@@ -64,12 +64,12 @@ no requieren redibujar y se leen incluso en la pantalla pequeña del teléfono.
 - Respiración de 2–3 s con el torso subiendo 1–2 px (nunca la cabeza sola).
 - Parpadeo cada 3–6 s al azar, 2 cuadros.
 - Después de 8–10 s sin tocar nada, un **idle secundario** con carácter: Mugi mira el pincel, Sumi hojea el libro.
-  Está en la lista de hojas para pedir a Gemini (prompt 05).
+  Está en la lista de hojas para pedir a Gemini (`prompts/gemini/01-reacciones.md`).
 
 ## 6. Orden de producción que propongo
 
 1. Sumi: igualar escala de P1 y P3 (hecho en la demo), elegir orden en el editor y pedir la segunda mitad si hace falta.
-2. Mugi sin pincel: pedir la segunda mitad del paso (prompt 04) o usar el intercambio de tono mientras tanto.
+2. Mugi sin pincel: pedir la segunda mitad del paso (`prompts/gemini/04-caminata-segunda-mitad.md`) o usar el intercambio de tono mientras tanto.
 3. Reacciones: recortar las 10 hojas de Mugi con `herramientas/py/cortar-hoja.py` (nuevo) y cargarlas en el motor de emociones.
 4. Idle secundario de los dos.
 

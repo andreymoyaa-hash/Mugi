@@ -43,15 +43,15 @@ cada conversación** (hasta 10 imágenes por pedido con Google AI Pro, según la
 La ayuda no dice si un Gem puede generar imágenes; en la práctica el chat de Gemini las genera con Nano Banana, así que
 el Gem se usa como «director de arte» que escribe y revisa, y la imagen se pide en el mismo chat.
 
-Gems propuestos (texto completo en `gems/`):
+Gems propuestos (texto listo para pegar en `gems/GEMS.md`):
 
 | Gem | Trabajo | Archivos de conocimiento |
 | --- | --- | --- |
-| **Mugi · Director de arte de personajes** | Dibuja hojas de poses y reacciones respetando los maestros. | `CANON.md`, `00-estilo-fijo.md`, `gems/REGLAS-DE-HOJAS.md` |
+| **Mugi · Director de arte de personajes** | Dibuja hojas de poses y reacciones respetando los maestros. | `CANON.md`, `prompts/gemini/00-reglas-de-hoja.md`, `gems/CONTROL-DE-CALIDAD.md` |
 | **Mugi · Animador de caminatas** | Solo ciclos de caminata y carrera, con la regla de dos contactos. | Lo mismo + `investigacion/15-...md` |
 | **Mugi · Fondos de Osaka** | Fondos en capas al anochecer, sin letras legibles. | `prompts-fondos/00-estilo-fijo.md`, `lugares.json` |
 | **Mugi · Diseñador de yokai** | Jefes tsukumogami con el lenguaje visual del canon (objeto viejo, ojo menta, brazos de tinta). | Fichas de yokai, `osaka/JEFES-OSAKA.md` |
-| **Mugi · Revisor de continuidad** | Compara una hoja nueva con el maestro y lista errores antes de que me la mandes. | `CANON.md`, `gems/REGLAS-DE-HOJAS.md` |
+| **Mugi · Revisor de continuidad** | Compara una hoja nueva con el maestro y lista errores antes de que me la mandes. | `CANON.md`, `gems/CONTROL-DE-CALIDAD.md` |
 
 ## 5. Flujo entre las tres IA
 

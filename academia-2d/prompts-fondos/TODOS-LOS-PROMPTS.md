@@ -851,3 +851,166 @@ Con la escena completa: dejá solo el plano medio y el suelo, iguales y en el mi
 ```
 Con la escena completa: dejá solo el primer plano (un farol de calle en la esquina inferior izquierda), igual y en el mismo lugar. Todo lo demás en magenta puro #FF00FF plano. Bordes nítidos.
 ```
+
+
+## Osaka
+
+### 026 · Mercado Kuromon (黒門市場)
+
+Región: Osaka. Chat nuevo: en el primer mensaje pegá el bloque de `00-estilo-fijo.md` y, debajo, el pedido 1. Los pedidos 2 a 4 van después, uno por mensaje, en el mismo chat.
+Guardá las imágenes como `026-escena`, `026-lejano`, `026-medio` y `026-frente`.
+
+#### Pedido 1 · Escena completa
+```
+LUGAR: Mercado Kuromon. Fondo en el estilo fijo de arriba, panorámica 21:9.
+Lejos: el techo largo y curvo de la galería del mercado con claraboyas por donde se ve el cielo crepuscular.
+Plano medio: puestos de mercado uno al lado del otro con mostradores de pescado sobre hielo, cajas de verduras, bandejas de tamagoyaki y cortinas noren cortas en blanco sin letras; farolitos de papel colgando.
+Suelo donde se camina: pasillo de baldosas grises lisas, recto y plano, con alguna caja de madera al costado, recto y plano, en la franja de 76 % a 85 % de la altura.
+Primer plano: el borde de un toldo de rayas en la parte superior izquierda, sin tapar la zona de combate del centro.
+Luz: anochecer en hora azul, luces cálidas de bombillas sobre cada puesto y reflejos en el hielo. Colores propios del lugar: amarillo de tamagoyaki, rojo de atún, verde de verduras y toldos de colores.
+Quedan despejados el cielo de arriba al centro y el suelo del centro.
+No dibujes nombres de tiendas, precios escritos, personas ni marcas reales. Tampoco dibujes los clientes ni vendedores: el juego los agrega aparte.
+```
+
+#### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
+```
+Con esa misma imagen: dejá solo el cielo y todo lo lejano. Borrá el plano medio, el suelo y el primer plano, y completá detrás el cielo y el paisaje como si siguieran. Mismo tamaño, misma luz, mismo horizonte, imagen opaca. Los bordes izquierdo y derecho se continúan.
+```
+
+#### Pedido 3 · Capa media y suelo, sobre magenta
+```
+Con la escena completa: dejá solo el plano medio y el suelo, iguales y en el mismo lugar. Reemplazá el cielo, lo lejano y el primer plano por magenta puro #FF00FF plano, sin degradados, sombras ni brillos sobre el magenta. Bordes nítidos.
+```
+
+#### Pedido 4 (opcional) · Primer plano, sobre magenta
+```
+Con la escena completa: dejá solo el primer plano (el borde de un toldo de rayas en la parte superior izquierda), igual y en el mismo lugar. Todo lo demás en magenta puro #FF00FF plano. Bordes nítidos.
+```
+
+### 027 · Nakanoshima (中之島)
+
+Región: Osaka. Chat nuevo: en el primer mensaje pegá el bloque de `00-estilo-fijo.md` y, debajo, el pedido 1. Los pedidos 2 a 4 van después, uno por mensaje, en el mismo chat.
+Guardá las imágenes como `027-escena`, `027-lejano`, `027-medio` y `027-frente`.
+
+#### Pedido 1 · Escena completa
+```
+LUGAR: Nakanoshima. Fondo en el estilo fijo de arriba, panorámica 21:9.
+Lejos: rascacielos lejanos con ventanas encendidas reflejados en el río.
+Plano medio: un edificio antiguo de ladrillo rojo con una cúpula verde cobre y columnas claras (original, inspirado en la arquitectura de principios del siglo XX), un puente de piedra bajo y canteros de rosas.
+Suelo donde se camina: paseo de piedra junto al río con una baranda baja de hierro, recto y plano, recto y plano, en la franja de 76 % a 85 % de la altura.
+Primer plano: ramas de un árbol en el borde superior derecho, sin tapar la zona de combate del centro.
+Luz: anochecer en hora azul, farolas de hierro encendidas y reflejos dorados en el agua. Colores propios del lugar: rojo ladrillo, verde cobre de la cúpula y rosa de la rosaleda.
+Quedan despejados el cielo de arriba al centro y el suelo del centro.
+No dibujes copiar un edificio real exacto, letreros o marcas. Tampoco dibujes los barcos ni la gata callejera: el juego los agrega aparte.
+```
+
+#### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
+```
+Con esa misma imagen: dejá solo el cielo y todo lo lejano. Borrá el plano medio, el suelo y el primer plano, y completá detrás el cielo y el paisaje como si siguieran. Mismo tamaño, misma luz, mismo horizonte, imagen opaca. Los bordes izquierdo y derecho se continúan.
+```
+
+#### Pedido 3 · Capa media y suelo, sobre magenta
+```
+Con la escena completa: dejá solo el plano medio y el suelo, iguales y en el mismo lugar. Reemplazá el cielo, lo lejano y el primer plano por magenta puro #FF00FF plano, sin degradados, sombras ni brillos sobre el magenta. Bordes nítidos.
+```
+
+#### Pedido 4 (opcional) · Primer plano, sobre magenta
+```
+Con la escena completa: dejá solo el primer plano (ramas de un árbol en el borde superior derecho), igual y en el mismo lugar. Todo lo demás en magenta puro #FF00FF plano. Bordes nítidos.
+```
+
+### 028 · Shitennō-ji (四天王寺)
+
+Región: Osaka. Chat nuevo: en el primer mensaje pegá el bloque de `00-estilo-fijo.md` y, debajo, el pedido 1. Los pedidos 2 a 4 van después, uno por mensaje, en el mismo chat.
+Guardá las imágenes como `028-escena`, `028-lejano`, `028-medio` y `028-frente`.
+
+#### Pedido 1 · Escena completa
+```
+LUGAR: Shitennō-ji. Fondo en el estilo fijo de arriba, panorámica 21:9.
+Lejos: cielo crepuscular y la silueta de la ciudad baja.
+Plano medio: una pagoda de cinco pisos con columnas bermellón y tejados grises a la derecha, galerías cubiertas con linternas de piedra y un gran incensario de bronce.
+Suelo donde se camina: patio de grava clara rastrillada, recto y plano, con un camino de losas, recto y plano, en la franja de 76 % a 85 % de la altura.
+Primer plano: una linterna de piedra en el borde izquierdo, sin tapar la zona de combate del centro.
+Luz: anochecer en hora azul, linternas encendidas, luz cálida tenue y humo suave de incienso. Colores propios del lugar: bermellón de las columnas, tejas gris azulado y blanco de los muros.
+Quedan despejados el cielo de arriba al centro y el suelo del centro.
+No dibujes personas, escrituras, símbolos religiosos dibujados en detalle. Tampoco dibujes el monje ni el gong: el juego los agrega aparte.
+```
+
+#### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
+```
+Con esa misma imagen: dejá solo el cielo y todo lo lejano. Borrá el plano medio, el suelo y el primer plano, y completá detrás el cielo y el paisaje como si siguieran. Mismo tamaño, misma luz, mismo horizonte, imagen opaca. Los bordes izquierdo y derecho se continúan.
+```
+
+#### Pedido 3 · Capa media y suelo, sobre magenta
+```
+Con la escena completa: dejá solo el plano medio y el suelo, iguales y en el mismo lugar. Reemplazá el cielo, lo lejano y el primer plano por magenta puro #FF00FF plano, sin degradados, sombras ni brillos sobre el magenta. Bordes nítidos.
+```
+
+#### Pedido 4 (opcional) · Primer plano, sobre magenta
+```
+Con la escena completa: dejá solo el primer plano (una linterna de piedra en el borde izquierdo), igual y en el mismo lugar. Todo lo demás en magenta puro #FF00FF plano. Bordes nítidos.
+```
+
+### 029 · Umeda Sky Building (mirador) (梅田スカイビル)
+
+Región: Osaka. Chat nuevo: en el primer mensaje pegá el bloque de `00-estilo-fijo.md` y, debajo, el pedido 1. Los pedidos 2 a 4 van después, uno por mensaje, en el mismo chat.
+Guardá las imágenes como `029-escena`, `029-lejano`, `029-medio` y `029-frente`.
+
+#### Pedido 1 · Escena completa
+```
+LUGAR: Umeda Sky Building (mirador). Fondo en el estilo fijo de arriba, panorámica 21:9.
+Lejos: la ciudad de Osaka vista desde muy alto, con el río y el puerto a lo lejos.
+Plano medio: la terraza circular de un mirador en la cima de dos torres unidas, con paneles altos de vidrio y un barandal; estructura de acero a la vista arriba.
+Suelo donde se camina: piso de madera clara de la terraza, recto y plano, recto y plano, en la franja de 76 % a 85 % de la altura.
+Primer plano: una viga de acero en la parte superior, sin tapar la zona de combate del centro.
+Luz: anochecer en hora azul, atardecer intenso que entra de lado y se refleja en los vidrios. Colores propios del lugar: azul del cielo, plata del vidrio y naranja del atardecer.
+Quedan despejados el cielo de arriba al centro y el suelo del centro.
+No dibujes logotipos, letras, personas. Tampoco dibujes el biombo ni los visitantes: el juego los agrega aparte.
+```
+
+#### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
+```
+Con esa misma imagen: dejá solo el cielo y todo lo lejano. Borrá el plano medio, el suelo y el primer plano, y completá detrás el cielo y el paisaje como si siguieran. Mismo tamaño, misma luz, mismo horizonte, imagen opaca. Los bordes izquierdo y derecho se continúan.
+```
+
+#### Pedido 3 · Capa media y suelo, sobre magenta
+```
+Con la escena completa: dejá solo el plano medio y el suelo, iguales y en el mismo lugar. Reemplazá el cielo, lo lejano y el primer plano por magenta puro #FF00FF plano, sin degradados, sombras ni brillos sobre el magenta. Bordes nítidos.
+```
+
+#### Pedido 4 (opcional) · Primer plano, sobre magenta
+```
+Con la escena completa: dejá solo el primer plano (una viga de acero en la parte superior), igual y en el mismo lugar. Todo lo demás en magenta puro #FF00FF plano. Bordes nítidos.
+```
+
+### 030 · Sumiyoshi Taisha (住吉大社)
+
+Región: Osaka. Chat nuevo: en el primer mensaje pegá el bloque de `00-estilo-fijo.md` y, debajo, el pedido 1. Los pedidos 2 a 4 van después, uno por mensaje, en el mismo chat.
+Guardá las imágenes como `030-escena`, `030-lejano`, `030-medio` y `030-frente`.
+
+#### Pedido 1 · Escena completa
+```
+LUGAR: Sumiyoshi Taisha. Fondo en el estilo fijo de arriba, panorámica 21:9.
+Lejos: copas de pinos altos y cielo crepuscular.
+Plano medio: un puente de madera rojo muy arqueado sobre un estanque, y detrás santuarios de madera con techos rectos de corteza oscura (estilo antiguo), faroles de piedra.
+Suelo donde se camina: camino de grava blanca rastrillada junto al estanque, recto y plano, recto y plano, en la franja de 76 % a 85 % de la altura.
+Primer plano: ramas de pino en el borde superior izquierdo, sin tapar la zona de combate del centro.
+Luz: anochecer en hora azul, faroles encendidos y reflejo del puente en el agua. Colores propios del lugar: rojo del puente, verde oscuro de pinos y blanco de la grava.
+Quedan despejados el cielo de arriba al centro y el suelo del centro.
+No dibujes personas, letras y copiar exactamente el santuario real. Tampoco dibujes el koto: el juego los agrega aparte.
+```
+
+#### Pedido 2 · Capa lejana (cielo, paisaje y arquitectura lejana)
+```
+Con esa misma imagen: dejá solo el cielo y todo lo lejano. Borrá el plano medio, el suelo y el primer plano, y completá detrás el cielo y el paisaje como si siguieran. Mismo tamaño, misma luz, mismo horizonte, imagen opaca. Los bordes izquierdo y derecho se continúan.
+```
+
+#### Pedido 3 · Capa media y suelo, sobre magenta
+```
+Con la escena completa: dejá solo el plano medio y el suelo, iguales y en el mismo lugar. Reemplazá el cielo, lo lejano y el primer plano por magenta puro #FF00FF plano, sin degradados, sombras ni brillos sobre el magenta. Bordes nítidos.
+```
+
+#### Pedido 4 (opcional) · Primer plano, sobre magenta
+```
+Con la escena completa: dejá solo el primer plano (ramas de pino en el borde superior izquierdo), igual y en el mismo lugar. Todo lo demás en magenta puro #FF00FF plano. Bordes nítidos.
+```
