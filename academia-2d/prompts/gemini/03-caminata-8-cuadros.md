@@ -8,6 +8,8 @@ la caminata nueva de Sumi (07-P1 y P3) tiene un solo paso. Un ciclo necesita **d
 después la otra. Para que se lean, la pierna lejana va un poco más oscura.
 
 ## Hoja A · primer paso (pierna cercana adelante)
+Adjuntá también la guía `animacion/guia-dos-pasos/guia-mugi-dos-pasos.png` (o la de Sumi): muestra qué pierna adelanta en cada cuadro.
+
 ```
 HOJA A de 2 (cuadros 1 a 4). Caminata lateral hacia la derecha, en el lugar (el personaje no avanza dentro de la celda: el cuerpo queda centrado y los pies se deslizan).
 Pierna CERCANA = la derecha anatómica (la que queda del lado de la cámara). Pierna LEJANA = la izquierda anatómica; dibujala un 15–20 % más oscura en todas las celdas, para que se distinga.

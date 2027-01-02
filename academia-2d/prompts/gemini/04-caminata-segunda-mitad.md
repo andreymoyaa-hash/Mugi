@@ -3,6 +3,8 @@
 Para cuando ya tenés un paso bueno (cuadros 1–4) y querés el otro sin rehacer todo. Adjuntá el maestro **y la hoja
 buena** (por ejemplo `Revision09/05` de Mugi o `Nueva Caminata/07-P1` de Sumi). Pegá antes `00-reglas-de-hoja.md`.
 
+Adjuntá también la guía `animacion/guia-dos-pasos/guia-mugi-dos-pasos.png` (o la de Sumi): muestra qué pierna adelanta en cada cuadro.
+
 ```
 Te adjunto una hoja buena de 4 cuadros de caminata (el primer paso). Necesito el SEGUNDO paso: la misma hoja 2 × 2, con las mismas cuatro poses, la misma escala, la misma línea de suelo y el cuerpo en la misma posición, pero con las piernas INTERCAMBIADAS.
 Donde en la hoja adjunta adelanta la pierna cercana (clara), ahora adelanta la pierna lejana; dibujá la pierna lejana un 15–20 % más oscura que la cercana, igual que en la hoja adjunta.
