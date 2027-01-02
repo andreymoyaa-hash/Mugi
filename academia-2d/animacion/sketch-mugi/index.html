@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mugi · Sketch caminando y en reposo</title>
+<style>
+  :root { --bg:#16161f; --panel:#22222e; --txt:#ececf4; --sub:#a9a9c0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:16px 14px 48px; }
+  h1 { font-size:1.35rem; margin:.2rem 0 .3rem; }
+  h2 { font-size:1.1rem; margin:1.5rem 0 .5rem; }
+  p { margin:.4rem 0; color:var(--sub); }
+  .panel { background:var(--panel); border-radius:12px; padding:10px; }
+  canvas { width:100%; image-rendering:pixelated; border-radius:8px; display:block; background:#2a2a3c; }
+  .fila { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  button { background:#34344a; color:var(--txt); border:0; border-radius:9px; padding:10px 14px; font-size:1rem; min-height:44px; }
+  button.on { background:#5a5a8a; }
+  .cuadro { margin:.5rem .2rem 0; font-weight:600; }
+  ul { padding-left:1.2rem; color:var(--sub); } li { margin:.35rem 0; } li b { color:var(--txt); }
+  .ref { display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:end; }
+  .ref img { width:100%; image-rendering:pixelated; background:#2a2a3c; border-radius:8px; }
+  .ref p { text-align:center; margin:.2rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Mugi caminando y en reposo</h1>
+  <p>Un sketch en pixel art, con la paleta del arte actual de Mugi y la lógica del esqueleto. Sirve para ver el movimiento, no es el arte final.</p>
+
+  <h2>Caminando · 8 cuadros, 120 ms</h2>
+  <div class="panel">
+    <canvas id="c1" width="480" height="300" aria-label="Mugi caminando"></canvas>
+    <div class="cuadro" id="t1">Cuadro 1 · Contacto</div>
+    <div class="fila">
+      <button id="p1">⏸ Pausa</button>
+      <button id="s1">Cuadro ▶</button>
+      <button id="lugar" class="on">En el lugar</button>
+      <button id="avanza">Avanzando</button>
+    </div>
+  </div>
+  <ul>
+    <li><b>Dos pasos distintos:</b> en el cuadro 1 adelanta la pierna clara y en el 5 la oscura, por eso el ciclo no salta.</li>
+    <li><b>Pierna lejana más oscura:</b> así se distingue cuál va adelante sin contorno extra.</li>
+    <li><b>Sube y baja 1 píxel:</b> más bajo en la bajada, más alto en el impulso; en un sprite chico más que eso se ve como saltos.</li>
+    <li><b>Brazo contrario a la pierna:</b> cuando una pierna va adelante, el brazo de ese lado va atrás.</li>
+    <li><b>Cola y orejas con un cuadro de atraso:</b> siguen al cuerpo un poco tarde y eso las hace ver blandas.</li>
+    <li><b>Pie quieto en el suelo:</b> en «Avanzando» el cuerpo avanza lo mismo que el pie retrocede, así no patina.</li>
+  </ul>
+
+  <h2>En reposo · 16 cuadros, 150 ms</h2>
+  <div class="panel">
+    <canvas id="c2" width="300" height="300" aria-label="Mugi en reposo"></canvas>
+    <div class="cuadro" id="t2">Cuadro 1</div>
+    <div class="fila"><button id="p2">⏸ Pausa</button><button id="s2">Cuadro ▶</button></div>
+  </div>
+  <ul>
+    <li><b>Respira 1 píxel:</b> la cabeza y el pecho suben un píxel durante la mitad del ciclo; los pies no se mueven.</li>
+    <li><b>Parpadea rápido:</b> un cuadro con los ojos a medias y uno cerrados, al final del ciclo.</li>
+    <li><b>Cola en balanceo lento:</b> va y vuelve una vez por ciclo para que nunca quede quieto del todo.</li>
+    <li><b>Una oreja se mueve:</b> un pequeño tic a mitad del ciclo, para que tenga vida.</li>
+  </ul>
+
+  <h2>Comparado con su arte</h2>
+  <div class="ref">
+    <div><img src="referencia-arte.png" alt="Arte actual de Mugi"><p>Arte actual (v14)</p></div>
+    <div><img src="cuadros/reposo_01.png" alt="Sketch de Mugi en pixel art"><p>Sketch</p></div>
+  </div>
+  <p>El sketch simplifica el arte: la misma paleta, la cabeza grande y las piernas cortas, pero con menos detalle para que el movimiento se lea. En el arte final Gemini dibuja cada cuadro con el detalle del maestro.</p>
+</main>
+<script>
+const C = 80, SUELO = 74, ZANCADA = 6, E = 3;
+const camina = [], reposo = [];
+for (let i = 1; i <= 8; i++) { const im = new Image(); im.src = `cuadros/camina_${String(i).padStart(2, "0")}.png`; camina.push(im); }
+for (let i = 1; i <= 16; i++) { const im = new Image(); im.src = `cuadros/reposo_${String(i).padStart(2, "0")}.png`; reposo.push(im); }
+const NOMBRES = ["Contacto", "Bajada", "Paso", "Impulso"];
+const c1 = document.getElementById("c1").getContext("2d"), c2 = document.getElementById("c2").getContext("2d");
+c1.imageSmoothingEnabled = false; c2.imageSmoothingEnabled = false;
+let f1 = 0, t1 = 0, f2 = 0, j1 = true, j2 = true, modo = "lugar", u1 = 0, u2 = 0;
+function suelo(cx, w, h, off) {
+  cx.fillStyle = "#34344a"; cx.fillRect(0, SUELO * E, w, h - SUELO * E);
+  cx.fillStyle = "#6ec878"; cx.fillRect(0, SUELO * E, w, 3);
+  cx.fillStyle = "#4a4a66";
+  for (let x = -((off * E) % 36); x < w; x += 36) cx.fillRect(x, SUELO * E + 14, 18, 4);
+}
+function dibujar1() {
+  const w = 480, h = 300; c1.clearRect(0, 0, w, h);
+  const paso = ZANCADA / 2, anchoArte = w / E;
+  let ox = (anchoArte - C) / 2;
+  if (modo === "avanza") ox = (t1 * paso) % (anchoArte + C) - C;
+  suelo(c1, w, h, 0);
+  const im = camina[f1]; if (im.complete) c1.drawImage(im, ox * E, 0, C * E, C * E);
+  document.getElementById("t1").textContent = `Cuadro ${f1 + 1} · ${NOMBRES[f1 % 4]} · paso ${f1 < 4 ? 1 : 2}`;
+}
+function dibujar2() {
+  const w = 300, h = 300; c2.clearRect(0, 0, w, h);
+  suelo(c2, w, h, 0);
+  const im = reposo[f2]; if (im.complete) c2.drawImage(im, (w / E - C) / 2 * E, 0, C * E, C * E);
+  const extra = f2 === 13 ? " · parpadeo" : f2 === 14 ? " · ojos cerrados" : (f2 >= 4 && f2 <= 11) ? " · inhala" : "";
+  document.getElementById("t2").textContent = `Cuadro ${f2 + 1}${extra}`;
+}
+function bucle(t) {
+  if (j1 && t - u1 >= 120) { u1 = t; f1 = (f1 + 1) % 8; t1++; dibujar1(); }
+  if (j2 && t - u2 >= 150) { u2 = t; f2 = (f2 + 1) % 16; dibujar2(); }
+  requestAnimationFrame(bucle);
+}
+requestAnimationFrame(bucle);
+const $ = (id) => document.getElementById(id);
+$("p1").onclick = () => { j1 = !j1; $("p1").textContent = j1 ? "⏸ Pausa" : "▶ Animar"; };
+$("s1").onclick = () => { j1 = false; $("p1").textContent = "▶ Animar"; f1 = (f1 + 1) % 8; t1++; dibujar1(); };
+$("p2").onclick = () => { j2 = !j2; $("p2").textContent = j2 ? "⏸ Pausa" : "▶ Animar"; };
+$("s2").onclick = () => { j2 = false; $("p2").textContent = "▶ Animar"; f2 = (f2 + 1) % 16; dibujar2(); };
+$("lugar").onclick = () => { modo = "lugar"; $("lugar").classList.add("on"); $("avanza").classList.remove("on"); dibujar1(); };
+$("avanza").onclick = () => { modo = "avanza"; t1 = f1; $("avanza").classList.add("on"); $("lugar").classList.remove("on"); dibujar1(); };
+window.addEventListener("load", () => { dibujar1(); dibujar2(); });
+</script>
+</body>
+</html>
