@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mugi · Maestro animado</title>
+<style>
+  :root { --bg:#16161f; --panel:#22222e; --txt:#ececf4; --sub:#a9a9c0; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:16px 14px 48px; }
+  h1 { font-size:1.35rem; margin:.2rem 0 .3rem; }
+  h2 { font-size:1.1rem; margin:1.5rem 0 .5rem; }
+  p { margin:.4rem 0; color:var(--sub); }
+  .panel { background:var(--panel); border-radius:12px; padding:10px; }
+  canvas { width:100%; image-rendering:pixelated; border-radius:8px; display:block; background:#2a2a3c; }
+  .etiquetas { display:grid; grid-template-columns:240fr 40fr 256fr 64fr; color:var(--sub); font-size:.9rem; margin-top:4px; }
+  .etiquetas span:nth-child(1) { grid-column:1; text-align:center; } .etiquetas span:nth-child(2) { grid-column:3; text-align:center; }
+  .fila { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  button { background:#34344a; color:var(--txt); border:0; border-radius:9px; padding:10px 14px; font-size:1rem; min-height:44px; }
+  .cuadro { margin:.5rem .2rem 0; font-weight:600; }
+  ul { padding-left:1.2rem; color:var(--sub); } li { margin:.35rem 0; } li b { color:var(--txt); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Mugi animado con su maestro</h1>
+  <p>Armé la caminata y el reposo con una copia del maestro de Mugi, recortando piernas, cola y el brazo del pincel y moviéndolos con la lógica del esqueleto. A la izquierda, el sketch; a la derecha, el maestro.</p>
+
+  <h2>Caminando · 8 cuadros, 120 ms</h2>
+  <div class="panel">
+    <canvas id="c1" width="600" height="270" aria-label="Sketch y maestro caminando"></canvas>
+    <div class="etiquetas"><span>Sketch</span><span>Maestro</span></div>
+    <div class="cuadro" id="t1">Cuadro 1 · Contacto</div>
+    <div class="fila"><button id="p1">⏸ Pausa</button><button id="s1">Cuadro ▶</button></div>
+  </div>
+
+  <h2>En reposo · 16 cuadros, 150 ms</h2>
+  <div class="panel">
+    <canvas id="c2" width="600" height="270" aria-label="Sketch y maestro en reposo"></canvas>
+    <div class="etiquetas"><span>Sketch</span><span>Maestro</span></div>
+    <div class="cuadro" id="t2">Cuadro 1</div>
+    <div class="fila"><button id="p2">⏸ Pausa</button><button id="s2">Cuadro ▶</button></div>
+  </div>
+
+  <h2>Qué se movió</h2>
+  <ul>
+    <li><b>Piernas:</b> cada pierna gira desde la cadera siguiendo el pie del esqueleto; la lejana va 15 % más oscura y medio ciclo atrás.</li>
+    <li><b>Cuerpo:</b> baja 1 píxel en la bajada y sube 1 en el impulso; en reposo sube 1 píxel al inhalar.</li>
+    <li><b>Brazo del pincel:</b> se balancea unos grados, al revés que la pierna lejana.</li>
+    <li><b>Cola:</b> se mece dos veces por ciclo al caminar y una vez, lento, en reposo.</li>
+    <li><b>Ojos:</b> en reposo parpadea con un cuadro a medias y uno cerrado.</li>
+  </ul>
+
+  <h2>Limitaciones</h2>
+  <ul>
+    <li><b>Las rodillas no se doblan:</b> cada pierna es una sola pieza que gira, así que el paso se ve rígido comparado con una caminata dibujada.</li>
+    <li><b>El cuerpo queda de tres cuartos:</b> el maestro mira casi de frente, y recortado no se puede girar de costado; la caminata real va de perfil.</li>
+    <li><b>Giros a pixel grueso:</b> al rotar piezas de pixel art aparecen bordes escalonados y algún píxel suelto.</li>
+    <li><b>La otra mano queda quieta:</b> la pata junto a la mochila está pegada al cuerpo y moverla dejaría un hueco.</li>
+    <li><b>Sin orejas ni cabeza con atraso:</b> separarlas deja costuras visibles con este método.</li>
+  </ul>
+  <p>Sirve para ver el ritmo con el arte real. Para el juego, lo mejor sigue siendo que Gemini dibuje cada cuadro con el prompt v3.</p>
+</main>
+<script>
+const NOMBRES = ["Contacto", "Bajada", "Paso", "Impulso"];
+function cargar(pre, n) { const a = []; for (let i = 1; i <= n; i++) { const im = new Image(); im.src = `${pre}_${String(i).padStart(2, "0")}.png`; a.push(im); } return a; }
+const sk = { camina: cargar("sketch/camina", 8), reposo: cargar("sketch/reposo", 16) };
+const ma = { camina: cargar("cuadros/camina", 8), reposo: cargar("cuadros/reposo", 16) };
+const c1 = document.getElementById("c1").getContext("2d"), c2 = document.getElementById("c2").getContext("2d");
+for (const c of [c1, c2]) c.imageSmoothingEnabled = false;
+let f1 = 0, f2 = 0, j1 = true, j2 = true, u1 = 0, u2 = 0;
+function pintar(cx, a, b) {
+  cx.clearRect(0, 0, 600, 270);
+  cx.fillStyle = "#34344a"; cx.fillRect(0, 222, 600, 48);
+  cx.fillStyle = "#6ec878"; cx.fillRect(0, 222, 600, 3);
+  // sketch: celda 80, suelo en 74 → ×3; maestro: celda 128, pies en ~110 → ×2
+  if (a.complete) cx.drawImage(a, 0, 0, 240, 240);
+  if (b.complete) cx.drawImage(b, 280, 222 - 110 * 2, 256, 256);
+}
+function d1() { pintar(c1, sk.camina[f1], ma.camina[f1]); document.getElementById("t1").textContent = `Cuadro ${f1 + 1} · ${NOMBRES[f1 % 4]} · paso ${f1 < 4 ? 1 : 2}`; }
+function d2() {
+  pintar(c2, sk.reposo[f2], ma.reposo[f2]);
+  const extra = f2 === 13 ? " · parpadeo" : f2 === 14 ? " · ojos cerrados" : (f2 >= 4 && f2 <= 11) ? " · inhala" : "";
+  document.getElementById("t2").textContent = `Cuadro ${f2 + 1}${extra}`;
+}
+function bucle(t) {
+  if (j1 && t - u1 >= 120) { u1 = t; f1 = (f1 + 1) % 8; d1(); }
+  if (j2 && t - u2 >= 150) { u2 = t; f2 = (f2 + 1) % 16; d2(); }
+  requestAnimationFrame(bucle);
+}
+requestAnimationFrame(bucle);
+const $ = (id) => document.getElementById(id);
+$("p1").onclick = () => { j1 = !j1; $("p1").textContent = j1 ? "⏸ Pausa" : "▶ Animar"; };
+$("s1").onclick = () => { j1 = false; $("p1").textContent = "▶ Animar"; f1 = (f1 + 1) % 8; d1(); };
+$("p2").onclick = () => { j2 = !j2; $("p2").textContent = j2 ? "⏸ Pausa" : "▶ Animar"; };
+$("s2").onclick = () => { j2 = false; $("p2").textContent = "▶ Animar"; f2 = (f2 + 1) % 16; d2(); };
+window.addEventListener("load", () => { d1(); d2(); });
+</script>
+</body>
+</html>
