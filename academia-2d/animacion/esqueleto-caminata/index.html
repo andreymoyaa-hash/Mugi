@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mugi · Esqueleto de caminata</title>
+<style>
+  :root { --bg:#16161f; --panel:#22222e; --txt:#ececf4; --sub:#a9a9c0; --cerca:#ff9f43; --lejos:#3478aa; --suelo:#6ec878; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:16px 14px 48px; }
+  h1 { font-size:1.35rem; margin:.2rem 0 .3rem; }
+  h2 { font-size:1.1rem; margin:1.6rem 0 .5rem; }
+  p { margin:.4rem 0; color:var(--sub); }
+  .escena { background:var(--panel); border-radius:12px; padding:10px; }
+  canvas { width:100%; image-rendering:pixelated; border-radius:8px; display:block; background:#1d1d28; }
+  .info { display:flex; justify-content:space-between; align-items:baseline; gap:8px; margin:.55rem .2rem .2rem; }
+  .info b { font-size:1.15rem; }
+  .info span { color:var(--sub); font-size:.95rem; text-align:right; }
+  .fila { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+  button { background:#34344a; color:var(--txt); border:0; border-radius:9px; padding:10px 14px; font-size:1rem; min-height:44px; }
+  button.on { background:#5a5a8a; }
+  label { display:flex; align-items:center; gap:8px; color:var(--sub); font-size:.95rem; }
+  input[type=range] { flex:1; }
+  .ctrl { margin-top:10px; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; }
+  th, td { text-align:left; padding:7px 6px; border-bottom:1px solid #33334a; vertical-align:top; }
+  th { color:var(--sub); font-weight:600; }
+  .c { color:var(--cerca); font-weight:600; } .l { color:#6fb0e0; font-weight:600; }
+  img { width:100%; border-radius:8px; display:block; margin:.4rem 0; }
+  .dos { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .nota { background:#2a2a3a; border-left:4px solid var(--cerca); padding:8px 10px; border-radius:6px; color:var(--txt); }
+  ul { padding-left:1.2rem; color:var(--sub); } li { margin:.25rem 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Esqueleto de caminata para Mugi y Sumi</h1>
+  <p>Un ciclo completo tiene <b>dos pasos en 8 cuadros</b>: primero adelanta la pierna cercana (naranja) y después la lejana (azul). Cada pierna va con el brazo del lado contrario.</p>
+
+  <div class="escena">
+    <canvas id="lienzo" width="384" height="384" aria-label="Animación del esqueleto caminando"></canvas>
+    <div class="info"><b id="titulo">1 · Contacto</b><span id="nota"></span></div>
+    <div class="fila">
+      <button id="play">⏸ Pausa</button>
+      <button id="ant">◀ Cuadro</button>
+      <button id="sig">Cuadro ▶</button>
+    </div>
+    <div class="fila">
+      <button id="v-chibi" class="on">Chibi (Mugi y Sumi)</button>
+      <button id="v-estandar">Cuerpo estándar</button>
+    </div>
+    <div class="fila">
+      <button id="m-lugar" class="on">En el lugar</button>
+      <button id="m-avanza">Avanzando</button>
+      <button id="cebolla">Cuadro anterior</button>
+    </div>
+    <div class="ctrl"><label>Velocidad <input id="vel" type="range" min="60" max="250" step="10" value="120"> <span id="ms">120 ms</span></label></div>
+  </div>
+  <p>En <b>Avanzando</b>, el pie que apoya queda quieto sobre la marca verde: así se ve que el pie no patina. La línea punteada es la altura media de la cadera.</p>
+
+  <h2>Qué va adelante en cada cuadro</h2>
+  <table>
+    <tr><th>#</th><th>Pose</th><th>Pierna adelante</th><th>Brazo adelante</th><th>Cadera</th></tr>
+    <tr><td>1</td><td>Contacto</td><td class="c">cercana, talón</td><td class="l">lejano</td><td>media</td></tr>
+    <tr><td>2</td><td>Bajada</td><td class="c">cercana, apoya</td><td class="l">lejano</td><td>abajo</td></tr>
+    <tr><td>3</td><td>Paso</td><td>se cruzan</td><td>junto al cuerpo</td><td>media</td></tr>
+    <tr><td>4</td><td>Impulso</td><td class="l">lejana, en el aire</td><td class="c">cercano</td><td>arriba</td></tr>
+    <tr><td>5</td><td>Contacto</td><td class="l">lejana, talón</td><td class="c">cercano</td><td>media</td></tr>
+    <tr><td>6</td><td>Bajada</td><td class="l">lejana, apoya</td><td class="c">cercano</td><td>abajo</td></tr>
+    <tr><td>7</td><td>Paso</td><td>se cruzan</td><td>junto al cuerpo</td><td>media</td></tr>
+    <tr><td>8</td><td>Impulso</td><td class="c">cercana, en el aire</td><td class="l">lejano</td><td>arriba</td></tr>
+  </table>
+  <p>Mirando a la derecha, el lado cercano es el derecho del personaje. En el dibujo final la pierna y el brazo lejanos van del mismo color, un 15 a 20 % más oscuros.</p>
+
+  <h2>Tiempos</h2>
+  <table>
+    <tr><th>Cuadros</th><th>Por cuadro</th><th>Ciclo</th><th>Para qué</th></tr>
+    <tr><td>8</td><td>120 ms</td><td>~1 s, 2 pasos</td><td>el estándar de este esqueleto</td></tr>
+    <tr><td>12</td><td>80 ms</td><td>~1 s</td><td>más suave, como la v14 de Mugi</td></tr>
+    <tr><td>6</td><td>150 ms</td><td>0,9 s</td><td>sprites chicos</td></tr>
+    <tr><td>4</td><td>180 ms</td><td>0,7 s</td><td>solo contacto y paso, se ve a saltos</td></tr>
+  </table>
+  <p>Un paso dura cerca de medio segundo, como al caminar tranquilo. Si Sumi va más lento, se alarga el tiempo por cuadro, no se cambian las poses.</p>
+
+  <h2>Reglas que no se rompen</h2>
+  <ul>
+    <li>La altura cambia poco: en un sprite chico alcanzan 1 o 2 píxeles entre la bajada (lo más bajo) y el impulso (lo más alto).</li>
+    <li>En el dibujo final, la cola y las orejas siguen a la cadera con un cuadro de atraso, para que no se vea rígido.</li>
+    <li>El pie que apoya no cambia de lugar en el suelo mientras el cuerpo avanza.</li>
+    <li>Los cuadros 5 a 8 son los 1 a 4 con las piernas intercambiadas, no una imagen espejada: el personaje sigue mirando a la derecha y los accesorios quedan en la misma mano.</li>
+  </ul>
+
+  <h2>Hojas para adjuntar a Gemini</h2>
+  <p class="nota">Adjuntá la hoja del paso 2 junto con el maestro y la hoja buena de tu personaje. Son 2048 × 2048, fondo magenta y suelo a 88 %, como piden las reglas de hoja.</p>
+  <div class="dos">
+    <div><img src="gemini-paso-A.png" alt="Hoja 2 por 2 del paso 1"><p>Paso 1 (cuadros 1 a 4)</p></div>
+    <div><img src="gemini-paso-B.png" alt="Hoja 2 por 2 del paso 2"><p>Paso 2 (cuadros 5 a 8)</p></div>
+  </div>
+
+  <h2>Hojas con etiquetas</h2>
+  <img src="hoja-guia-chibi.png" alt="Los 8 cuadros del esqueleto chibi con etiquetas">
+  <img src="hoja-guia-estandar.png" alt="Los 8 cuadros del esqueleto estándar con etiquetas">
+</main>
+<script>
+const DATOS = {"chibi": {"zancada": 11, "cadera": 86, "cuadros": [{"nombre": "Contacto", "nota": "naranja adelante · cadera media", "bob": 0, "apoyos": [["cerca", 71.0], ["lejos", 49.0]]}, {"nombre": "Bajada", "nota": "apoya la naranja · cadera abajo", "bob": -3, "apoyos": [["cerca", 65.5]]}, {"nombre": "Paso", "nota": "se cruzan · cadera media", "bob": 0, "apoyos": [["cerca", 60.0]]}, {"nombre": "Impulso", "nota": "empuja la naranja · cadera arriba", "bob": 3, "apoyos": [["cerca", 54.5]]}, {"nombre": "Contacto", "nota": "azul adelante · cadera media", "bob": 0, "apoyos": [["cerca", 49.0], ["lejos", 71.0]]}, {"nombre": "Bajada", "nota": "apoya la azul · cadera abajo", "bob": -3, "apoyos": [["lejos", 65.5]]}, {"nombre": "Paso", "nota": "se cruzan · cadera media", "bob": 0, "apoyos": [["lejos", 60.0]]}, {"nombre": "Impulso", "nota": "empuja la azul · cadera arriba", "bob": 3, "apoyos": [["lejos", 54.5]]}]}, "estandar": {"zancada": 14, "cadera": 75, "cuadros": [{"nombre": "Contacto", "nota": "naranja adelante · cadera media", "bob": 0, "apoyos": [["cerca", 74.0], ["lejos", 46.0]]}, {"nombre": "Bajada", "nota": "apoya la naranja · cadera abajo", "bob": -2, "apoyos": [["cerca", 67.0]]}, {"nombre": "Paso", "nota": "se cruzan · cadera media", "bob": 0, "apoyos": [["cerca", 60.0]]}, {"nombre": "Impulso", "nota": "empuja la naranja · cadera arriba", "bob": 2, "apoyos": [["cerca", 53.0]]}, {"nombre": "Contacto", "nota": "azul adelante · cadera media", "bob": 0, "apoyos": [["cerca", 46.0], ["lejos", 74.0]]}, {"nombre": "Bajada", "nota": "apoya la azul · cadera abajo", "bob": -2, "apoyos": [["lejos", 67.0]]}, {"nombre": "Paso", "nota": "se cruzan · cadera media", "bob": 0, "apoyos": [["lejos", 60.0]]}, {"nombre": "Impulso", "nota": "empuja la azul · cadera arriba", "bob": 2, "apoyos": [["lejos", 53.0]]}]}, "celda": 128, "suelo": 112};
+const cv = document.getElementById("lienzo"), cx = cv.getContext("2d");
+cx.imageSmoothingEnabled = false;
+const E = 3, C = DATOS.celda, SUELO = DATOS.suelo;
+let variante = "chibi", modo = "lugar", cebolla = false, jugando = true, f = 0, total = 0, ms = 120, ultimo = 0;
+const imgs = {};
+for (const v of ["chibi", "estandar"]) {
+  imgs[v] = [];
+  for (let i = 1; i <= 8; i++) { const im = new Image(); im.src = `cuadros/${v}_${String(i).padStart(2, "0")}.png`; im.onload = dibujar; imgs[v].push(im); }
+}
+function dibujar() {
+  const d = DATOS[variante], q = d.cuadros[f];
+  cx.clearRect(0, 0, cv.width, cv.height);
+  // avance: medio largo de zancada por cuadro, así el pie apoyado queda quieto
+  const paso = d.zancada / 2;
+  const mundo = modo === "avanza" ? (total * paso) : 0;
+  const ancho = cv.width / E;
+  const ox = modo === "avanza" ? ((mundo % (ancho + C / 2)) - C / 2 - 20) : (ancho - C) / 2 + 4;
+  cx.fillStyle = "#6ec878"; cx.fillRect(0, SUELO * E, cv.width, 3);
+  if (modo === "avanza") {
+    cx.fillStyle = "#3e6f45";
+    const sep = d.zancada;
+    for (let x = 0; x < ancho; x += sep) cx.fillRect(x * E, SUELO * E + 6, 2, 10);
+  }
+  cx.setLineDash([7, 7]); cx.strokeStyle = "#6a6a92"; cx.lineWidth = 2;
+  cx.beginPath(); cx.moveTo(0, d.cadera * E); cx.lineTo(cv.width, d.cadera * E); cx.stroke(); cx.setLineDash([]);
+  if (cebolla) {
+    const pf = (f + 7) % 8, pim = imgs[variante][pf];
+    const pox = modo === "avanza" ? ox - paso : ox;
+    cx.globalAlpha = 0.3; if (pim.complete) cx.drawImage(pim, pox * E, 0, C * E, C * E); cx.globalAlpha = 1;
+  }
+  const im = imgs[variante][f];
+  if (im.complete) cx.drawImage(im, ox * E, 0, C * E, C * E);
+  for (const [lado, x] of q.apoyos) {
+    cx.fillStyle = lado === "cerca" ? "#ff9f43" : "#3478aa";
+    cx.beginPath(); cx.arc((ox + x) * E, SUELO * E + 14, 6, 0, 7); cx.fill();
+  }
+  document.getElementById("titulo").textContent = `${f + 1} · ${q.nombre} · paso ${f < 4 ? 1 : 2}`;
+  document.getElementById("nota").textContent = q.nota;
+}
+function bucle(t) {
+  if (jugando && t - ultimo >= ms) { ultimo = t; f = (f + 1) % 8; total++; dibujar(); }
+  requestAnimationFrame(bucle);
+}
+requestAnimationFrame(bucle);
+const $ = (id) => document.getElementById(id);
+$("play").onclick = () => { jugando = !jugando; $("play").textContent = jugando ? "⏸ Pausa" : "▶ Animar"; };
+$("sig").onclick = () => { jugando = false; $("play").textContent = "▶ Animar"; f = (f + 1) % 8; total++; dibujar(); };
+$("ant").onclick = () => { jugando = false; $("play").textContent = "▶ Animar"; f = (f + 7) % 8; total = Math.max(0, total - 1); dibujar(); };
+function elegir(grupo, id) { for (const b of grupo) $(b).classList.toggle("on", b === id); }
+$("v-chibi").onclick = () => { variante = "chibi"; elegir(["v-chibi", "v-estandar"], "v-chibi"); dibujar(); };
+$("v-estandar").onclick = () => { variante = "estandar"; elegir(["v-chibi", "v-estandar"], "v-estandar"); dibujar(); };
+$("m-lugar").onclick = () => { modo = "lugar"; elegir(["m-lugar", "m-avanza"], "m-lugar"); dibujar(); };
+$("m-avanza").onclick = () => { modo = "avanza"; total = f; elegir(["m-lugar", "m-avanza"], "m-avanza"); dibujar(); };
+$("cebolla").onclick = () => { cebolla = !cebolla; $("cebolla").classList.toggle("on", cebolla); dibujar(); };
+$("vel").oninput = (e) => { ms = +e.target.value; $("ms").textContent = `${ms} ms`; };
+dibujar();
+</script>
+</body>
+</html>

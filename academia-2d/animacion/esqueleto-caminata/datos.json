@@ -1,0 +1,208 @@
+{
+ "chibi": {
+  "zancada": 11,
+  "cadera": 86,
+  "cuadros": [
+   {
+    "nombre": "Contacto",
+    "nota": "naranja adelante · cadera media",
+    "bob": 0,
+    "apoyos": [
+     [
+      "cerca",
+      71.0
+     ],
+     [
+      "lejos",
+      49.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Bajada",
+    "nota": "apoya la naranja · cadera abajo",
+    "bob": -3,
+    "apoyos": [
+     [
+      "cerca",
+      65.5
+     ]
+    ]
+   },
+   {
+    "nombre": "Paso",
+    "nota": "se cruzan · cadera media",
+    "bob": 0,
+    "apoyos": [
+     [
+      "cerca",
+      60.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Impulso",
+    "nota": "empuja la naranja · cadera arriba",
+    "bob": 3,
+    "apoyos": [
+     [
+      "cerca",
+      54.5
+     ]
+    ]
+   },
+   {
+    "nombre": "Contacto",
+    "nota": "azul adelante · cadera media",
+    "bob": 0,
+    "apoyos": [
+     [
+      "cerca",
+      49.0
+     ],
+     [
+      "lejos",
+      71.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Bajada",
+    "nota": "apoya la azul · cadera abajo",
+    "bob": -3,
+    "apoyos": [
+     [
+      "lejos",
+      65.5
+     ]
+    ]
+   },
+   {
+    "nombre": "Paso",
+    "nota": "se cruzan · cadera media",
+    "bob": 0,
+    "apoyos": [
+     [
+      "lejos",
+      60.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Impulso",
+    "nota": "empuja la azul · cadera arriba",
+    "bob": 3,
+    "apoyos": [
+     [
+      "lejos",
+      54.5
+     ]
+    ]
+   }
+  ]
+ },
+ "estandar": {
+  "zancada": 14,
+  "cadera": 75,
+  "cuadros": [
+   {
+    "nombre": "Contacto",
+    "nota": "naranja adelante · cadera media",
+    "bob": 0,
+    "apoyos": [
+     [
+      "cerca",
+      74.0
+     ],
+     [
+      "lejos",
+      46.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Bajada",
+    "nota": "apoya la naranja · cadera abajo",
+    "bob": -2,
+    "apoyos": [
+     [
+      "cerca",
+      67.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Paso",
+    "nota": "se cruzan · cadera media",
+    "bob": 0,
+    "apoyos": [
+     [
+      "cerca",
+      60.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Impulso",
+    "nota": "empuja la naranja · cadera arriba",
+    "bob": 2,
+    "apoyos": [
+     [
+      "cerca",
+      53.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Contacto",
+    "nota": "azul adelante · cadera media",
+    "bob": 0,
+    "apoyos": [
+     [
+      "cerca",
+      46.0
+     ],
+     [
+      "lejos",
+      74.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Bajada",
+    "nota": "apoya la azul · cadera abajo",
+    "bob": -2,
+    "apoyos": [
+     [
+      "lejos",
+      67.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Paso",
+    "nota": "se cruzan · cadera media",
+    "bob": 0,
+    "apoyos": [
+     [
+      "lejos",
+      60.0
+     ]
+    ]
+   },
+   {
+    "nombre": "Impulso",
+    "nota": "empuja la azul · cadera arriba",
+    "bob": 2,
+    "apoyos": [
+     [
+      "lejos",
+      53.0
+     ]
+    ]
+   }
+  ]
+ },
+ "celda": 128,
+ "suelo": 112
+}
