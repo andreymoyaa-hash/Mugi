@@ -11,7 +11,7 @@ description: "Planificar y conseguir sonido y música para Mugi con licencias se
 
 ## Procedimiento
 1. Buscá el momento en la tabla de `investigacion/13-sonido.md`.
-2. Conseguí el sonido en Kenney (CC0), Freesound (solo CC0 o CC BY si el juego se vende) o generalo con jsfxr.
+2. Conseguí el sonido en Kenney (CC0), Sound Effect Lab o Taira Komori (japoneses, gratis comerciales, no sueltos), Freesound (solo CC0 o CC BY si el juego se vende), o generalo con `academia-2d/sonido/herramientas/bocetos.py` o jsfxr. La música por lugar sigue el plan de `investigacion/20-musica-y-sonido-japones.md`.
 3. Anotalo en `referencias/LICENCIAS.md` antes de usarlo.
 4. Normalizá el volumen, exportá a OGG u Opus y variá un poco el tono de los sonidos repetidos.
 5. Sincronizá los pasos con el fotograma de contacto del pie.
@@ -19,6 +19,8 @@ description: "Planificar y conseguir sonido y música para Mugi con licencias se
 
 ## Errores frecuentes
 - Usar sonidos CC BY-NC en un juego que se vende
+- Dejar sueltos en `public/` audios de sitios japoneses que exigen que no se puedan extraer
+- Usar Udio, MusicGen o la biblioteca de audio de YouTube
 - Buzzer de error que castiga
 - Pasos desincronizados con la animación
 

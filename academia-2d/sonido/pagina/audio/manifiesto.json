@@ -1,0 +1,334 @@
+{
+ "pistas": [
+  {
+   "id": "o1",
+   "nombre": "Estación de Osaka",
+   "bpm": 132,
+   "compas": "4/4",
+   "escala": "yo",
+   "segundos": 14.5455,
+   "muestras": 641455,
+   "animo": "Bullicio de andén: shamisen ágil, reloj de madera en cada tiempo (Zorigami).",
+   "capas": {
+    "base": [
+     "koto",
+     "pad"
+    ],
+    "ritmo": [
+     "atarigane",
+     "mokugyo (reloj)",
+     "shime-daiko"
+    ],
+    "melodia": [
+     "shamisen"
+    ]
+   }
+  },
+  {
+   "id": "o2",
+   "nombre": "Dōtonbori",
+   "bpm": 120,
+   "compas": "4/4",
+   "escala": "minyo",
+   "segundos": 16.0,
+   "muestras": 705600,
+   "animo": "Fiesta cómica al estilo chindon-ya (nació en Osaka): tambor, gong de mano, shamisen y clarinete.",
+   "capas": {
+    "base": [
+     "shamisen"
+    ],
+    "ritmo": [
+     "kane (el «chin»)",
+     "shime-daiko",
+     "tambor chindon (nagadō)"
+    ],
+    "melodia": [
+     "clarinete (chindon-ya)"
+    ]
+   }
+  },
+  {
+   "id": "o3",
+   "nombre": "Mercado Kuromon",
+   "bpm": 112,
+   "compas": "4/4",
+   "escala": "yo",
+   "segundos": 17.1429,
+   "muestras": 756000,
+   "animo": "Mercado con prisa alegre: koto saltarín, palmas y madera; flauta al final.",
+   "capas": {
+    "base": [
+     "koto"
+    ],
+    "ritmo": [
+     "ka (borde del taiko)",
+     "mokugyo",
+     "palmas"
+    ],
+    "melodia": [
+     "koto",
+     "shinobue"
+    ]
+   }
+  },
+  {
+   "id": "o4",
+   "nombre": "Nakanoshima",
+   "bpm": 92,
+   "compas": "3/4",
+   "escala": "yo",
+   "segundos": 15.6522,
+   "muestras": 690261,
+   "animo": "Vals sobre el río: arpegios de koto y shinobue que vuela como la tela de Ittan-momen.",
+   "capas": {
+    "base": [
+     "koto",
+     "pad"
+    ],
+    "ritmo": [
+     "shime-daiko",
+     "suzu"
+    ],
+    "melodia": [
+     "shinobue"
+    ]
+   }
+  },
+  {
+   "id": "o5",
+   "nombre": "Shitennō-ji",
+   "bpm": 66,
+   "compas": "4/4",
+   "escala": "in",
+   "segundos": 21.8182,
+   "muestras": 962182,
+   "animo": "Templo en calma: shakuhachi con notas que entran desde abajo, shō y campana (hablar bajo).",
+   "capas": {
+    "base": [
+     "bonshō (campana de templo)",
+     "shō"
+    ],
+    "ritmo": [
+     "mokugyo",
+     "orin"
+    ],
+    "melodia": [
+     "shakuhachi"
+    ]
+   }
+  },
+  {
+   "id": "o6",
+   "nombre": "Umeda Sky Building",
+   "bpm": 100,
+   "compas": "4/4",
+   "escala": "kumoi",
+   "segundos": 19.2,
+   "muestras": 846720,
+   "animo": "Mirador de vidrio: koto con eco sobre arpegios chiptune, cielo abierto.",
+   "capas": {
+    "base": [
+     "chiptune",
+     "pad"
+    ],
+    "ritmo": [
+     "ka (borde del taiko)",
+     "orin agudo (vidrio)",
+     "shime-daiko"
+    ],
+    "melodia": [
+     "koto"
+    ]
+   }
+  },
+  {
+   "id": "o7",
+   "nombre": "Shinsekai y Tsūtenkaku",
+   "bpm": 140,
+   "compas": "4/4",
+   "escala": "minyo",
+   "segundos": 13.7143,
+   "muestras": 604800,
+   "animo": "Barrio retro con neón: chiptune y shamisen a toda velocidad, tambores de matsuri.",
+   "capas": {
+    "base": [
+     "chiptune",
+     "shamisen"
+    ],
+    "ritmo": [
+     "atarigane",
+     "nagadō-daiko",
+     "shime-daiko"
+    ],
+    "melodia": [
+     "chiptune"
+    ]
+   }
+  },
+  {
+   "id": "o8",
+   "nombre": "Sumiyoshi Taisha",
+   "bpm": 72,
+   "compas": "4/4",
+   "escala": "in",
+   "segundos": 20.0,
+   "muestras": 882000,
+   "animo": "Santuario de pinos: koto solo con notas dobladas (oshide), shō y cascabeles kagura.",
+   "capas": {
+    "base": [
+     "koto",
+     "shō"
+    ],
+    "ritmo": [
+     "kagura suzu",
+     "taiko suave"
+    ],
+    "melodia": [
+     "koto"
+    ]
+   }
+  },
+  {
+   "id": "o9",
+   "nombre": "Kaiyūkan y Tempōzan",
+   "bpm": 84,
+   "compas": "4/4",
+   "escala": "yo",
+   "segundos": 22.8571,
+   "muestras": 1008000,
+   "animo": "Bajo el agua: koto lento con eco largo, burbujas y un pad que respira.",
+   "capas": {
+    "base": [
+     "burbujas",
+     "pad"
+    ],
+    "ritmo": [
+     "ka (borde del taiko)",
+     "koto"
+    ],
+    "melodia": [
+     "koto"
+    ]
+   }
+  },
+  {
+   "id": "o10",
+   "nombre": "Castillo de Osaka",
+   "bpm": 104,
+   "compas": "4/4",
+   "escala": "in",
+   "segundos": 18.4615,
+   "muestras": 814154,
+   "animo": "Castillo: biwa grave, ōdaiko y la flauta nōkan del teatro Noh (Menreiki, las máscaras).",
+   "capas": {
+    "base": [
+     "biwa"
+    ],
+    "ritmo": [
+     "ka (borde del taiko)",
+     "nagadō-daiko",
+     "ōdaiko"
+    ],
+    "melodia": [
+     "nōkan"
+    ]
+   }
+  },
+  {
+   "id": "jefe",
+   "nombre": "Tema de jefe",
+   "bpm": 150,
+   "compas": "4/4",
+   "escala": "hirajoshi",
+   "segundos": 12.8,
+   "muestras": 564480,
+   "animo": "Combate sin miedo: shamisen que empuja, shime-daiko en semicorcheas y shinobue.",
+   "capas": {
+    "base": [
+     "shamisen",
+     "ōdaiko"
+    ],
+    "ritmo": [
+     "atarigane",
+     "ka (borde del taiko)",
+     "shime-daiko"
+    ],
+    "melodia": [
+     "shinobue"
+    ]
+   }
+  }
+ ],
+ "efectos": [
+  {
+   "id": "acierto",
+   "nombre": "Acierto del quiz",
+   "segundos": 0.9
+  },
+  {
+   "id": "error_suave",
+   "nombre": "Error del quiz (suave)",
+   "segundos": 0.3
+  },
+  {
+   "id": "kana_completo",
+   "nombre": "Kana completo",
+   "segundos": 1.6
+  },
+  {
+   "id": "trazo",
+   "nombre": "Trazo de pincel",
+   "segundos": 0.25
+  },
+  {
+   "id": "golpe_tinta",
+   "nombre": "Golpe de tinta",
+   "segundos": 0.8
+  },
+  {
+   "id": "color_vuelve",
+   "nombre": "Color que vuelve",
+   "segundos": 2.4
+  },
+  {
+   "id": "paso_mugi",
+   "nombre": "Paso de Mugi (madera corta)",
+   "segundos": 0.1
+  },
+  {
+   "id": "paso_sumi",
+   "nombre": "Paso de Sumi (más blando)",
+   "segundos": 0.1
+  },
+  {
+   "id": "dialogo",
+   "nombre": "Letra del diálogo",
+   "segundos": 0.12
+  },
+  {
+   "id": "menu_mover",
+   "nombre": "Interfaz: mover",
+   "segundos": 0.2
+  },
+  {
+   "id": "menu_ok",
+   "nombre": "Interfaz: confirmar",
+   "segundos": 0.3
+  },
+  {
+   "id": "menu_atras",
+   "nombre": "Interfaz: volver",
+   "segundos": 0.2
+  },
+  {
+   "id": "jefe_aparece",
+   "nombre": "Jefe aparece (hyoshigi de kabuki)",
+   "segundos": 2.2
+  },
+  {
+   "id": "jefe_vencido",
+   "nombre": "Jefe vencido (vuelve a ser objeto)",
+   "segundos": 4.0
+  }
+ ]
+}

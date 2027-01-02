@@ -1,5 +1,11 @@
 # Cómo retomar este trabajo
 
+## Sonido (desde el 2 ene 2027, tarde)
+1. `git fetch origin && git checkout claude/musica-sonido-japones`
+2. Leer `investigacion/20-musica-y-sonido-japones.md` y `sonido/LEEME.md`.
+3. Lo que espera a Andy: escuchar los bocetos, elegir camino para la música final (componer con Claude gratis,
+   ElevenLabs Starter o pistas de OpenTracks) y aprobar el ánimo de cada lugar.
+
 ## Desde el 2 ene 2027
 1. `git fetch origin && git checkout claude/osaka-animacion-nocturna`
 2. Leer `investigacion/15` a `18`, `narrativa/osaka/LEEME.md` y `prompts/README.md`.

@@ -1,5 +1,14 @@
 # Progreso de la Academia 2D nocturna
 
+## 2 ene 2027, tarde · rama `claude/musica-sonido-japones` (sale de `claude/osaka-animacion-nocturna`)
+Pedido de Andy: música y efectos japoneses sin copyright que cambien por lugar, y qué plugin, agente o extensión usar.
+| Hora UTC | Etapa | Estado |
+| --- | --- | --- |
+| 17:05 | Licencias de 14 fuentes de música y efectos, leídas en cada sitio | hecho |
+| 17:05 | 13 herramientas de IA, conectores y plugins del directorio de Claude | hecho |
+| 17:15 | Bocetos: 10 lugares de Osaka y tema de jefe en 3 capas, 14 efectos, página de escucha | hecho |
+| 17:20 | Investigación 20, motor `sonido/motor/director-musical.js` | hecho |
+
 ## Noche del 2 ene 2027 · rama `claude/osaka-animacion-nocturna` (sale de `claude/academia-2d-nocturna`)
 Pedido de Andy: investigar caminata, animación, dibujo, pixel art, programación, conectores, addons y Gems; pruebas con
 12_Pruebas; mejorar prompts de Gemini (dibujo) y ChatGPT (historia); storyboards de Osaka con 10 lugares y un jefe por lugar.

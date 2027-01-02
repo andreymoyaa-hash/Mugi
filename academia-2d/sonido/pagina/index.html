@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mugi · Música y sonido de Osaka</title>
+<meta name="claude:search" content="Reproductor de bocetos de música japonesa para un juego de pixel art: diez lugares de Osaka y un tema de jefe, cada uno en tres capas que se suman al recuperar el color, más efectos de sonido. Incluye fuentes de música libre de derechos con sus licencias y herramientas de IA para música. Se parece a un mezclador de música adaptativa o a un banco de sonidos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#14122b;--band:#1f1b44;--card:#27225a;--ink:#f3efe6;--soft:#c4bfdc;--mint:#7fe3c4;--ver:#ff6b4a;--line:#3a3473}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Maru Gothic","Noto Sans",sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,6vw,50px);font-weight:900}
+h2{font-size:clamp(24px,4vw,32px);margin-bottom:12px}
+h3{font-size:19px}
+a{color:var(--mint)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+header{background:linear-gradient(180deg,#0c0a1f 0,#1f1b44 100%);padding:28px 0 22px;border-bottom:4px solid var(--ver)}
+header p{color:var(--soft);max-width:68ch;margin:10px 0 0}
+.note{font-size:13px;color:var(--soft)}
+#player{position:sticky;top:0;z-index:5;background:#0c0a1fee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px 0}
+#player .wrap{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+#now{font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:18px;flex:1 1 200px}
+#now small{display:block;font:13px "Noto Sans",sans-serif;color:var(--soft)}
+button{font:600 15px "Noto Sans",sans-serif;min-height:44px;padding:8px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+button.on{border-color:var(--mint);background:#1d4a45}
+button.hot{border-color:var(--ver);background:#5a2320}
+.levels{display:flex;gap:6px;flex-wrap:wrap}
+.levels button{padding:8px 10px}
+main section{padding:26px 0}
+main section:nth-of-type(even){background:var(--band)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.place{background:var(--card);border-radius:16px;padding:14px;border:2px solid transparent;display:flex;flex-direction:column;gap:6px;text-align:left}
+.place.playing{border-color:var(--mint)}
+.place .top{display:flex;gap:10px;align-items:center}
+.swatch{width:34px;height:34px;border-radius:10px;flex:none;filter:grayscale(1) brightness(.7);transition:filter 1s}
+.place.playing .swatch{filter:none}
+.place .meta{font-size:13px;color:var(--soft)}
+.place .inst{font-size:14px}
+.place b{color:var(--mint);font-weight:600}
+.sfx{display:flex;flex-wrap:wrap;gap:8px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:600}
+.ok{color:var(--mint)}.warn{color:#ffc76b}.no{color:var(--ver)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.box{background:var(--card);border-radius:16px;padding:16px}
+ul{padding-left:20px;margin:6px 0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:left;width:7em;margin-inline-start:-7.5em;color:var(--soft)}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header><div class="wrap">
+<h1>La música de Osaka, lugar por lugar</h1>
+<p>Tocá un lugar para oírlo. Subí el color como en el juego: sin color solo suena la base; al recuperar color entran el ritmo y la melodía. El cambio entre lugares es un fundido de un segundo y medio.</p>
+<p class="note">Bocetos sintetizados por Claude con código (sin grabaciones de terceros). Sirven para decidir ánimo, tempo, escala e instrumentos; no son la música final.</p>
+</div></header>
+
+<div id="player"><div class="wrap">
+<div id="now">Nada sonando<small>Tocá un lugar para empezar</small></div>
+<div class="levels" role="group" aria-label="Color recuperado">
+<button data-l="1">Sin color</button><button data-l="2">Con ritmo</button><button data-l="3" class="on">Todo el color</button>
+</div>
+<button id="boss">Entrar al combate</button>
+<button id="stop">Parar</button>
+</div></div>
+
+<main>
+<section><div class="wrap">
+<h2>Los diez lugares y el jefe</h2>
+<div class="grid" id="places"></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Efectos de sonido de muestra</h2>
+<p class="note">También sintetizados. Sirven de marcadores hasta tener los definitivos de Kenney, Sound Effect Lab o Taira Komori.</p>
+<div class="sfx" id="sfx"></div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Qué usar para la música final</h2>
+<div class="cols">
+<div class="box"><h3>Gratis, con licencia para vender el juego</h3><ul>
+<li><a href="https://opentracks.com/bgm/category/japanese/">OpenTracks, antes DOVA-SYNDROME</a>: 766 pistas de estilo japonés, crédito opcional. <a href="https://opentracks.com/en/help/articles/license/">Licencia</a>.</li>
+<li><a href="https://maou.audio/tag/和風/">Maou Damashii</a>: 8 pistas de estilo japonés; conviene dar crédito. <a href="https://maou.audio/rule/">Reglas</a>.</li>
+<li><a href="https://amachamusic.chagasi.com/genre_asia2.html">Amacha</a>: 8 pistas, crédito opcional. <a href="https://amachamusic.chagasi.com/terms.html">Términos</a>.</li>
+<li><a href="https://opengameart.org/content/koto-booth">Koto Booth en OpenGameArt</a>: CC0, sin crédito.</li>
+</ul><p class="note">Casi todas piden que el audio no quede fácil de extraer del juego y prohíben registrarlo en Content ID.</p></div>
+<div class="box"><h3>Con IA, si quieren música propia</h3><ul>
+<li><b class="ok">ElevenLabs Starter</b>: 6 USD al mes (1 USD el primer mes); permite juegos indie con menos de 500.000 USD de ingresos; se usa desde Claude con su conector oficial. <a href="https://elevenlabs.io/eleven-music-model-specific-terms">Términos de música</a>.</li>
+<li><b class="warn">Suno Pro</b>: cerca de 10 USD al mes, 20 descargas; uso comercial solo con suscripción. <a href="https://help.suno.com/en/articles/9601665">Ayuda de Suno</a>.</li>
+<li><b class="warn">Gemini (Lyria) y el sonido de ChatGPT</b>: ya vienen en sus planes, pero sus términos para uso comercial no están claros. Úsenlos para bocetos.</li>
+<li><b class="no">Evitar</b>: Udio (no deja descargar), MusicGen (no comercial), Mubert (juegos desde 89 USD al mes).</li>
+</ul></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Efectos del juego y de dónde sacarlos</h2>
+<div class="scroll"><table class="stack"><thead><tr><th>Momento</th><th>Sonido</th><th>Fuente sugerida</th></tr></thead><tbody id="sfxplan"></tbody></table></div>
+</div></section>
+</main>
+
+<script>
+{
+const SR_FALLBACK = 44100;
+const swatch = {o1:"#f08a24",o2:"#2f4fa8",o3:"#f2c418",o4:"#f28fb0",o5:"#e34a2a",o6:"#7fc8f0",o7:"#9b5ad6",o8:"#3f9b4f",o9:"#5bc7d8",o10:"#f3f0e6",jefe:"#7fe3c4"};
+const kana = {o1:"か",o2:"さ",o3:"た",o4:"な",o5:"は",o6:"ま",o7:"や",o8:"ら",o9:"わ を ん",o10:"゛ ゜",jefe:"1 a 9"};
+const capaNombre = {base:"Base",ritmo:"Ritmo",melodia:"Melodía"};
+const plan = [
+ ["Pasos de Mugi y Sumi","Madera corta (Mugi) y paso blando (Sumi), en el cuadro de contacto del pie","Kenney RPG Audio (CC0) o Sonniss"],
+ ["Letra del diálogo","Pulsación corta de koto, tono al azar","Sintetizado (como el de esta página) o jsfxr"],
+ ["Acierto del quiz","Dos notas de koto que suben y cascabel","Kenney Music Jingles (CC0)"],
+ ["Error del quiz","Madera grave y suave, nunca un zumbador","Sound Effect Lab: 木魚"],
+ ["Trazo de pincel","Roce breve","Sonniss o grabación propia"],
+ ["Kana completo","Arpegio de koto","Sintetizado o Kenney Music Jingles"],
+ ["Color que vuelve","Glissando de koto hacia arriba y suzu","Taira Komori: 鈴"],
+ ["Interfaz","Mover, confirmar, volver","Kenney Interface Sounds y UI Audio (CC0)"],
+ ["Jefe aparece","Hyoshigi de kabuki que acelera y ōdaiko","Sound Effect Lab: 拍子木 y 和太鼓"],
+ ["Golpe de tinta","Taiko medio y salpicadura","Sound Effect Lab: 和太鼓"],
+ ["Jefe vencido","Campana de templo","Taira Komori: campana de templo"],
+ ["Ambiente del templo y santuario","Campana grande, cuenco, cascabeles","Freesound CC0 (Daitokuji, Vurca) o Taira Komori"]];
+document.getElementById("sfxplan").innerHTML = plan.map(r=>"<tr>"+r.map(c=>"<td>"+c+"</td>").join("")+"</tr>").join("");
+
+let ctx, master, man, cur = null, level = 3, fmt = ".mp3";
+const cache = {};
+const now = document.getElementById("now");
+
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+
+fetch("audio/manifiesto.json").then(r=>r.json()).then(m=>{
+  man = m;
+  document.getElementById("places").innerHTML = m.pistas.map(p=>`
+   <button class="place" data-id="${esc(p.id)}">
+    <span class="top"><span class="swatch" style="background:${swatch[p.id]}"></span><h3>${esc(p.nombre)}</h3></span>
+    <span class="meta">${esc(p.bpm)} pulsos por minuto · escala ${esc(p.escala)} · compás ${esc(p.compas)} · filas ${esc(kana[p.id]||"")}</span>
+    <span>${esc(p.animo)}</span>
+    <span class="inst"><b>Base</b> ${esc(p.capas.base.join(", "))}<br><b>Ritmo</b> ${esc(p.capas.ritmo.join(", "))}<br><b>Melodía</b> ${esc(p.capas.melodia.join(", "))}</span>
+   </button>`).join("");
+  document.getElementById("sfx").innerHTML = m.efectos.map(e=>`<button data-sfx="${esc(e.id)}">${esc(e.nombre)}</button>`).join("");
+}).catch(()=>{now.innerHTML="No se pudo cargar la lista de sonidos<small>Probá recargar la página</small>"});
+
+function audio(){
+  if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.gain.value=0.9;master.connect(ctx.destination)}
+  if(ctx.state==="suspended") ctx.resume();
+  return ctx;
+}
+async function load(name){
+  if(cache[name]) return cache[name];
+  const r = await fetch("audio/"+name+fmt);
+  const buf = await audio().decodeAudioData(await r.arrayBuffer());
+  // saltar el silencio que agrega el codificador MP3 al inicio
+  const d = buf.getChannelData(0); let off = 0;
+  while(off < 4000 && Math.abs(d[off]) < 1e-4) off++;
+  if(off >= 4000) off = 0;
+  return cache[name] = {buf, off: off/buf.sampleRate};
+}
+async function play(id){
+  const p = man.pistas.find(x=>x.id===id); if(!p) return;
+  now.innerHTML = esc(p.nombre)+"<small>Cargando…</small>";
+  const bufs = await Promise.all(["base","ritmo","melodia"].map(c=>load(id+"-"+c)));
+  const t = audio().currentTime + 0.08, fade = 1.5;
+  const group = {id, gains:[], srcs:[], out: ctx.createGain()};
+  group.out.gain.setValueAtTime(0,t); group.out.gain.linearRampToValueAtTime(1,t+fade); group.out.connect(master);
+  bufs.forEach((b,i)=>{
+    const s = ctx.createBufferSource(); s.buffer=b.buf; s.loop=true;
+    s.loopStart=b.off; s.loopEnd=b.off+p.segundos;
+    const g = ctx.createGain(); g.gain.value = i < level ? 1 : 0;
+    s.connect(g); g.connect(group.out); s.start(t, b.off);
+    group.gains.push(g); group.srcs.push(s);
+  });
+  if(cur){const old=cur; old.out.gain.cancelScheduledValues(t); old.out.gain.setValueAtTime(old.out.gain.value,t); old.out.gain.linearRampToValueAtTime(0,t+fade); old.srcs.forEach(s=>s.stop(t+fade+0.05))}
+  cur = group;
+  document.querySelectorAll(".place").forEach(el=>el.classList.toggle("playing", el.dataset.id===id));
+  now.innerHTML = esc(p.nombre)+"<small>"+esc(p.bpm)+" pulsos por minuto · loop de "+esc(p.segundos.toFixed(1))+" s</small>";
+  document.getElementById("boss").textContent = id==="jefe" ? "Vencer al jefe" : "Entrar al combate";
+  document.getElementById("boss").classList.toggle("hot", id==="jefe");
+}
+function setLevel(l){
+  level = l;
+  document.querySelectorAll(".levels button").forEach(b=>b.classList.toggle("on", +b.dataset.l===l));
+  if(cur){const t=ctx.currentTime; cur.gains.forEach((g,i)=>{g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(g.gain.value,t);g.gain.linearRampToValueAtTime(i<l?1:0,t+0.8)})}
+}
+async function sfx(id){
+  const b = await load("sfx-"+id);
+  const s = audio().createBufferSource(); s.buffer=b.buf; s.connect(master); s.start(0, b.off);
+}
+let lastPlace = "o1";
+document.addEventListener("click", e=>{
+  const pl = e.target.closest(".place"); if(pl){ if(pl.dataset.id!=="jefe") lastPlace=pl.dataset.id; play(pl.dataset.id).catch(()=>{now.innerHTML="No se pudo reproducir<small>Tocá de nuevo</small>"}); return }
+  const lv = e.target.closest(".levels button"); if(lv){ setLevel(+lv.dataset.l); return }
+  const sf = e.target.closest("[data-sfx]"); if(sf){ sfx(sf.dataset.sfx).catch(()=>{}); return }
+  if(e.target.id==="stop" && cur){const t=ctx.currentTime; cur.out.gain.linearRampToValueAtTime(0,t+0.6); cur.srcs.forEach(s=>s.stop(t+0.7)); cur=null; document.querySelectorAll(".place").forEach(el=>el.classList.remove("playing")); now.innerHTML="Nada sonando<small>Tocá un lugar para empezar</small>"}
+  if(e.target.id==="boss"){
+    if(cur && cur.id==="jefe"){ sfx("jefe_vencido").catch(()=>{}); setTimeout(()=>sfx("color_vuelve").catch(()=>{}),500); setLevel(3); play(lastPlace).catch(()=>{}) }
+    else { sfx("jefe_aparece").catch(()=>{}); setTimeout(()=>play("jefe").catch(()=>{}),1400) }
+  }
+});
+}
+</script>
+</body>
+</html>
